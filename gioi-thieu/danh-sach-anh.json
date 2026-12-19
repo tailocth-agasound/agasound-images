@@ -1,0 +1,370 @@
+[
+ {
+  "group": "chung",
+  "path": "gioi-thieu/chung/banner-gioi-thieu-agasound.webp",
+  "alt": "Banner trang giới thiệu Agasound",
+  "w": 1920,
+  "h": 500,
+  "kb": 88
+ },
+ {
+  "group": "ho-so",
+  "path": "gioi-thieu/ho-so/van-phong-agasound-quang-chau.webp",
+  "alt": "Văn phòng làm việc của Agasound tại Quảng Châu",
+  "w": 1600,
+  "h": 900,
+  "kb": 103
+ },
+ {
+  "group": "ho-so",
+  "path": "gioi-thieu/ho-so/phong-trung-bay-san-pham-agasound.webp",
+  "alt": "Phòng trưng bày sản phẩm âm thanh Agasound",
+  "w": 1600,
+  "h": 900,
+  "kb": 89
+ },
+ {
+  "group": "ho-so",
+  "path": "gioi-thieu/ho-so/phong-nghe-thu-loa-agasound.webp",
+  "alt": "Phòng nghe thử hệ thống loa Agasound",
+  "w": 1600,
+  "h": 900,
+  "kb": 156
+ },
+ {
+  "group": "ho-so",
+  "path": "gioi-thieu/ho-so/phong-trai-nghiem-karaoke-agasound-1.webp",
+  "alt": "Phòng trải nghiệm karaoke dùng thiết bị Agasound",
+  "w": 1600,
+  "h": 900,
+  "kb": 161
+ },
+ {
+  "group": "ho-so",
+  "path": "gioi-thieu/ho-so/phong-trai-nghiem-karaoke-agasound-2.webp",
+  "alt": "Phòng trải nghiệm karaoke cao cấp Agasound",
+  "w": 1600,
+  "h": 900,
+  "kb": 142
+ },
+ {
+  "group": "van-hoa",
+  "path": "gioi-thieu/van-hoa/tam-nhin-agasound.webp",
+  "alt": "Tầm nhìn doanh nghiệp Agasound: thiết kế từng chi tiết",
+  "w": 1600,
+  "h": 900,
+  "kb": 101
+ },
+ {
+  "group": "van-hoa",
+  "path": "gioi-thieu/van-hoa/gia-tri-cot-loi-agasound.webp",
+  "alt": "Giá trị cốt lõi của Agasound",
+  "w": 1600,
+  "h": 900,
+  "kb": 218
+ },
+ {
+  "group": "van-hoa",
+  "path": "gioi-thieu/van-hoa/hop-tac-cung-thang-agasound.webp",
+  "alt": "Hợp tác cùng thắng: niềm tin không đổi của Agasound",
+  "w": 1600,
+  "h": 499,
+  "kb": 90
+ },
+ {
+  "group": "tinh-than",
+  "path": "gioi-thieu/tinh-than/tinh-than-doanh-nghiep-agasound.webp",
+  "alt": "Tinh thần doanh nghiệp Agasound: cùng nhau vươn tới đỉnh cao",
+  "w": 1188,
+  "h": 669,
+  "kb": 98
+ },
+ {
+  "group": "vis",
+  "path": "gioi-thieu/vis/cau-chuyen-thuong-hieu-agasound.webp",
+  "alt": "Câu chuyện thương hiệu Agasound (A+)",
+  "w": 1600,
+  "h": 813,
+  "kb": 65
+ },
+ {
+  "group": "vis",
+  "path": "gioi-thieu/vis/he-thong-nhan-dien-vis-agasound.webp",
+  "alt": "Hệ thống nhận diện thương hiệu VIS của Agasound",
+  "w": 1600,
+  "h": 815,
+  "kb": 65
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-iso-9001-agasound.webp",
+  "alt": "Chứng nhận ISO 9001 hệ thống quản lý chất lượng của Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 90
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-iso-14001-agasound.webp",
+  "alt": "Chứng nhận ISO 14001 hệ thống quản lý môi trường của Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 90
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-iso-45001-agasound.webp",
+  "alt": "Chứng nhận ISO 45001 an toàn và sức khoẻ nghề nghiệp của Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 93
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-ce-loa-thu-dong-agasound.webp",
+  "alt": "Chứng nhận CE cho loa thụ động Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 131
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-ce-loa-thu-dong-agasound-1.webp",
+  "alt": "Chứng nhận CE cho loa thụ động Agasound, trang 1",
+  "w": 990,
+  "h": 1400,
+  "kb": 130
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-ce-loa-thu-dong-agasound-2.webp",
+  "alt": "Chứng nhận CE cho loa thụ động Agasound, trang 2",
+  "w": 990,
+  "h": 1400,
+  "kb": 112
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-rohs-loa-thu-dong-agasound.webp",
+  "alt": "Chứng nhận RoHS cho loa thụ động Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 134
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-rohs-loa-thu-dong-agasound-1.webp",
+  "alt": "Chứng nhận RoHS cho loa thụ động Agasound, trang 1",
+  "w": 990,
+  "h": 1400,
+  "kb": 133
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-rohs-loa-thu-dong-agasound-3.webp",
+  "alt": "Chứng nhận RoHS cho loa thụ động Agasound, trang 3",
+  "w": 990,
+  "h": 1400,
+  "kb": 139
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-rohs-thiet-bi-dien-tu-agasound.webp",
+  "alt": "Chứng nhận RoHS cho thiết bị điện tử Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 128
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-rohs-thiet-bi-dien-tu-agasound-2.webp",
+  "alt": "Chứng nhận RoHS cho thiết bị điện tử Agasound, bản 2",
+  "w": 990,
+  "h": 1400,
+  "kb": 127
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-ce-emc-thiet-bi-dien-tu-agasound.webp",
+  "alt": "Chứng nhận CE (EMC) cho thiết bị điện tử Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 127
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-ce-emc-thiet-bi-dien-tu-agasound-2.webp",
+  "alt": "Chứng nhận CE (EMC) cho thiết bị điện tử Agasound, bản 2",
+  "w": 990,
+  "h": 1400,
+  "kb": 126
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/chung-nhan-ce-lvd-thiet-bi-dien-tu-agasound.webp",
+  "alt": "Chứng nhận CE (LVD) cho thiết bị điện tử Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 121
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/bao-cao-chong-nuoc-ip55-agasound.webp",
+  "alt": "Báo cáo chống nước IP55 cho loa ngoài trời Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 123
+ },
+ {
+  "group": "chung-nhan",
+  "path": "gioi-thieu/chung-nhan/bao-cao-thu-nghiem-ip55-agasound.webp",
+  "alt": "Báo cáo thử nghiệm IP55 của Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 123
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/doanh-nghiep-coi-trong-chat-luong-giu-hop-dong.webp",
+  "alt": "Danh hiệu doanh nghiệp coi trọng chất lượng, giữ đúng hợp đồng",
+  "w": 1400,
+  "h": 965,
+  "kb": 130
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/doanh-nghiep-giu-hop-dong-trong-chu-tin.webp",
+  "alt": "Danh hiệu doanh nghiệp giữ hợp đồng, trọng chữ tín",
+  "w": 1400,
+  "h": 965,
+  "kb": 129
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/doanh-nghiep-tan-tam-phuc-vu-chinh-truc.webp",
+  "alt": "Danh hiệu doanh nghiệp tận tâm phục vụ và chính trực",
+  "w": 1400,
+  "h": 965,
+  "kb": 130
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/doanh-nghiep-chat-luong-dich-vu-chinh-truc.webp",
+  "alt": "Danh hiệu doanh nghiệp chất lượng, dịch vụ và chính trực",
+  "w": 1400,
+  "h": 965,
+  "kb": 130
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/chung-nhan-xep-hang-tin-nhiem-doanh-nghiep-1.webp",
+  "alt": "Chứng nhận xếp hạng tín nhiệm doanh nghiệp của Agasound",
+  "w": 1400,
+  "h": 965,
+  "kb": 129
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/chung-nhan-xep-hang-tin-nhiem-doanh-nghiep-2.webp",
+  "alt": "Chứng nhận xếp hạng tín nhiệm doanh nghiệp của Agasound, bản 2",
+  "w": 1400,
+  "h": 965,
+  "kb": 129
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/doanh-nghiep-kinh-doanh-chinh-truc-tieu-bieu.webp",
+  "alt": "Danh hiệu doanh nghiệp kinh doanh chính trực tiêu biểu",
+  "w": 1400,
+  "h": 965,
+  "kb": 129
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/nha-cung-cap-dang-tin-cay.webp",
+  "alt": "Danh hiệu nhà cung cấp đáng tin cậy",
+  "w": 1400,
+  "h": 965,
+  "kb": 127
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/doanh-nghiep-aaa-agasound.webp",
+  "alt": "Chứng nhận doanh nghiệp AAA của Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 136
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/san-pham-moi-tu-sang-tao-agasound.webp",
+  "alt": "Chứng nhận sản phẩm mới tự sáng tạo của Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 133
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/chung-nhan-dich-vu-hau-mai-agasound.webp",
+  "alt": "Chứng nhận dịch vụ hậu mãi của Agasound",
+  "w": 990,
+  "h": 1400,
+  "kb": 114
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/chung-nhan-dich-vu-hau-mai-agasound-2.webp",
+  "alt": "Chứng nhận dịch vụ hậu mãi của Agasound, bản 2",
+  "w": 1400,
+  "h": 1060,
+  "kb": 351
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/chung-nhan-ma-vach-2020-agasound.webp",
+  "alt": "Chứng nhận mã vạch năm 2020 của Agasound",
+  "w": 1400,
+  "h": 987,
+  "kb": 195
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/chung-nhan-nang-luc-ky-thuat-cong-trinh-am-thanh.webp",
+  "alt": "Chứng nhận năng lực kỹ thuật tổng hợp công trình âm thanh chuyên nghiệp",
+  "w": 1400,
+  "h": 1060,
+  "kb": 366
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/chung-nhan-thiet-ke-lap-dat-am-thanh-san-khau.webp",
+  "alt": "Chứng nhận cấp độ thiết kế, lắp đặt và vận hành âm thanh sân khấu",
+  "w": 1400,
+  "h": 1060,
+  "kb": 349
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/chung-nhan-thiet-ke-lap-dat-nghe-nhin-san-khau.webp",
+  "alt": "Chứng nhận chuyên môn thiết kế, lắp đặt nghe nhìn sân khấu",
+  "w": 1400,
+  "h": 1060,
+  "kb": 343
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/doi-tac-giai-thuong-am-nhac-hoa-ngu.webp",
+  "alt": "Đối tác của Giải thưởng Âm nhạc Hoa ngữ",
+  "w": 1400,
+  "h": 1050,
+  "kb": 84
+ },
+ {
+  "group": "danh-du",
+  "path": "gioi-thieu/danh-du/hoi-vien-phong-thuong-mai-thiet-bi-bieu-dien-quang-dong.webp",
+  "alt": "Hội viên Phòng Thương mại ngành thiết bị biểu diễn Quảng Đông",
+  "w": 1400,
+  "h": 983,
+  "kb": 279
+ }
+]
