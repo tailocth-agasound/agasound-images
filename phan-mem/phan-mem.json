@@ -1,0 +1,155 @@
+{
+ "updated": "2026-12-19",
+ "category": "Phần mềm",
+ "files": [
+  {
+   "slug": "dp-48eii",
+   "name": "Phần mềm điều khiển DSP Agasound DP-48eII",
+   "models": "DP-48eII",
+   "fileName": "agasound-dp-48eii-phan-mem.rar",
+   "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-48eii-phan-mem.rar",
+   "sizeBytes": 28210874,
+   "sizeText": "26.9 MB",
+   "fileType": "RAR",
+   "os": "Windows [Cần xác minh]",
+   "sha256": "3ce7666151fe645af8236c133a346fa79c1dc9d22c3c687bc04582637407c8f1",
+   "source": "https://en.agasound.com/download/software.html",
+   "releaseDate": "2026-04-02",
+   "productSlugs": [
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii"
+   ],
+   "note": null,
+   "driveUrl": null
+  },
+  {
+   "slug": "dp-48e",
+   "name": "Phần mềm điều khiển DSP Agasound DP-48e",
+   "models": "DP-48e",
+   "fileName": "agasound-dp-48e-phan-mem.rar",
+   "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-48e-phan-mem.rar",
+   "sizeBytes": 27730900,
+   "sizeText": "26.4 MB",
+   "fileType": "RAR",
+   "os": "Windows [Cần xác minh]",
+   "sha256": "927ec8d33a808d9de91bf906679a0204815fa58b13ecd444ae71e91f742db608",
+   "source": "https://en.agasound.com/download/software.html",
+   "releaseDate": "2026-04-02",
+   "productSlugs": [
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-48"
+   ],
+   "note": "Gắn với trang DP-48 [Cần xác minh: DP-48 trên web có dùng chung phần mềm DP-48e không]",
+   "driveUrl": null
+  },
+  {
+   "slug": "dp-48s-36s",
+   "name": "Phần mềm điều khiển DSP Agasound DP-48s / DP-36s",
+   "models": "DP-48s, DP-36s",
+   "fileName": "agasound-dp-48s-36s-phan-mem.rar",
+   "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-48s-36s-phan-mem.rar",
+   "sizeBytes": 12407269,
+   "sizeText": "11.8 MB",
+   "fileType": "RAR",
+   "os": "Windows [Cần xác minh]",
+   "sha256": "fb2d48f82ae495c07d662b68a73aa6fa490c897b1bbbc6832851a589e8cc6af5",
+   "source": "https://en.agasound.com/download/software.html",
+   "releaseDate": "2026-04-02",
+   "productSlugs": [
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-48",
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-36"
+   ],
+   "note": "Dùng cho phiên bản DP-48s và DP-36s [Cần xác minh]",
+   "driveUrl": null
+  },
+  {
+   "slug": "dp-36",
+   "name": "Phần mềm điều khiển DSP Agasound DP-36",
+   "models": "DP-36",
+   "fileName": "agasound-dp-36-phan-mem.rar",
+   "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-36-phan-mem.rar",
+   "sizeBytes": 10039751,
+   "sizeText": "9.6 MB",
+   "fileType": "RAR",
+   "os": "Windows [Cần xác minh]",
+   "sha256": "e0071c2c2a9ba4280efc1357a6baf44ee634bb25c5caf41fc2d6c7b96341d709",
+   "source": "https://en.agasound.com/download/software.html",
+   "releaseDate": "2026-04-02",
+   "productSlugs": [
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-36"
+   ],
+   "note": null,
+   "driveUrl": null
+  },
+  {
+   "slug": "dp-3000",
+   "name": "Phần mềm điều khiển vang số Agasound DP-3000 (tiếng Anh)",
+   "models": "DP-3000",
+   "fileName": "agasound-dp-3000-phan-mem.rar",
+   "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-3000-phan-mem.rar",
+   "sizeBytes": 732476,
+   "sizeText": "0.7 MB",
+   "fileType": "RAR",
+   "os": "Windows [Cần xác minh]",
+   "sha256": "e422a62bac2e81ab4ccf77de49bfd975ac018ed1558ed23d8aa18cd488effd8f",
+   "source": "https://en.agasound.com/download/software.html",
+   "releaseDate": "2026-04-02",
+   "productSlugs": [
+    "vang-so-karaoke-agasound-dp-3000"
+   ],
+   "note": null,
+   "driveUrl": null
+  },
+  {
+   "slug": "md-1000",
+   "name": "Phần mềm điều khiển bộ giải mã karaoke Agasound MD-1000",
+   "models": "MD-1000",
+   "fileName": "agasound-md-1000-phan-mem.rar",
+   "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-md-1000-phan-mem.rar",
+   "sizeBytes": 1087240,
+   "sizeText": "1.0 MB",
+   "fileType": "RAR",
+   "os": "Windows [Cần xác minh]",
+   "sha256": "ad83381d3e21ce85be61f78921a5fc82181c60737dd95c4cc95094bc4aab7d1c",
+   "source": "https://en.agasound.com/download/software.html",
+   "releaseDate": "2026-04-02",
+   "productSlugs": [
+    "bo-giai-ma-karaoke-xem-phim-agasound-md-1000"
+   ],
+   "note": null,
+   "driveUrl": null
+  },
+  {
+   "slug": "adk-series",
+   "name": "Phần mềm điều khiển hiệu ứng Agasound ADK Series",
+   "models": "ADK Series",
+   "fileName": "agasound-adk-series-phan-mem.rar",
+   "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-adk-series-phan-mem.rar",
+   "sizeBytes": 7222643,
+   "sizeText": "6.9 MB",
+   "fileType": "RAR",
+   "os": "Windows [Cần xác minh]",
+   "sha256": "8df57e2d4481e977f3901ccb6726da30e4c4ebd3eb51daf4921650eaa4b5e437",
+   "source": "https://en.agasound.com/download/software.html",
+   "releaseDate": "2026-04-02",
+   "productSlugs": [],
+   "note": "Chưa có sản phẩm ADK trên web, chỉ hiện ở trang Tải về",
+   "driveUrl": null
+  },
+  {
+   "slug": "dp-sp-24-24s-26-26s",
+   "name": "Phần mềm điều khiển DSP Agasound DP-SP-24 / 24S / 26 / 26S",
+   "models": "DP-SP-24, DP-SP-24S, DP-SP-26, DP-SP-26S",
+   "fileName": "agasound-dp-sp-24-24s-26-26s-phan-mem.rar",
+   "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-sp-24-24s-26-26s-phan-mem.rar",
+   "sizeBytes": 727214,
+   "sizeText": "0.7 MB",
+   "fileType": "RAR",
+   "os": "Windows [Cần xác minh]",
+   "sha256": "dcb720b6f7294bacbbe637661a3f949167dffd2ce5672a2d62f3fb4e9125c25f",
+   "source": "https://en.agasound.com/download/software.html",
+   "releaseDate": "2026-04-02",
+   "productSlugs": [],
+   "note": "Chưa có sản phẩm DP-SP trên web, chỉ hiện ở trang Tải về",
+   "driveUrl": null
+  }
+ ]
+}
