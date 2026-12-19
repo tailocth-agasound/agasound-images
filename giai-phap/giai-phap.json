@@ -1,0 +1,216 @@
+{
+ "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+ "updated": "2026-12-19",
+ "solutions": [
+  {
+   "order": 1,
+   "slug": "karaoke-kinh-doanh",
+   "name": "Karaoke kinh doanh",
+   "title": "Giải pháp âm thanh Karaoke kinh doanh",
+   "alt": "Giải pháp âm thanh karaoke kinh doanh – phòng KTV dùng loa Agasound",
+   "image": "giai-phap/giai-phap-am-thanh-karaoke-kinh-doanh-1200w.webp",
+   "width": 1200,
+   "height": 800,
+   "srcset": [
+    {
+     "w": 480,
+     "src": "giai-phap/giai-phap-am-thanh-karaoke-kinh-doanh-480w.webp"
+    },
+    {
+     "w": 800,
+     "src": "giai-phap/giai-phap-am-thanh-karaoke-kinh-doanh-800w.webp"
+    },
+    {
+     "w": 1200,
+     "src": "giai-phap/giai-phap-am-thanh-karaoke-kinh-doanh-1200w.webp"
+    }
+   ],
+   "sourceProject": {
+    "slug": "party-k-khach-san-an-le-loi-chau-quang-dong",
+    "title": "PARTY-K khách sạn An Lệ, Lôi Châu, Quảng Đông",
+    "category": "ktv",
+    "url": "/du-an/ktv/party-k-khach-san-an-le-loi-chau-quang-dong"
+   },
+   "kb": {
+    "1200": 91,
+    "800": 53,
+    "480": 24
+   }
+  },
+  {
+   "order": 2,
+   "slug": "karaoke-gia-dinh",
+   "name": "Karaoke gia đình",
+   "title": "Giải pháp âm thanh Karaoke gia đình",
+   "alt": "Giải pháp âm thanh karaoke gia đình – phòng hát kết hợp xem phim dùng loa Agasound",
+   "image": "giai-phap/giai-phap-am-thanh-karaoke-gia-dinh-1200w.webp",
+   "width": 1200,
+   "height": 800,
+   "srcset": [
+    {
+     "w": 480,
+     "src": "giai-phap/giai-phap-am-thanh-karaoke-gia-dinh-480w.webp"
+    },
+    {
+     "w": 800,
+     "src": "giai-phap/giai-phap-am-thanh-karaoke-gia-dinh-800w.webp"
+    },
+    {
+     "w": 1200,
+     "src": "giai-phap/giai-phap-am-thanh-karaoke-gia-dinh-1200w.webp"
+    }
+   ],
+   "sourceProject": {
+    "slug": "star-party-ktv-cap-mat-tan-cuong",
+    "title": "Star Party KTV, Cáp Mật, Tân Cương",
+    "category": "ktv",
+    "url": "/du-an/ktv/star-party-ktv-cap-mat-tan-cuong"
+   },
+   "kb": {
+    "1200": 59,
+    "800": 33,
+    "480": 15
+   }
+  },
+  {
+   "order": 3,
+   "slug": "hoi-truong-trung-tam-van-hoa",
+   "name": "Hội trường & trung tâm văn hoá",
+   "title": "Giải pháp âm thanh Hội trường & trung tâm văn hoá",
+   "alt": "Giải pháp âm thanh hội trường và trung tâm văn hóa – hệ thống loa Agasound",
+   "image": "giai-phap/giai-phap-am-thanh-hoi-truong-trung-tam-van-hoa-1200w.webp",
+   "width": 1200,
+   "height": 800,
+   "srcset": [
+    {
+     "w": 480,
+     "src": "giai-phap/giai-phap-am-thanh-hoi-truong-trung-tam-van-hoa-480w.webp"
+    },
+    {
+     "w": 800,
+     "src": "giai-phap/giai-phap-am-thanh-hoi-truong-trung-tam-van-hoa-800w.webp"
+    },
+    {
+     "w": 1200,
+     "src": "giai-phap/giai-phap-am-thanh-hoi-truong-trung-tam-van-hoa-1200w.webp"
+    }
+   ],
+   "sourceProject": {
+    "slug": "nha-hat-an-khang-thuoc-cuc-duong-sat-thiem-tay",
+    "title": "Nhà hát An Khang thuộc Cục Đường sắt Thiểm Tây",
+    "category": "co-quan-doanh-nghiep",
+    "url": "/du-an/co-quan-doanh-nghiep/nha-hat-an-khang-thuoc-cuc-duong-sat-thiem-tay"
+   },
+   "kb": {
+    "1200": 46,
+    "800": 27,
+    "480": 13
+   }
+  },
+  {
+   "order": 4,
+   "slug": "nha-hang-tiec-cuoi",
+   "name": "Nhà hàng tiệc cưới",
+   "title": "Giải pháp âm thanh Nhà hàng tiệc cưới",
+   "alt": "Giải pháp âm thanh nhà hàng tiệc cưới – sảnh tiệc lắp đặt loa Agasound",
+   "image": "giai-phap/giai-phap-am-thanh-nha-hang-tiec-cuoi-1200w.webp",
+   "width": 1200,
+   "height": 800,
+   "srcset": [
+    {
+     "w": 480,
+     "src": "giai-phap/giai-phap-am-thanh-nha-hang-tiec-cuoi-480w.webp"
+    },
+    {
+     "w": 800,
+     "src": "giai-phap/giai-phap-am-thanh-nha-hang-tiec-cuoi-800w.webp"
+    },
+    {
+     "w": 1200,
+     "src": "giai-phap/giai-phap-am-thanh-nha-hang-tiec-cuoi-1200w.webp"
+    }
+   ],
+   "sourceProject": {
+    "slug": "sanh-tiec-ninh-ha-thien-tan",
+    "title": "Sảnh tiệc Ninh Hà, Thiên Tân",
+    "category": "sanh-tiec",
+    "url": "/du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan"
+   },
+   "kb": {
+    "1200": 124,
+    "800": 65,
+    "480": 27
+   }
+  },
+  {
+   "order": 5,
+   "slug": "bar-musicbar-cafe",
+   "name": "Bar, musicbar & cafe",
+   "title": "Giải pháp âm thanh Bar, musicbar & cafe",
+   "alt": "Giải pháp âm thanh bar, musicbar và cafe – không gian nhà hàng âm nhạc dùng loa Agasound",
+   "image": "giai-phap/giai-phap-am-thanh-bar-musicbar-cafe-1080w.webp",
+   "width": 1080,
+   "height": 720,
+   "srcset": [
+    {
+     "w": 480,
+     "src": "giai-phap/giai-phap-am-thanh-bar-musicbar-cafe-480w.webp"
+    },
+    {
+     "w": 800,
+     "src": "giai-phap/giai-phap-am-thanh-bar-musicbar-cafe-800w.webp"
+    },
+    {
+     "w": 1080,
+     "src": "giai-phap/giai-phap-am-thanh-bar-musicbar-cafe-1080w.webp"
+    }
+   ],
+   "sourceProject": {
+    "slug": "nha-hang-am-nhac-suparnin-dai-bang-nam-sa-quang-chau",
+    "title": "Nhà hàng âm nhạc SUPARNIN Đại Bàng, Nam Sa, Quảng Châu",
+    "category": "nha-hang-quan-bar",
+    "url": "/du-an/nha-hang-quan-bar/nha-hang-am-nhac-suparnin-dai-bang-nam-sa-quang-chau"
+   },
+   "kb": {
+    "1080": 95,
+    "800": 56,
+    "480": 24
+   }
+  },
+  {
+   "order": 6,
+   "slug": "phong-hop",
+   "name": "Phòng họp",
+   "title": "Giải pháp âm thanh Phòng họp",
+   "alt": "Giải pháp âm thanh phòng họp – phòng họp lắp đặt thiết bị âm thanh Agasound",
+   "image": "giai-phap/giai-phap-am-thanh-phong-hop-1200w.webp",
+   "width": 1200,
+   "height": 800,
+   "srcset": [
+    {
+     "w": 480,
+     "src": "giai-phap/giai-phap-am-thanh-phong-hop-480w.webp"
+    },
+    {
+     "w": 800,
+     "src": "giai-phap/giai-phap-am-thanh-phong-hop-800w.webp"
+    },
+    {
+     "w": 1200,
+     "src": "giai-phap/giai-phap-am-thanh-phong-hop-1200w.webp"
+    }
+   ],
+   "sourceProject": {
+    "slug": "khach-san-que-phong-kim-lan-trung-khanh",
+    "title": "Khách sạn Quế Phong Kim Lan, Trùng Khánh",
+    "category": "khach-san",
+    "url": "/du-an/khach-san/khach-san-que-phong-kim-lan-trung-khanh"
+   },
+   "kb": {
+    "1200": 66,
+    "800": 37,
+    "480": 16
+   }
+  }
+ ]
+}
