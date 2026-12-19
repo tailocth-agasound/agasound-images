@@ -1,0 +1,142 @@
+{
+ "language": "en",
+ "company": {
+  "brandName": "Agasound Vietnam",
+  "legalName": "LQS GROUP COMPANY LIMITED",
+  "legalNameVi": "CÔNG TY TNHH LQS GROUP",
+  "role": "Official distributor of Agasound in Vietnam",
+  "taxCode": "[Cần xác minh]",
+  "email": "info.anhtaiaudio@gmail.com",
+  "website": "https://agasound.vn/en",
+  "hotlines": [
+   {
+    "label": "Project consulting",
+    "phone": "0862565595",
+    "display": "+84 862 565 595",
+    "primary": true
+   },
+   {
+    "label": "Project consulting",
+    "phone": "0922232232",
+    "display": "+84 922 232 232"
+   },
+   {
+    "label": "Wholesale & dealers",
+    "phone": "0987840960",
+    "display": "+84 987 840 960"
+   },
+   {
+    "label": "Technical support & warranty",
+    "phone": "0962669191",
+    "display": "+84 962 669 191"
+   }
+  ],
+  "zalo": "0862565595",
+  "showrooms": [
+   {
+    "id": "ha-noi",
+    "region": "Northern Vietnam",
+    "name": "Hanoi Showroom (Head Office)",
+    "address": "C08-19 Geleximco Urban Area, Duong Noi Ward, Hanoi, Vietnam",
+    "mapQuery": "C08-19 KĐT Geleximco Dương Nội Hà Nội",
+    "isHeadquarter": true
+   },
+   {
+    "id": "thanh-hoa",
+    "region": "Northern Vietnam",
+    "name": "Thanh Hoa Showroom",
+    "address": "Lot 05, LK5-1 Dong Son New Urban Area, Cao Son Street, Thanh Hoa City, Vietnam",
+    "mapQuery": "LK5-1 KĐT Đông Sơn mới Cao Sơn Thanh Hóa"
+   },
+   {
+    "id": "quang-tri",
+    "region": "Central Vietnam",
+    "name": "Central Vietnam Showroom",
+    "address": "255 Ly Thuong Kiet Street, Dong Hoi Ward, Quang Tri Province, Vietnam",
+    "mapQuery": "255 Lý Thường Kiệt Đồng Hới"
+   },
+   {
+    "id": "ho-chi-minh",
+    "region": "Southern Vietnam",
+    "name": "Ho Chi Minh City Showroom",
+    "address": "277 Ly Thuong Kiet Street, Phu Tho Ward, Ho Chi Minh City, Vietnam",
+    "mapQuery": "277 Lý Thường Kiệt Phú Thọ Hồ Chí Minh"
+   }
+  ],
+  "openingHours": "Use the same openingHours as src/config/company.ts, with English day names (Monday - Saturday, Sunday)",
+  "hoursNote": "Outside business hours, please call our hotline or message us on Zalo."
+ },
+ "pages": {
+  "home": {
+   "title": "Agasound Vietnam – Professional Audio, Line Array & Karaoke",
+   "description": "Official distributor of Agasound in Vietnam: line array, full-range speakers, subwoofers, amplifiers, processors and wireless microphones for karaoke, halls and events.",
+   "h1": "Agasound Vietnam – Professional Audio Solutions",
+   "path": "/en"
+  },
+  "about": {
+   "title": "About Agasound – Professional Audio Brand",
+   "description": "Learn about Agasound (A+), a professional audio brand with over 30 years of experience, and its official distributor in Vietnam, LQS Group Company Limited.",
+   "h1": "About Agasound",
+   "path": "/en/about"
+  },
+  "products": {
+   "title": "Agasound Products – Speakers, Amplifiers, Microphones",
+   "description": "Browse 112 genuine Agasound products: line array, full-range and commercial speakers, subwoofers, power amplifiers, processors, wireless microphones and rigging.",
+   "h1": "Agasound Products",
+   "path": "/en/products"
+  },
+  "solutions": {
+   "title": "Sound Solutions for Karaoke, Halls & Venues | Agasound",
+   "description": "Agasound sound solutions for commercial and home karaoke, auditoriums, restaurants and wedding venues, bars and cafes, and meeting rooms in Vietnam.",
+   "h1": "Agasound Sound Solutions",
+   "path": "/en/solutions"
+  },
+  "projects": {
+   "title": "Agasound Projects – 219 Real Installations",
+   "description": "Explore 219 real Agasound installations in KTVs, bars and clubs, restaurants, hotels, banquet halls, cultural venues and corporate auditoriums.",
+   "h1": "Agasound Projects",
+   "path": "/en/projects"
+  },
+  "news": {
+   "title": "Agasound News – Events, Exhibitions, New Products",
+   "description": "The latest news, events, exhibitions and media publications from the Agasound (A+) professional audio brand and its partners Outline and Kling & Freitag.",
+   "h1": "Agasound News",
+   "path": "/en/news"
+  },
+  "downloads": {
+   "title": "Agasound Software Downloads",
+   "description": "Download official Agasound control software for DP series and MD-1000 processors and ADK series devices. Free downloads for Agasound customers and dealers.",
+   "h1": "Downloads",
+   "path": "/en/downloads"
+  },
+  "contact": {
+   "title": "Contact Agasound Vietnam – Hotline +84 862 565 595",
+   "description": "Contact Agasound Vietnam: hotline +84 862 565 595, Zalo and email. Showrooms in Hanoi, Thanh Hoa, Quang Tri and Ho Chi Minh City.",
+   "h1": "Contact Agasound Vietnam",
+   "path": "/en/contact"
+  }
+ },
+ "staticRoutes": {
+  "/": "/en",
+  "/gioi-thieu": "/en/about",
+  "/san-pham": "/en/products",
+  "/san-pham/loa": "/en/products/speakers",
+  "/san-pham/loa/loa-line-array": "/en/products/speakers/line-array-speakers",
+  "/san-pham/loa/loa-matrix": "/en/products/speakers/matrix-speakers",
+  "/san-pham/loa/loa-full": "/en/products/speakers/full-range-speakers",
+  "/san-pham/loa/loa-sieu-tram": "/en/products/speakers/subwoofers",
+  "/san-pham/loa/loa-cot-treo-tuong-thuong-mai": "/en/products/speakers/commercial-speakers",
+  "/san-pham/cong-suat": "/en/products/amplifiers",
+  "/san-pham/xu-ly-tin-hieu": "/en/products/signal-processing",
+  "/san-pham/micro": "/en/products/microphones",
+  "/san-pham/phu-kien": "/en/products/accessories",
+  "/san-pham/phu-kien/phu-kien-treo-loa-line-array": "/en/products/accessories/line-array-rigging",
+  "/giai-phap": "/en/solutions",
+  "/du-an": "/en/projects",
+  "/tin-tuc": "/en/news",
+  "/tin-tuc/tin-tuc-su-kien": "/en/news/news-events",
+  "/tin-tuc/an-pham-truyen-thong": "/en/news/publications",
+  "/tai-ve": "/en/downloads",
+  "/lien-he": "/en/contact"
+ }
+}

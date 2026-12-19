@@ -1,0 +1,430 @@
+{
+ "language": "en",
+ "basePath": "/en/about",
+ "banner": {
+  "src": "gioi-thieu/chung/banner-gioi-thieu-agasound.webp",
+  "alt": "Agasound About Us banner",
+  "width": 1920,
+  "height": 500
+ },
+ "tabs": [
+  [
+   "company-profile",
+   "/en/about",
+   "Company Profile"
+  ],
+  [
+   "history",
+   "/en/about/history",
+   "History"
+  ],
+  [
+   "corporate-culture",
+   "/en/about/corporate-culture",
+   "Corporate Culture"
+  ],
+  [
+   "corporate-spirit",
+   "/en/about/corporate-spirit",
+   "Corporate Spirit"
+  ],
+  [
+   "certificates-honors",
+   "/en/about/certificates-honors",
+   "Certificates & Honors"
+  ],
+  [
+   "brand-identity",
+   "/en/about/brand-identity",
+   "Brand Identity (VIS)"
+  ]
+ ],
+ "footerNote": "Agasound Vietnam (LQS Group Company Limited) is the official distributor of the Agasound (A+) brand in Vietnam.",
+ "pages": {
+  "company-profile": {
+   "path": "/en/about",
+   "viPath": "/gioi-thieu",
+   "title": "About Agasound (A+) – Professional Audio Brand",
+   "description": "Agasound (A+) was founded in 2012 in Guangzhou and designs and manufactures speakers, amplifiers and processors, certified to ISO 9001, 14001 and 45001.",
+   "h1": "Company Profile",
+   "intro": {
+    "eyebrow": "ABOUT US",
+    "h2": "Guangzhou Aga Audio Technology Co., Ltd.",
+    "paragraphs": [
+     "Founded in 2012, Guangzhou Aga Audio Technology Co., Ltd. is a high-end professional audio company combining brand representation, product R&D, manufacturing, sales and engineering services. Aga is one of the few companies in China that independently handles both R&D and manufacturing of high-end professional audio equipment.",
+     "The company is the exclusive distributor of OUTLINE (Italy) in mainland China, Hong Kong and Macau, the exclusive distributor of KLING & FREITAG (K&F, Germany) for China's entertainment market, and the exclusive distributor of MOSOW (UK) across Asia. In parallel, it has built its own high-end professional audio brand, Agasound (A+), creating a diversified business model: international brand representation, in-house R&D and manufacturing, and professional audio system solutions.",
+     "The company is certified to ISO 9001 quality management, ISO 14001 environmental management and ISO 45001 occupational health and safety management for the R&D and manufacturing of audio equipment, holds many patents and software copyrights, and is recognized as a Grade A taxpayer.",
+     "Its professional team covers the full project lifecycle: product research, manufacturing, visual design, sound system design, installation, commissioning and after-sales service. Focused on customer needs, Agasound provides integrated audio solutions and lifecycle support, from product selection and system design to installation, operation and maintenance."
+    ],
+    "image": "van-phong"
+   },
+   "stats": [
+    [
+     "20+",
+     "Years of professional manufacturing experience"
+    ],
+    [
+     "100+",
+     "Certificates and qualifications"
+    ],
+    [
+     "50,000+",
+     "Businesses and households served"
+    ],
+    [
+     "1,000,000+",
+     "Products sold"
+    ]
+   ],
+   "sections": [
+    {
+     "h2": "Product Range",
+     "paragraphs": [
+      "Agasound is committed to delivering high-quality professional audio system solutions. Core components are sourced from the world's leading supply chain; Agasound works long-term with renowned driver manufacturers such as PHL (France), B&C and LAVOCE (Italy), BEYMA (Spain) and CELESTION (UK), and leading suppliers such as CANARE (Japan), SCR (France) and NEUTRIK (Switzerland). From acoustic design, material selection and production to system tuning, every step is strictly quality-controlled for excellent sound, reliable operation and long-term stability."
+     ],
+     "cards": [
+      [
+       "Professional audio equipment",
+       "For commercial fixed installation and live performance, including full-range speakers, subwoofers, coaxial speakers, line array systems, power amplifiers, audio processors and other professional equipment."
+      ],
+      [
+       "Consumer audio products",
+       "Professional monitor headphones and personal performance audio devices, marking Agasound's expansion into the consumer market."
+      ]
+     ],
+     "closing": "Agasound products serve many applications, including live performance, commercial spaces, entertainment venues, home cinema, conferences, exhibitions and other professional audio environments, for both domestic and international markets."
+    },
+    {
+     "h2": "Quality and Standards",
+     "paragraphs": [
+      "Most Agasound products meet CE and RoHS requirements, and some outdoor speaker models have passed IP55 protection testing."
+     ],
+     "button": [
+      "View certificates",
+      "/en/about/certificates-honors"
+     ]
+    },
+    {
+     "h2": "Office and Showroom",
+     "images": [
+      "van-phong",
+      "trung-bay"
+     ]
+    },
+    {
+     "h2": "Brand Philosophy",
+     "paragraphs": [
+      "Rooted in the professional audio industry, Agasound builds its products on technology research and modern manufacturing capability. Products are developed from the real needs of commercial applications, focusing on putting professional audio solutions into real operation and delivering high-performance sound systems for customers who demand outstanding quality."
+     ],
+     "quotes": [
+      [
+       "Mission",
+       "Pursue international standards and build a Chinese professional audio brand recognized worldwide."
+      ],
+      [
+       "Philosophy",
+       "Vision determines height; details determine quality."
+      ],
+      [
+       "Spirit",
+       "Work with purpose, deliver real results, innovate and pursue perfection."
+      ]
+     ],
+     "closing": "We believe quality is the lifeblood of a company and service is the foundation of sustainable growth. With professionalism, integrity and responsibility, Agasound is committed to repaying the trust of every customer."
+    },
+    {
+     "h2": "Sound Experience Rooms",
+     "images": [
+      "nghe-thu",
+      "karaoke-1",
+      "karaoke-2"
+     ]
+    }
+   ]
+  },
+  "history": {
+   "path": "/en/about/history",
+   "viPath": "/gioi-thieu/lich-su-phat-trien",
+   "title": "Agasound History Since 2012 | Agasound Vietnam",
+   "description": "Agasound (A+) milestones since 2012: the Aline, Dline, AX and CX speaker series, DCP and FP amplifiers, and its international partnerships.",
+   "h1": "History",
+   "timeline": [
+    [
+     "Future",
+     "Looking ahead, Agasound will continue to accompany its customers, striving to deliver the best and raise the quality of professional audio products and services."
+    ],
+    [
+     "2026",
+     "Agasound continues its professional audio research, launching the all-new Dline line array series, fully upgrading the Aline series and developing dual 8-inch and dual 10-inch touring line array systems. It exhibited at GETShow and became the exclusive Asian distributor of the British audio brand MOSOW."
+    ],
+    [
+     "2025",
+     "Exhibited at GETShow in February and Prolight+Sound in May; the new PR, KH, NX and VX entertainment speaker series and the GN amplifier series using gallium nitride technology entered mass production and were widely well received."
+    ],
+    [
+     "2024",
+     "Continued as exclusive general distributor of OUTLINE in Hong Kong, Macau and mainland China. OUTLINE developed the C-Ki series specifically for China's KTV market, launched at GETShow and Prolight+Sound. Agasound expanded the ACP series and successfully developed the dual 12-inch 4-way Aline-312 system and the Aline-218SX."
+    ],
+    [
+     "2023",
+     "Launched the CX coaxial speaker series and the FP amplifier series under the Agasound (A+) brand; exhibited at GETShow and the China Electronic Bar Summit; received the \"Most Popular Supplier in the Bar Industry\" award; expanded and relocated its production plant and warehouse."
+    ],
+    [
+     "2022",
+     "Aga's 10th anniversary: the second-generation Aline line array and AE speakers were upgraded and mass-produced; the DCP amplifier series entered volume production; the new AD speaker series was launched."
+    ],
+    [
+     "2021",
+     "Became exclusive general distributor of OUTLINE (Italy) in Hong Kong, Macau and mainland China. The ACP multi-purpose and AH speakers entered mass production; the AX series was upgraded to its 4th generation; exhibited at GETShow Guangzhou in May."
+    ],
+    [
+     "2020",
+     "Became exclusive distributor of the premium brand KLING & FREITAG (K&F, Germany). Received the \"5-Star After-Sales Service Certification\" and the \"Outstanding Cultural Enterprise\" award. Established an engineering projects department and won many large-scale tenders."
+    ],
+    [
+     "2019",
+     "Achieved ISO 9001, OHSAS 18001 and ISO 14001 certification and was granted many patents and software copyrights. The full Aline series launched at the 9th GETShow Guangzhou; a government and corporate sales department was established."
+    ],
+    [
+     "2018",
+     "Headquarters and factory moved to the Dafushan Culture and Sports Creative Industrial Park, Panyu, Guangzhou. Honored as a \"National AAA Enterprise for Quality, Service and Credibility\", for \"China Independent Innovation Products\" and as a \"Guangdong Contract-Abiding and Trustworthy Enterprise\". Expanded R&D of cinema and government/corporate product lines."
+    ],
+    [
+     "2017",
+     "Became an executive director unit of the Guangdong Federation of Industry Associations; received the \"Pegasus\" award at WORLDSHOW; formed a strategic partnership with the Hong Kong Chinese Music Awards; launched AE speakers and HD amplifiers; upgraded AX to its 3rd generation; began expanding into Southeast Asia, Europe and the Americas."
+    ],
+    [
+     "2016",
+     "Launched its first line array series, Aline, the patented AR speakers, and the CLP and KPi switching amplifiers at the 14th Guangzhou International Pro Audio Exhibition."
+    ],
+    [
+     "2015",
+     "Launched AP speakers, AM coaxial speakers and the 2nd-generation AX; mass-produced DN and KP amplifiers."
+    ],
+    [
+     "2014",
+     "Built a large-scale cabinet factory with German CNC machines; launched the first-generation AX and AC speakers."
+    ],
+    [
+     "2013",
+     "Launched the classic AT full-range speaker series and GS amplifiers; became a member of the Guangdong Performance Equipment Industry Chamber of Commerce."
+    ],
+    [
+     "2012",
+     "Guangzhou Aga Audio Technology Co., Ltd. was founded and R&D of the high-end professional audio brand Agasound (A+) began; partnered with leading global driver manufacturers to design custom drivers; built an electronics factory with automatic component insertion machines."
+    ]
+   ]
+  },
+  "corporate-culture": {
+   "path": "/en/about/corporate-culture",
+   "viPath": "/gioi-thieu/van-hoa-doanh-nghiep",
+   "title": "Agasound Corporate Culture | Agasound Vietnam",
+   "description": "The vision, core values and win-win cooperation beliefs behind the Agasound (A+) professional audio brand and the people who build it every day.",
+   "h1": "Corporate Culture",
+   "blocks": [
+    [
+     "Corporate Vision",
+     "van-hoa-tam-nhin",
+     "Agasound's mission is to reproduce outstanding sound. We aim to be the first choice of professional audio users who pursue excellent sound quality, to become China's leading professional audio brand and to lead the industry. Product quality comes from every detail of design and manufacturing, and so does service quality. Agasound values talent, puts customer needs at the center and grows together with its customers for mutual benefit."
+    ],
+    [
+     "Core Values",
+     "van-hoa-gia-tri",
+     [
+      "Development: an entrepreneurial and innovative spirit.",
+      "Cooperation: mutual benefit.",
+      "Innovation is part of Agasound's cultural DNA and its core strength in an ever-changing audio market.",
+      "The entrepreneurial spirit lives in every Agasound team member, bringing everyone together like a family.",
+      "Win-win cooperation is how Agasound works with every customer."
+     ]
+    ],
+    [
+     "Win-Win Cooperation Is Our Constant Belief",
+     "van-hoa-hop-tac",
+     "Working together to create mutually beneficial results is the ideal path for a company to grow. Agasound persists in building a community of shared interests with its customers, sharing and creating value together. Only through long-term win-win results can a company have a foundation for sustainable development."
+    ]
+   ]
+  },
+  "corporate-spirit": {
+   "path": "/en/about/corporate-spirit",
+   "viPath": "/gioi-thieu/tinh-than-doanh-nghiep",
+   "title": "Agasound Corporate Spirit | Agasound Vietnam",
+   "description": "The guiding principles, business philosophy, product and talent concepts, and corporate slogan of the Agasound (A+) professional audio brand.",
+   "h1": "Corporate Spirit",
+   "cards": [
+    [
+     "Guiding principle",
+     "Win the market with quality service and a strong reputation."
+    ],
+    [
+     "Quality orientation",
+     "Value quality, build a good image, put customers first, maintain solid craftsmanship, manage rigorously and develop sustainably."
+    ],
+    [
+     "Development goal",
+     "Zero defects, zero distance, apply advanced technology and become a world-class company."
+    ],
+    [
+     "Business philosophy",
+     "Systematization, scale, standardization and specialization."
+    ],
+    [
+     "Product concept",
+     "Pursue excellence, create perfection."
+    ],
+    [
+     "Talent concept",
+     "Love the work, dedication and professionalism."
+    ],
+    [
+     "Marketing concept",
+     "Let Agasound become your most trusted partner."
+    ],
+    [
+     "Management philosophy",
+     "Success comes from innovation; growth comes from cooperation."
+    ],
+    [
+     "Slogan",
+     "Keep pace with the times, surpass ourselves."
+    ],
+    [
+     "Motto",
+     "Everything matters; pursue perfection."
+    ]
+   ]
+  },
+  "certificates-honors": {
+   "path": "/en/about/certificates-honors",
+   "viPath": "/gioi-thieu/chung-nhan-va-danh-du",
+   "title": "Agasound ISO, CE, RoHS Certificates and Honors",
+   "description": "Agasound is certified to ISO 9001, ISO 14001 and ISO 45001, with CE, RoHS and IP55 product certifications and many quality and service honors.",
+   "h1": "Certificates & Honors",
+   "intro": "Agasound is certified to ISO 9001, ISO 14001 and ISO 45001 for its R&D and manufacturing; most products meet CE and RoHS standards, and some outdoor speaker models are IP55 rated.",
+   "filters": [
+    "All",
+    "Product & System Certificates",
+    "Corporate Honors"
+   ]
+  },
+  "brand-identity": {
+   "path": "/en/about/brand-identity",
+   "viPath": "/gioi-thieu/he-thong-nhan-dien",
+   "title": "Agasound Brand Story and A+ Identity | Agasound Vietnam",
+   "description": "The meaning of the Agasound name, the A+ logo and the Agasound visual identity system (VIS), including logo, typography and color standards.",
+   "h1": "Brand Identity",
+   "story": [
+    "\"Aga\" means leader, expressing the goal of becoming an industry-leading company and the career direction of the Agasound team.",
+    "The pronunciation of \"Aga\" evokes \"A+\", expressing the determination to make A+ grade products, the product philosophy of the Agasound team.",
+    "\"Aga\" sounds close to \"Ai Jia\" in Chinese, meaning \"love home\", expressing that every Agasound member cherishes and protects the brand like their own home."
+   ],
+   "symbol": "The A+ symbol is derived from the letter \"A\" with clear, strong lines. The two slanted strokes and the body of the letter symbolize unity and cooperation. \"A\" is the first letter of the alphabet, solid as a mountain; the \"+\" in the lower right corner is sheltered by the \"A\". The whole symbol expresses a shared commitment to nurturing the brand and reaching the peak of success together.",
+   "caption": "Agasound logo, typography and color identity standards"
+  }
+ },
+ "images": {
+  "van-phong": [
+   "gioi-thieu/ho-so/van-phong-agasound-quang-chau.webp",
+   "Agasound office in Guangzhou",
+   1600,
+   900
+  ],
+  "trung-bay": [
+   "gioi-thieu/ho-so/phong-trung-bay-san-pham-agasound.webp",
+   "Agasound audio product showroom",
+   1600,
+   900
+  ],
+  "nghe-thu": [
+   "gioi-thieu/ho-so/phong-nghe-thu-loa-agasound.webp",
+   "Agasound loudspeaker listening room",
+   1600,
+   900
+  ],
+  "karaoke-1": [
+   "gioi-thieu/ho-so/phong-trai-nghiem-karaoke-agasound-1.webp",
+   "Karaoke experience room with Agasound equipment",
+   1600,
+   900
+  ],
+  "karaoke-2": [
+   "gioi-thieu/ho-so/phong-trai-nghiem-karaoke-agasound-2.webp",
+   "Premium Agasound karaoke experience room",
+   1600,
+   900
+  ],
+  "van-hoa-tam-nhin": [
+   "gioi-thieu/van-hoa/tam-nhin-agasound.webp",
+   "Agasound corporate vision: designing every detail",
+   1600,
+   900
+  ],
+  "van-hoa-gia-tri": [
+   "gioi-thieu/van-hoa/gia-tri-cot-loi-agasound.webp",
+   "Agasound core values",
+   1600,
+   900
+  ],
+  "van-hoa-hop-tac": [
+   "gioi-thieu/van-hoa/hop-tac-cung-thang-agasound.webp",
+   "Win-win cooperation: Agasound's constant belief",
+   1600,
+   499
+  ],
+  "tinh-than": [
+   "gioi-thieu/tinh-than/tinh-than-doanh-nghiep-agasound.webp",
+   "Agasound corporate spirit: reaching the summit together",
+   1188,
+   669
+  ],
+  "cau-chuyen": [
+   "gioi-thieu/vis/cau-chuyen-thuong-hieu-agasound.webp",
+   "The Agasound (A+) brand story",
+   1600,
+   813
+  ],
+  "vis": [
+   "gioi-thieu/vis/he-thong-nhan-dien-vis-agasound.webp",
+   "Agasound visual identity system (VIS)",
+   1600,
+   815
+  ]
+ },
+ "certificateAltRule": "Certificate images: use the same files as the Vietnamese page (gioi-thieu/chung-nhan and gioi-thieu/danh-du) with alt text from certificateAlts below.",
+ "certificateAlts": {
+  "chung-nhan-iso-9001-agasound": "Agasound ISO 9001 quality management certificate",
+  "chung-nhan-iso-14001-agasound": "Agasound ISO 14001 environmental management certificate",
+  "chung-nhan-iso-45001-agasound": "Agasound ISO 45001 occupational health and safety certificate",
+  "chung-nhan-ce-loa-thu-dong-agasound": "CE certificate for Agasound passive speakers",
+  "chung-nhan-ce-loa-thu-dong-agasound-1": "CE certificate for Agasound passive speakers, page 1",
+  "chung-nhan-ce-loa-thu-dong-agasound-2": "CE certificate for Agasound passive speakers, page 2",
+  "chung-nhan-rohs-loa-thu-dong-agasound": "RoHS certificate for Agasound passive speakers",
+  "chung-nhan-rohs-loa-thu-dong-agasound-1": "RoHS certificate for Agasound passive speakers, page 1",
+  "chung-nhan-rohs-loa-thu-dong-agasound-3": "RoHS certificate for Agasound passive speakers, page 3",
+  "chung-nhan-rohs-thiet-bi-dien-tu-agasound": "RoHS certificate for Agasound electronic equipment",
+  "chung-nhan-rohs-thiet-bi-dien-tu-agasound-2": "RoHS certificate for Agasound electronic equipment, version 2",
+  "chung-nhan-ce-emc-thiet-bi-dien-tu-agasound": "CE (EMC) certificate for Agasound electronic equipment",
+  "chung-nhan-ce-emc-thiet-bi-dien-tu-agasound-2": "CE (EMC) certificate for Agasound electronic equipment, version 2",
+  "chung-nhan-ce-lvd-thiet-bi-dien-tu-agasound": "CE (LVD) certificate for Agasound electronic equipment",
+  "bao-cao-chong-nuoc-ip55-agasound": "IP55 waterproof report for Agasound outdoor speakers",
+  "bao-cao-thu-nghiem-ip55-agasound": "Agasound IP55 test report",
+  "doanh-nghiep-coi-trong-chat-luong-giu-hop-dong": "Honor: quality-focused, contract-abiding enterprise",
+  "doanh-nghiep-giu-hop-dong-trong-chu-tin": "Honor: contract-abiding and trustworthy enterprise",
+  "doanh-nghiep-tan-tam-phuc-vu-chinh-truc": "Honor: dedicated service and integrity enterprise",
+  "doanh-nghiep-chat-luong-dich-vu-chinh-truc": "Honor: quality, service and integrity enterprise",
+  "chung-nhan-xep-hang-tin-nhiem-doanh-nghiep-1": "Agasound enterprise credit rating certificate",
+  "chung-nhan-xep-hang-tin-nhiem-doanh-nghiep-2": "Agasound enterprise credit rating certificate, version 2",
+  "doanh-nghiep-kinh-doanh-chinh-truc-tieu-bieu": "Honor: exemplary business integrity enterprise",
+  "nha-cung-cap-dang-tin-cay": "Honor: trusted supplier",
+  "doanh-nghiep-aaa-agasound": "Agasound AAA enterprise certificate",
+  "san-pham-moi-tu-sang-tao-agasound": "Agasound independently innovated new product certificate",
+  "chung-nhan-dich-vu-hau-mai-agasound": "Agasound after-sales service certificate",
+  "chung-nhan-dich-vu-hau-mai-agasound-2": "Agasound after-sales service certificate, version 2",
+  "chung-nhan-ma-vach-2020-agasound": "Agasound 2020 barcode certificate",
+  "chung-nhan-nang-luc-ky-thuat-cong-trinh-am-thanh": "Professional audio engineering capability certificate",
+  "chung-nhan-thiet-ke-lap-dat-am-thanh-san-khau": "Stage audio design, installation and operation grade certificate",
+  "chung-nhan-thiet-ke-lap-dat-nghe-nhin-san-khau": "Stage audio-visual design and installation certificate",
+  "doi-tac-giai-thuong-am-nhac-hoa-ngu": "Partner of the Chinese Music Awards",
+  "hoi-vien-phong-thuong-mai-thiet-bi-bieu-dien-quang-dong": "Member of the Guangdong Performance Equipment Chamber of Commerce"
+ }
+}

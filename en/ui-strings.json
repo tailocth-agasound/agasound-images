@@ -1,0 +1,289 @@
+{
+ "languages": [
+  "vi",
+  "en"
+ ],
+ "default": "vi",
+ "strings": {
+  "nav.home": {
+   "vi": "Trang chủ",
+   "en": "Home"
+  },
+  "nav.about": {
+   "vi": "Giới thiệu",
+   "en": "About Us"
+  },
+  "nav.products": {
+   "vi": "Sản phẩm",
+   "en": "Products"
+  },
+  "nav.solutions": {
+   "vi": "Giải pháp",
+   "en": "Solutions"
+  },
+  "nav.projects": {
+   "vi": "Dự án",
+   "en": "Projects"
+  },
+  "nav.news": {
+   "vi": "Tin tức",
+   "en": "News"
+  },
+  "nav.downloads": {
+   "vi": "Tải về",
+   "en": "Downloads"
+  },
+  "nav.contact": {
+   "vi": "Liên hệ",
+   "en": "Contact"
+  },
+  "cat.speakers": {
+   "vi": "Loa",
+   "en": "Speakers"
+  },
+  "cat.lineArray": {
+   "vi": "Loa line array",
+   "en": "Line Array Speakers"
+  },
+  "cat.matrix": {
+   "vi": "Loa matrix (ma trận)",
+   "en": "Matrix Speakers"
+  },
+  "cat.fullRange": {
+   "vi": "Loa full",
+   "en": "Full-Range Speakers"
+  },
+  "cat.sub": {
+   "vi": "Loa siêu trầm (sub)",
+   "en": "Subwoofers"
+  },
+  "cat.commercial": {
+   "vi": "Loa cột - treo tường - thương mại",
+   "en": "Column, Wall-Mount & Commercial Speakers"
+  },
+  "cat.amplifiers": {
+   "vi": "Cục đẩy công suất",
+   "en": "Power Amplifiers"
+  },
+  "cat.processing": {
+   "vi": "Xử lý tín hiệu",
+   "en": "Signal Processing"
+  },
+  "cat.dsp": {
+   "vi": "Vang số - xử lý tín hiệu",
+   "en": "Karaoke Processors & DSP"
+  },
+  "cat.power": {
+   "vi": "Quản lý nguồn",
+   "en": "Power Management"
+  },
+  "cat.microphones": {
+   "vi": "Micro không dây",
+   "en": "Wireless Microphones"
+  },
+  "cat.accessories": {
+   "vi": "Phụ kiện",
+   "en": "Accessories"
+  },
+  "cat.rigging": {
+   "vi": "Phụ kiện treo loa line array",
+   "en": "Line Array Rigging Accessories"
+  },
+  "btn.callNow": {
+   "vi": "Gọi ngay",
+   "en": "Call now"
+  },
+  "btn.zalo": {
+   "vi": "Nhắn Zalo",
+   "en": "Chat on Zalo"
+  },
+  "btn.quote": {
+   "vi": "Nhận báo giá",
+   "en": "Request a quote"
+  },
+  "btn.contactPrice": {
+   "vi": "Liên hệ báo giá",
+   "en": "Contact for price"
+  },
+  "btn.viewDetails": {
+   "vi": "Xem chi tiết",
+   "en": "View details"
+  },
+  "btn.viewAll": {
+   "vi": "Xem tất cả",
+   "en": "View all"
+  },
+  "btn.viewAllNews": {
+   "vi": "Xem tất cả tin tức",
+   "en": "View all news"
+  },
+  "btn.download": {
+   "vi": "Tải về",
+   "en": "Download"
+  },
+  "btn.directions": {
+   "vi": "Chỉ đường",
+   "en": "Get directions"
+  },
+  "btn.send": {
+   "vi": "Gửi",
+   "en": "Send"
+  },
+  "btn.search": {
+   "vi": "Tìm kiếm",
+   "en": "Search"
+  },
+  "btn.backHome": {
+   "vi": "Về trang chủ",
+   "en": "Back to home"
+  },
+  "product.overview": {
+   "vi": "Tổng quan",
+   "en": "Overview"
+  },
+  "product.specs": {
+   "vi": "Thông số kỹ thuật",
+   "en": "Specifications"
+  },
+  "product.related": {
+   "vi": "Sản phẩm liên quan",
+   "en": "Related products"
+  },
+  "product.specsNote": {
+   "vi": "Thông số chi tiết xem ảnh bên dưới",
+   "en": "See the image below for detailed specifications"
+  },
+  "product.compatible": {
+   "vi": "Dùng cho loa",
+   "en": "Compatible speakers"
+  },
+  "product.rigging": {
+   "vi": "Phụ kiện treo đi kèm",
+   "en": "Matching rigging accessories"
+  },
+  "product.software": {
+   "vi": "Phần mềm điều khiển",
+   "en": "Control software"
+  },
+  "project.photos": {
+   "vi": "Hình ảnh thực tế dự án",
+   "en": "Project photos"
+  },
+  "project.location": {
+   "vi": "Địa điểm",
+   "en": "Location"
+  },
+  "project.related": {
+   "vi": "Dự án liên quan",
+   "en": "Related projects"
+  },
+  "news.toc": {
+   "vi": "Nội dung bài viết",
+   "en": "In this article"
+  },
+  "news.related": {
+   "vi": "Bài viết liên quan",
+   "en": "Related articles"
+  },
+  "news.source": {
+   "vi": "Nguồn",
+   "en": "Source"
+  },
+  "news.readingTime": {
+   "vi": "phút đọc",
+   "en": "min read"
+  },
+  "news.all": {
+   "vi": "Tất cả",
+   "en": "All"
+  },
+  "news.newsEvents": {
+   "vi": "Tin tức & sự kiện",
+   "en": "News & Events"
+  },
+  "news.publications": {
+   "vi": "Ấn phẩm truyền thông",
+   "en": "Publications"
+  },
+  "cta.title": {
+   "vi": "Cần tư vấn giải pháp âm thanh Agasound?",
+   "en": "Need advice on an Agasound sound solution?"
+  },
+  "footer.hotline": {
+   "vi": "Hotline",
+   "en": "Hotline"
+  },
+  "footer.showrooms": {
+   "vi": "Hệ thống showroom",
+   "en": "Showrooms"
+  },
+  "footer.hours": {
+   "vi": "Giờ làm việc",
+   "en": "Business hours"
+  },
+  "footer.rights": {
+   "vi": "Bảo lưu mọi quyền.",
+   "en": "All rights reserved."
+  },
+  "topbar.role": {
+   "vi": "Nhà phân phối chính thức Agasound tại Việt Nam",
+   "en": "Official distributor of Agasound in Vietnam"
+  },
+  "form.name": {
+   "vi": "Họ và tên",
+   "en": "Full name"
+  },
+  "form.phone": {
+   "vi": "Số điện thoại",
+   "en": "Phone number"
+  },
+  "form.email": {
+   "vi": "Email",
+   "en": "Email"
+  },
+  "form.message": {
+   "vi": "Nội dung",
+   "en": "Message"
+  },
+  "form.required": {
+   "vi": "Vui lòng nhập thông tin này",
+   "en": "This field is required"
+  },
+  "form.success": {
+   "vi": "Cảm ơn quý khách, chúng tôi sẽ liên hệ lại sớm.",
+   "en": "Thank you. We will contact you shortly."
+  },
+  "lang.switch": {
+   "vi": "English",
+   "en": "Tiếng Việt"
+  },
+  "lang.code": {
+   "vi": "VI",
+   "en": "EN"
+  },
+  "notFound.title": {
+   "vi": "Không tìm thấy trang",
+   "en": "Page not found"
+  },
+  "notFound.text": {
+   "vi": "Trang bạn tìm không tồn tại hoặc đã được chuyển.",
+   "en": "The page you are looking for does not exist or has moved."
+  },
+  "downloads.software": {
+   "vi": "Phần mềm",
+   "en": "Software"
+  },
+  "downloads.documents": {
+   "vi": "Tài liệu",
+   "en": "Documents"
+  },
+  "downloads.other": {
+   "vi": "Khác",
+   "en": "Other"
+  },
+  "breadcrumb.home": {
+   "vi": "Trang chủ",
+   "en": "Home"
+  }
+ }
+}

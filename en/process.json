@@ -1,0 +1,113 @@
+{
+ "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+ "updated": "2026-12-19",
+ "section": {
+  "h2": "Our 5-Step Delivery Process",
+  "id": "delivery-process",
+  "intro": "Agasound Vietnam delivers every sound system project in 5 steps, from site survey to long-term warranty and maintenance."
+ },
+ "steps": [
+  {
+   "step": 1,
+   "number": "01",
+   "slug": "site-survey",
+   "title": "Site Survey",
+   "description": "Measuring the floor plan, assessing acoustic materials, ceiling height and how the space will actually be used.",
+   "image": {
+    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-800w.webp",
+    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-800w.webp 800w",
+    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+    "width": 800,
+    "height": 600,
+    "alt": "Technician surveying a listening room before installing a sound system",
+    "title": "Step 1: Site Survey - Agasound sound system delivery process",
+    "fileSizeKB": {
+     "480w": 29,
+     "800w": 65
+    }
+   }
+  },
+  {
+   "step": 2,
+   "number": "02",
+   "slug": "design",
+   "title": "Design",
+   "description": "Planning the speaker layout, matched equipment racks and an optimized configuration and budget for each project size.",
+   "image": {
+    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-800w.webp",
+    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-800w.webp 800w",
+    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+    "width": 800,
+    "height": 600,
+    "alt": "Audio engineer designing the speaker layout and equipment configuration on a computer",
+    "title": "Step 2: Design - Agasound sound system delivery process",
+    "fileSizeKB": {
+     "480w": 40,
+     "800w": 87
+    }
+   }
+  },
+  {
+   "step": 3,
+   "number": "03",
+   "slug": "quotation",
+   "title": "Quotation",
+   "description": "Sending a quotation for genuine equipment with a clear supply schedule and transparent warranty terms.",
+   "image": {
+    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-800w.webp",
+    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-800w.webp 800w",
+    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+    "width": 800,
+    "height": 600,
+    "alt": "Agasound consultant presenting a catalogue and quotation for genuine audio equipment",
+    "title": "Step 3: Quotation - Agasound sound system delivery process",
+    "fileSizeKB": {
+     "480w": 35,
+     "800w": 71
+    }
+   }
+  },
+  {
+   "step": 4,
+   "number": "04",
+   "slug": "installation-tuning",
+   "title": "Installation & Tuning",
+   "description": "Mechanically safe installation, tidy wiring and on-site tuning in the actual space.",
+   "image": {
+    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-800w.webp",
+    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-800w.webp 800w",
+    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+    "width": 800,
+    "height": 600,
+    "alt": "Line array speakers safely flown on a truss and tuned on site",
+    "title": "Step 4: Installation & Tuning - Agasound sound system delivery process",
+    "fileSizeKB": {
+     "480w": 41,
+     "800w": 91
+    }
+   }
+  },
+  {
+   "step": 5,
+   "number": "05",
+   "slug": "warranty-maintenance",
+   "title": "Warranty & Maintenance",
+   "description": "Detailed operating guidance, fast technical support and long-term scheduled maintenance checks.",
+   "image": {
+    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-800w.webp",
+    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-800w.webp 800w",
+    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+    "width": 800,
+    "height": 600,
+    "alt": "Agasound technician checking speaker settings and providing warranty and maintenance support",
+    "title": "Step 5: Warranty & Maintenance - Agasound sound system delivery process",
+    "fileSizeKB": {
+     "480w": 30,
+     "800w": 62
+    }
+   }
+  }
+ ],
+ "note": "Ảnh minh hoạ lấy từ thư viện ảnh sự kiện và công trình của Agasound.",
+ "language": "en"
+}
