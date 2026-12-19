@@ -23,7 +23,11 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-A312/khung-treo-loa-line-array-agasound-pro-a312-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-A312",
    "imageSize": "1800x1170",
-   "catalogPage": "P18"
+   "catalogPage": "P18",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-aline-312"
+   ],
+   "highlight": "Tải tối đa 18 LOA Aline-312"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-t3108z",
@@ -41,7 +45,13 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-T3108Z/khung-treo-loa-line-array-agasound-pro-t3108z-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-T3108Z",
    "imageSize": "1800x1170",
-   "catalogPage": "P18"
+   "catalogPage": "P18",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-aline-312",
+    "loa-line-array-agasound-aline-210",
+    "loa-line-array-agasound-aline-208"
+   ],
+   "highlight": "Tải tối đa 6 + 4 Aline-312 + Aline-210 hoặc Aline-208"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-a212",
@@ -59,7 +69,11 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-A212/khung-treo-loa-line-array-agasound-pro-a212-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-A212",
    "imageSize": "1800x1170",
-   "catalogPage": "P18"
+   "catalogPage": "P18",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-aline-212"
+   ],
+   "highlight": "Tải tối đa 24 LOA Aline-212"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-t2108z",
@@ -77,7 +91,13 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-T2108Z/khung-treo-loa-line-array-agasound-pro-t2108z-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-T2108Z",
    "imageSize": "1800x1170",
-   "catalogPage": "P18"
+   "catalogPage": "P18",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-aline-212",
+    "loa-line-array-agasound-aline-210",
+    "loa-line-array-agasound-aline-208"
+   ],
+   "highlight": "Tải tối đa 6 + 4 Aline-212 + Aline-210 hoặc Aline-208"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-a2108",
@@ -95,7 +115,12 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-A2108/khung-treo-loa-line-array-agasound-pro-a2108-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-A2108",
    "imageSize": "1800x1170",
-   "catalogPage": "P18"
+   "catalogPage": "P18",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-aline-210",
+    "loa-line-array-agasound-aline-208"
+   ],
+   "highlight": "Tải tối đa 24 LOA Aline-210 hoặc Aline-208 (12 Aline-LOW)"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-t2108",
@@ -113,7 +138,12 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-T2108/khung-treo-loa-line-array-agasound-pro-t2108-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-T2108",
    "imageSize": "1800x1170",
-   "catalogPage": "P19"
+   "catalogPage": "P19",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-aline-210",
+    "loa-line-array-agasound-aline-208"
+   ],
+   "highlight": "Tải tối đa 8 LOA Aline-210 hoặc Aline-208"
   },
   {
    "slug": "pat-noi-loa-line-array-agasound-pro-s15",
@@ -131,7 +161,9 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Pat%20noi%20loa%20line%20array%20Agasound%20PRO-S15/pat-noi-loa-line-array-agasound-pro-s15-thong-so.webp",
    "specAlt": "Thông số pát nối loa line array Agasound PRO-S15",
    "imageSize": "1800x1170",
-   "catalogPage": "P19"
+   "catalogPage": "P19",
+   "compatibleProductSlugs": [],
+   "highlight": "Trọng lượng 2kg"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-t15",
@@ -149,7 +181,9 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-T15/khung-treo-loa-line-array-agasound-pro-t15-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-T15",
    "imageSize": "1800x1170",
-   "catalogPage": "P19"
+   "catalogPage": "P19",
+   "compatibleProductSlugs": [],
+   "highlight": "Trọng lượng 11.3kg"
   },
   {
    "slug": "pat-noi-loa-line-array-agasound-pro-s12",
@@ -167,7 +201,9 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Pat%20noi%20loa%20line%20array%20Agasound%20PRO-S12/pat-noi-loa-line-array-agasound-pro-s12-thong-so.webp",
    "specAlt": "Thông số pát nối loa line array Agasound PRO-S12",
    "imageSize": "1800x1170",
-   "catalogPage": "P19"
+   "catalogPage": "P19",
+   "compatibleProductSlugs": [],
+   "highlight": "Trọng lượng 1.3kg"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-t12",
@@ -185,7 +221,9 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-T12/khung-treo-loa-line-array-agasound-pro-t12-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-T12",
    "imageSize": "1800x1170",
-   "catalogPage": "P19"
+   "catalogPage": "P19",
+   "compatibleProductSlugs": [],
+   "highlight": "Trọng lượng 5.95kg"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-g810a",
@@ -203,7 +241,13 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-G810A/khung-treo-loa-line-array-agasound-pro-g810a-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-G810A",
    "imageSize": "1800x1170",
-   "catalogPage": "P27"
+   "catalogPage": "P27",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-dline-g100",
+    "loa-line-array-agasound-dline-g80",
+    "loa-sub-agasound-dline-s180"
+   ],
+   "highlight": "Tải tối đa 24 LOA Dline-G100 hoặc Dline-G80 (12 Dline-S180)"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-g810t",
@@ -221,7 +265,12 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-G810T/khung-treo-loa-line-array-agasound-pro-g810t-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-G810T",
    "imageSize": "1800x1170",
-   "catalogPage": "P27"
+   "catalogPage": "P27",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-dline-g100",
+    "loa-line-array-agasound-dline-g80"
+   ],
+   "highlight": "Tải tối đa 8 LOA Dline-G100 hoặc Dline-G80"
   },
   {
    "slug": "pat-noi-loa-line-array-agasound-pro-g810l",
@@ -239,7 +288,9 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Pat%20noi%20loa%20line%20array%20Agasound%20PRO-G810L/pat-noi-loa-line-array-agasound-pro-g810l-thong-so.webp",
    "specAlt": "Thông số pát nối loa line array Agasound PRO-G810L",
    "imageSize": "1800x1170",
-   "catalogPage": "P27"
+   "catalogPage": "P27",
+   "compatibleProductSlugs": [],
+   "highlight": "Trọng lượng 0.5kg"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-g60a",
@@ -257,7 +308,12 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-G60A/khung-treo-loa-line-array-agasound-pro-g60a-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-G60A",
    "imageSize": "1800x1170",
-   "catalogPage": "P27"
+   "catalogPage": "P27",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-dline-g60",
+    "loa-sub-agasound-dline-g60sub"
+   ],
+   "highlight": "Tải tối đa 24 LOA Dline-G60 (hoặc 12 Dline-G60SUB)"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-g60t",
@@ -275,7 +331,12 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-G60T/khung-treo-loa-line-array-agasound-pro-g60t-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-G60T",
    "imageSize": "1800x1170",
-   "catalogPage": "P27"
+   "catalogPage": "P27",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-dline-g60",
+    "loa-sub-agasound-dline-g60sub"
+   ],
+   "highlight": "Tải tối đa 12 LOA Dline-G60 (hoặc 6 Dline-G60SUB)"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-g10a",
@@ -293,7 +354,12 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-G10A/khung-treo-loa-line-array-agasound-pro-g10a-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-G10A",
    "imageSize": "1800x1170",
-   "catalogPage": "P27"
+   "catalogPage": "P27",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-dline-g10",
+    "loa-sub-agasound-dline-g10sub"
+   ],
+   "highlight": "Tải tối đa 24 LOA Dline-G10 (hoặc 12 Dline-G10SUB)"
   },
   {
    "slug": "khung-treo-loa-line-array-agasound-pro-g10t",
@@ -311,7 +377,12 @@
    "specImage": "10%20Phu%20kien%20treo%20loa%20line%20array/Khung%20treo%20loa%20line%20array%20Agasound%20PRO-G10T/khung-treo-loa-line-array-agasound-pro-g10t-thong-so.webp",
    "specAlt": "Thông số khung treo loa line array Agasound PRO-G10T",
    "imageSize": "1800x1170",
-   "catalogPage": "P27"
+   "catalogPage": "P27",
+   "compatibleProductSlugs": [
+    "loa-line-array-agasound-dline-g10",
+    "loa-sub-agasound-dline-g10sub"
+   ],
+   "highlight": "Tải tối đa 8 LOA Dline-G10 (hoặc 4 Dline-G10SUB)"
   }
  ]
 }
