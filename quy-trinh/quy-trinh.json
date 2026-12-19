@@ -19,7 +19,7 @@
     "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
     "width": 800,
     "height": 600,
-    "alt": "Kỹ thuật viên khảo sát không gian hội trường, đo đạc mặt bằng trước khi lắp đặt hệ thống âm thanh",
+    "alt": "Kỹ thuật viên khảo sát, ghi nhận không gian phòng nghe trước khi lắp đặt hệ thống âm thanh",
     "title": "Bước 1: Khảo sát - Quy trình triển khai hệ thống âm thanh Agasound",
     "fileSizeKB": {
      "480w": 29,
@@ -99,7 +99,7 @@
     "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
     "width": 800,
     "height": 600,
-    "alt": "Kỹ thuật viên Agasound kiểm tra loa và hỗ trợ kỹ thuật bảo hành, bảo trì hệ thống âm thanh",
+    "alt": "Kỹ thuật viên Agasound kiểm tra thông số loa, hỗ trợ kỹ thuật bảo hành và bảo trì hệ thống âm thanh",
     "title": "Bước 5: Bảo hành, bảo trì - Quy trình triển khai hệ thống âm thanh Agasound",
     "fileSizeKB": {
      "480w": 30,
