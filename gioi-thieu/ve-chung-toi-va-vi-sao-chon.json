@@ -1,0 +1,201 @@
+{
+ "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+ "updated": "2026-12-20",
+ "veChungToi": {
+  "src": "gioi-thieu/ve-chung-toi/ky-su-agasound-va-outline-thu-nghiem-am-thanh-1080w.webp",
+  "srcset": [
+   {
+    "src": "gioi-thieu/ve-chung-toi/ky-su-agasound-va-outline-thu-nghiem-am-thanh-1080w.webp",
+    "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/ve-chung-toi/ky-su-agasound-va-outline-thu-nghiem-am-thanh-1080w.webp",
+    "width": 1080,
+    "height": 810,
+    "kb": 107
+   },
+   {
+    "src": "gioi-thieu/ve-chung-toi/ky-su-agasound-va-outline-thu-nghiem-am-thanh-720w.webp",
+    "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/ve-chung-toi/ky-su-agasound-va-outline-thu-nghiem-am-thanh-720w.webp",
+    "width": 720,
+    "height": 540,
+    "kb": 53
+   }
+  ],
+  "alt": {
+   "vi": "Kỹ sư Agasound cùng chuyên gia Outline (Ý) nghe thử và cân chỉnh hệ thống âm thanh tại Aga Audio",
+   "en": "Agasound engineers and Outline (Italy) specialists listening to and tuning a sound system at Aga Audio"
+  },
+  "title": {
+   "vi": "Kỹ sư Agasound và chuyên gia Outline thử nghiệm âm thanh",
+   "en": "Agasound and Outline engineers testing sound"
+  },
+  "caption": {
+   "vi": "Buổi làm việc kỹ thuật giữa đội ngũ Agasound và chuyên gia Outline (Ý) tại trụ sở Aga Audio.",
+   "en": "Technical session between the Agasound team and Outline (Italy) specialists at Aga Audio headquarters."
+  },
+  "source": "Ảnh thật từ bài \"Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio\" trên agasound.com",
+  "aspectRatio": "4:3",
+  "loading": "lazy",
+  "sizes": "(min-width: 1024px) 50vw, 100vw"
+ },
+ "viSaoChon": [
+  {
+   "id": "tu-nghien-cuu-va-san-xuat",
+   "heading": {
+    "vi": "Tự nghiên cứu và sản xuất",
+    "en": "In-house R&D and manufacturing"
+   },
+   "src": "gioi-thieu/vi-sao-chon/agasound-tu-nghien-cuu-thiet-ke-loa-800w.webp",
+   "srcset": [
+    {
+     "src": "gioi-thieu/vi-sao-chon/agasound-tu-nghien-cuu-thiet-ke-loa-800w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/vi-sao-chon/agasound-tu-nghien-cuu-thiet-ke-loa-800w.webp",
+     "width": 800,
+     "height": 450,
+     "kb": 39
+    },
+    {
+     "src": "gioi-thieu/vi-sao-chon/agasound-tu-nghien-cuu-thiet-ke-loa-480w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/vi-sao-chon/agasound-tu-nghien-cuu-thiet-ke-loa-480w.webp",
+     "width": 480,
+     "height": 270,
+     "kb": 17
+    }
+   ],
+   "alt": {
+    "vi": "Bản phác thảo thiết kế loa line array mang logo Agasound (A+)",
+    "en": "Design sketch of an Agasound (A+) line array loudspeaker"
+   },
+   "title": {
+    "vi": "Agasound tự nghiên cứu, thiết kế loa",
+    "en": "Agasound in-house loudspeaker design"
+   },
+   "caption": {
+    "vi": "Thiết kế âm học và cơ khí do Agasound tự thực hiện.",
+    "en": "Acoustic and mechanical design by Agasound."
+   },
+   "source": "Ảnh \"Thinking details\" từ trang giới thiệu agasound.com",
+   "aspectRatio": "16:9",
+   "loading": "lazy",
+   "sizes": "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+  },
+  {
+   "id": "chat-luong-chuan-iso",
+   "heading": {
+    "vi": "Chất lượng chuẩn ISO",
+    "en": "ISO-certified quality"
+   },
+   "src": "gioi-thieu/vi-sao-chon/agasound-chung-nhan-iso-9001-14001-45001-800w.webp",
+   "srcset": [
+    {
+     "src": "gioi-thieu/vi-sao-chon/agasound-chung-nhan-iso-9001-14001-45001-800w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/vi-sao-chon/agasound-chung-nhan-iso-9001-14001-45001-800w.webp",
+     "width": 800,
+     "height": 450,
+     "kb": 44
+    },
+    {
+     "src": "gioi-thieu/vi-sao-chon/agasound-chung-nhan-iso-9001-14001-45001-480w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/vi-sao-chon/agasound-chung-nhan-iso-9001-14001-45001-480w.webp",
+     "width": 480,
+     "height": 270,
+     "kb": 18
+    }
+   ],
+   "alt": {
+    "vi": "Ba chứng nhận ISO 9001, ISO 14001 và ISO 45001 của Agasound",
+    "en": "Agasound ISO 9001, ISO 14001 and ISO 45001 certificates"
+   },
+   "title": {
+    "vi": "Chứng nhận ISO 9001, 14001, 45001 của Agasound",
+    "en": "Agasound ISO 9001, 14001, 45001 certificates"
+   },
+   "caption": {
+    "vi": "Bản chụp 3 chứng nhận ISO của hãng.",
+    "en": "Scans of the three ISO certificates."
+   },
+   "source": "Ghép từ gioi-thieu/chung-nhan (ảnh chứng nhận trên agasound.com)",
+   "aspectRatio": "16:9",
+   "loading": "lazy",
+   "sizes": "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+  },
+  {
+   "id": "phan-phoi-thuong-hieu-chau-au",
+   "heading": {
+    "vi": "Kinh nghiệm phân phối thương hiệu Ý, Đức, Anh",
+    "en": "Distributor of Italian, German and British brands"
+   },
+   "src": "gioi-thieu/vi-sao-chon/agasound-hop-tac-outline-y-phan-phoi-thuong-hieu-chau-au-800w.webp",
+   "srcset": [
+    {
+     "src": "gioi-thieu/vi-sao-chon/agasound-hop-tac-outline-y-phan-phoi-thuong-hieu-chau-au-800w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/vi-sao-chon/agasound-hop-tac-outline-y-phan-phoi-thuong-hieu-chau-au-800w.webp",
+     "width": 800,
+     "height": 450,
+     "kb": 44
+    },
+    {
+     "src": "gioi-thieu/vi-sao-chon/agasound-hop-tac-outline-y-phan-phoi-thuong-hieu-chau-au-480w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/vi-sao-chon/agasound-hop-tac-outline-y-phan-phoi-thuong-hieu-chau-au-480w.webp",
+     "width": 480,
+     "height": 270,
+     "kb": 21
+    }
+   ],
+   "alt": {
+    "vi": "Lãnh đạo Outline (Ý) chụp ảnh cùng đội ngũ Aga Audio tại gian trưng bày Outline",
+    "en": "Outline (Italy) executives with the Aga Audio team at the Outline showroom"
+   },
+   "title": {
+    "vi": "Aga Audio hợp tác cùng Outline (Ý)",
+    "en": "Aga Audio partnership with Outline (Italy)"
+   },
+   "caption": {
+    "vi": "Aga Audio là đối tác phân phối Outline (Ý).",
+    "en": "Aga Audio is a distribution partner of Outline (Italy)."
+   },
+   "source": "Ảnh thật từ bài \"Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio\" trên agasound.com",
+   "aspectRatio": "16:9",
+   "loading": "lazy",
+   "sizes": "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+  },
+  {
+   "id": "ho-tro-tron-vong-doi-du-an",
+   "heading": {
+    "vi": "Hỗ trợ trọn vòng đời dự án",
+    "en": "Full project lifecycle support"
+   },
+   "src": "gioi-thieu/vi-sao-chon/agasound-ho-tro-tron-goi-cong-trinh-hoi-truong-800w.webp",
+   "srcset": [
+    {
+     "src": "gioi-thieu/vi-sao-chon/agasound-ho-tro-tron-goi-cong-trinh-hoi-truong-800w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/vi-sao-chon/agasound-ho-tro-tron-goi-cong-trinh-hoi-truong-800w.webp",
+     "width": 800,
+     "height": 450,
+     "kb": 30
+    },
+    {
+     "src": "gioi-thieu/vi-sao-chon/agasound-ho-tro-tron-goi-cong-trinh-hoi-truong-480w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/vi-sao-chon/agasound-ho-tro-tron-goi-cong-trinh-hoi-truong-480w.webp",
+     "width": 480,
+     "height": 270,
+     "kb": 14
+    }
+   ],
+   "alt": {
+    "vi": "Hội trường Nhà hát An Khang (Cục Đường sắt Thiểm Tây) hoàn thiện với hệ thống âm thanh Agasound",
+    "en": "Ankang Theater of the Shaanxi Railway Bureau completed with an Agasound sound system"
+   },
+   "title": {
+    "vi": "Công trình hội trường dùng âm thanh Agasound",
+    "en": "Auditorium project with Agasound sound"
+   },
+   "caption": {
+    "vi": "Công trình thực tế: Nhà hát An Khang, Thiểm Tây.",
+    "en": "Real project: Ankang Theater, Shaanxi."
+   },
+   "source": "Ảnh dự án thật trong du-an/co-quan-doanh-nghiep",
+   "aspectRatio": "16:9",
+   "loading": "lazy",
+   "sizes": "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+  }
+ ]
+}
