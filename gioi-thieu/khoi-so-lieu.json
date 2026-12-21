@@ -1,0 +1,110 @@
+{
+ "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+ "updated": "2026-12-21",
+ "khoiSoLieu": [
+  {
+   "id": "2012",
+   "src": "gioi-thieu/so-lieu/agasound-thanh-lap-2012-van-phong-quang-chau-640w.webp",
+   "srcset": [
+    {
+     "src": "gioi-thieu/so-lieu/agasound-thanh-lap-2012-van-phong-quang-chau-640w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/so-lieu/agasound-thanh-lap-2012-van-phong-quang-chau-640w.webp",
+     "width": 640,
+     "height": 480,
+     "kb": 33
+    },
+    {
+     "src": "gioi-thieu/so-lieu/agasound-thanh-lap-2012-van-phong-quang-chau-400w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/so-lieu/agasound-thanh-lap-2012-van-phong-quang-chau-400w.webp",
+     "width": 400,
+     "height": 300,
+     "kb": 16
+    }
+   ],
+   "alt": {
+    "vi": "Văn phòng làm việc của Agasound tại Quảng Châu, thành lập năm 2012",
+    "en": "Agasound office in Guangzhou, founded in 2012"
+   },
+   "aspectRatio": "4:3",
+   "loading": "lazy"
+  },
+  {
+   "id": "iso",
+   "src": "gioi-thieu/so-lieu/agasound-3-chung-nhan-iso-640w.webp",
+   "srcset": [
+    {
+     "src": "gioi-thieu/so-lieu/agasound-3-chung-nhan-iso-640w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/so-lieu/agasound-3-chung-nhan-iso-640w.webp",
+     "width": 640,
+     "height": 480,
+     "kb": 28
+    },
+    {
+     "src": "gioi-thieu/so-lieu/agasound-3-chung-nhan-iso-400w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/so-lieu/agasound-3-chung-nhan-iso-400w.webp",
+     "width": 400,
+     "height": 300,
+     "kb": 13
+    }
+   ],
+   "alt": {
+    "vi": "Ba chứng nhận ISO 9001, ISO 14001 và ISO 45001 của Agasound",
+    "en": "Agasound ISO 9001, ISO 14001 and ISO 45001 certificates"
+   },
+   "aspectRatio": "4:3",
+   "loading": "lazy"
+  },
+  {
+   "id": "thuong-hieu-chau-au",
+   "src": "gioi-thieu/so-lieu/he-thong-loa-outline-y-tai-san-van-dong-640w.webp",
+   "srcset": [
+    {
+     "src": "gioi-thieu/so-lieu/he-thong-loa-outline-y-tai-san-van-dong-640w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/so-lieu/he-thong-loa-outline-y-tai-san-van-dong-640w.webp",
+     "width": 640,
+     "height": 480,
+     "kb": 79
+    },
+    {
+     "src": "gioi-thieu/so-lieu/he-thong-loa-outline-y-tai-san-van-dong-400w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/so-lieu/he-thong-loa-outline-y-tai-san-van-dong-400w.webp",
+     "width": 400,
+     "height": 300,
+     "kb": 31
+    }
+   ],
+   "alt": {
+    "vi": "Hệ thống loa line array Outline (Ý) lắp đặt tại sân vận động",
+    "en": "Outline (Italy) line array system installed at a stadium"
+   },
+   "aspectRatio": "4:3",
+   "loading": "lazy"
+  },
+  {
+   "id": "cong-trinh",
+   "src": "gioi-thieu/so-lieu/agasound-219-cong-trinh-thuc-te-640w.webp",
+   "srcset": [
+    {
+     "src": "gioi-thieu/so-lieu/agasound-219-cong-trinh-thuc-te-640w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/so-lieu/agasound-219-cong-trinh-thuc-te-640w.webp",
+     "width": 640,
+     "height": 480,
+     "kb": 51
+    },
+    {
+     "src": "gioi-thieu/so-lieu/agasound-219-cong-trinh-thuc-te-400w.webp",
+     "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/gioi-thieu/so-lieu/agasound-219-cong-trinh-thuc-te-400w.webp",
+     "width": 400,
+     "height": 300,
+     "kb": 24
+    }
+   ],
+   "alt": {
+    "vi": "Bốn công trình thực tế dùng âm thanh Agasound: KTV, bar, sảnh tiệc và hội trường",
+    "en": "Four real Agasound projects: KTV, bar, banquet hall and auditorium"
+   },
+   "aspectRatio": "4:3",
+   "loading": "lazy"
+  }
+ ]
+}

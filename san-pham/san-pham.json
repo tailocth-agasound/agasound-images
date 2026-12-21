@@ -45,6 +45,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-208",
     "en": "/en/products/speakers/line-array-speakers/agasound-aline-208-line-array-speaker"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -89,6 +93,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-210",
     "en": "/en/products/speakers/line-array-speakers/agasound-aline-210-line-array-speaker"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -133,6 +141,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-212",
     "en": "/en/products/speakers/line-array-speakers/agasound-aline-212-line-array-speaker"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -177,6 +189,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-312",
     "en": "/en/products/speakers/line-array-speakers/agasound-aline-312-line-array-speaker"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -221,6 +237,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-dline-g10",
     "en": "/en/products/speakers/line-array-speakers/agasound-dline-g10-line-array-speaker"
+   },
+   "productSeries": {
+    "slug": "dline-series",
+    "name": "Dline Series"
    }
   },
   {
@@ -265,6 +285,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-dline-g100",
     "en": "/en/products/speakers/line-array-speakers/agasound-dline-g100-line-array-speaker"
+   },
+   "productSeries": {
+    "slug": "dline-series",
+    "name": "Dline Series"
    }
   },
   {
@@ -309,6 +333,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-dline-g60",
     "en": "/en/products/speakers/line-array-speakers/agasound-dline-g60-line-array-speaker"
+   },
+   "productSeries": {
+    "slug": "dline-series",
+    "name": "Dline Series"
    }
   },
   {
@@ -353,6 +381,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-dline-g80",
     "en": "/en/products/speakers/line-array-speakers/agasound-dline-g80-line-array-speaker"
+   },
+   "productSeries": {
+    "slug": "dline-series",
+    "name": "Dline Series"
    }
   },
   {
@@ -397,6 +429,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-matrix/loa-matrix-agasound-aline-12n",
     "en": "/en/products/speakers/matrix-speakers/agasound-aline-12n-matrix-speaker"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -441,6 +477,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-matrix/loa-matrix-agasound-aline-12w",
     "en": "/en/products/speakers/matrix-speakers/agasound-aline-12w-matrix-speaker"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -485,6 +525,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-matrix/loa-matrix-agasound-aline-15n",
     "en": "/en/products/speakers/matrix-speakers/agasound-aline-15n-matrix-speaker"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -529,6 +573,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-matrix/loa-matrix-agasound-aline-15w",
     "en": "/en/products/speakers/matrix-speakers/agasound-aline-15w-matrix-speaker"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -573,6 +621,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-12b",
     "en": "/en/products/speakers/subwoofers/agasound-as-12b-subwoofer"
+   },
+   "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
    }
   },
   {
@@ -617,6 +669,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-15",
     "en": "/en/products/speakers/subwoofers/agasound-as-15-subwoofer"
+   },
+   "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
    }
   },
   {
@@ -661,6 +717,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-182",
     "en": "/en/products/speakers/subwoofers/agasound-as-182-subwoofer"
+   },
+   "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
    }
   },
   {
@@ -705,6 +765,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-18b",
     "en": "/en/products/speakers/subwoofers/agasound-as-18b-subwoofer"
+   },
+   "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
    }
   },
   {
@@ -749,6 +813,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-215",
     "en": "/en/products/speakers/subwoofers/agasound-as-215-subwoofer"
+   },
+   "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
    }
   },
   {
@@ -793,6 +861,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-215b",
     "en": "/en/products/speakers/subwoofers/agasound-as-215b-subwoofer"
+   },
+   "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
    }
   },
   {
@@ -837,6 +909,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-aline-218sx",
     "en": "/en/products/speakers/subwoofers/agasound-aline-218sx-subwoofer"
+   },
+   "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
    }
   },
   {
@@ -881,6 +957,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-dline-g10sub",
     "en": "/en/products/speakers/subwoofers/agasound-dline-g10sub-subwoofer"
+   },
+   "productSeries": {
+    "slug": "dline-series",
+    "name": "Dline Series"
    }
   },
   {
@@ -925,6 +1005,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-dline-g60sub",
     "en": "/en/products/speakers/subwoofers/agasound-dline-g60sub-subwoofer"
+   },
+   "productSeries": {
+    "slug": "dline-series",
+    "name": "Dline Series"
    }
   },
   {
@@ -969,6 +1053,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-dline-s180",
     "en": "/en/products/speakers/subwoofers/agasound-dline-s180-subwoofer"
+   },
+   "productSeries": {
+    "slug": "dline-series",
+    "name": "Dline Series"
    }
   },
   {
@@ -1013,6 +1101,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-u-12",
     "en": "/en/products/speakers/subwoofers/agasound-u-12-subwoofer"
+   },
+   "productSeries": {
+    "slug": "u-series",
+    "name": "U Series"
    }
   },
   {
@@ -1057,6 +1149,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-u-12sp",
     "en": "/en/products/speakers/subwoofers/agasound-u-12sp-subwoofer"
+   },
+   "productSeries": {
+    "slug": "u-series",
+    "name": "U Series"
    }
   },
   {
@@ -1101,6 +1197,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-cot-agasound-elegant-4",
     "en": "/en/products/speakers/commercial-speakers/agasound-elegant-4-column-speaker"
+   },
+   "productSeries": {
+    "slug": "elegant-series",
+    "name": "Elegant Series"
    }
   },
   {
@@ -1145,6 +1245,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-cot-agasound-elegant-9",
     "en": "/en/products/speakers/commercial-speakers/agasound-elegant-9-column-speaker"
+   },
+   "productSeries": {
+    "slug": "elegant-series",
+    "name": "Elegant Series"
    }
   },
   {
@@ -1189,6 +1293,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-thuong-mai-agasound-f-1",
     "en": "/en/products/speakers/commercial-speakers/agasound-f-1-commercial-speaker"
+   },
+   "productSeries": {
+    "slug": "f-series",
+    "name": "F Series"
    }
   },
   {
@@ -1233,6 +1341,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-thuong-mai-agasound-f-2",
     "en": "/en/products/speakers/commercial-speakers/agasound-f-2-commercial-speaker"
+   },
+   "productSeries": {
+    "slug": "f-series",
+    "name": "F Series"
    }
   },
   {
@@ -1277,6 +1389,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-thuong-mai-agasound-ti24",
     "en": "/en/products/speakers/commercial-speakers/agasound-ti24-commercial-speaker"
+   },
+   "productSeries": {
+    "slug": "ti-series",
+    "name": "Ti Series"
    }
   },
   {
@@ -1321,6 +1437,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-thuong-mai-agasound-ti4",
     "en": "/en/products/speakers/commercial-speakers/agasound-ti4-commercial-speaker"
+   },
+   "productSeries": {
+    "slug": "ti-series",
+    "name": "Ti Series"
    }
   },
   {
@@ -1365,6 +1485,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-treo-tuong-agasound-mk-10",
     "en": "/en/products/speakers/commercial-speakers/agasound-mk-10-wall-mount-speaker"
+   },
+   "productSeries": {
+    "slug": "mk-series",
+    "name": "MK Series"
    }
   },
   {
@@ -1409,6 +1533,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-treo-tuong-agasound-mk-26",
     "en": "/en/products/speakers/commercial-speakers/agasound-mk-26-wall-mount-speaker"
+   },
+   "productSeries": {
+    "slug": "mk-series",
+    "name": "MK Series"
    }
   },
   {
@@ -1453,6 +1581,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-treo-tuong-agasound-mk-6",
     "en": "/en/products/speakers/commercial-speakers/agasound-mk-6-wall-mount-speaker"
+   },
+   "productSeries": {
+    "slug": "mk-series",
+    "name": "MK Series"
    }
   },
   {
@@ -1497,6 +1629,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-treo-tuong-agasound-mk-8",
     "en": "/en/products/speakers/commercial-speakers/agasound-mk-8-wall-mount-speaker"
+   },
+   "productSeries": {
+    "slug": "mk-series",
+    "name": "MK Series"
    }
   },
   {
@@ -1541,6 +1677,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-a-series",
     "en": "/en/products/amplifiers/agasound-a-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "a-series",
+    "name": "A Series"
    }
   },
   {
@@ -1585,6 +1725,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-b-series",
     "en": "/en/products/amplifiers/agasound-b-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "b-series",
+    "name": "B Series"
    }
   },
   {
@@ -1629,6 +1773,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-cj-series",
     "en": "/en/products/amplifiers/agasound-cj-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "cj-series",
+    "name": "CJ Series"
    }
   },
   {
@@ -1673,6 +1821,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-clp-series",
     "en": "/en/products/amplifiers/agasound-clp-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "clp-series",
+    "name": "CLP Series"
    }
   },
   {
@@ -1717,6 +1869,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-clp-xt-series",
     "en": "/en/products/amplifiers/agasound-clp-xt-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "clp-xt-series",
+    "name": "CLP-XT Series"
    }
   },
   {
@@ -1761,6 +1917,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-dcp-series",
     "en": "/en/products/amplifiers/agasound-dcp-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "dcp-series",
+    "name": "DCP Series"
    }
   },
   {
@@ -1805,6 +1965,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-fp-series",
     "en": "/en/products/amplifiers/agasound-fp-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "fp-series",
+    "name": "FP Series"
    }
   },
   {
@@ -1849,6 +2013,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-hd-series",
     "en": "/en/products/amplifiers/agasound-hd-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "hd-series",
+    "name": "HD Series"
    }
   },
   {
@@ -1893,6 +2061,10 @@
    "alternate": {
     "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-hta-series",
     "en": "/en/products/amplifiers/agasound-hta-series-power-amplifier"
+   },
+   "productSeries": {
+    "slug": "hta-series",
+    "name": "HTA Series"
    }
   },
   {
@@ -1937,6 +2109,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/bo-giai-ma-karaoke-xem-phim-agasound-md-1000",
     "en": "/en/products/signal-processing/signal-processors/agasound-md-1000-karaoke-home-cinema-decoder"
+   },
+   "productSeries": {
+    "slug": "md-series",
+    "name": "MD Series"
    }
   },
   {
@@ -1981,6 +2157,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-36",
     "en": "/en/products/signal-processing/signal-processors/agasound-dp-36-digital-signal-processor"
+   },
+   "productSeries": {
+    "slug": "dp-series",
+    "name": "DP Series"
    }
   },
   {
@@ -2025,6 +2205,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-48",
     "en": "/en/products/signal-processing/signal-processors/agasound-dp-48-digital-signal-processor"
+   },
+   "productSeries": {
+    "slug": "dp-series",
+    "name": "DP Series"
    }
   },
   {
@@ -2069,6 +2253,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii",
     "en": "/en/products/signal-processing/signal-processors/agasound-dp-48eii-digital-signal-processor"
+   },
+   "productSeries": {
+    "slug": "dp-series",
+    "name": "DP Series"
    }
   },
   {
@@ -2113,6 +2301,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/vang-so-karaoke-agasound-dp-3000",
     "en": "/en/products/signal-processing/signal-processors/agasound-dp-3000-digital-karaoke-processor"
+   },
+   "productSeries": {
+    "slug": "dp-series",
+    "name": "DP Series"
    }
   },
   {
@@ -2157,6 +2349,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/vang-so-karaoke-agasound-dpk-4000",
     "en": "/en/products/signal-processing/signal-processors/agasound-dpk-4000-digital-karaoke-processor"
+   },
+   "productSeries": {
+    "slug": "dpk-series",
+    "name": "DPK Series"
    }
   },
   {
@@ -2201,6 +2397,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/bo-phan-phoi-nguon-agasound-pdu-3800",
     "en": "/en/products/signal-processing/power-management/agasound-pdu-3800-power-distributor"
+   },
+   "productSeries": {
+    "slug": "pdu-series",
+    "name": "PDU Series"
    }
   },
   {
@@ -2245,6 +2445,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-8000",
     "en": "/en/products/signal-processing/power-management/agasound-psc-8000-power-sequencer"
+   },
+   "productSeries": {
+    "slug": "psc-series",
+    "name": "PSC Series"
    }
   },
   {
@@ -2289,6 +2493,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-8900",
     "en": "/en/products/signal-processing/power-management/agasound-psc-8900-power-sequencer"
+   },
+   "productSeries": {
+    "slug": "psc-series",
+    "name": "PSC Series"
    }
   },
   {
@@ -2333,6 +2541,10 @@
    "alternate": {
     "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-9000",
     "en": "/en/products/signal-processing/power-management/agasound-psc-9000-power-sequencer"
+   },
+   "productSeries": {
+    "slug": "psc-series",
+    "name": "PSC Series"
    }
   },
   {
@@ -2377,6 +2589,10 @@
    "alternate": {
     "vi": "/san-pham/micro/micro-khong-day-agasound-m-z1000-s",
     "en": "/en/products/microphones/agasound-m-z1000-s-wireless-microphone"
+   },
+   "productSeries": {
+    "slug": "m-z1000-series",
+    "name": "M-Z1000 Series"
    }
   },
   {
@@ -2421,6 +2637,10 @@
    "alternate": {
     "vi": "/san-pham/micro/micro-khong-day-agasound-m-z800-s",
     "en": "/en/products/microphones/agasound-m-z800-s-wireless-microphone"
+   },
+   "productSeries": {
+    "slug": "m-z800-series",
+    "name": "M-Z800 Series"
    }
   },
   {
@@ -2465,6 +2685,10 @@
    "alternate": {
     "vi": "/san-pham/micro/micro-khong-day-cai-ao-agasound-m-z1000-fl",
     "en": "/en/products/microphones/agasound-m-z1000-fl-wireless-lavalier-microphone"
+   },
+   "productSeries": {
+    "slug": "m-z1000-series",
+    "name": "M-Z1000 Series"
    }
   },
   {
@@ -2509,6 +2733,10 @@
    "alternate": {
     "vi": "/san-pham/micro/micro-khong-day-cai-ao-agasound-m-z800-fl",
     "en": "/en/products/microphones/agasound-m-z800-fl-wireless-lavalier-microphone"
+   },
+   "productSeries": {
+    "slug": "m-z800-series",
+    "name": "M-Z800 Series"
    }
   },
   {
@@ -2553,6 +2781,10 @@
    "alternate": {
     "vi": "/san-pham/micro/micro-khong-day-karaoke-agasound-m-850",
     "en": "/en/products/microphones/agasound-m-850-wireless-karaoke-microphone"
+   },
+   "productSeries": {
+    "slug": "m-850-series",
+    "name": "M-850 Series"
    }
   },
   {
@@ -2597,6 +2829,10 @@
    "alternate": {
     "vi": "/san-pham/micro/micro-khong-day-karaoke-agasound-m-980s",
     "en": "/en/products/microphones/agasound-m-980s-wireless-karaoke-microphone"
+   },
+   "productSeries": {
+    "slug": "m-980-series",
+    "name": "M-980 Series"
    }
   },
   {
@@ -2641,6 +2877,10 @@
    "alternate": {
     "vi": "/san-pham/micro/micro-khong-day-deo-tai-agasound-m-z1000-ft",
     "en": "/en/products/microphones/agasound-m-z1000-ft-wireless-headset-microphone"
+   },
+   "productSeries": {
+    "slug": "m-z1000-series",
+    "name": "M-Z1000 Series"
    }
   },
   {
@@ -2685,6 +2925,10 @@
    "alternate": {
     "vi": "/san-pham/micro/micro-khong-day-deo-tai-agasound-m-z800-ft",
     "en": "/en/products/microphones/agasound-m-z800-ft-wireless-headset-microphone"
+   },
+   "productSeries": {
+    "slug": "m-z800-series",
+    "name": "M-Z800 Series"
    }
   },
   {
@@ -2732,6 +2976,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-62",
     "en": "/en/products/speakers/full-range-speakers/agasound-ac-62-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ac-series",
+    "name": "AC Series"
    }
   },
   {
@@ -2779,6 +3027,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-65",
     "en": "/en/products/speakers/full-range-speakers/agasound-ac-65-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ac-series",
+    "name": "AC Series"
    }
   },
   {
@@ -2826,6 +3078,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-755",
     "en": "/en/products/speakers/full-range-speakers/agasound-ac-755-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ac-series",
+    "name": "AC Series"
    }
   },
   {
@@ -2873,6 +3129,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-75x",
     "en": "/en/products/speakers/full-range-speakers/agasound-ac-75x-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ac-series",
+    "name": "AC Series"
    }
   },
   {
@@ -2920,6 +3180,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-monitor-agasound-am-15",
     "en": "/en/products/speakers/full-range-speakers/agasound-am-15-stage-monitor-speaker"
+   },
+   "productSeries": {
+    "slug": "am-series",
+    "name": "AM Series"
    }
   },
   {
@@ -2967,6 +3231,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-aus-101",
     "en": "/en/products/speakers/full-range-speakers/agasound-aus-101-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "aus-series",
+    "name": "AUS Series"
    }
   },
   {
@@ -3014,6 +3282,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-aus-121",
     "en": "/en/products/speakers/full-range-speakers/agasound-aus-121-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "aus-series",
+    "name": "AUS Series"
    }
   },
   {
@@ -3061,6 +3333,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-aus-151",
     "en": "/en/products/speakers/full-range-speakers/agasound-aus-151-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "aus-series",
+    "name": "AUS Series"
    }
   },
   {
@@ -3108,6 +3384,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-aus-152",
     "en": "/en/products/speakers/full-range-speakers/agasound-aus-152-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "aus-series",
+    "name": "AUS Series"
    }
   },
   {
@@ -3155,6 +3435,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-f110",
     "en": "/en/products/speakers/full-range-speakers/agasound-ax-f110-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ax-f-series",
+    "name": "AX-F Series"
    }
   },
   {
@@ -3202,6 +3486,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-f210",
     "en": "/en/products/speakers/full-range-speakers/agasound-ax-f210-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ax-f-series",
+    "name": "AX-F Series"
    }
   },
   {
@@ -3249,6 +3537,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-f212-plus",
     "en": "/en/products/speakers/full-range-speakers/agasound-ax-f212-plus-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ax-f-series",
+    "name": "AX-F Series"
    }
   },
   {
@@ -3296,6 +3588,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-f312-plus",
     "en": "/en/products/speakers/full-range-speakers/agasound-ax-f312-plus-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ax-f-series",
+    "name": "AX-F Series"
    }
   },
   {
@@ -3343,6 +3639,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-q210",
     "en": "/en/products/speakers/full-range-speakers/agasound-ax-q210-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ax-q-series",
+    "name": "AX-Q Series"
    }
   },
   {
@@ -3390,6 +3690,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-q312-plus",
     "en": "/en/products/speakers/full-range-speakers/agasound-ax-q312-plus-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "ax-q-series",
+    "name": "AX-Q Series"
    }
   },
   {
@@ -3437,6 +3741,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-10",
     "en": "/en/products/speakers/full-range-speakers/agasound-cx-10-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
    }
   },
   {
@@ -3484,6 +3792,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-12",
     "en": "/en/products/speakers/full-range-speakers/agasound-cx-12-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
    }
   },
   {
@@ -3531,6 +3843,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-15",
     "en": "/en/products/speakers/full-range-speakers/agasound-cx-15-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
    }
   },
   {
@@ -3578,6 +3894,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-5",
     "en": "/en/products/speakers/full-range-speakers/agasound-cx-5-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
    }
   },
   {
@@ -3625,6 +3945,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-62",
     "en": "/en/products/speakers/full-range-speakers/agasound-cx-62-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
    }
   },
   {
@@ -3672,6 +3996,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-8",
     "en": "/en/products/speakers/full-range-speakers/agasound-cx-8-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
    }
   },
   {
@@ -3719,6 +4047,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-k-10i",
     "en": "/en/products/speakers/full-range-speakers/agasound-k-10i-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "k-series",
+    "name": "K Series"
    }
   },
   {
@@ -3766,6 +4098,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-k-6i",
     "en": "/en/products/speakers/full-range-speakers/agasound-k-6i-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "k-series",
+    "name": "K Series"
    }
   },
   {
@@ -3813,6 +4149,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-k-8i",
     "en": "/en/products/speakers/full-range-speakers/agasound-k-8i-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "k-series",
+    "name": "K Series"
    }
   },
   {
@@ -3860,6 +4200,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-kh-610",
     "en": "/en/products/speakers/full-range-speakers/agasound-kh-610-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "kh-series",
+    "name": "KH Series"
    }
   },
   {
@@ -3907,6 +4251,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-kh-610-plus",
     "en": "/en/products/speakers/full-range-speakers/agasound-kh-610-plus-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "kh-series",
+    "name": "KH Series"
    }
   },
   {
@@ -3954,6 +4302,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-kh-612",
     "en": "/en/products/speakers/full-range-speakers/agasound-kh-612-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "kh-series",
+    "name": "KH Series"
    }
   },
   {
@@ -4001,6 +4353,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-kh-612-plus",
     "en": "/en/products/speakers/full-range-speakers/agasound-kh-612-plus-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "kh-series",
+    "name": "KH Series"
    }
   },
   {
@@ -4048,6 +4404,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-nx-10",
     "en": "/en/products/speakers/full-range-speakers/agasound-nx-10-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "nx-series",
+    "name": "NX Series"
    }
   },
   {
@@ -4095,6 +4455,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-nx-12",
     "en": "/en/products/speakers/full-range-speakers/agasound-nx-12-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "nx-series",
+    "name": "NX Series"
    }
   },
   {
@@ -4142,6 +4506,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-nx-15",
     "en": "/en/products/speakers/full-range-speakers/agasound-nx-15-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "nx-series",
+    "name": "NX Series"
    }
   },
   {
@@ -4189,6 +4557,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-nx-15-plus",
     "en": "/en/products/speakers/full-range-speakers/agasound-nx-15-plus-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "nx-series",
+    "name": "NX Series"
    }
   },
   {
@@ -4236,6 +4608,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-vx-1",
     "en": "/en/products/speakers/full-range-speakers/agasound-vx-1-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "vx-series",
+    "name": "VX Series"
    }
   },
   {
@@ -4283,6 +4659,10 @@
    "alternate": {
     "vi": "/san-pham/loa/loa-full/loa-full-agasound-vx-2",
     "en": "/en/products/speakers/full-range-speakers/agasound-vx-2-full-range-speaker"
+   },
+   "productSeries": {
+    "slug": "vx-series",
+    "name": "VX Series"
    }
   },
   {
@@ -4333,6 +4713,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-a312",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-a312-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-a-series",
+    "name": "PRO-A Series"
    }
   },
   {
@@ -4385,6 +4769,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-t3108z",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-t3108z-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-t-series",
+    "name": "PRO-T Series"
    }
   },
   {
@@ -4435,6 +4823,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-a212",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-a212-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-a-series",
+    "name": "PRO-A Series"
    }
   },
   {
@@ -4487,6 +4879,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-t2108z",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-t2108z-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-t-series",
+    "name": "PRO-T Series"
    }
   },
   {
@@ -4538,6 +4934,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-a2108",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-a2108-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-a-series",
+    "name": "PRO-A Series"
    }
   },
   {
@@ -4589,6 +4989,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-t2108",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-t2108-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-t-series",
+    "name": "PRO-T Series"
    }
   },
   {
@@ -4636,6 +5040,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/pat-noi-loa-line-array-agasound-pro-s15",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-s15-line-array-connecting-bracket"
+   },
+   "productSeries": {
+    "slug": "pro-s-series",
+    "name": "PRO-S Series"
    }
   },
   {
@@ -4683,6 +5091,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-t15",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-t15-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-t-series",
+    "name": "PRO-T Series"
    }
   },
   {
@@ -4730,6 +5142,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/pat-noi-loa-line-array-agasound-pro-s12",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-s12-line-array-connecting-bracket"
+   },
+   "productSeries": {
+    "slug": "pro-s-series",
+    "name": "PRO-S Series"
    }
   },
   {
@@ -4777,6 +5193,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-t12",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-t12-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-t-series",
+    "name": "PRO-T Series"
    }
   },
   {
@@ -4829,6 +5249,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-g810a",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-g810a-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-g-series",
+    "name": "PRO-G Series"
    }
   },
   {
@@ -4880,6 +5304,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-g810t",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-g810t-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-g-series",
+    "name": "PRO-G Series"
    }
   },
   {
@@ -4927,6 +5355,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/pat-noi-loa-line-array-agasound-pro-g810l",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-g810l-line-array-connecting-bracket"
+   },
+   "productSeries": {
+    "slug": "pro-g-series",
+    "name": "PRO-G Series"
    }
   },
   {
@@ -4978,6 +5410,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-g60a",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-g60a-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-g-series",
+    "name": "PRO-G Series"
    }
   },
   {
@@ -5029,6 +5465,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-g60t",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-g60t-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-g-series",
+    "name": "PRO-G Series"
    }
   },
   {
@@ -5080,6 +5520,10 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-g10a",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-g10a-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-g-series",
+    "name": "PRO-G Series"
    }
   },
   {
@@ -5131,7 +5575,278 @@
    "alternate": {
     "vi": "/san-pham/phu-kien/khung-treo-loa-line-array-agasound-pro-g10t",
     "en": "/en/products/accessories/line-array-rigging/agasound-pro-g10t-line-array-flying-frame"
+   },
+   "productSeries": {
+    "slug": "pro-g-series",
+    "name": "PRO-G Series"
    }
+  }
+ ],
+ "seriesFilter": [
+  {
+   "subcategory": "line-array",
+   "series": [
+    {
+     "slug": "aline-series",
+     "name": "Aline Series",
+     "count": 4
+    },
+    {
+     "slug": "dline-series",
+     "name": "Dline Series",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "subcategory": "matrix",
+   "series": [
+    {
+     "slug": "aline-series",
+     "name": "Aline Series",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "subcategory": "sub",
+   "series": [
+    {
+     "slug": "as-series",
+     "name": "AS Series",
+     "count": 6
+    },
+    {
+     "slug": "aline-series",
+     "name": "Aline Series",
+     "count": 1
+    },
+    {
+     "slug": "dline-series",
+     "name": "Dline Series",
+     "count": 3
+    },
+    {
+     "slug": "u-series",
+     "name": "U Series",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "subcategory": "thuong-mai",
+   "series": [
+    {
+     "slug": "elegant-series",
+     "name": "Elegant Series",
+     "count": 2
+    },
+    {
+     "slug": "f-series",
+     "name": "F Series",
+     "count": 2
+    },
+    {
+     "slug": "ti-series",
+     "name": "Ti Series",
+     "count": 2
+    },
+    {
+     "slug": "mk-series",
+     "name": "MK Series",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "subcategory": "cong-suat",
+   "series": [
+    {
+     "slug": "a-series",
+     "name": "A Series",
+     "count": 1
+    },
+    {
+     "slug": "b-series",
+     "name": "B Series",
+     "count": 1
+    },
+    {
+     "slug": "cj-series",
+     "name": "CJ Series",
+     "count": 1
+    },
+    {
+     "slug": "clp-series",
+     "name": "CLP Series",
+     "count": 1
+    },
+    {
+     "slug": "clp-xt-series",
+     "name": "CLP-XT Series",
+     "count": 1
+    },
+    {
+     "slug": "dcp-series",
+     "name": "DCP Series",
+     "count": 1
+    },
+    {
+     "slug": "fp-series",
+     "name": "FP Series",
+     "count": 1
+    },
+    {
+     "slug": "hd-series",
+     "name": "HD Series",
+     "count": 1
+    },
+    {
+     "slug": "hta-series",
+     "name": "HTA Series",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "subcategory": "vang-so-dsp",
+   "series": [
+    {
+     "slug": "md-series",
+     "name": "MD Series",
+     "count": 1
+    },
+    {
+     "slug": "dp-series",
+     "name": "DP Series",
+     "count": 4
+    },
+    {
+     "slug": "dpk-series",
+     "name": "DPK Series",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "subcategory": "quan-ly-nguon",
+   "series": [
+    {
+     "slug": "pdu-series",
+     "name": "PDU Series",
+     "count": 1
+    },
+    {
+     "slug": "psc-series",
+     "name": "PSC Series",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "subcategory": "micro-khong-day",
+   "series": [
+    {
+     "slug": "m-z1000-series",
+     "name": "M-Z1000 Series",
+     "count": 3
+    },
+    {
+     "slug": "m-z800-series",
+     "name": "M-Z800 Series",
+     "count": 3
+    },
+    {
+     "slug": "m-850-series",
+     "name": "M-850 Series",
+     "count": 1
+    },
+    {
+     "slug": "m-980-series",
+     "name": "M-980 Series",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "subcategory": "loa-full",
+   "series": [
+    {
+     "slug": "ac-series",
+     "name": "AC Series",
+     "count": 4
+    },
+    {
+     "slug": "am-series",
+     "name": "AM Series",
+     "count": 1
+    },
+    {
+     "slug": "aus-series",
+     "name": "AUS Series",
+     "count": 4
+    },
+    {
+     "slug": "ax-f-series",
+     "name": "AX-F Series",
+     "count": 4
+    },
+    {
+     "slug": "ax-q-series",
+     "name": "AX-Q Series",
+     "count": 2
+    },
+    {
+     "slug": "cx-series",
+     "name": "CX Series",
+     "count": 6
+    },
+    {
+     "slug": "k-series",
+     "name": "K Series",
+     "count": 3
+    },
+    {
+     "slug": "kh-series",
+     "name": "KH Series",
+     "count": 4
+    },
+    {
+     "slug": "nx-series",
+     "name": "NX Series",
+     "count": 4
+    },
+    {
+     "slug": "vx-series",
+     "name": "VX Series",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "subcategory": "phu-kien-treo-loa-line-array",
+   "series": [
+    {
+     "slug": "pro-a-series",
+     "name": "PRO-A Series",
+     "count": 3
+    },
+    {
+     "slug": "pro-t-series",
+     "name": "PRO-T Series",
+     "count": 5
+    },
+    {
+     "slug": "pro-s-series",
+     "name": "PRO-S Series",
+     "count": 2
+    },
+    {
+     "slug": "pro-g-series",
+     "name": "PRO-G Series",
+     "count": 7
+    }
+   ]
   }
  ]
 }
