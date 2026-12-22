@@ -1,7 +1,7 @@
 {
  "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
- "updated": "2026-12-19",
- "count": 112,
+ "updated": "2026-12-22",
+ "count": 119,
  "products": [
   {
    "slug": "loa-line-array-agasound-aline-208",
@@ -7148,6 +7148,600 @@
     "slug": "pro-g-series",
     "name": "PRO-G Series"
    }
+  },
+  {
+   "slug": "mixer-analog-agasound-mt-08m",
+   "name": "Mixer analog Agasound MT-08M",
+   "model": "MT-08M",
+   "category": "mixer",
+   "series": "mixer",
+   "seriesName": "Mixer (bàn trộn âm thanh)",
+   "url": "/san-pham/mixer/mixer-analog-agasound-mt-08m",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m.webp",
+     "alt": "Mixer analog Agasound MT-08M chính hãng",
+     "title": "Mixer analog Agasound MT-08M",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "6 ngõ line vào và 1 ngõ stereo, bộ trộn 2 nhóm 4 bus",
+    "99 hiệu ứng vang số dựng sẵn",
+    "Máy phát MP3 Bluetooth tích hợp: ghi âm, radio FM, EQ",
+    "EQ 4 dải kiểu Mỹ trên từng kênh, nút phantom 48V riêng",
+    "2 đường AUX gửi và trả, EQ 7 băng kép cho ngõ ra tổng",
+    "Cần gạt hành trình 100mm, nguồn 80–240V"
+   ],
+   "specs": [
+    {
+     "label": "Tỷ số tín hiệu/nhiễu",
+     "value": "> 96dB"
+    },
+    {
+     "label": "Đáp tuyến tần số",
+     "value": "20Hz–20kHz"
+    },
+    {
+     "label": "Số kênh",
+     "value": "6 mono + 1 Tape/MP3/Bluetooth"
+    },
+    {
+     "label": "EQ ngõ ra tổng",
+     "value": "7 băng kép / dual 7-band"
+    },
+    {
+     "label": "Hiệu ứng",
+     "value": "24-bit"
+    },
+    {
+     "label": "Kích thước",
+     "value": "470 × 600 × 170 mm"
+    }
+   ],
+   "seo": {
+    "title": "Mixer analog Agasound MT-08M chính hãng | Agasound",
+    "metaDescription": "Mixer analog Agasound MT-08M chính hãng: 6 ngõ line vào và 1 ngõ stereo, bộ trộn 2 nhóm 4 bus. Xem thông số và nhận báo giá.",
+    "focusKeyword": "mixer analog agasound mt-08m",
+    "canonicalPath": "/san-pham/mixer/mixer-analog-agasound-mt-08m",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m.webp"
+   },
+   "source": "https://en.agasound.com/products-detail/mt-08m.html",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-analog-agasound-mt-08m",
+    "en": "/en/products/mixers/agasound-mt-08m-analog-mixer"
+   },
+   "productSeries": {
+    "slug": "mt-m-series",
+    "name": "MT-M Series"
+   }
+  },
+  {
+   "slug": "mixer-analog-agasound-mt-12m",
+   "name": "Mixer analog Agasound MT-12M",
+   "model": "MT-12M",
+   "category": "mixer",
+   "series": "mixer",
+   "seriesName": "Mixer (bàn trộn âm thanh)",
+   "url": "/san-pham/mixer/mixer-analog-agasound-mt-12m",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp",
+     "alt": "Mixer analog Agasound MT-12M chính hãng",
+     "title": "Mixer analog Agasound MT-12M",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "10 ngõ line vào và 1 ngõ stereo, bộ trộn 2 nhóm 4 bus",
+    "99 hiệu ứng vang số dựng sẵn",
+    "Máy phát MP3 Bluetooth tích hợp: ghi âm, radio FM, EQ",
+    "EQ 4 dải kiểu Mỹ trên từng kênh, nút phantom 48V riêng",
+    "6 bus: ngõ ra tổng, 2 nhóm, kiểm âm, ghi âm và trả về",
+    "Cần gạt hành trình 100mm, nguồn 80–240V"
+   ],
+   "specs": [
+    {
+     "label": "Tỷ số tín hiệu/nhiễu",
+     "value": "> 96dB"
+    },
+    {
+     "label": "Đáp tuyến tần số",
+     "value": "20Hz–20kHz"
+    },
+    {
+     "label": "Số kênh",
+     "value": "10 mono + 1 Tape/MP3/Bluetooth"
+    },
+    {
+     "label": "EQ ngõ ra tổng",
+     "value": "7 băng kép / dual 7-band"
+    },
+    {
+     "label": "Hiệu ứng",
+     "value": "24-bit"
+    },
+    {
+     "label": "Kích thước",
+     "value": "450 × 590 × 180 mm"
+    },
+    {
+     "label": "Trọng lượng tịnh/cả hộp",
+     "value": "8,5 kg / 10 kg"
+    }
+   ],
+   "seo": {
+    "title": "Mixer analog Agasound MT-12M chính hãng | Agasound",
+    "metaDescription": "Mixer analog Agasound MT-12M chính hãng: 10 ngõ line vào và 1 ngõ stereo, bộ trộn 2 nhóm 4 bus. Xem thông số và nhận báo giá.",
+    "focusKeyword": "mixer analog agasound mt-12m",
+    "canonicalPath": "/san-pham/mixer/mixer-analog-agasound-mt-12m",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp"
+   },
+   "source": "https://en.agasound.com/products-detail/mt-12m.html",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-analog-agasound-mt-12m",
+    "en": "/en/products/mixers/agasound-mt-12m-analog-mixer"
+   },
+   "productSeries": {
+    "slug": "mt-m-series",
+    "name": "MT-M Series"
+   }
+  },
+  {
+   "slug": "mixer-analog-agasound-mt-16m",
+   "name": "Mixer analog Agasound MT-16M",
+   "model": "MT-16M",
+   "category": "mixer",
+   "series": "mixer",
+   "seriesName": "Mixer (bàn trộn âm thanh)",
+   "url": "/san-pham/mixer/mixer-analog-agasound-mt-16m",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m.webp",
+     "alt": "Mixer analog Agasound MT-16M chính hãng",
+     "title": "Mixer analog Agasound MT-16M",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "14 ngõ line vào và 1 ngõ stereo, bộ trộn 2 nhóm 4 bus",
+    "99 hiệu ứng vang số dựng sẵn",
+    "Máy phát MP3 Bluetooth tích hợp: ghi âm, radio FM, EQ",
+    "EQ 4 dải kiểu Mỹ trên từng kênh, nút phantom 48V riêng",
+    "Xuất 6 nguồn âm độc lập không cần thiết bị ngoài",
+    "Cần gạt hành trình 100mm, nguồn 80–240V"
+   ],
+   "specs": [
+    {
+     "label": "Tỷ số tín hiệu/nhiễu",
+     "value": "> 96dB"
+    },
+    {
+     "label": "Đáp tuyến tần số",
+     "value": "20Hz–20kHz"
+    },
+    {
+     "label": "Số kênh",
+     "value": "14 mono + 1 Tape/MP3/Bluetooth"
+    },
+    {
+     "label": "EQ ngõ ra tổng",
+     "value": "7 băng kép / dual 7-band"
+    },
+    {
+     "label": "Hiệu ứng",
+     "value": "24-bit"
+    },
+    {
+     "label": "Kích thước",
+     "value": "450 × 720 × 180 mm"
+    },
+    {
+     "label": "Trọng lượng tịnh/cả hộp",
+     "value": "10,6 kg / 12,1 kg"
+    }
+   ],
+   "seo": {
+    "title": "Mixer analog Agasound MT-16M chính hãng | Agasound",
+    "metaDescription": "Mixer analog Agasound MT-16M chính hãng: 14 ngõ line vào và 1 ngõ stereo, bộ trộn 2 nhóm 4 bus. Xem thông số và nhận báo giá.",
+    "focusKeyword": "mixer analog agasound mt-16m",
+    "canonicalPath": "/san-pham/mixer/mixer-analog-agasound-mt-16m",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m.webp"
+   },
+   "source": "https://en.agasound.com/products-detail/mt-16m.html",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-analog-agasound-mt-16m",
+    "en": "/en/products/mixers/agasound-mt-16m-analog-mixer"
+   },
+   "productSeries": {
+    "slug": "mt-m-series",
+    "name": "MT-M Series"
+   }
+  },
+  {
+   "slug": "mixer-so-agasound-mt-12d",
+   "name": "Mixer số Agasound MT-12D",
+   "model": "MT-12D",
+   "category": "mixer",
+   "series": "mixer",
+   "seriesName": "Mixer (bàn trộn âm thanh)",
+   "url": "/san-pham/mixer/mixer-so-agasound-mt-12d",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp",
+     "alt": "Mixer số Agasound MT-12D chính hãng",
+     "title": "Mixer số Agasound MT-12D",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "12 kênh vào: 8 MIC, 2 stereo, 1 ngõ số (sound card/MP3 và quang)",
+    "Mỗi kênh vào: EQ tham số 4 dải, nén, delay, lọc cao/thấp",
+    "10 cần gạt 100mm (9 cần gạt điện), phantom 48V bật riêng từng kênh MIC",
+    "8 kênh ra: stereo tổng và 6 AUX, EQ tham số 13 dải trên ngõ ra",
+    "2 bộ xử lý hiệu ứng DSP, 3 EQ đồ hoạ 9 băng",
+    "Màn hình cảm ứng 3,2 inch, ghi âm 2 track, điều khiển qua mạng"
+   ],
+   "specs": [
+    {
+     "label": "Ngõ vào",
+     "value": "8 MIC, 2 stereo, 1 số (sound card/MP3 + quang)"
+    },
+    {
+     "label": "Ngõ ra",
+     "value": "Stereo tổng + 6 AUX"
+    },
+    {
+     "label": "Cần gạt",
+     "value": "100mm, 9 điện + 1 cơ"
+    },
+    {
+     "label": "Bộ nhớ cảnh",
+     "value": "12 cảnh, 4 phím gọi nhanh"
+    },
+    {
+     "label": "Màn hình",
+     "value": "Cảm ứng 3,2 inch 400×240"
+    },
+    {
+     "label": "Điều khiển",
+     "value": "Cổng mạng có dây hoặc Wi-Fi qua router"
+    }
+   ],
+   "seo": {
+    "title": "Mixer số Agasound MT-12D chính hãng | Agasound",
+    "metaDescription": "Mixer số Agasound MT-12D chính hãng: 12 kênh vào: 8 MIC, 2 stereo, 1 ngõ số (sound card/MP3 và quang). Xem thông số và nhận báo giá.",
+    "focusKeyword": "mixer số agasound mt-12d",
+    "canonicalPath": "/san-pham/mixer/mixer-so-agasound-mt-12d",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp"
+   },
+   "source": "https://en.agasound.com/products-detail/mt-12d.html",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-12d",
+    "en": "/en/products/mixers/agasound-mt-12d-digital-mixer"
+   },
+   "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+   }
+  },
+  {
+   "slug": "mixer-so-agasound-mt-20d",
+   "name": "Mixer số Agasound MT-20D",
+   "model": "MT-20D",
+   "category": "mixer",
+   "series": "mixer",
+   "seriesName": "Mixer (bàn trộn âm thanh)",
+   "url": "/san-pham/mixer/mixer-so-agasound-mt-20d",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp",
+     "alt": "Mixer số Agasound MT-20D chính hãng",
+     "title": "Mixer số Agasound MT-20D",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "Màn hình cảm ứng 7 inch 1024×600, 13 cần gạt điện 100mm",
+    "Mỗi kênh vào: EQ tham số 4 dải, cổng nhiễu, chống hú, nén, lọc cao/thấp",
+    "Ngõ ra: L/R tổng, 6 BUS, 2 AUX, tai nghe; delay 1 giây mỗi ngõ ra",
+    "Ghi và phát USB định dạng APE, FLAC, MP3, WAV",
+    "Điều khiển bằng iPad, tối đa 8 thiết bị cùng lúc, 2 nhóm DCA",
+    "100 cảnh lưu, trộn tự động, quản lý loa tích hợp, TCP/IP và RS-232"
+   ],
+   "specs": [
+    {
+     "label": "Màn hình",
+     "value": "Cảm ứng 7 inch 1024×600"
+    },
+    {
+     "label": "Cần gạt",
+     "value": "13 cần gạt điện 100mm"
+    },
+    {
+     "label": "Ngõ ra",
+     "value": "L/R, 6 BUS, 2 AUX, tai nghe"
+    },
+    {
+     "label": "Bộ nhớ cảnh",
+     "value": "100 cảnh, 32 chế độ PEQ"
+    },
+    {
+     "label": "Định dạng USB",
+     "value": "APE, FLAC, MP3, WAV"
+    },
+    {
+     "label": "Điều khiển ngoài",
+     "value": "iPad (8 thiết bị), TCP/IP, RS-232"
+    },
+    {
+     "label": "Kết nối",
+     "value": "XLR cân bằng"
+    }
+   ],
+   "seo": {
+    "title": "Mixer số Agasound MT-20D chính hãng | Agasound",
+    "metaDescription": "Mixer số Agasound MT-20D chính hãng: màn hình cảm ứng 7 inch 1024×600, 13 cần gạt điện 100mm. Xem thông số và nhận báo giá.",
+    "focusKeyword": "mixer số agasound mt-20d",
+    "canonicalPath": "/san-pham/mixer/mixer-so-agasound-mt-20d",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp"
+   },
+   "source": "https://en.agasound.com/products-detail/mt-20d.html",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-20d",
+    "en": "/en/products/mixers/agasound-mt-20d-digital-mixer"
+   },
+   "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+   }
+  },
+  {
+   "slug": "mixer-so-agasound-mt-24d",
+   "name": "Mixer số Agasound MT-24D",
+   "model": "MT-24D",
+   "category": "mixer",
+   "series": "mixer",
+   "seriesName": "Mixer (bàn trộn âm thanh)",
+   "url": "/san-pham/mixer/mixer-so-agasound-mt-24d",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d.webp",
+     "alt": "Mixer số Agasound MT-24D chính hãng",
+     "title": "Mixer số Agasound MT-24D",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "Từ 24 ngõ analog vào (MIC, LINE, phantom 48V)",
+    "Ngõ ra LR, 10 BUS, tai nghe, REC; chọn trước/sau cần gạt",
+    "Màn hình cảm ứng từ 10 inch, độ phân giải từ 1280×800",
+    "16 bộ chống hú độc lập, cổng nhiễu, nén, PEQ trên từng kênh vào",
+    "Điều khiển bằng iPad qua Wi-Fi (từ 8 thiết bị), 8 nhóm DCA",
+    "Tuỳ chọn đồng bộ 2 bàn, ghi/phát USB, TCP/IP và RS-232"
+   ],
+   "specs": [
+    {
+     "label": "Ngõ vào analog",
+     "value": "≥ 24"
+    },
+    {
+     "label": "Ngõ ra",
+     "value": "LR + 10 BUS + tai nghe + REC"
+    },
+    {
+     "label": "Màn hình",
+     "value": "Cảm ứng ≥ 10 inch, ≥ 1280×800"
+    },
+    {
+     "label": "Tỷ số tín hiệu/nhiễu",
+     "value": "≥ 108dB (không trọng số)"
+    },
+    {
+     "label": "Méo THD+N",
+     "value": "≤ 0,003% @ 0dBu"
+    },
+    {
+     "label": "Đáp tuyến tần số",
+     "value": "20Hz–20kHz, ≤ ±0,3dB"
+    },
+    {
+     "label": "Bộ nhớ cảnh",
+     "value": "≥ 100 cảnh"
+    }
+   ],
+   "seo": {
+    "title": "Mixer số Agasound MT-24D chính hãng | Agasound",
+    "metaDescription": "Mixer số Agasound MT-24D chính hãng: từ 24 ngõ analog vào (MIC, LINE, phantom 48V). Xem thông số và nhận báo giá.",
+    "focusKeyword": "mixer số agasound mt-24d",
+    "canonicalPath": "/san-pham/mixer/mixer-so-agasound-mt-24d",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d.webp"
+   },
+   "source": "https://en.agasound.com/products-detail/mt-24d.html",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-24d",
+    "en": "/en/products/mixers/agasound-mt-24d-digital-mixer"
+   },
+   "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+   }
+  },
+  {
+   "slug": "mixer-so-agasound-mt-32d",
+   "name": "Mixer số Agasound MT-32D",
+   "model": "MT-32D",
+   "category": "mixer",
+   "series": "mixer",
+   "seriesName": "Mixer (bàn trộn âm thanh)",
+   "url": "/san-pham/mixer/mixer-so-agasound-mt-32d",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp",
+     "alt": "Mixer số Agasound MT-32D chính hãng",
+     "title": "Mixer số Agasound MT-32D",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "Từ 32 ngõ analog vào (MIC, LINE, phantom 48V)",
+    "Ngõ ra LR, 10 BUS, tai nghe, REC; chọn trước/sau cần gạt",
+    "Màn hình cảm ứng từ 10 inch, độ phân giải từ 1280×800",
+    "16 bộ chống hú độc lập, cổng nhiễu, nén, PEQ trên từng kênh vào",
+    "Điều khiển bằng iPad qua Wi-Fi (từ 8 thiết bị), 8 nhóm DCA",
+    "Tuỳ chọn đồng bộ 2 bàn, ghi/phát USB, TCP/IP và RS-232"
+   ],
+   "specs": [
+    {
+     "label": "Ngõ vào analog",
+     "value": "≥ 32"
+    },
+    {
+     "label": "Ngõ ra",
+     "value": "LR + 10 BUS + tai nghe + REC"
+    },
+    {
+     "label": "Màn hình",
+     "value": "Cảm ứng ≥ 10 inch, ≥ 1280×800"
+    },
+    {
+     "label": "Tỷ số tín hiệu/nhiễu",
+     "value": "≥ 108dB (không trọng số)"
+    },
+    {
+     "label": "Méo THD+N",
+     "value": "≤ 0,003% @ 0dBu"
+    },
+    {
+     "label": "Đáp tuyến tần số",
+     "value": "20Hz–20kHz, ≤ ±0,3dB"
+    },
+    {
+     "label": "Bộ nhớ cảnh",
+     "value": "≥ 100 cảnh"
+    }
+   ],
+   "seo": {
+    "title": "Mixer số Agasound MT-32D chính hãng | Agasound",
+    "metaDescription": "Mixer số Agasound MT-32D chính hãng: từ 32 ngõ analog vào (MIC, LINE, phantom 48V). Xem thông số và nhận báo giá.",
+    "focusKeyword": "mixer số agasound mt-32d",
+    "canonicalPath": "/san-pham/mixer/mixer-so-agasound-mt-32d",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp"
+   },
+   "source": "https://en.agasound.com/products-detail/mt-32d.html",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-32d",
+    "en": "/en/products/mixers/agasound-mt-32d-digital-mixer"
+   },
+   "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+   }
   }
  ],
  "seriesFilter": [
@@ -7413,6 +8007,21 @@
      "slug": "pro-g-series",
      "name": "PRO-G Series",
      "count": 7
+    }
+   ]
+  },
+  {
+   "subcategory": "mixer",
+   "series": [
+    {
+     "slug": "mt-m-series",
+     "name": "MT-M Series",
+     "count": 3
+    },
+    {
+     "slug": "mt-d-series",
+     "name": "MT-D Series",
+     "count": 4
     }
    ]
   }

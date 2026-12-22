@@ -1,8 +1,8 @@
 {
  "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "language": "en",
- "count": 112,
+ "count": 119,
  "products": [
   {
    "slug": "agasound-aline-208-line-array-speaker",
@@ -7434,6 +7434,621 @@
     "slug": "pro-g-series",
     "name": "PRO-G Series"
    }
+  },
+  {
+   "slug": "agasound-mt-08m-analog-mixer",
+   "viSlug": "mixer-analog-agasound-mt-08m",
+   "name": "Agasound MT-08M Analog Mixer",
+   "model": "MT-08M",
+   "category": "mixers",
+   "series": "mixers",
+   "seriesName": "Mixers",
+   "type": "Analog Mixer",
+   "url": "/en/products/mixers/agasound-mt-08m-analog-mixer",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-analog-agasound-mt-08m",
+    "en": "/en/products/mixers/agasound-mt-08m-analog-mixer"
+   },
+   "imageTextLanguage": "none",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m.webp",
+     "alt": "Genuine Agasound MT-08M Analog Mixer",
+     "title": "Agasound MT-08M Analog Mixer",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "6 line inputs plus 1 stereo input, 2-group 4-bus mixer",
+    "99 built-in digital effects",
+    "Built-in Bluetooth MP3 player with recording, FM radio and EQ",
+    "4-band American-style EQ per channel with individual 48V phantom switches",
+    "2 AUX sends and returns, dual 7-band master graphic EQ",
+    "100mm long-throw faders, 80–240V power supply"
+   ],
+   "specs": [
+    {
+     "label": "Signal-to-noise ratio",
+     "value": "> 96dB"
+    },
+    {
+     "label": "Frequency response",
+     "value": "20Hz–20kHz"
+    },
+    {
+     "label": "Channels",
+     "value": "6 mono + 1 Tape/MP3/Bluetooth"
+    },
+    {
+     "label": "Master output EQ",
+     "value": "Dual 7-band"
+    },
+    {
+     "label": "Effects",
+     "value": "24-bit"
+    },
+    {
+     "label": "Dimensions",
+     "value": "470 × 600 × 170 mm"
+    }
+   ],
+   "seo": {
+    "title": "Agasound MT-08M Analog Mixer | Agasound Vietnam",
+    "metaDescription": "Genuine Agasound MT-08M Analog Mixer: 6 line inputs plus 1 stereo input, 2-group 4-bus mixer. View specifications and request a quote.",
+    "focusKeyword": "agasound mt-08m analog mixer",
+    "canonicalPath": "/en/products/mixers/agasound-mt-08m-analog-mixer",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-08M/mixer-analog-agasound-mt-08m.webp"
+   },
+   "shortDescription": "Agasound analog mixer for home karaoke, commercial KTV, bars and small events.",
+   "productSeries": {
+    "slug": "mt-m-series",
+    "name": "MT-M Series"
+   }
+  },
+  {
+   "slug": "agasound-mt-12m-analog-mixer",
+   "viSlug": "mixer-analog-agasound-mt-12m",
+   "name": "Agasound MT-12M Analog Mixer",
+   "model": "MT-12M",
+   "category": "mixers",
+   "series": "mixers",
+   "seriesName": "Mixers",
+   "type": "Analog Mixer",
+   "url": "/en/products/mixers/agasound-mt-12m-analog-mixer",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-analog-agasound-mt-12m",
+    "en": "/en/products/mixers/agasound-mt-12m-analog-mixer"
+   },
+   "imageTextLanguage": "none",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp",
+     "alt": "Genuine Agasound MT-12M Analog Mixer",
+     "title": "Agasound MT-12M Analog Mixer",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "10 line inputs plus 1 stereo input, 2-group 4-bus mixer",
+    "99 built-in digital effects",
+    "Built-in Bluetooth MP3 player with recording, FM radio and EQ",
+    "4-band American-style EQ per channel with individual 48V phantom switches",
+    "6 buses: main, 2 groups, monitor, record out and return",
+    "100mm long-throw faders, 80–240V power supply"
+   ],
+   "specs": [
+    {
+     "label": "Signal-to-noise ratio",
+     "value": "> 96dB"
+    },
+    {
+     "label": "Frequency response",
+     "value": "20Hz–20kHz"
+    },
+    {
+     "label": "Channels",
+     "value": "10 mono + 1 Tape/MP3/Bluetooth"
+    },
+    {
+     "label": "Master output EQ",
+     "value": "Dual 7-band"
+    },
+    {
+     "label": "Effects",
+     "value": "24-bit"
+    },
+    {
+     "label": "Dimensions",
+     "value": "450 × 590 × 180 mm"
+    },
+    {
+     "label": "Net/gross weight",
+     "value": "8.5 kg / 10 kg"
+    }
+   ],
+   "seo": {
+    "title": "Agasound MT-12M Analog Mixer | Agasound Vietnam",
+    "metaDescription": "Genuine Agasound MT-12M Analog Mixer: 10 line inputs plus 1 stereo input, 2-group 4-bus mixer. View specifications and request a quote.",
+    "focusKeyword": "agasound mt-12m analog mixer",
+    "canonicalPath": "/en/products/mixers/agasound-mt-12m-analog-mixer",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp"
+   },
+   "shortDescription": "Agasound analog mixer for home karaoke, commercial KTV, bars and small events.",
+   "productSeries": {
+    "slug": "mt-m-series",
+    "name": "MT-M Series"
+   }
+  },
+  {
+   "slug": "agasound-mt-16m-analog-mixer",
+   "viSlug": "mixer-analog-agasound-mt-16m",
+   "name": "Agasound MT-16M Analog Mixer",
+   "model": "MT-16M",
+   "category": "mixers",
+   "series": "mixers",
+   "seriesName": "Mixers",
+   "type": "Analog Mixer",
+   "url": "/en/products/mixers/agasound-mt-16m-analog-mixer",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-analog-agasound-mt-16m",
+    "en": "/en/products/mixers/agasound-mt-16m-analog-mixer"
+   },
+   "imageTextLanguage": "none",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m.webp",
+     "alt": "Genuine Agasound MT-16M Analog Mixer",
+     "title": "Agasound MT-16M Analog Mixer",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "14 line inputs plus 1 stereo input, 2-group 4-bus mixer",
+    "99 built-in digital effects",
+    "Built-in Bluetooth MP3 player with recording, FM radio and EQ",
+    "4-band American-style EQ per channel with individual 48V phantom switches",
+    "Outputs 6 independent sources without external devices",
+    "100mm long-throw faders, 80–240V power supply"
+   ],
+   "specs": [
+    {
+     "label": "Signal-to-noise ratio",
+     "value": "> 96dB"
+    },
+    {
+     "label": "Frequency response",
+     "value": "20Hz–20kHz"
+    },
+    {
+     "label": "Channels",
+     "value": "14 mono + 1 Tape/MP3/Bluetooth"
+    },
+    {
+     "label": "Master output EQ",
+     "value": "Dual 7-band"
+    },
+    {
+     "label": "Effects",
+     "value": "24-bit"
+    },
+    {
+     "label": "Dimensions",
+     "value": "450 × 720 × 180 mm"
+    },
+    {
+     "label": "Net/gross weight",
+     "value": "10.6 kg / 12.1 kg"
+    }
+   ],
+   "seo": {
+    "title": "Agasound MT-16M Analog Mixer | Agasound Vietnam",
+    "metaDescription": "Genuine Agasound MT-16M Analog Mixer: 14 line inputs plus 1 stereo input, 2-group 4-bus mixer. View specifications and request a quote.",
+    "focusKeyword": "agasound mt-16m analog mixer",
+    "canonicalPath": "/en/products/mixers/agasound-mt-16m-analog-mixer",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-16M/mixer-analog-agasound-mt-16m.webp"
+   },
+   "shortDescription": "Agasound analog mixer for home karaoke, commercial KTV, bars and small events.",
+   "productSeries": {
+    "slug": "mt-m-series",
+    "name": "MT-M Series"
+   }
+  },
+  {
+   "slug": "agasound-mt-12d-digital-mixer",
+   "viSlug": "mixer-so-agasound-mt-12d",
+   "name": "Agasound MT-12D Digital Mixer",
+   "model": "MT-12D",
+   "category": "mixers",
+   "series": "mixers",
+   "seriesName": "Mixers",
+   "type": "Digital Mixer",
+   "url": "/en/products/mixers/agasound-mt-12d-digital-mixer",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-12d",
+    "en": "/en/products/mixers/agasound-mt-12d-digital-mixer"
+   },
+   "imageTextLanguage": "none",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp",
+     "alt": "Genuine Agasound MT-12D Digital Mixer",
+     "title": "Agasound MT-12D Digital Mixer",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "12 inputs: 8 MIC, 2 stereo, 1 digital (sound card/MP3 and optical)",
+    "Per input: 4-band parametric EQ, compressor, delay, high/low-pass filters",
+    "10 x 100mm faders (9 motorized), switchable 48V phantom per MIC channel",
+    "8 outputs: stereo main plus 6 AUX, 13-band parametric EQ on outputs",
+    "Dual DSP effects processors, three 9-band graphic EQs",
+    "3.2-inch touchscreen, 2-track recording, network control"
+   ],
+   "specs": [
+    {
+     "label": "Inputs",
+     "value": "8 MIC, 2 stereo, 1 digital (sound card/MP3 + optical)"
+    },
+    {
+     "label": "Outputs",
+     "value": "Stereo main + 6 AUX"
+    },
+    {
+     "label": "Faders",
+     "value": "100mm, 9 motorized + 1 analog"
+    },
+    {
+     "label": "Scene memory",
+     "value": "12 scenes, 4 quick-recall keys"
+    },
+    {
+     "label": "Display",
+     "value": "3.2-inch 400×240 touchscreen"
+    },
+    {
+     "label": "Control",
+     "value": "Wired network or Wi-Fi via external router"
+    }
+   ],
+   "seo": {
+    "title": "Agasound MT-12D Digital Mixer | Agasound Vietnam",
+    "metaDescription": "Genuine Agasound MT-12D Digital Mixer: 12 inputs: 8 MIC, 2 stereo, 1 digital (sound card/MP3 and optical). View specifications and request a quote.",
+    "focusKeyword": "agasound mt-12d digital mixer",
+    "canonicalPath": "/en/products/mixers/agasound-mt-12d-digital-mixer",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp"
+   },
+   "shortDescription": "Agasound digital mixer for auditoriums, stages, bars, churches and cultural centers.",
+   "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+   }
+  },
+  {
+   "slug": "agasound-mt-20d-digital-mixer",
+   "viSlug": "mixer-so-agasound-mt-20d",
+   "name": "Agasound MT-20D Digital Mixer",
+   "model": "MT-20D",
+   "category": "mixers",
+   "series": "mixers",
+   "seriesName": "Mixers",
+   "type": "Digital Mixer",
+   "url": "/en/products/mixers/agasound-mt-20d-digital-mixer",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-20d",
+    "en": "/en/products/mixers/agasound-mt-20d-digital-mixer"
+   },
+   "imageTextLanguage": "none",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp",
+     "alt": "Genuine Agasound MT-20D Digital Mixer",
+     "title": "Agasound MT-20D Digital Mixer",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "7-inch 1024x600 touchscreen, 13 x 100mm motorized faders",
+    "Per input: 4-band parametric EQ, noise gate, feedback suppressor, compressor, filters",
+    "Outputs: L/R main, 6 BUS, 2 AUX, headphones; 1-second delay per output",
+    "USB recording and playback of APE, FLAC, MP3 and WAV",
+    "iPad control for up to 8 devices at once, 2 DCA groups",
+    "100 scene presets, automixer, built-in speaker management, TCP/IP and RS-232"
+   ],
+   "specs": [
+    {
+     "label": "Display",
+     "value": "7-inch 1024×600 touchscreen"
+    },
+    {
+     "label": "Faders",
+     "value": "13 x 100mm motorized faders"
+    },
+    {
+     "label": "Outputs",
+     "value": "L/R, 6 BUS, 2 AUX, headphones"
+    },
+    {
+     "label": "Scene memory",
+     "value": "100 scenes, 32 PEQ modes"
+    },
+    {
+     "label": "USB formats",
+     "value": "APE, FLAC, MP3, WAV"
+    },
+    {
+     "label": "External control",
+     "value": "iPad (8 devices), TCP/IP, RS-232"
+    },
+    {
+     "label": "Connectors",
+     "value": "Balanced XLR"
+    }
+   ],
+   "seo": {
+    "title": "Agasound MT-20D Digital Mixer | Agasound Vietnam",
+    "metaDescription": "Genuine Agasound MT-20D Digital Mixer: 7-inch 1024x600 touchscreen, 13 x 100mm motorized faders. View specifications and request a quote.",
+    "focusKeyword": "agasound mt-20d digital mixer",
+    "canonicalPath": "/en/products/mixers/agasound-mt-20d-digital-mixer",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp"
+   },
+   "shortDescription": "Agasound digital mixer for auditoriums, stages, bars, churches and cultural centers.",
+   "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+   }
+  },
+  {
+   "slug": "agasound-mt-24d-digital-mixer",
+   "viSlug": "mixer-so-agasound-mt-24d",
+   "name": "Agasound MT-24D Digital Mixer",
+   "model": "MT-24D",
+   "category": "mixers",
+   "series": "mixers",
+   "seriesName": "Mixers",
+   "type": "Digital Mixer",
+   "url": "/en/products/mixers/agasound-mt-24d-digital-mixer",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-24d",
+    "en": "/en/products/mixers/agasound-mt-24d-digital-mixer"
+   },
+   "imageTextLanguage": "none",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d.webp",
+     "alt": "Genuine Agasound MT-24D Digital Mixer",
+     "title": "Agasound MT-24D Digital Mixer",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "24 or more analog inputs (MIC, LINE, 48V phantom)",
+    "Outputs LR, 10 BUS, headphones, REC; pre/post fader selectable",
+    "Touchscreen of 10 inches or larger, 1280x800 or higher",
+    "16 independent feedback suppressors, gate, compressor and PEQ per input",
+    "iPad Wi-Fi control (8 or more devices), 8 DCA groups",
+    "Optional dual-console sync, USB record/playback, TCP/IP and RS-232"
+   ],
+   "specs": [
+    {
+     "label": "Analog inputs",
+     "value": "≥ 24"
+    },
+    {
+     "label": "Outputs",
+     "value": "LR + 10 BUS + headphones + REC"
+    },
+    {
+     "label": "Display",
+     "value": "≥ 10-inch touchscreen, ≥ 1280×800"
+    },
+    {
+     "label": "Signal-to-noise ratio",
+     "value": "≥ 108dB (unweighted)"
+    },
+    {
+     "label": "THD+N",
+     "value": "≤ 0.003% @ 0dBu"
+    },
+    {
+     "label": "Frequency response",
+     "value": "20Hz–20kHz, ≤ ±0.3dB"
+    },
+    {
+     "label": "Scene memory",
+     "value": "≥ 100 scenes"
+    }
+   ],
+   "seo": {
+    "title": "Agasound MT-24D Digital Mixer | Agasound Vietnam",
+    "metaDescription": "Genuine Agasound MT-24D Digital Mixer: 24 or more analog inputs (MIC, LINE, 48V phantom). View specifications and request a quote.",
+    "focusKeyword": "agasound mt-24d digital mixer",
+    "canonicalPath": "/en/products/mixers/agasound-mt-24d-digital-mixer",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-24D/mixer-so-agasound-mt-24d.webp"
+   },
+   "shortDescription": "Agasound digital mixer for auditoriums, stages, bars, churches and cultural centers.",
+   "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+   }
+  },
+  {
+   "slug": "agasound-mt-32d-digital-mixer",
+   "viSlug": "mixer-so-agasound-mt-32d",
+   "name": "Agasound MT-32D Digital Mixer",
+   "model": "MT-32D",
+   "category": "mixers",
+   "series": "mixers",
+   "seriesName": "Mixers",
+   "type": "Digital Mixer",
+   "url": "/en/products/mixers/agasound-mt-32d-digital-mixer",
+   "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-32d",
+    "en": "/en/products/mixers/agasound-mt-32d-digital-mixer"
+   },
+   "imageTextLanguage": "none",
+   "images": {
+    "cover": {
+     "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp",
+     "alt": "Genuine Agasound MT-32D Digital Mixer",
+     "title": "Agasound MT-32D Digital Mixer",
+     "width": 1200,
+     "height": 1200,
+     "srcset": [
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d-400w.webp",
+       "width": 400
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d-800w.webp",
+       "width": 800
+      },
+      {
+       "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp",
+       "width": 1200
+      }
+     ]
+    }
+   },
+   "highlights": [
+    "32 or more analog inputs (MIC, LINE, 48V phantom)",
+    "Outputs LR, 10 BUS, headphones, REC; pre/post fader selectable",
+    "Touchscreen of 10 inches or larger, 1280x800 or higher",
+    "16 independent feedback suppressors, gate, compressor and PEQ per input",
+    "iPad Wi-Fi control (8 or more devices), 8 DCA groups",
+    "Optional dual-console sync, USB record/playback, TCP/IP and RS-232"
+   ],
+   "specs": [
+    {
+     "label": "Analog inputs",
+     "value": "≥ 32"
+    },
+    {
+     "label": "Outputs",
+     "value": "LR + 10 BUS + headphones + REC"
+    },
+    {
+     "label": "Display",
+     "value": "≥ 10-inch touchscreen, ≥ 1280×800"
+    },
+    {
+     "label": "Signal-to-noise ratio",
+     "value": "≥ 108dB (unweighted)"
+    },
+    {
+     "label": "THD+N",
+     "value": "≤ 0.003% @ 0dBu"
+    },
+    {
+     "label": "Frequency response",
+     "value": "20Hz–20kHz, ≤ ±0.3dB"
+    },
+    {
+     "label": "Scene memory",
+     "value": "≥ 100 scenes"
+    }
+   ],
+   "seo": {
+    "title": "Agasound MT-32D Digital Mixer | Agasound Vietnam",
+    "metaDescription": "Genuine Agasound MT-32D Digital Mixer: 32 or more analog inputs (MIC, LINE, 48V phantom). View specifications and request a quote.",
+    "focusKeyword": "agasound mt-32d digital mixer",
+    "canonicalPath": "/en/products/mixers/agasound-mt-32d-digital-mixer",
+    "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp"
+   },
+   "shortDescription": "Agasound digital mixer for auditoriums, stages, bars, churches and cultural centers.",
+   "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+   }
   }
  ],
  "seriesFilter": [
@@ -7699,6 +8314,21 @@
      "slug": "pro-g-series",
      "name": "PRO-G Series",
      "count": 7
+    }
+   ]
+  },
+  {
+   "subcategory": "mixers",
+   "series": [
+    {
+     "slug": "mt-m-series",
+     "name": "MT-M Series",
+     "count": 3
+    },
+    {
+     "slug": "mt-d-series",
+     "name": "MT-D Series",
+     "count": 4
     }
    ]
   }
