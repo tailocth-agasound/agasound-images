@@ -1,0 +1,38 @@
+{
+ "updated": "2026-12-23",
+ "phuKienCard": {
+  "src": "san-pham/danh-muc/the-danh-muc-phu-kien-agasound-800w.webp",
+  "srcset": [
+   {
+    "src": "san-pham/danh-muc/the-danh-muc-phu-kien-agasound-480w.webp",
+    "width": 480
+   },
+   {
+    "src": "san-pham/danh-muc/the-danh-muc-phu-kien-agasound-800w.webp",
+    "width": 800
+   }
+  ],
+  "width": 800,
+  "height": 600,
+  "alt": {
+   "vi": "Phụ kiện lắp đặt loa Agasound: giá treo, đế cắm chân loa",
+   "en": "Agasound speaker mounting accessories: brackets and pole sockets"
+  }
+ },
+ "mixerCard": {
+  "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
+  "srcset": [
+   {
+    "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-480w.webp",
+    "width": 480
+   },
+   {
+    "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
+    "width": 800
+   }
+  ],
+  "width": 800,
+  "height": 600,
+  "alt": "Mixer kỹ thuật số Agasound MT-32D - danh mục bàn trộn âm thanh"
+ }
+}

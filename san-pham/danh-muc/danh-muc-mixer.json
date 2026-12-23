@@ -15,14 +15,14 @@
   },
   "intro": "Mixer là trung tâm của cả dàn âm thanh: nơi gom micro, nhạc nền và nhạc cụ rồi chia ra loa chính, loa kiểm âm. Agasound có 2 dòng: MT-M (analog, có sẵn vang số và Bluetooth, dễ dùng cho phòng hát, quán, sự kiện nhỏ) và MT-D (kỹ thuật số, màn hình cảm ứng, lưu cảnh, điều khiển bằng iPad cho hội trường, sân khấu).",
   "cardImage": {
-   "src": "san-pham/danh-muc/mixer-ban-tron-am-thanh-agasound-800w.webp",
+   "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
    "srcset": [
     {
-     "src": "san-pham/danh-muc/mixer-ban-tron-am-thanh-agasound-480w.webp",
+     "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-480w.webp",
      "width": 480
     },
     {
-     "src": "san-pham/danh-muc/mixer-ban-tron-am-thanh-agasound-800w.webp",
+     "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
      "width": 800
     }
    ],
@@ -58,14 +58,14 @@
   },
   "intro": "The mixer is the heart of a sound system: it gathers microphones, backing tracks and instruments, then sends them to the main and monitor speakers. Agasound offers two lines: MT-M (analog, with built-in effects and Bluetooth, easy for karaoke rooms, venues and small events) and MT-D (digital, touchscreen, scene memory and iPad control for auditoriums and stages).",
   "cardImage": {
-   "src": "san-pham/danh-muc/mixer-ban-tron-am-thanh-agasound-800w.webp",
+   "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
    "srcset": [
     {
-     "src": "san-pham/danh-muc/mixer-ban-tron-am-thanh-agasound-480w.webp",
+     "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-480w.webp",
      "width": 480
     },
     {
-     "src": "san-pham/danh-muc/mixer-ban-tron-am-thanh-agasound-800w.webp",
+     "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
      "width": 800
     }
    ],
