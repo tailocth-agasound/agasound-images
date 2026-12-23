@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "category": "Phần mềm",
  "files": [
   {
@@ -11,7 +11,7 @@
    "sizeBytes": 28210874,
    "sizeText": "26.9 MB",
    "fileType": "RAR",
-   "os": "Windows [Cần xác minh]",
+   "os": "Windows",
    "sha256": "3ce7666151fe645af8236c133a346fa79c1dc9d22c3c687bc04582637407c8f1",
    "source": "https://en.agasound.com/download/software.html",
    "releaseDate": "2026-04-02",
@@ -19,7 +19,21 @@
     "bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii"
    ],
    "note": null,
-   "driveUrl": null
+   "driveUrl": null,
+   "version": null,
+   "includes": [
+    "Phần mềm điều khiển chạy trực tiếp (không cần cài đặt)"
+   ],
+   "includesEn": [
+    "Portable control software (no installation needed)"
+   ],
+   "nameEn": "Agasound DP-48eII DSP control software",
+   "description": "Phần mềm điều khiển, chỉnh EQ, phân tần, delay và lưu cấu hình cho bộ xử lý tín hiệu số DP-48eII.",
+   "descriptionEn": "Control software for the DP-48eII digital signal processor: EQ, crossover, delay and preset management.",
+   "osEn": "Windows",
+   "type": "Phần mềm",
+   "typeEn": "Software",
+   "anchorId": "phan-mem-dp-48eii"
   },
   {
    "slug": "dp-48e",
@@ -30,7 +44,7 @@
    "sizeBytes": 27730900,
    "sizeText": "26.4 MB",
    "fileType": "RAR",
-   "os": "Windows [Cần xác minh]",
+   "os": "Windows",
    "sha256": "927ec8d33a808d9de91bf906679a0204815fa58b13ecd444ae71e91f742db608",
    "source": "https://en.agasound.com/download/software.html",
    "releaseDate": "2026-04-02",
@@ -38,7 +52,21 @@
     "bo-xu-ly-tin-hieu-dsp-agasound-dp-48"
    ],
    "note": "Gắn với trang DP-48 [Cần xác minh: DP-48 trên web có dùng chung phần mềm DP-48e không]",
-   "driveUrl": null
+   "driveUrl": null,
+   "version": null,
+   "includes": [
+    "Phần mềm điều khiển chạy trực tiếp (không cần cài đặt)"
+   ],
+   "includesEn": [
+    "Portable control software (no installation needed)"
+   ],
+   "nameEn": "Agasound DP-48e DSP control software",
+   "description": "Phần mềm điều khiển, chỉnh EQ, phân tần, delay và lưu cấu hình cho bộ xử lý tín hiệu số DP-48e.",
+   "descriptionEn": "Control software for the DP-48e digital signal processor: EQ, crossover, delay and preset management.",
+   "osEn": "Windows",
+   "type": "Phần mềm",
+   "typeEn": "Software",
+   "anchorId": "phan-mem-dp-48e"
   },
   {
    "slug": "dp-48s-36s",
@@ -49,7 +77,7 @@
    "sizeBytes": 12407269,
    "sizeText": "11.8 MB",
    "fileType": "RAR",
-   "os": "Windows [Cần xác minh]",
+   "os": "Windows",
    "sha256": "fb2d48f82ae495c07d662b68a73aa6fa490c897b1bbbc6832851a589e8cc6af5",
    "source": "https://en.agasound.com/download/software.html",
    "releaseDate": "2026-04-02",
@@ -58,7 +86,23 @@
     "bo-xu-ly-tin-hieu-dsp-agasound-dp-36"
    ],
    "note": "Dùng cho phiên bản DP-48s và DP-36s [Cần xác minh]",
-   "driveUrl": null
+   "driveUrl": null,
+   "version": "V2.5.29",
+   "includes": [
+    "Phần mềm Mconsole V2.5.29",
+    "Thành phần hỗ trợ Dante"
+   ],
+   "includesEn": [
+    "Mconsole V2.5.29",
+    "Dante support components"
+   ],
+   "nameEn": "Agasound DP-48s / DP-36s DSP control software (Mconsole)",
+   "description": "Phần mềm Mconsole điều khiển và lưu cấu hình cho bộ xử lý DP-48s và DP-36s, có thành phần hỗ trợ Dante.",
+   "descriptionEn": "Mconsole control software for the DP-48s and DP-36s processors, including Dante support components.",
+   "osEn": "Windows",
+   "type": "Phần mềm",
+   "typeEn": "Software",
+   "anchorId": "phan-mem-dp-48s-36s"
   },
   {
    "slug": "dp-36",
@@ -69,7 +113,7 @@
    "sizeBytes": 10039751,
    "sizeText": "9.6 MB",
    "fileType": "RAR",
-   "os": "Windows [Cần xác minh]",
+   "os": "Windows",
    "sha256": "e0071c2c2a9ba4280efc1357a6baf44ee634bb25c5caf41fc2d6c7b96341d709",
    "source": "https://en.agasound.com/download/software.html",
    "releaseDate": "2026-04-02",
@@ -77,7 +121,23 @@
     "bo-xu-ly-tin-hieu-dsp-agasound-dp-36"
    ],
    "note": null,
-   "driveUrl": null
+   "driveUrl": null,
+   "version": "V1.0",
+   "includes": [
+    "Bộ cài đặt DP-36 DSP Processor Editor V1.0",
+    "Hướng dẫn sử dụng DP-36 & DP-48 (PDF, tiếng Anh và tiếng Trung)"
+   ],
+   "includesEn": [
+    "DP-36 DSP Processor Editor V1.0 installer",
+    "DP-36 & DP-48 user manual (PDF, English and Chinese)"
+   ],
+   "nameEn": "Agasound DP-36 DSP control software",
+   "description": "Bộ cài đặt phần mềm DP-36 DSP Processor Editor, kèm hướng dẫn sử dụng DP-36 và DP-48 dạng PDF.",
+   "descriptionEn": "DP-36 DSP Processor Editor installer, bundled with the DP-36 and DP-48 user manual in PDF.",
+   "osEn": "Windows",
+   "type": "Phần mềm",
+   "typeEn": "Software",
+   "anchorId": "phan-mem-dp-36"
   },
   {
    "slug": "dp-3000",
@@ -88,7 +148,7 @@
    "sizeBytes": 732476,
    "sizeText": "0.7 MB",
    "fileType": "RAR",
-   "os": "Windows [Cần xác minh]",
+   "os": "Windows",
    "sha256": "e422a62bac2e81ab4ccf77de49bfd975ac018ed1558ed23d8aa18cd488effd8f",
    "source": "https://en.agasound.com/download/software.html",
    "releaseDate": "2026-04-02",
@@ -96,7 +156,21 @@
     "vang-so-karaoke-agasound-dp-3000"
    ],
    "note": null,
-   "driveUrl": null
+   "driveUrl": null,
+   "version": null,
+   "includes": [
+    "Phần mềm điều khiển vang số DP-3000, giao diện tiếng Anh"
+   ],
+   "includesEn": [
+    "DP-3000 effector control software, English interface"
+   ],
+   "nameEn": "Agasound DP-3000 digital karaoke processor control software (English)",
+   "description": "Phần mềm chỉnh hiệu ứng micro, echo, reverb và lưu chế độ cho vang số karaoke DP-3000, giao diện tiếng Anh.",
+   "descriptionEn": "Control software for the DP-3000 digital karaoke processor: mic effects, echo, reverb and presets. English interface.",
+   "osEn": "Windows",
+   "type": "Phần mềm",
+   "typeEn": "Software",
+   "anchorId": "phan-mem-dp-3000"
   },
   {
    "slug": "md-1000",
@@ -107,7 +181,7 @@
    "sizeBytes": 1087240,
    "sizeText": "1.0 MB",
    "fileType": "RAR",
-   "os": "Windows [Cần xác minh]",
+   "os": "Windows",
    "sha256": "ad83381d3e21ce85be61f78921a5fc82181c60737dd95c4cc95094bc4aab7d1c",
    "source": "https://en.agasound.com/download/software.html",
    "releaseDate": "2026-04-02",
@@ -115,7 +189,21 @@
     "bo-giai-ma-karaoke-xem-phim-agasound-md-1000"
    ],
    "note": null,
-   "driveUrl": null
+   "driveUrl": null,
+   "version": null,
+   "includes": [
+    "Phần mềm điều khiển MD-1000"
+   ],
+   "includesEn": [
+    "MD-1000 control software"
+   ],
+   "nameEn": "Agasound MD-1000 karaoke and home cinema preamp control software",
+   "description": "Phần mềm điều khiển và lưu cấu hình cho bộ giải mã karaoke, xem phim MD-1000.",
+   "descriptionEn": "Control software for the MD-1000 karaoke and home cinema preamp/decoder.",
+   "osEn": "Windows",
+   "type": "Phần mềm",
+   "typeEn": "Software",
+   "anchorId": "phan-mem-md-1000"
   },
   {
    "slug": "adk-series",
@@ -126,13 +214,27 @@
    "sizeBytes": 7222643,
    "sizeText": "6.9 MB",
    "fileType": "RAR",
-   "os": "Windows [Cần xác minh]",
+   "os": "Windows",
    "sha256": "8df57e2d4481e977f3901ccb6726da30e4c4ebd3eb51daf4921650eaa4b5e437",
    "source": "https://en.agasound.com/download/software.html",
    "releaseDate": "2026-04-02",
    "productSlugs": [],
    "note": "Chưa có sản phẩm ADK trên web, chỉ hiện ở trang Tải về",
-   "driveUrl": null
+   "driveUrl": null,
+   "version": null,
+   "includes": [
+    "Phần mềm điều khiển hiệu ứng ADK Series"
+   ],
+   "includesEn": [
+    "ADK Series audio effect controller"
+   ],
+   "nameEn": "Agasound ADK Series audio effect controller software",
+   "description": "Phần mềm điều khiển hiệu ứng âm thanh cho dòng thiết bị ADK Series.",
+   "descriptionEn": "Audio effect controller software for the ADK Series.",
+   "osEn": "Windows",
+   "type": "Phần mềm",
+   "typeEn": "Software",
+   "anchorId": "phan-mem-adk-series"
   },
   {
    "slug": "dp-sp-24-24s-26-26s",
@@ -143,13 +245,29 @@
    "sizeBytes": 727214,
    "sizeText": "0.7 MB",
    "fileType": "RAR",
-   "os": "Windows [Cần xác minh]",
+   "os": "Windows",
    "sha256": "dcb720b6f7294bacbbe637661a3f949167dffd2ce5672a2d62f3fb4e9125c25f",
    "source": "https://en.agasound.com/download/software.html",
    "releaseDate": "2026-04-02",
    "productSlugs": [],
    "note": "Chưa có sản phẩm DP-SP trên web, chỉ hiện ở trang Tải về",
-   "driveUrl": null
+   "driveUrl": null,
+   "version": "V1.1",
+   "includes": [
+    "Phần mềm Agasound DP-24 V1.1",
+    "Driver cổng USB CH340 (cài nếu máy tính chưa nhận thiết bị)"
+   ],
+   "includesEn": [
+    "Agasound DP-24 V1.1 software",
+    "CH340 USB driver (install if the PC does not detect the device)"
+   ],
+   "nameEn": "Agasound DP-SP-24 / 24S / 26 / 26S DSP control software",
+   "description": "Phần mềm Agasound DP-24 V1.1 điều khiển bộ xử lý DP-SP-24, 24S, 26, 26S, kèm driver USB CH340 để máy tính nhận thiết bị.",
+   "descriptionEn": "Agasound DP-24 V1.1 software for the DP-SP-24, 24S, 26 and 26S processors, bundled with the CH340 USB driver.",
+   "osEn": "Windows",
+   "type": "Phần mềm",
+   "typeEn": "Software",
+   "anchorId": "phan-mem-dp-sp-24-24s-26-26s"
   }
  ]
 }
