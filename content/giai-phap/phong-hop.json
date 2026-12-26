@@ -1,0 +1,56 @@
+{
+  "slug": "phong-hop",
+  "enSlug": "meeting-rooms",
+  "published": true,
+  "order": 6,
+  "name": {
+    "vi": "Phòng họp",
+    "en": "Meeting Rooms"
+  },
+  "title": {
+    "vi": "Giải pháp âm thanh Phòng họp",
+    "en": "Meeting Room Sound Solutions"
+  },
+  "alt": {
+    "vi": "Giải pháp âm thanh phòng họp – phòng họp lắp đặt thiết bị âm thanh Agasound",
+    "en": "Meeting room sound solution - conference room with Agasound audio"
+  },
+  "image": "giai-phap/giai-phap-am-thanh-phong-hop-1200w.webp",
+  "width": 1200,
+  "height": 800,
+  "srcset": [
+    {
+      "w": 480,
+      "src": "giai-phap/giai-phap-am-thanh-phong-hop-480w.webp"
+    },
+    {
+      "w": 800,
+      "src": "giai-phap/giai-phap-am-thanh-phong-hop-800w.webp"
+    },
+    {
+      "w": 1200,
+      "src": "giai-phap/giai-phap-am-thanh-phong-hop-1200w.webp"
+    }
+  ],
+  "kb": {
+    "480": 16,
+    "800": 37,
+    "1200": 66
+  },
+  "sourceProject": {
+    "vi": {
+      "slug": "khach-san-que-phong-kim-lan-trung-khanh",
+      "title": "Khách sạn Quế Phong Kim Lan, Trùng Khánh",
+      "category": "khach-san",
+      "url": "/du-an/khach-san/khach-san-que-phong-kim-lan-trung-khanh"
+    },
+    "en": {
+      "slug": "chongqing-guifeng-jinlan-hotel",
+      "title": "Chongqing Guifeng Jinlan Hotel",
+      "category": "hotels",
+      "url": "/en/projects/hotels/chongqing-guifeng-jinlan-hotel"
+    }
+  },
+  "enCaption": "Photo: project Chongqing Guifeng Jinlan Hotel",
+  "enUrl": "/en/solutions/meeting-rooms"
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau",
+  "enSlug": "ca001-july-2024-starry-night-ktv-branch-2-anshun-guizhou",
+  "published": true,
+  "order": 12,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-08-09",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "CA001 tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+    "en": "CA001 July 2024: Starry Night KTV Branch 2, Anshun, Guizhou"
+  },
+  "h1": {
+    "vi": "CA001 tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+    "en": "CA001 July 2024: Starry Night KTV Branch 2, Anshun, Guizhou"
+  },
+  "summary": {
+    "vi": "Tạp chí CA001 số tháng 7/2024 giới thiệu dự án Starry Night KTV (chi nhánh 2) tại An Thuận, Quý Châu, sử dụng giải pháp âm thanh của Agasound.",
+    "en": "The July 2024 issue of CA001 featured the Starry Night KTV (Branch 2) project in Anshun, Guizhou, which uses Agasound audio solutions."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "KTV",
+      "CA001",
+      "dự án"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-anh-dai-dien.webp",
+      "alt": "CA001 tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+      "width": 1200,
+      "height": 675,
+      "title": "CA001 7/2024: Dự án karaoke Starry Night KTV dùng Agasound",
+      "caption": "CA001 tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-anh-dai-dien.webp",
+      "alt": "CA001 July 2024: Starry Night KTV Branch 2, Anshun, Guizhou",
+      "width": 1200,
+      "height": 675,
+      "title": "CA001 07/2024: Starry Night KTV Karaoke Project by Agasound",
+      "caption": "CA001 July 2024: Starry Night KTV Branch 2, Anshun, Guizhou (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "bo-tri-he-thong-loa-phong-hat-va-sanh",
+        "text": "Bố trí hệ thống loa phòng hát và sảnh"
+      }
+    ],
+    "en": [
+      {
+        "id": "speaker-layout-for-karaoke-rooms-and-lobby",
+        "text": "Speaker Layout for Karaoke Rooms and Lobby"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Starry Night KTV chi nhánh 2 tại An Thuận, Quý Châu là một trong những dự án karaoke kinh doanh tiêu biểu của Agasound, được tạp chí CA001 giới thiệu trong số tháng 7/2024."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-01.webp",
+        "alt": "CA001 tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu - ảnh 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "CA001 tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Bố trí hệ thống loa phòng hát và sảnh",
+        "id": "bo-tri-he-thong-loa-phong-hat-va-sanh"
+      },
+      {
+        "type": "p",
+        "text": "Bài viết nêu cách bố trí hệ thống loa cho phòng hát và khu vực sảnh, đảm bảo âm thanh đồng đều và ổn định khi vận hành liên tục. Trang tạp chí được đăng kèm dưới đây."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-02.webp",
+        "alt": "Bố trí hệ thống loa phòng hát và sảnh - ảnh 1",
+        "width": 1280,
+        "height": 1809,
+        "title": "Bố trí hệ thống loa phòng hát và sảnh",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Starry Night KTV Branch 2 in Anshun, Guizhou is one of Agasound's showcase commercial karaoke projects, featured in the July 2024 issue of CA001."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-01.webp",
+        "alt": "CA001 July 2024: Starry Night KTV Branch 2, Anshun, Guizhou - image 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "CA001 July 2024: Starry Night KTV Branch 2, Anshun, Guizhou",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Speaker Layout for Karaoke Rooms and Lobby",
+        "id": "speaker-layout-for-karaoke-rooms-and-lobby"
+      },
+      {
+        "type": "p",
+        "text": "The article explains the speaker layout for the karaoke rooms and the lobby, ensuring even and stable sound during continuous operation. The magazine page is shown below."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-02.webp",
+        "alt": "Speaker Layout for Karaoke Rooms and Lobby - image 1",
+        "width": 1280,
+        "height": 1809,
+        "title": "Speaker Layout for Karaoke Rooms and Lobby",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 2,
+  "wordCount": {
+    "vi": 81,
+    "en": 58
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "CA001 7/2024: Dự án karaoke Starry Night KTV dùng Agasound",
+      "metaDescription": "Tạp chí CA001 tháng 7/2024 giới thiệu dự án karaoke kinh doanh Starry Night KTV tại An Thuận, Quý Châu sử dụng giải pháp âm thanh Agasound.",
+      "focusKeyword": "dự án karaoke Agasound",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "CA001 tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+      "keywords": [
+        "dự án karaoke Agasound",
+        "Agasound",
+        "KTV",
+        "CA001",
+        "dự án"
+      ]
+    },
+    "en": {
+      "title": "CA001 07/2024: Starry Night KTV Karaoke Project by Agasound",
+      "metaDescription": "CA001 July 2024 featured the Starry Night KTV commercial karaoke project in Anshun, Guizhou, which uses an Agasound audio solution for rooms and lobby.",
+      "focusKeyword": "ca001 07/2024",
+      "canonicalPath": "/en/news/publications/ca001-july-2024-starry-night-ktv-branch-2-anshun-guizhou",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "CA001 July 2024: Starry Night KTV Branch 2, Anshun, Guizhou",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/ca001-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau",
+    "en": "/en/news/publications/ca001-july-2024-starry-night-ktv-branch-2-anshun-guizhou"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/ca001-july-2024-issue-case-study-starry-night-ktv-branch-2-anshun-guizhou.html"
+  }
+}

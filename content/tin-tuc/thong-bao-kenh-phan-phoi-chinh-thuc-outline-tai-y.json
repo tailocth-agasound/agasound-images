@@ -1,0 +1,190 @@
+{
+  "slug": "thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y",
+  "enSlug": "notice-on-the-official-distribution-channel-for-outline-products",
+  "published": true,
+  "order": 8,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2024-10-18",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Thông báo về kênh phân phối chính thức sản phẩm Outline",
+    "en": "Notice on the Official Distribution Channel for Outline Products"
+  },
+  "h1": {
+    "vi": "Thông báo về kênh phân phối chính thức sản phẩm Outline",
+    "en": "Notice on the Official Distribution Channel for Outline Products"
+  },
+  "summary": {
+    "vi": "Outline (Ý) công bố chứng nhận đại lý chính thức, xác nhận kênh phân phối hợp pháp cho các sản phẩm của hãng.",
+    "en": "Outline (Italy) has published its official distributor certification, confirming the authorized distribution channel for its products."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "thông báo",
+      "đại lý chính thức"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y-anh-dai-dien.webp",
+      "alt": "Thông báo về kênh phân phối chính thức sản phẩm Outline",
+      "width": 1080,
+      "height": 607,
+      "title": "Kênh phân phối chính thức loa Outline (Ý)",
+      "caption": "Thông báo về kênh phân phối chính thức sản phẩm Outline (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y-anh-dai-dien.webp",
+      "alt": "Notice on the Official Distribution Channel for Outline Products",
+      "width": 1080,
+      "height": 607,
+      "title": "Official Distribution Channel for Outline Speakers (Italy)",
+      "caption": "Notice on the Official Distribution Channel for Outline Products (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "vi-sao-nen-mua-loa-outline-chinh-hang",
+        "text": "Vì sao nên mua loa Outline chính hãng"
+      }
+    ],
+    "en": [
+      {
+        "id": "why-buy-genuine-outline-speakers",
+        "text": "Why Buy Genuine Outline Speakers"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Outline, thương hiệu loa chuyên nghiệp của Ý, đã công bố chứng nhận đại lý chính thức nhằm xác nhận kênh phân phối hợp pháp cho các sản phẩm mang thương hiệu Outline."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y-01.webp",
+        "alt": "Thông báo về kênh phân phối chính thức sản phẩm Outline - ảnh 1",
+        "width": 1080,
+        "height": 1526,
+        "title": "Thông báo về kênh phân phối chính thức sản phẩm Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao nên mua loa Outline chính hãng",
+        "id": "vi-sao-nen-mua-loa-outline-chinh-hang"
+      },
+      {
+        "type": "p",
+        "text": "Khách hàng nên mua sản phẩm qua kênh được hãng chứng nhận để được bảo hành và hỗ trợ kỹ thuật đầy đủ. Chứng nhận được đăng kèm dưới đây."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y-02.webp",
+        "alt": "Vì sao nên mua loa Outline chính hãng - ảnh 1",
+        "width": 1080,
+        "height": 754,
+        "title": "Vì sao nên mua loa Outline chính hãng",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Outline, the Italian professional loudspeaker brand, has published its official distributor certification to confirm the authorized distribution channel for Outline-branded products."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y-01.webp",
+        "alt": "Notice on the Official Distribution Channel for Outline Products - image 1",
+        "width": 1080,
+        "height": 1526,
+        "title": "Notice on the Official Distribution Channel for Outline Products",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Why Buy Genuine Outline Speakers",
+        "id": "why-buy-genuine-outline-speakers"
+      },
+      {
+        "type": "p",
+        "text": "Customers should buy through the channel certified by the manufacturer to receive full warranty and technical support. The certificate is shown below."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y-02.webp",
+        "alt": "Why Buy Genuine Outline Speakers - image 1",
+        "width": 1080,
+        "height": 754,
+        "title": "Why Buy Genuine Outline Speakers",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 2,
+  "wordCount": {
+    "vi": 71,
+    "en": 48
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Kênh phân phối chính thức loa Outline (Ý)",
+      "metaDescription": "Outline (Ý) công bố chứng nhận đại lý chính thức. Mua loa Outline qua kênh được hãng chứng nhận để được bảo hành và hỗ trợ kỹ thuật đầy đủ.",
+      "focusKeyword": "phân phối chính thức Outline",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Thông báo về kênh phân phối chính thức sản phẩm Outline",
+      "keywords": [
+        "phân phối chính thức Outline",
+        "Outline",
+        "thông báo",
+        "đại lý chính thức"
+      ]
+    },
+    "en": {
+      "title": "Official Distribution Channel for Outline Speakers (Italy)",
+      "metaDescription": "Outline (Italy) has published its official distributor certification. Buy Outline speakers via the certified channel for full warranty and technical support.",
+      "focusKeyword": "official distribution channel for outline speakers",
+      "canonicalPath": "/en/news/news-events/notice-on-the-official-distribution-channel-for-outline-products",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Notice on the Official Distribution Channel for Outline Products",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/thong-bao-kenh-phan-phoi-chinh-thuc-outline-tai-y",
+    "en": "/en/news/news-events/notice-on-the-official-distribution-channel-for-outline-products"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/oulang-statement-statement-regarding-official-sales-channels-for-outline-oulang-brand-products-in-italy.html"
+  }
+}

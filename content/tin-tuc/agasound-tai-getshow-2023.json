@@ -1,0 +1,694 @@
+{
+  "slug": "agasound-tai-getshow-2023",
+  "enSlug": "aga-audio-at-getshow-2023",
+  "published": true,
+  "order": 36,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2023-05-17",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Aga Audio tại GETshow 2023",
+    "en": "Aga Audio at GETshow 2023"
+  },
+  "h1": {
+    "vi": "Aga Audio tại GETshow 2023",
+    "en": "Aga Audio at GETshow 2023"
+  },
+  "summary": {
+    "vi": "Từ 8 đến 11/5/2023, GETshow Quảng Châu kết thúc thành công. Aga Audio trưng bày sản phẩm Outline, Kling & Freitag và trình diễn hệ thống line array Aline của Agasound.",
+    "en": "GETshow Guangzhou concluded successfully on 8–11 May 2023. Aga Audio exhibited Outline and Kling & Freitag products and demonstrated Agasound's Aline line array systems."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "triển lãm",
+      "GETshow",
+      "Aline-208"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-anh-dai-dien.webp",
+      "alt": "Aga Audio tại GETshow 2023",
+      "width": 897,
+      "height": 505,
+      "title": "Aga Audio tại GETshow 2023: Line array Aline-208 & LOW",
+      "caption": "Aga Audio tại GETshow 2023 (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-anh-dai-dien.webp",
+      "alt": "Aga Audio at GETshow 2023",
+      "width": 897,
+      "height": 505,
+      "title": "Aga Audio at GETshow 2023: Aline-208 & LOW Line Array",
+      "caption": "Aga Audio at GETshow 2023 (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "khu-trung-bay-outline-va-kling-freitag",
+        "text": "Khu trưng bày Outline và Kling & Freitag"
+      },
+      {
+        "id": "trinh-dien-line-array-aline-cua-agasound",
+        "text": "Trình diễn line array Aline của Agasound"
+      },
+      {
+        "id": "cac-dong-loa-agasound-khac",
+        "text": "Các dòng loa Agasound khác"
+      }
+    ],
+    "en": [
+      {
+        "id": "the-outline-and-kling-freitag-area",
+        "text": "The Outline and Kling & Freitag Area"
+      },
+      {
+        "id": "agasound-aline-line-array-demo",
+        "text": "Agasound Aline Line Array Demo"
+      },
+      {
+        "id": "other-agasound-speaker-series",
+        "text": "Other Agasound Speaker Series"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Từ ngày 8 đến 11/5/2023, Triển lãm GETshow Quảng Châu đã diễn ra thành công. Aga Audio cảm ơn các nhà phân phối, đối tác trong và ngoài nước đã ghé thăm gian hàng."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-01.webp",
+        "alt": "Aga Audio tại GETshow 2023 - ảnh 1",
+        "width": 1080,
+        "height": 505,
+        "title": "Aga Audio tại GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-02.webp",
+        "alt": "Aga Audio tại GETshow 2023 - ảnh 2",
+        "width": 1080,
+        "height": 813,
+        "title": "Aga Audio tại GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-03.webp",
+        "alt": "Aga Audio tại GETshow 2023 - ảnh 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-04.webp",
+        "alt": "Aga Audio tại GETshow 2023 - ảnh 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio tại GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-05.webp",
+        "alt": "Aga Audio tại GETshow 2023 - ảnh 5",
+        "width": 1080,
+        "height": 813,
+        "title": "Aga Audio tại GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-06.webp",
+        "alt": "Aga Audio tại GETshow 2023 - ảnh 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-07.webp",
+        "alt": "Aga Audio tại GETshow 2023 - ảnh 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Khu trưng bày Outline và Kling & Freitag",
+        "id": "khu-trung-bay-outline-va-kling-freitag"
+      },
+      {
+        "type": "p",
+        "text": "Khu Outline trưng bày Superfly, Mantas28, Monaco 215 CX, Scala90 và dòng Vegas. Khu Kling & Freitag giới thiệu line array SPECTRA 212, loa full GRAVIS, loa monitor SCENA 15 và line array SEQUENZA 10."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-08.webp",
+        "alt": "Khu trưng bày Outline và Kling & Freitag - ảnh 1",
+        "width": 1080,
+        "height": 809,
+        "title": "Khu trưng bày Outline và Kling & Freitag",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-09.webp",
+        "alt": "Khu trưng bày Outline và Kling & Freitag - ảnh 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Khu trưng bày Outline và Kling & Freitag",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-10.webp",
+        "alt": "Khu trưng bày Outline và Kling & Freitag - ảnh 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Khu trưng bày Outline và Kling & Freitag",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-11.webp",
+        "alt": "Khu trưng bày Outline và Kling & Freitag - ảnh 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Khu trưng bày Outline và Kling & Freitag",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-12.webp",
+        "alt": "Khu trưng bày Outline và Kling & Freitag - ảnh 5",
+        "width": 591,
+        "height": 165,
+        "title": "Khu trưng bày Outline và Kling & Freitag",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-13.webp",
+        "alt": "Khu trưng bày Outline và Kling & Freitag - ảnh 6",
+        "width": 1080,
+        "height": 608,
+        "title": "Khu trưng bày Outline và Kling & Freitag",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-14.webp",
+        "alt": "Khu trưng bày Outline và Kling & Freitag - ảnh 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Khu trưng bày Outline và Kling & Freitag",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trình diễn line array Aline của Agasound",
+        "id": "trinh-dien-line-array-aline-cua-agasound"
+      },
+      {
+        "type": "p",
+        "text": "Khu trình diễn trong nhà của Agasound gồm hệ thống Aline-208 & LOW và Aline-206 & 206SUB. Aline-208 là line array hai loa bass thế hệ mới, dùng cho biểu diễn trong nhà và ngoài trời quy mô vừa, bar, hội trường và pub."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-15.webp",
+        "alt": "Trình diễn line array Aline của Agasound - ảnh 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Trình diễn line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-16.webp",
+        "alt": "Trình diễn line array Aline của Agasound - ảnh 2",
+        "width": 883,
+        "height": 497,
+        "title": "Trình diễn line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-17.webp",
+        "alt": "Trình diễn line array Aline của Agasound - ảnh 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-18.webp",
+        "alt": "Trình diễn line array Aline của Agasound - ảnh 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-19.webp",
+        "alt": "Trình diễn line array Aline của Agasound - ảnh 5",
+        "width": 1080,
+        "height": 1439,
+        "title": "Trình diễn line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-20.webp",
+        "alt": "Trình diễn line array Aline của Agasound - ảnh 6",
+        "width": 1080,
+        "height": 1439,
+        "title": "Trình diễn line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-21.webp",
+        "alt": "Trình diễn line array Aline của Agasound - ảnh 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Các dòng loa Agasound khác",
+        "id": "cac-dong-loa-agasound-khac"
+      },
+      {
+        "type": "p",
+        "text": "Ngoài ra còn có các dòng loa đồng trục CX, loa AM, AE, AX, loa đa năng MK, F, U, loa monitor ACP và khu trình diễn line array ngoài trời."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-22.webp",
+        "alt": "Các dòng loa Agasound khác - ảnh 1",
+        "width": 1080,
+        "height": 1439,
+        "title": "Các dòng loa Agasound khác",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-23.webp",
+        "alt": "Các dòng loa Agasound khác - ảnh 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Các dòng loa Agasound khác",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-24.webp",
+        "alt": "Các dòng loa Agasound khác - ảnh 3",
+        "width": 1080,
+        "height": 1439,
+        "title": "Các dòng loa Agasound khác",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-25.webp",
+        "alt": "Các dòng loa Agasound khác - ảnh 4",
+        "width": 1080,
+        "height": 508,
+        "title": "Các dòng loa Agasound khác",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-26.webp",
+        "alt": "Các dòng loa Agasound khác - ảnh 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Các dòng loa Agasound khác",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-27.webp",
+        "alt": "Các dòng loa Agasound khác - ảnh 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Các dòng loa Agasound khác",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "From 8 to 11 May 2023, GETshow Guangzhou was held successfully. Aga Audio thanks all domestic and international distributors and partners who visited its booth."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-01.webp",
+        "alt": "Aga Audio at GETshow 2023 - image 1",
+        "width": 1080,
+        "height": 505,
+        "title": "Aga Audio at GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-02.webp",
+        "alt": "Aga Audio at GETshow 2023 - image 2",
+        "width": 1080,
+        "height": 813,
+        "title": "Aga Audio at GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-03.webp",
+        "alt": "Aga Audio at GETshow 2023 - image 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-04.webp",
+        "alt": "Aga Audio at GETshow 2023 - image 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio at GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-05.webp",
+        "alt": "Aga Audio at GETshow 2023 - image 5",
+        "width": 1080,
+        "height": 813,
+        "title": "Aga Audio at GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-06.webp",
+        "alt": "Aga Audio at GETshow 2023 - image 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-07.webp",
+        "alt": "Aga Audio at GETshow 2023 - image 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at GETshow 2023",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "The Outline and Kling & Freitag Area",
+        "id": "the-outline-and-kling-freitag-area"
+      },
+      {
+        "type": "p",
+        "text": "The Outline area displayed Superfly, Mantas28, Monaco 215 CX, Scala90 and the Vegas series. The Kling & Freitag area presented the SPECTRA 212 line array, GRAVIS full-range speakers, the SCENA 15 monitor and the SEQUENZA 10 line array."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-08.webp",
+        "alt": "The Outline and Kling & Freitag Area - image 1",
+        "width": 1080,
+        "height": 809,
+        "title": "The Outline and Kling & Freitag Area",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-09.webp",
+        "alt": "The Outline and Kling & Freitag Area - image 2",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline and Kling & Freitag Area",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-10.webp",
+        "alt": "The Outline and Kling & Freitag Area - image 3",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline and Kling & Freitag Area",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-11.webp",
+        "alt": "The Outline and Kling & Freitag Area - image 4",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline and Kling & Freitag Area",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-12.webp",
+        "alt": "The Outline and Kling & Freitag Area - image 5",
+        "width": 591,
+        "height": 165,
+        "title": "The Outline and Kling & Freitag Area",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-13.webp",
+        "alt": "The Outline and Kling & Freitag Area - image 6",
+        "width": 1080,
+        "height": 608,
+        "title": "The Outline and Kling & Freitag Area",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-14.webp",
+        "alt": "The Outline and Kling & Freitag Area - image 7",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline and Kling & Freitag Area",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Agasound Aline Line Array Demo",
+        "id": "agasound-aline-line-array-demo"
+      },
+      {
+        "type": "p",
+        "text": "Agasound's indoor demo featured the Aline-208 & LOW and Aline-206 & 206SUB systems. Aline-208 is a new-generation dual-woofer line array for medium indoor and outdoor shows, bars, halls and pubs."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-15.webp",
+        "alt": "Agasound Aline Line Array Demo - image 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound Aline Line Array Demo",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-16.webp",
+        "alt": "Agasound Aline Line Array Demo - image 2",
+        "width": 883,
+        "height": 497,
+        "title": "Agasound Aline Line Array Demo",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-17.webp",
+        "alt": "Agasound Aline Line Array Demo - image 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Agasound Aline Line Array Demo",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-18.webp",
+        "alt": "Agasound Aline Line Array Demo - image 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Agasound Aline Line Array Demo",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-19.webp",
+        "alt": "Agasound Aline Line Array Demo - image 5",
+        "width": 1080,
+        "height": 1439,
+        "title": "Agasound Aline Line Array Demo",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-20.webp",
+        "alt": "Agasound Aline Line Array Demo - image 6",
+        "width": 1080,
+        "height": 1439,
+        "title": "Agasound Aline Line Array Demo",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-21.webp",
+        "alt": "Agasound Aline Line Array Demo - image 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Agasound Aline Line Array Demo",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Other Agasound Speaker Series",
+        "id": "other-agasound-speaker-series"
+      },
+      {
+        "type": "p",
+        "text": "Also on show were the CX coaxial speakers, AM, AE and AX speakers, MK, F and U multi-purpose speakers, ACP monitors and an outdoor line array demo area."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-22.webp",
+        "alt": "Other Agasound Speaker Series - image 1",
+        "width": 1080,
+        "height": 1439,
+        "title": "Other Agasound Speaker Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-23.webp",
+        "alt": "Other Agasound Speaker Series - image 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Other Agasound Speaker Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-24.webp",
+        "alt": "Other Agasound Speaker Series - image 3",
+        "width": 1080,
+        "height": 1439,
+        "title": "Other Agasound Speaker Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-25.webp",
+        "alt": "Other Agasound Speaker Series - image 4",
+        "width": 1080,
+        "height": 508,
+        "title": "Other Agasound Speaker Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-26.webp",
+        "alt": "Other Agasound Speaker Series - image 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Other Agasound Speaker Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-27.webp",
+        "alt": "Other Agasound Speaker Series - image 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Other Agasound Speaker Series",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 27,
+  "wordCount": {
+    "vi": 164,
+    "en": 137
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Aga Audio tại GETshow 2023: Line array Aline-208 & LOW",
+      "metaDescription": "Aga Audio trưng bày Outline, Kling & Freitag và trình diễn line array Aline-208 & LOW, Aline-206 của Agasound tại GETshow Quảng Châu 2023.",
+      "focusKeyword": "Aga Audio GETshow 2023",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-anh-dai-dien.webp",
+      "ogImageWidth": 897,
+      "ogImageHeight": 505,
+      "ogImageAlt": "Aga Audio tại GETshow 2023",
+      "keywords": [
+        "Aga Audio GETshow 2023",
+        "Agasound",
+        "triển lãm",
+        "GETshow",
+        "Aline-208"
+      ]
+    },
+    "en": {
+      "title": "Aga Audio at GETshow 2023: Aline-208 & LOW Line Array",
+      "metaDescription": "Aga Audio exhibited Outline and Kling & Freitag and demonstrated the Agasound Aline-208 & LOW and Aline-206 line arrays at GETshow Guangzhou 2023.",
+      "focusKeyword": "aga audio at getshow 2023",
+      "canonicalPath": "/en/news/news-events/aga-audio-at-getshow-2023",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023/agasound-tai-getshow-2023-anh-dai-dien.webp",
+      "ogImageWidth": 897,
+      "ogImageHeight": 505,
+      "ogImageAlt": "Aga Audio at GETshow 2023",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2023",
+    "en": "/en/news/news-events/aga-audio-at-getshow-2023"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/a-exhibition-aijia-audios-2023-getshow-was-a-great-success-see-you-at-the-next-event.html"
+  }
+}

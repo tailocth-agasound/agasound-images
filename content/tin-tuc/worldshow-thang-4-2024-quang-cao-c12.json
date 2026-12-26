@@ -1,0 +1,156 @@
+{
+  "slug": "worldshow-thang-4-2024-quang-cao-c12",
+  "enSlug": "worldshow-april-2024-outline-gto-c-12-advertisement",
+  "published": true,
+  "order": 26,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-04-01",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Worldshow tháng 4/2024: Quảng cáo loa GTO C-12",
+    "en": "Worldshow April 2024: Outline GTO C-12 Advertisement"
+  },
+  "h1": {
+    "vi": "Worldshow tháng 4/2024: Quảng cáo loa GTO C-12",
+    "en": "Worldshow April 2024: Outline GTO C-12 Advertisement"
+  },
+  "summary": {
+    "vi": "Trang quảng cáo loa line array GTO C-12 của Outline trên tạp chí Worldshow số tháng 4/2024.",
+    "en": "Advertisement for the Outline GTO C-12 line array in the April 2024 issue of Worldshow."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "GTO C-12",
+      "Worldshow",
+      "ấn phẩm"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-4-2024-quang-cao-c12/worldshow-thang-4-2024-quang-cao-c12-anh-dai-dien.webp",
+      "alt": "Worldshow tháng 4/2024: Quảng cáo loa GTO C-12",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 4/2024: Quảng cáo loa line array Outline GTO C-12",
+      "caption": "Worldshow tháng 4/2024: Quảng cáo loa GTO C-12 (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-4-2024-quang-cao-c12/worldshow-thang-4-2024-quang-cao-c12-anh-dai-dien.webp",
+      "alt": "Worldshow April 2024: Outline GTO C-12 Advertisement",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 04/2024: Outline GTO C-12 Line Array Advertisement",
+      "caption": "Worldshow April 2024: Outline GTO C-12 Advertisement (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "trang-quang-cao-gto-c-12-thang-4-2024",
+        "text": "Trang quảng cáo GTO C-12 tháng 4/2024"
+      }
+    ],
+    "en": [
+      {
+        "id": "gto-c-12-advertisement-april-2024",
+        "text": "GTO C-12 Advertisement, April 2024"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Tạp chí Worldshow số tháng 4/2024 đăng trang quảng cáo loa GTO C-12 của Outline (Ý), dòng loa line array được nhiều nhà thầu sự kiện lựa chọn."
+      },
+      {
+        "type": "h2",
+        "text": "Trang quảng cáo GTO C-12 tháng 4/2024",
+        "id": "trang-quang-cao-gto-c-12-thang-4-2024"
+      },
+      {
+        "type": "p",
+        "text": "Trang quảng cáo được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "The April 2024 issue of Worldshow carried an advertisement for the Outline (Italy) GTO C-12, a line array chosen by many event contractors."
+      },
+      {
+        "type": "h2",
+        "text": "GTO C-12 Advertisement, April 2024",
+        "id": "gto-c-12-advertisement-april-2024"
+      },
+      {
+        "type": "p",
+        "text": "The advertisement page is shown below."
+      }
+    ]
+  },
+  "imageCount": 0,
+  "wordCount": {
+    "vi": 43,
+    "en": 34
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Worldshow 4/2024: Quảng cáo loa line array Outline GTO C-12",
+      "metaDescription": "Trang quảng cáo loa line array GTO C-12 của Outline (Ý) trên tạp chí Worldshow tháng 4/2024, dòng loa nhỏ gọn cho nhà hát, hội trường và sự kiện.",
+      "focusKeyword": "Outline GTO C-12 Worldshow",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-4-2024-quang-cao-c12",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/worldshow-thang-4-2024-quang-cao-c12",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-4-2024-quang-cao-c12/worldshow-thang-4-2024-quang-cao-c12-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow tháng 4/2024: Quảng cáo loa GTO C-12",
+      "keywords": [
+        "Outline GTO C-12 Worldshow",
+        "Outline",
+        "GTO C-12",
+        "Worldshow",
+        "ấn phẩm"
+      ]
+    },
+    "en": {
+      "title": "Worldshow 04/2024: Outline GTO C-12 Line Array Advertisement",
+      "metaDescription": "Advertisement page for the Outline (Italy) GTO C-12 line array in Worldshow April 2024, a compact system for theaters, halls and events.",
+      "focusKeyword": "worldshow 04/2024",
+      "canonicalPath": "/en/news/publications/worldshow-april-2024-outline-gto-c-12-advertisement",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-4-2024-quang-cao-c12/worldshow-thang-4-2024-quang-cao-c12-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow April 2024: Outline GTO C-12 Advertisement",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-4-2024-quang-cao-c12",
+    "en": "/en/news/publications/worldshow-april-2024-outline-gto-c-12-advertisement"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/worldshow-april-2024-product-advertisement-c12.html"
+  }
+}

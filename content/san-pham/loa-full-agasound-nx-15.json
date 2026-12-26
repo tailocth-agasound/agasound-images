@@ -1,0 +1,345 @@
+{
+  "slug": "loa-full-agasound-nx-15",
+  "enSlug": "agasound-nx-15-full-range-speaker",
+  "published": true,
+  "order": 160,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "NX-15",
+  "name": {
+    "vi": "Loa full Agasound NX-15",
+    "en": "Agasound NX-15 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-nx-15",
+    "en": "/en/products/speakers/full-range-speakers/agasound-nx-15-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-nx-15",
+    "en": "/en/products/speakers/full-range-speakers/agasound-nx-15-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "nx-series",
+    "name": "NX Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20NX-15/loa-full-agasound-nx-15.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20NX-15/loa-full-agasound-nx-15-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20NX-15/loa-full-agasound-nx-15-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20NX-15/loa-full-agasound-nx-15.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound NX-15 chính hãng",
+        "en": "Genuine Agasound NX-15 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound NX-15",
+        "en": "Agasound NX-15 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20NX-15/loa-full-agasound-nx-15-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 500W - Loa full Agasound NX-15",
+        "en": "Agasound NX-15 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound NX-15 - tính năng nổi bật",
+        "en": "Agasound NX-15 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20NX-15/loa-full-agasound-nx-15-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound NX-15",
+        "en": "Agasound NX-15 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound NX-15 - thông số kỹ thuật",
+        "en": "Agasound NX-15 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "NX-15 là loa full 15 inch, 2 đường tiếng, thùng đối xứng. Loa dùng củ treble cuộn dây 1,75 inch (44 mm) và củ trầm 15 inch cuộn dây 3 inch (75 mm), họng đối xứng 100° x 70° xoay được cho vùng phủ rộng ở nhiều hướng lắp đặt. Thùng gỗ bạch dương mật độ cao giảm cộng hưởng và méo màu tiếng. Âm thanh cân bằng, trung cao chi tiết, trầm mạnh. Phù hợp club, phòng tiệc, phòng karaoke và hội trường đa năng; có bản chống nước dùng ngoài trời theo yêu cầu.",
+    "en": "NX-15 is a 15-inch two-way full-range loudspeaker with a symmetric cabinet. It uses an HF driver with a 1.75-inch (44 mm) voice coil and a 15-inch woofer with a 3-inch (75 mm) voice coil, on a rotatable 100° x 70° horn for wide coverage in different mounting orientations. The high-density birch plywood cabinet reduces resonance and coloration. Sound is balanced with detailed mid-highs and powerful bass. Suited to clubs, party rooms, karaoke rooms and multi-purpose halls; an outdoor waterproof version is available."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 15 inch cuộn dây 3 inch, treble 1,75 inch",
+      "en": "15-inch woofer with 3-inch coil, 1.75-inch HF driver"
+    },
+    {
+      "vi": "Họng rộng 100° x 70° xoay được",
+      "en": "Rotatable 100° x 70° wide horn"
+    },
+    {
+      "vi": "Công suất 500W AES / 2000W đỉnh",
+      "en": "500W AES / 2000W peak power"
+    },
+    {
+      "vi": "Thùng gỗ bạch dương mật độ cao",
+      "en": "High-density birch plywood cabinet"
+    },
+    {
+      "vi": "Hợp club, phòng tiệc, karaoke, hội trường",
+      "en": "For clubs, party rooms, karaoke and halls"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 15″ (388 mm), cuộn dây 3″ (75 mm)\nTreble: 1 × 1″ (25 mm họng), cuộn dây 1,75″ (44 mm)",
+        "en": "LF: 1 × 15″ (388 mm), 3″ (75 mm) voice coil\nHF: 1 × 1″ (25 mm exit), 1.75″ (44 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "50-20000 Hz",
+        "en": "50-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "100° ngang × 70° dọc (xoay được)",
+        "en": "100° H × 70° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "99 dB",
+        "en": "99 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "126 dB AES / 132 dB đỉnh",
+        "en": "126 dB AES / 132 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "500 W AES / 2000 W đỉnh",
+        "en": "500 W AES / 2000 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "800 W-1000 W @8 Ω",
+        "en": "800 W-1000 W @8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1500 Hz",
+        "en": "1500 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "716 × 430 × 408 mm",
+        "en": "716 × 430 × 408 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "770 × 525 × 500 mm",
+        "en": "770 × 525 × 500 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "27 kg",
+        "en": "27 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "30,4 kg",
+        "en": "30.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh đậm chống trầy, chống cháy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green abrasion-resistant, eco-friendly, flame-retardant water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "19 điểm treo ren M8",
+        "en": "19 × M8 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim 35 mm",
+        "en": "35 mm alloy pole socket"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound NX-15 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound NX-15 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 500W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound nx-15",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-nx-15",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20NX-15/loa-full-agasound-nx-15.webp"
+    },
+    "en": {
+      "title": "Agasound NX-15 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound NX-15 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 500W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound nx-15 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-nx-15-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20NX-15/loa-full-agasound-nx-15.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "NX-15 là loa full 15 inch, 2 đường tiếng, thùng đối xứng. Loa dùng củ treble cuộn dây 1,75 inch (44 mm) và củ trầm 15 inch cuộn dây 3 inch (75 mm), họng...",
+        "en": "NX-15 is a 15-inch two-way full-range loudspeaker with a symmetric cabinet. It uses an HF driver with a 1.75-inch (44 mm) voice coil and a 15-inch woofer..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "NX-15",
+  "contentSource": "https://en.agasound.com/products-detail/nx-15.html",
+  "source": "loa-full.json",
+  "catalogPage": "P50",
+  "highlight": {
+    "vi": "Công suất định mức 500W",
+    "en": "Rated power 500W"
+  }
+}

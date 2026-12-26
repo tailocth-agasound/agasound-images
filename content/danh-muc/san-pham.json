@@ -1,0 +1,26 @@
+{
+  "key": "san-pham",
+  "published": true,
+  "order": 1,
+  "parent": null,
+  "vi": {
+    "path": "/san-pham",
+    "seo": {
+      "title": "Sản phẩm Agasound chính hãng: loa, ampli, micro | Agasound",
+      "metaDescription": "Danh mục thiết bị âm thanh Agasound chính hãng: loa line array, loa full, sub, cục đẩy, vang số, micro, mixer và phụ kiện cho karaoke, hội trường, sự kiện.",
+      "canonicalPath": "/san-pham"
+    },
+    "h1": "Sản phẩm âm thanh Agasound chính hãng",
+    "intro": "Toàn bộ thiết bị âm thanh chuyên nghiệp Agasound (A+) do Công ty TNHH LQS Group phân phối chính thức tại Việt Nam. Chọn theo nhóm sản phẩm bên dưới hoặc liên hệ để được tư vấn phối ghép đồng bộ cho phòng karaoke, hội trường, nhà hàng tiệc cưới và sân khấu."
+  },
+  "en": {
+    "path": "/en/products",
+    "seo": {
+      "title": "Agasound Products – Speakers, Amplifiers, Microphones",
+      "metaDescription": "Genuine Agasound pro audio in Vietnam: line array, full-range speakers, subwoofers, amplifiers, processors, microphones, mixers and accessories for any venue.",
+      "canonicalPath": "/en/products"
+    },
+    "h1": "Agasound Professional Audio Products",
+    "intro": "The full Agasound (A+) professional audio range, officially distributed in Vietnam by LQS Group Company Limited. Browse by product group below or contact us for a matched system for karaoke rooms, halls, wedding venues and stages."
+  }
+}

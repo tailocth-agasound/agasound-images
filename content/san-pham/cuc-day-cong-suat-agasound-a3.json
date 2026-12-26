@@ -1,0 +1,464 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-a3",
+  "enSlug": "agasound-a3-power-amplifier",
+  "published": true,
+  "order": 66,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "A3",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound A3",
+    "en": "Agasound A3 Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-a3",
+    "en": "/en/products/amplifiers/agasound-a3-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-a3",
+    "en": "/en/products/amplifiers/agasound-a3-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "a-series",
+    "name": "A Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20A3/cuc-day-cong-suat-agasound-a3.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20A3/cuc-day-cong-suat-agasound-a3-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20A3/cuc-day-cong-suat-agasound-a3-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20A3/cuc-day-cong-suat-agasound-a3.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound A3 chính hãng",
+        "en": "Genuine Agasound A3 Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound A3",
+        "en": "Agasound A3 Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for karaoke, meeting rooms and small systems."
+  },
+  "video": [],
+  "overview": {
+    "vi": "A3 thuộc dòng A, cục đẩy 4 kênh nhỏ gọn dành cho karaoke và công trình âm thanh nhỏ. Công suất 600W x 4 ở 8Ω, 900W x 4 ở 4Ω. Máy dùng mạch Class H hiệu suất cao kết hợp nguồn tuyến tính chất lượng, dự trữ công suất dồi dào, dải tần rộng và méo thấp. Mạch bảo vệ đầy đủ gồm chống xung khi bật tắt, lọc hạ âm và siêu âm, chống ngắn mạch, hở tải, quá tải, quá nhiệt và dòng DC. Hệ tản nhiệt có lưới lọc bụi riêng tăng hiệu quả tản nhiệt thêm 30% và hạn chế bụi bẩn, giúp máy chạy ổn định lâu dài trong môi trường kinh doanh. Một máy 4 kênh thay cho hai máy 2 kênh, tiết kiệm chi phí và không gian tủ.",
+    "en": "A3 belongs to the A Series of compact four-channel power amplifiers for karaoke and small installations. Power is 600W x 4 at 8Ω and 900W x 4 at 4Ω. A high-efficiency Class H circuit with a quality linear power supply provides ample reserves, wide bandwidth and low distortion. Comprehensive protection covers turn-on/off surge, infrasonic and ultrasonic filtering, short circuit, open load, overload, overheating and DC faults. A dust-filter cooling system improves heat dissipation by 30% while keeping dust out, for long-term stable operation in commercial settings. One four-channel unit replaces two stereo amps, saving cost and rack space."
+  },
+  "features": [
+    {
+      "vi": "Công suất 600W x 4 ở 8Ω, 900W x 4 ở 4Ω",
+      "en": "Power: 600W x 4 at 8Ω, 900W x 4 at 4Ω"
+    },
+    {
+      "vi": "4 kênh trong một máy, tiết kiệm không gian tủ",
+      "en": "Four channels in one unit, saves rack space"
+    },
+    {
+      "vi": "Class H, nguồn tuyến tính",
+      "en": "Class H with linear power supply"
+    },
+    {
+      "vi": "Tản nhiệt lọc bụi, hiệu quả tăng 30%",
+      "en": "Dust-filter cooling, 30% more efficient"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh, công trình nhỏ",
+      "en": "For commercial karaoke and small installs"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "600 W × 4",
+        "en": "600 W×4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "900 W × 4",
+        "en": "900 W×4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất bridge @8 Ω",
+        "en": "Bridge mode @8 Ω"
+      },
+      "value": {
+        "vi": "1200 W × 2",
+        "en": "1200 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": ">100 dB",
+        "en": ">100 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy đầu vào",
+        "en": "Input sensitivity"
+      },
+      "value": {
+        "vi": "0,775 V / 0 dB",
+        "en": "0.775 V / 0 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số khuếch đại điện áp (8 Ω)",
+        "en": "Voltage gain (8 Ω)"
+      },
+      "value": {
+        "vi": "39 dB",
+        "en": "39 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mạch khuếch đại",
+        "en": "Output circuit"
+      },
+      "value": {
+        "vi": "Class H",
+        "en": "Class H"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài (dưới công suất định mức 1 dB)",
+        "en": "Distortion (1 dB below rated power)"
+      },
+      "value": {
+        "vi": "<0,08%",
+        "en": "<0.08%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20-20 kHz, +0, -1 dB",
+        "en": "20-20 kHz, +0, -1 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": "400",
+        "en": "400"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "20 kΩ cân bằng / 10 kΩ không cân bằng",
+        "en": "20 kΩ balanced / 10 kΩ unbalanced"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào mỗi kênh",
+        "en": "Input connectors per channel"
+      },
+      "value": {
+        "vi": "XLR",
+        "en": "XLR"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ra mỗi kênh",
+        "en": "Output connectors per channel"
+      },
+      "value": {
+        "vi": "Speakon",
+        "en": "Speakon"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tốc độ đáp ứng (slew rate)",
+        "en": "Slew rate"
+      },
+      "value": {
+        "vi": "30 V / μs",
+        "en": "30 V / μs"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xuyên kênh (20 Hz - 20 kHz)",
+        "en": "Crosstalk (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": ">70 dB",
+        "en": ">70 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tản nhiệt",
+        "en": "Cooling"
+      },
+      "value": {
+        "vi": "2 quạt tốc độ thay đổi, gió thổi từ sau ra trước",
+        "en": "2 variable-speed fans, rear-to-front airflow"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điện áp hoạt động",
+        "en": "Operating voltage"
+      },
+      "value": {
+        "vi": "220 V / 50 Hz",
+        "en": "220 V / 50 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ ampli và tải",
+        "en": "Amplifier and load protection"
+      },
+      "value": {
+        "vi": "Ngắn mạch, quá nhiệt, quá tải, limiter, điện áp DC, khởi động mềm, siêu âm, nhiễu RF",
+        "en": "Short circuit, thermal, overload, limiter, DC voltage, soft start, ultrasonic and RF protection"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển và đèn báo (mặt trước)",
+        "en": "Controls and indicators (front panel)"
+      },
+      "value": {
+        "vi": "Công tắc nguồn, núm gain CH1 và CH2; đèn nguồn (xanh lá), tín hiệu (xanh lá), clip (cam), bảo vệ (đỏ)",
+        "en": "Power switch, CH1/CH2 gain knobs; power (green), signal (green), clip (orange), protect (red) indicators"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển (mặt sau)",
+        "en": "Controls (rear panel)"
+      },
+      "value": {
+        "vi": "Công tắc stereo / song song / bridge",
+        "en": "Stereo / parallel / bridge switch"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "89 × 483 × 462 mm",
+        "en": "89 × 483 × 462 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "170 × 610 × 575 mm",
+        "en": "170 × 610 × 575 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "17 kg",
+        "en": "17 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "21 kg",
+        "en": "21 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound A3 chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound A3 chính hãng: công suất 600W×4 @8Ω, 900W×4 @4Ω. Phù hợp karaoke, phòng họp, hệ thống nhỏ. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound a3",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-a3",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20A3/cuc-day-cong-suat-agasound-a3.webp"
+    },
+    "en": {
+      "title": "Agasound A3 Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound A3 Power Amplifier: power 600W×4 @8Ω, 900W×4 @4Ω. Suited to karaoke, meeting rooms and small systems. View specifications and request a quote.",
+      "focusKeyword": "agasound a3 power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-a3-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20A3/cuc-day-cong-suat-agasound-a3.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "A3 thuộc dòng A, cục đẩy 4 kênh nhỏ gọn dành cho karaoke và công trình âm thanh nhỏ. Công suất 600W x 4 ở 8Ω, 900W x 4 ở 4Ω.",
+        "en": "A3 belongs to the A Series of compact four-channel power amplifiers for karaoke and small installations. Power is 600W x 4 at 8Ω and 900W x 4 at 4Ω."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "A3",
+  "contentSource": "https://en.agasound.com/products-detail/a3.html",
+  "source": "https://en.agasound.com/products-detail/a3.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 600W×4 @8Ω, 900W×4 @4Ω",
+      "Cục đẩy 4 kênh nhỏ gọn cho karaoke và hệ thống nhỏ",
+      "Mạch khuếch đại Class H",
+      "Bảo vệ tải toàn diện"
+    ],
+    "en": [
+      "Power 600W×4 @8Ω, 900W×4 @4Ω",
+      "Compact 4-channel amplifier for karaoke and small systems",
+      "Class H amplification circuit",
+      "Full load protection"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "600W×4"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "900W×4"
+      },
+      {
+        "label": "Công suất bridge @8Ω",
+        "value": "1200W×2"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": ">100dB"
+      },
+      {
+        "label": "Độ nhạy ngõ vào",
+        "value": "0,775V/0dB"
+      },
+      {
+        "label": "Độ lợi điện áp (8Ω)",
+        "value": "39dB"
+      },
+      {
+        "label": "Mạch khuếch đại",
+        "value": "Class H"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20-20kHz, +0, -1dB"
+      },
+      {
+        "label": "Hệ số damping",
+        "value": "400"
+      },
+      {
+        "label": "Điện áp hoạt động",
+        "value": "220V/50Hz"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "600W×4"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "900W×4"
+      },
+      {
+        "label": "Bridge mode @8Ω",
+        "value": "1200W×2"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": ">100dB"
+      },
+      {
+        "label": "Input sensitivity",
+        "value": "0.775V/0dB"
+      },
+      {
+        "label": "Voltage gain (8Ω)",
+        "value": "39dB"
+      },
+      {
+        "label": "Output circuit",
+        "value": "Class H"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20-20kHz, +0, -1dB"
+      },
+      {
+        "label": "Damping factor",
+        "value": "400"
+      },
+      {
+        "label": "Operating voltage",
+        "value": "220V/50Hz"
+      }
+    ]
+  }
+}

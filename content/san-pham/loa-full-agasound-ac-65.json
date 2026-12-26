@@ -1,0 +1,365 @@
+{
+  "slug": "loa-full-agasound-ac-65",
+  "enSlug": "agasound-ac-65-full-range-speaker",
+  "published": true,
+  "order": 131,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "AC-65",
+  "name": {
+    "vi": "Loa full Agasound AC-65",
+    "en": "Agasound AC-65 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-65",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ac-65-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-65",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ac-65-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "ac-series",
+    "name": "AC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-65/loa-full-agasound-ac-65.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-65/loa-full-agasound-ac-65-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-65/loa-full-agasound-ac-65-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-65/loa-full-agasound-ac-65.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound AC-65 chính hãng",
+        "en": "Genuine Agasound AC-65 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-65",
+        "en": "Agasound AC-65 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-65/loa-full-agasound-ac-65-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 610W - Loa full Agasound AC-65",
+        "en": "Agasound AC-65 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-65 - tính năng nổi bật",
+        "en": "Agasound AC-65 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-65/loa-full-agasound-ac-65-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound AC-65",
+        "en": "Agasound AC-65 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-65 - thông số kỹ thuật",
+        "en": "Agasound AC-65 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AC-65 là loa full đa năng 15 inch, 2 đường tiếng, thùng bất đối xứng thích nghi tốt với nhiều môi trường âm học phức tạp. Loa dùng củ trầm 15 inch ferrite của Ý và củ treble đặt riêng của Ý cuộn dây 3 inch (75 mm). Củ treble cỡ lớn phối hợp với mạch phân tần chính xác cho dải trung cao xuyên thấu, trung trầm đàn hồi và đầy, màu âm cân bằng, tự nhiên. Thùng gỗ bạch dương Nga hạn chế tối đa cộng hưởng, sơn xanh đậm, IP55 theo yêu cầu. Phù hợp phòng trà, club, karaoke, quán bar, hội trường và phòng họp.",
+    "en": "AC-65 is a 15-inch two-way multi-purpose loudspeaker with an asymmetric cabinet that adapts to complex acoustic environments. It uses an Italian 15-inch ferrite woofer and a custom Italian high-frequency driver with a 3-inch (75 mm) voice coil. The large HF driver and precise crossover deliver penetrating mid-highs and full, punchy low-mids with balanced, natural tone. The Russian birch plywood cabinet minimizes resonance; dark green finish, IP55 optional. Suited to concert halls, clubs, karaoke, bars, auditoriums and meeting rooms."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 15 inch ferrite Ý, treble Ý cuộn dây 3 inch",
+      "en": "Italian 15-inch ferrite woofer, Italian 3-inch HF driver"
+    },
+    {
+      "vi": "Trung cao xuyên thấu, trung trầm đầy",
+      "en": "Penetrating mid-highs, full low-mids"
+    },
+    {
+      "vi": "Thùng bất đối xứng, thích nghi nhiều không gian",
+      "en": "Asymmetric cabinet suited to many spaces"
+    },
+    {
+      "vi": "Hợp phòng trà, club, karaoke, hội trường",
+      "en": "For concert halls, clubs, karaoke and halls"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga, sơn xanh đậm, IP55 theo yêu cầu",
+      "en": "Russian birch plywood, dark green finish, IP55 optional"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 15″ (380 mm), cuộn dây 3″ (75 mm)",
+        "en": "LF: 1 × 15″ (380 mm), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "48-18000 Hz",
+        "en": "48-18000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "80° ngang × 50° dọc(xoay được)",
+        "en": "80° H × 50° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "102 dB",
+        "en": "102 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "130 dB liên tục / 136 dB đỉnh",
+        "en": "130 dB continuous / 136 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "610 W AES / 2240 W đỉnh",
+        "en": "610 W AES / 2240 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "900 W-1300 W@8 Ω",
+        "en": "900 W-1300 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1200 Hz",
+        "en": "1200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "665 × 419 × 384 mm",
+        "en": "665 × 419 × 384 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "750 × 490 × 455 mm",
+        "en": "750 × 490 × 455 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "30,65 kg",
+        "en": "30.65 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "34,25 kg",
+        "en": "34.25 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ lục giác, bên trong lưới lọt âm chuyên dụng",
+        "en": "Hexagonal steel mesh with special acoustically transparent inner mesh"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "19 điểm treo ren M8",
+        "en": "19 M8 screw lifting holes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Đế đỡ chuẩn φ35 mm bằng hợp kim",
+        "en": "φ35 mm alloy standard support base"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Phòng hòa nhạc, club, phòng tiệc, karaoke, bar, hội trường đa năng, khán phòng, phòng họp, rạp phim gia đình",
+        "en": "Concert halls, clubs, party rooms, KTV, bars, multi-function halls, auditoriums, meeting rooms, home cinemas"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound AC-65 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound AC-65 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 610W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound ac-65",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-ac-65",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AC-65/loa-full-agasound-ac-65.webp"
+    },
+    "en": {
+      "title": "Agasound AC-65 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AC-65 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 610W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound ac-65 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-ac-65-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AC-65/loa-full-agasound-ac-65.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AC-65 là loa full đa năng 15 inch, 2 đường tiếng, thùng bất đối xứng thích nghi tốt với nhiều môi trường âm học phức tạp.",
+        "en": "AC-65 is a 15-inch two-way multi-purpose loudspeaker with an asymmetric cabinet that adapts to complex acoustic environments."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AC-65",
+  "contentSource": "https://en.agasound.com/products-detail/ac-65.html",
+  "source": "loa-full.json",
+  "catalogPage": "P30",
+  "highlight": {
+    "vi": "Công suất định mức 610W",
+    "en": "Rated power 610W"
+  }
+}

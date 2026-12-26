@@ -1,0 +1,156 @@
+{
+  "slug": "nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay",
+  "enSlug": "china-s-first-sinkhole-theater-luocheng-guangxi",
+  "published": true,
+  "order": 122,
+  "category": "van-hoa-du-lich",
+  "enCategory": "culture-tourism",
+  "enCategoryName": "Culture & Tourism",
+  "date": "2019-05-17",
+  "title": {
+    "vi": "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây",
+    "en": "China's First Sinkhole Theater, Luocheng, Guangxi"
+  },
+  "h1": {
+    "vi": "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây",
+    "en": "China's First Sinkhole Theater, Luocheng, Guangxi"
+  },
+  "location": {
+    "vi": "Quảng Tây, Trung Quốc",
+    "en": "Guangxi, China"
+  },
+  "summary": {
+    "vi": "Agasound (A+) hỗ trợ kỹ thuật âm thanh cho nhà hát hố sụt đầu tiên của Trung Quốc tại khu thắng cảnh hố sụt Miên Hoa, La Thành, Hà Trì, Quảng Tây; dự án du lịch có tổng đầu tư 320 triệu nhân dân tệ.",
+    "en": "Agasound (A+) provided audio technical support for China's first sinkhole theater at the Mianhua sinkhole scenic area, Luocheng, Hechi, Guangxi, a tourism project with a total investment of 320 million yuan."
+  },
+  "summaryAuto": false,
+  "images": [
+    "du-an/van-hoa-du-lich/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay-01.webp",
+    "du-an/van-hoa-du-lich/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay-02.webp",
+    "du-an/van-hoa-du-lich/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay-03.webp",
+    "du-an/van-hoa-du-lich/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay-04.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      426
+    ],
+    [
+      1080,
+      651
+    ],
+    [
+      632,
+      400
+    ],
+    [
+      1080,
+      602
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây - dự án âm thanh Agasound",
+    "en": "China's First Sinkhole Theater, Luocheng, Guangxi - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây - hệ thống âm thanh Agasound, ảnh 1",
+      "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây - hệ thống âm thanh Agasound, ảnh 2",
+      "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây - hệ thống âm thanh Agasound, ảnh 3",
+      "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây - hệ thống âm thanh Agasound, ảnh 4"
+    ],
+    "en": [
+      "China's First Sinkhole Theater, Luocheng, Guangxi - Agasound sound system, photo 1",
+      "China's First Sinkhole Theater, Luocheng, Guangxi - Agasound sound system, photo 2",
+      "China's First Sinkhole Theater, Luocheng, Guangxi - Agasound sound system, photo 3",
+      "China's First Sinkhole Theater, Luocheng, Guangxi - Agasound sound system, photo 4"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Agasound (A+) hỗ trợ kỹ thuật âm thanh cho nhà hát hố sụt đầu tiên của Trung Quốc tại khu thắng cảnh hố sụt Miên Hoa, La Thành, Hà Trì, Quảng Tây; dự án du lịch có tổng đầu tư 320 triệu nhân dân tệ."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình văn hóa, du lịch, biểu diễn",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-van-hoa-du-lich-bieu-dien"
+      },
+      {
+        "type": "p",
+        "text": "Công trình văn hóa và biểu diễn cần lời nói, giọng hát rõ ràng tới hàng ghế cuối, vùng phủ đều và độ ổn định cao trong suốt chương trình. Hệ thống thường dùng loa line array, loa siêu trầm, loa monitor sân khấu và bộ xử lý tín hiệu số."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình văn hóa, du lịch, biểu diễn? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Agasound (A+) provided audio technical support for China's first sinkhole theater at the Mianhua sinkhole scenic area, Luocheng, Hechi, Guangxi, a tourism project with a total investment of 320 million yuan."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Cultural venues and performances",
+        "id": "audio-requirements-for-cultural-venues-and-performances"
+      },
+      {
+        "type": "p",
+        "text": "Cultural and performance venues need clear speech and vocals to the last row, even coverage and high stability throughout the show. Systems typically use line arrays, subwoofers, stage monitors and digital signal processors."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for cultural venues and performances? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây",
+      "metaDescription": "Nhà hát hố sụt đầu tiên của Trung Quốc, La Thành, Quảng Tây: dự án văn hóa và du lịch dùng âm thanh Agasound. Xem 4 ảnh thực tế và nhận tư vấn giải pháp.",
+      "focusKeyword": "dự án âm thanh văn hóa",
+      "canonicalPath": "/du-an/van-hoa-du-lich/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/van-hoa-du-lich/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay-01.webp"
+    },
+    "en": {
+      "title": "China's First Sinkhole Theater, Luocheng, Guangxi",
+      "metaDescription": "China's First Sinkhole Theater, Luocheng, Guangxi: a culture and tourism project using an Agasound sound system. See 4 real photos and get expert advice.",
+      "focusKeyword": "cultural venues sound system",
+      "canonicalPath": "/en/projects/culture-tourism/china-s-first-sinkhole-theater-luocheng-guangxi",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/van-hoa-du-lich/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/van-hoa-du-lich/nha-hat-ho-sut-dau-tien-cua-trung-quoc-la-thanh-quang-tay",
+    "en": "/en/projects/culture-tourism/china-s-first-sinkhole-theater-luocheng-guangxi"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2095390942173286400.html"
+}

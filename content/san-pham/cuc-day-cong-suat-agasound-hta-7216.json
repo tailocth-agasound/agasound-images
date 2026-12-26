@@ -1,0 +1,386 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-hta-7216",
+  "enSlug": "agasound-hta-7216-power-amplifier",
+  "published": true,
+  "order": 75,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "HTA-7216",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound HTA-7216",
+    "en": "Agasound HTA-7216 Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-hta-7216",
+    "en": "/en/products/amplifiers/agasound-hta-7216-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-hta-7216",
+    "en": "/en/products/amplifiers/agasound-hta-7216-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "hta-series",
+    "name": "HTA Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HTA-7216/cuc-day-cong-suat-agasound-hta-7216.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HTA-7216/cuc-day-cong-suat-agasound-hta-7216-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HTA-7216/cuc-day-cong-suat-agasound-hta-7216-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HTA-7216/cuc-day-cong-suat-agasound-hta-7216.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound HTA-7216 chính hãng",
+        "en": "Genuine Agasound HTA-7216 Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound HTA-7216",
+        "en": "Agasound HTA-7216 Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for home cinema and home karaoke."
+  },
+  "video": [],
+  "overview": {
+    "vi": "HTA-7216 thuộc dòng HTA, cục đẩy đa kênh dành cho phòng xem phim gia đình và karaoke gia đình chất lượng cao. Công suất 200W x 7 + 600W x 1 ở 8Ω, 300W x 7 + 900W x 1 ở 4Ω. Máy dùng mạch Class H hiệu suất cao kết hợp nguồn tuyến tính độ trung thực cao, dự trữ công suất dồi dào, cho chất âm đồng nhất giữa các kênh và méo thấp. Mạch bảo vệ đầy đủ giúp máy an toàn khi phát đa kênh với độ động lớn. Hệ tản nhiệt cải tiến tăng hiệu quả 30% và chống bụi. Khung thép liền khối chắc chắn, mặt nhôm có logo phát sáng, vừa hiện đại vừa thực dụng. Đây là trung tâm công suất cho một phòng giải trí nghe nhìn riêng.",
+    "en": "HTA-7216 belongs to the HTA Series of multi-channel power amplifiers for home theaters and high-quality home karaoke. Power is 200W x 7 + 600W x 1 at 8Ω and 300W x 7 + 900W x 1 at 4Ω. Efficient Class H amplification with a high-fidelity linear power supply and ample reserves ensures consistent sound across channels with low distortion. Comprehensive protection keeps multi-channel, high-dynamic playback safe. An improved cooling system is 30% more efficient and dust-proof. The one-piece steel chassis is robust, and the aluminum front panel with illuminated logo looks modern. It is the power center for an immersive private AV room."
+  },
+  "features": [
+    {
+      "vi": "Công suất 200W x 7 + 600W x 1 ở 8Ω, 300W x 7 + 900W x 1 ở 4Ω",
+      "en": "Power: 200W x 7 + 600W x 1 at 8Ω, 300W x 7 + 900W x 1 at 4Ω"
+    },
+    {
+      "vi": "Đa kênh cho phòng phim gia đình",
+      "en": "Multi-channel for home theater"
+    },
+    {
+      "vi": "Class H, nguồn tuyến tính, chất âm đồng nhất các kênh",
+      "en": "Class H, linear supply, consistent sound across channels"
+    },
+    {
+      "vi": "Tản nhiệt cải tiến, chống bụi",
+      "en": "Improved, dust-proof cooling"
+    },
+    {
+      "vi": "Khung thép, mặt nhôm logo phát sáng",
+      "en": "Steel chassis, aluminum panel with lit logo"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "200 W × 7+600 W × 1",
+        "en": "200 W×7+600 W×1"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "300 W × 7+900 W × 1",
+        "en": "300 W×7+900 W×1"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": "103 dB",
+        "en": "103 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tốc độ đáp ứng (slew rate)",
+        "en": "Slew rate"
+      },
+      "value": {
+        "vi": "60v / us",
+        "en": "60v / us"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": "400:1",
+        "en": "400:1"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "-0,1 dB,20 Hz+20kHZ",
+        "en": "-0.1 dB,20 Hz+20kHZ"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài tổng (THD)",
+        "en": "THD"
+      },
+      "value": {
+        "vi": "≤ 0,01% công suất định mức @8 Ω, 1 kHz",
+        "en": "≤ 0.01% at rated power @8 Ω, 1 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo xuyên điều chế (IMD)",
+        "en": "IMD"
+      },
+      "value": {
+        "vi": "≤ 0,01% công suất định mức @8 Ω",
+        "en": "≤ 0.01% at rated power @8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy đầu vào",
+        "en": "Input sensitivity"
+      },
+      "value": {
+        "vi": "1,0 V",
+        "en": "1.0 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "10 kΩ / 20 kΩ, cân bằng hoặc không cân bằng",
+        "en": "10 kΩ / 20 kΩ, balanced or unbalanced"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số triệt nhiễu đầu vào",
+        "en": "Input rejection ratio"
+      },
+      "value": {
+        "vi": "≤-75 dB",
+        "en": "≤-75 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xuyên kênh",
+        "en": "Crosstalk"
+      },
+      "value": {
+        "vi": "≤-70 dB",
+        "en": "≤-70 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "220 V 50/60 Hz, cầu chì T20A",
+        "en": "220 V 50/60 Hz, fuse T20A"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "176 × 483 × 430 mm",
+        "en": "176 × 483 × 430 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "230 × 595 × 580 mm",
+        "en": "230 × 595 × 580 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "32,4 kg",
+        "en": "32.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "34,4 kg",
+        "en": "34.4 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound HTA-7216 chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound HTA-7216 chính hãng: công suất 200W×7+600W×1 @8Ω, 300W×7+900W×1 @4Ω. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound hta-7216",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-hta-7216",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HTA-7216/cuc-day-cong-suat-agasound-hta-7216.webp"
+    },
+    "en": {
+      "title": "Agasound HTA-7216 Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound HTA-7216 Power Amplifier: power 200W×7+600W×1 @8Ω, 300W×7+900W×1 @4Ω. View specifications and request a quote.",
+      "focusKeyword": "agasound hta-7216 power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-hta-7216-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HTA-7216/cuc-day-cong-suat-agasound-hta-7216.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "HTA-7216 thuộc dòng HTA, cục đẩy đa kênh dành cho phòng xem phim gia đình và karaoke gia đình chất lượng cao. Công suất 200W x 7 + 600W x 1 ở 8Ω, 300W x 7...",
+        "en": "HTA-7216 belongs to the HTA Series of multi-channel power amplifiers for home theaters and high-quality home karaoke."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "HTA-7216",
+  "contentSource": "https://en.agasound.com/products-detail/hta-7216.html",
+  "source": "https://en.agasound.com/products-detail/hta-7216.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 200W×7+600W×1 @8Ω, 300W×7+900W×1 @4Ω",
+      "Cục đẩy đa kênh cho phòng xem phim gia đình và karaoke gia đình cao cấp",
+      "Mạch Class H, nguồn tuyến tính",
+      "Tản nhiệt cải tiến có chống bụi, mặt nhôm có logo phát sáng"
+    ],
+    "en": [
+      "Power 200W×7+600W×1 @8Ω, 300W×7+900W×1 @4Ω",
+      "Multi-channel amplifier for home cinema and premium home karaoke",
+      "Class H circuit with linear power supply",
+      "Improved dust-proof cooling, aluminum front panel with illuminated logo"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "200W×7+600W×1"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "300W×7+900W×1"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "103dB"
+      },
+      {
+        "label": "Hệ số damping",
+        "value": "400:1"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "/-0,1dB,20Hz+20kHZ"
+      },
+      {
+        "label": "Độ nhạy ngõ vào",
+        "value": "1,0V"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "176mm×483mm×430mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "32,4kg"
+      },
+      {
+        "label": "Trọng lượng cả hộp",
+        "value": "34,4kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "200W×7+600W×1"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "300W×7+900W×1"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "103dB"
+      },
+      {
+        "label": "Damping factor",
+        "value": "400:1"
+      },
+      {
+        "label": "Frequency response",
+        "value": "/-0.1dB,20Hz+20kHZ"
+      },
+      {
+        "label": "Input sensitivity",
+        "value": "1.0V"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "176mm×483mm×430mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "32.4kg"
+      },
+      {
+        "label": "Gross weight",
+        "value": "34.4kg"
+      }
+    ]
+  }
+}

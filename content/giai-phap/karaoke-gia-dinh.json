@@ -1,0 +1,56 @@
+{
+  "slug": "karaoke-gia-dinh",
+  "enSlug": "home-karaoke",
+  "published": true,
+  "order": 2,
+  "name": {
+    "vi": "Karaoke gia đình",
+    "en": "Home Karaoke"
+  },
+  "title": {
+    "vi": "Giải pháp âm thanh Karaoke gia đình",
+    "en": "Home Karaoke Sound Solutions"
+  },
+  "alt": {
+    "vi": "Giải pháp âm thanh karaoke gia đình – phòng hát kết hợp xem phim dùng loa Agasound",
+    "en": "Home karaoke sound solution - karaoke and home cinema room with Agasound speakers"
+  },
+  "image": "giai-phap/giai-phap-am-thanh-karaoke-gia-dinh-1200w.webp",
+  "width": 1200,
+  "height": 800,
+  "srcset": [
+    {
+      "w": 480,
+      "src": "giai-phap/giai-phap-am-thanh-karaoke-gia-dinh-480w.webp"
+    },
+    {
+      "w": 800,
+      "src": "giai-phap/giai-phap-am-thanh-karaoke-gia-dinh-800w.webp"
+    },
+    {
+      "w": 1200,
+      "src": "giai-phap/giai-phap-am-thanh-karaoke-gia-dinh-1200w.webp"
+    }
+  ],
+  "kb": {
+    "480": 15,
+    "800": 33,
+    "1200": 59
+  },
+  "sourceProject": {
+    "vi": {
+      "slug": "star-party-ktv-cap-mat-tan-cuong",
+      "title": "Star Party KTV, Cáp Mật, Tân Cương",
+      "category": "ktv",
+      "url": "/du-an/ktv/star-party-ktv-cap-mat-tan-cuong"
+    },
+    "en": {
+      "slug": "xinjiang-hami-star-party-ktv",
+      "title": "Xinjiang Hami Star Party KTV",
+      "category": "ktv",
+      "url": "/en/projects/ktv/xinjiang-hami-star-party-ktv"
+    }
+  },
+  "enCaption": "Photo: project Xinjiang Hami Star Party KTV",
+  "enUrl": "/en/solutions/home-karaoke"
+}

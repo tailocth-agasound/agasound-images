@@ -1,0 +1,368 @@
+{
+  "slug": "loa-lien-cong-suat-agasound-git-1",
+  "enSlug": "agasound-git-1-active-speaker",
+  "published": true,
+  "order": 176,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-lien-cong-suat",
+  "enSeries": "active-speakers",
+  "seriesName": {
+    "vi": "Loa liền công suất",
+    "en": "Active Speakers"
+  },
+  "model": "GIT-1",
+  "name": {
+    "vi": "Loa liền công suất Agasound GIT-1",
+    "en": "Agasound GIT-1 Active Speaker"
+  },
+  "type": {
+    "en": "Active Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-git-1",
+    "en": "/en/products/speakers/active-speakers/agasound-git-1-active-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-git-1",
+    "en": "/en/products/speakers/active-speakers/agasound-git-1-active-speaker"
+  },
+  "productSeries": {
+    "slug": "git-series",
+    "name": "GIT Series"
+  },
+  "images": {
+    "cover": {
+      "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-1/loa-lien-cong-suat-agasound-git-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-1/loa-lien-cong-suat-agasound-git-1-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-1/loa-lien-cong-suat-agasound-git-1-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-1/loa-lien-cong-suat-agasound-git-1.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa liền công suất Agasound GIT-1 chính hãng",
+        "en": "Genuine Agasound GIT-1 Active Speaker"
+      },
+      "title": {
+        "vi": "Loa liền công suất Agasound GIT-1",
+        "en": "Agasound GIT-1 Active Speaker"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound active speaker for street performance, camping and education."
+  },
+  "video": [],
+  "overview": {
+    "vi": "GIT-1 thuộc dòng loa guitar acoustic ngoài trời GIT, được Agasound phát triển cho đời sống âm nhạc ngoài trời: bên lửa trại, biểu diễn đường phố hay bên bờ biển. Loa có 2 kênh micro, mỗi kênh chỉnh trầm, trung, cao riêng, 99 hiệu ứng reverb; 2 kênh nhạc cụ có chỉnh trầm, trung, cao và reverb riêng; 1 kênh stereo kèm Bluetooth 5.0 MP3, card âm thanh OTG và thu âm. Có 1 ngõ ra monitor và 1 ngõ ra song song. Pin lithium 10Ah cho 5 đến 10 giờ hoạt động không cần điện lưới. Tùy chọn 2 micro không dây UHF. Vỏ sơn polyurea đen chống nước, chống trầy.",
+    "en": "GIT-1 belongs to Agasound's GIT Series of outdoor acoustic guitar speakers, created for music outdoors: around a campfire, at street performances or by the sea. It has two microphone inputs with independent bass, mid and treble controls and 99 reverb effects; two instrument inputs with their own EQ and reverb; and one stereo input with Bluetooth 5.0 MP3, OTG sound card and recording. It includes one monitor output and one parallel output. A 10Ah lithium battery provides 5 to 10 hours of operation without mains power. Two UHF wireless microphones are optional. Black waterproof, scratch-resistant polyurea finish."
+  },
+  "features": [
+    {
+      "vi": "Pin lithium 10Ah, dùng 5 đến 10 giờ",
+      "en": "10Ah lithium battery, 5 to 10 hours of use"
+    },
+    {
+      "vi": "2 kênh micro và 2 kênh nhạc cụ có EQ riêng",
+      "en": "Two mic and two instrument inputs with independent EQ"
+    },
+    {
+      "vi": "Bluetooth 5.0, card OTG, thu âm, 99 hiệu ứng reverb",
+      "en": "Bluetooth 5.0, OTG sound card, recording, 99 reverbs"
+    },
+    {
+      "vi": "Tùy chọn 2 micro không dây UHF",
+      "en": "Optional two UHF wireless microphones"
+    },
+    {
+      "vi": "Hợp biểu diễn ngoài trời, cắm trại, giảng dạy",
+      "en": "For outdoor shows, camping and teaching"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa biểu diễn acoustic ngoài trời, pin lithium dung lượng lớn tích hợp",
+        "en": "Outdoor acoustic performance speaker with built-in high-capacity lithium battery"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Treble: 1 × 1″ (25 mm họng), cuộn dây 1″ (25 mm)( neodymium )\nBass: 1 × 8″ (210 mm), cuộn dây 2″ (50 mm)",
+        "en": "HF: 1 × 1″ (25 mm exit), 1″ (25 mm) voice coil(neodymium)\nLF: 1 × 8″ (210 mm), 2″ (50 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "52-20000 Hz",
+        "en": "52-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "80° ngang × 80° dọc",
+        "en": "80° H × 80° V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "118 dB",
+        "en": "118 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "4 Ohms",
+        "en": "4 Ohms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "Ampli class D tích hợp, 300 W @4 Ω",
+        "en": "Class D active, 300 W @4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "2800 Hz",
+        "en": "2800 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "Ampli class D tích hợp, nhiều lựa chọn đầu vào",
+        "en": "Class D powered, multiple input options"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "322 × 306 × 400 mm",
+        "en": "322 × 306 × 400 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "390 × 370,5 × 480 mm",
+        "en": "390 × 370.5 × 480 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "12,2 kg",
+        "en": "12.2 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "14 kg",
+        "en": "14 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Gỗ ép mật độ cao",
+        "en": "High-density plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót vải lọt âm chuyên dụng",
+        "en": "Hexagonal steel grille with custom acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "Sơn polyurea đen chống trầy, thân thiện môi trường",
+        "en": "Black wear-resistant, eco-friendly polyurea coating"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole socket"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa liền công suất Agasound GIT-1 chính hãng | Agasound",
+      "metaDescription": "Loa liền công suất Agasound GIT-1 chính hãng: loa biểu diễn ngoài trời có pin lithium, chạy 5-10 giờ không cần điện lưới. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa liền công suất agasound git-1",
+      "canonicalPath": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-git-1",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-1/loa-lien-cong-suat-agasound-git-1.webp"
+    },
+    "en": {
+      "title": "Agasound GIT-1 Active Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound GIT-1 Active Speaker: outdoor performance speaker with lithium battery, 5-10 hours without mains. View specifications and request a quote.",
+      "focusKeyword": "agasound git-1 active speaker",
+      "canonicalPath": "/en/products/speakers/active-speakers/agasound-git-1-active-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-1/loa-lien-cong-suat-agasound-git-1.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "GIT-1 thuộc dòng loa guitar acoustic ngoài trời GIT, được Agasound phát triển cho đời sống âm nhạc ngoài trời: bên lửa trại, biểu diễn đường phố hay bên...",
+        "en": "GIT-1 belongs to Agasound's GIT Series of outdoor acoustic guitar speakers, created for music outdoors: around a campfire, at street performances or by..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "GIT-1",
+  "contentSource": "https://en.agasound.com/products-detail/git-1.html",
+  "source": "https://en.agasound.com/products-detail/git-1.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Loa biểu diễn ngoài trời có pin lithium, chạy 5-10 giờ không cần điện lưới",
+      "Ngõ vào micro và nhạc cụ, vang số, Bluetooth, ghi âm",
+      "Tuỳ chọn 2 micro không dây UHF, thùng sơn polyurea chống nước"
+    ],
+    "en": [
+      "Outdoor performance speaker with lithium battery, 5-10 hours without mains",
+      "Mic and instrument inputs, digital effects, Bluetooth and recording",
+      "Optional two UHF wireless mics, waterproof polyurea cabinet"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "HF:1×1″(25mm) họng/1″(25mm) cuộn dây(NdFeB magnet); LF:1×8″(210mm)/2″(50mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "52-20000Hz"
+      },
+      {
+        "label": "Góc phủ",
+        "value": "80°H×80°V"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "118dB"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "4 Ohms"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "Class D, 300W@4Ω"
+      },
+      {
+        "label": "Trọng lượng cả hộp",
+        "value": "12,2kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "HF:1×1″(25mm)exit/1″(25mm)Voice-coil(NdFeB magnet); LF:1×8″(210mm)/2″(50mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "52-20000Hz"
+      },
+      {
+        "label": "Dispersion",
+        "value": "80°H×80°V"
+      },
+      {
+        "label": "Max SPL",
+        "value": "118dB"
+      },
+      {
+        "label": "Impedance",
+        "value": "4 Ohms"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "Class-D Active, 300W@4Ω"
+      },
+      {
+        "label": "Gross weight",
+        "value": "12.2kg"
+      }
+    ]
+  }
+}

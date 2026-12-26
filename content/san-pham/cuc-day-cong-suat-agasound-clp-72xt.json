@@ -1,0 +1,414 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-clp-72xt",
+  "enSlug": "agasound-clp-72xt-power-amplifier",
+  "published": true,
+  "order": 51,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "CLP-72XT",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound CLP-72XT",
+    "en": "Agasound CLP-72XT Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-clp-72xt",
+    "en": "/en/products/amplifiers/agasound-clp-72xt-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-clp-72xt",
+    "en": "/en/products/amplifiers/agasound-clp-72xt-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "clp-xt-series",
+    "name": "CLP-XT Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-72XT/cuc-day-cong-suat-agasound-clp-72xt.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-72XT/cuc-day-cong-suat-agasound-clp-72xt-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-72XT/cuc-day-cong-suat-agasound-clp-72xt-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-72XT/cuc-day-cong-suat-agasound-clp-72xt.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound CLP-72XT chính hãng",
+        "en": "Genuine Agasound CLP-72XT Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound CLP-72XT",
+        "en": "Agasound CLP-72XT Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for large stages, theaters and bars."
+  },
+  "video": [],
+  "overview": {
+    "vi": "CLP-72XT thuộc dòng CLP-XT, dòng cục đẩy công suất cao cấp nhất của Agasound, dành cho sân vận động, sự kiện lớn, nhà hát, quán bar và phòng trà biểu diễn. Máy kết hợp nguồn xung hiệu suất cao lõi nanocrystalline (R.SMPS) với tầng ra Class D bám nguồn (TD), cho công suất mạnh, trọng lượng nhẹ, méo thấp và dải tần rộng; hiệu suất toàn máy trên 90%, rất ít tỏa nhiệt. Công suất 1800W x 4 ở 8Ω, 3350W x 4 ở 4Ω. Ba công nghệ chính gồm phân cực Class A động cho tiếng ấm và đầy, tự động điều chỉnh độ lợi (AGC) chống méo clip bảo vệ loa, và hệ tản nhiệt thổi thẳng giúp chạy bền khi tải lớn trong thời gian dài. Nguồn tự thích ứng điện áp rộng giữ công suất ổn định ở mọi điều kiện lưới điện.",
+    "en": "CLP-72XT belongs to the CLP-XT Series, Agasound's flagship power amplifier line for stadiums, large events, theaters, bars and live lounges. It combines a nanocrystalline high-efficiency switching power supply (R.SMPS) with a tracking Class D (TD) output stage for strong power, light weight, low distortion and wide bandwidth; overall efficiency exceeds 90% with very little heat. Power is 1800W x 4 at 8Ω and 3350W x 4 at 4Ω. Three core technologies are dynamic Class A bias for a warm, full sound, automatic gain control (AGC) to prevent clipping and protect speakers, and a direct-exhaust cooling system for reliable long-duration high-power operation. A wide-voltage adaptive supply keeps output stable on any mains grid."
+  },
+  "features": [
+    {
+      "vi": "Công suất 1800W x 4 ở 8Ω, 3350W x 4 ở 4Ω",
+      "en": "Power: 1800W x 4 at 8Ω, 3350W x 4 at 4Ω"
+    },
+    {
+      "vi": "Nguồn xung nanocrystalline R.SMPS, tầng ra Class D bám nguồn",
+      "en": "Nanocrystalline R.SMPS with tracking Class D output"
+    },
+    {
+      "vi": "Hiệu suất trên 90%, nhẹ, ít tỏa nhiệt",
+      "en": "Over 90% efficiency, lightweight, low heat"
+    },
+    {
+      "vi": "Phân cực Class A động và AGC chống méo clip",
+      "en": "Dynamic Class A bias and AGC anti-clipping"
+    },
+    {
+      "vi": "Hợp sự kiện lớn, nhà hát, sân vận động",
+      "en": "For large events, theaters and stadiums"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "1800 W × 4",
+        "en": "1800 W×4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "3350 W × 4",
+        "en": "3350 W×4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @2 Ω",
+        "en": "Power @2 Ω"
+      },
+      "value": {
+        "vi": "5050 W × 4",
+        "en": "5050 W×4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": ">100 dB",
+        "en": ">100 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số khuếch đại điện áp (8 Ω)",
+        "en": "Voltage gain (8 Ω)"
+      },
+      "value": {
+        "vi": "32, 35, 38, 41 dB",
+        "en": "32, 35, 38, 41 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mạch khuếch đại",
+        "en": "Output circuit"
+      },
+      "value": {
+        "vi": "Class TD",
+        "en": "Class TD"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài (dưới công suất định mức 1 dB)",
+        "en": "Distortion (1 dB below rated power)"
+      },
+      "value": {
+        "vi": "8 Ω toàn công suất < 0,1%; 8 Ω dưới ngưỡng clip < 0,05%",
+        "en": "8 Ω full power < 0.1%; 8 Ω below clipping < 0.05%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20-20000 Hz ±0,5 dB",
+        "en": "20-20000 Hz ±0.5 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": ">300",
+        "en": ">300"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "20 kΩ (cân bằng/stereo), 10 kΩ (không cân bằng/song song)",
+        "en": "20 kΩ (balanced/stereo), 10 kΩ (unbalanced/parallel)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào mỗi kênh",
+        "en": "Input connectors per channel"
+      },
+      "value": {
+        "vi": "2 × 3Pin XLR / 4 × 3Pin XLR",
+        "en": "2 × 3Pin XLR / 4 × 3Pin XLR"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ra mỗi kênh",
+        "en": "Output connectors per channel"
+      },
+      "value": {
+        "vi": "Neutrik XLR",
+        "en": "Neutrik XLR"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ ampli và tải",
+        "en": "Amplifier and load protection"
+      },
+      "value": {
+        "vi": "Khởi động mềm, quá tải, quá nhiệt, ngắn mạch, dòng DC đầu ra, giới hạn điện áp đỉnh, chống clip thông minh",
+        "en": "Soft start, overload, overheating, short circuit, DC output, peak voltage limiting, intelligent clip protection"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển và đèn báo (mặt trước)",
+        "en": "Controls and indicators (front panel)"
+      },
+      "value": {
+        "vi": "Núm gain, công tắc nguồn, đèn tín hiệu SIG (xanh lá), đèn quá tải CPL (vàng, nhấp nháy), đèn bảo vệ (đỏ), đèn nguồn (xanh lá)",
+        "en": "Gain control, AC switch, SIG (green), CPL overload (yellow, flashing), protection (red), power (green)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển (mặt sau)",
+        "en": "Controls (rear panel)"
+      },
+      "value": {
+        "vi": "Công tắc chỉnh gain tổng, công tắc song song, cổng vào/ra tín hiệu",
+        "en": "Master gain switch, parallel switch, signal input/output jacks"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "88 × 483 × 475 mm",
+        "en": "88 × 483 × 475 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "140 × 585 × 575 mm",
+        "en": "140 × 585 × 575 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "16,00 kg",
+        "en": "16.00 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "19,00 kg",
+        "en": "19.00 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound CLP-72XT chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound CLP-72XT chính hãng: công suất 1800W×4 @8Ω, 3350W×4 @4Ω. Phù hợp sân khấu lớn, nhà hát, bar. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound clp-72xt",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-clp-72xt",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-72XT/cuc-day-cong-suat-agasound-clp-72xt.webp"
+    },
+    "en": {
+      "title": "Agasound CLP-72XT Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound CLP-72XT Power Amplifier: power 1800W×4 @8Ω, 3350W×4 @4Ω. Suited to large stages, theaters and bars. View specifications and request a quote.",
+      "focusKeyword": "agasound clp-72xt power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-clp-72xt-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-72XT/cuc-day-cong-suat-agasound-clp-72xt.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "CLP-72XT thuộc dòng CLP-XT, dòng cục đẩy công suất cao cấp nhất của Agasound, dành cho sân vận động, sự kiện lớn, nhà hát, quán bar và phòng trà biểu diễn.",
+        "en": "CLP-72XT belongs to the CLP-XT Series, Agasound's flagship power amplifier line for stadiums, large events, theaters, bars and live lounges."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "CLP-72XT",
+  "contentSource": "https://en.agasound.com/products-detail/clp-72xt.html",
+  "source": "https://en.agasound.com/products-detail/clp-72xt.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 1800W×4 @8Ω, 3350W×4 @4Ω",
+      "Dòng cục đẩy cao cấp nhất của Agasound, cho sân vận động, biểu diễn lớn, nhà hát, bar",
+      "Nguồn xung hiệu suất cao kết hợp tầng ra Class TD",
+      "Bảo vệ khởi động mềm, quá tải, quá nhiệt, ngắn mạch, DC, giới hạn điện áp đỉnh"
+    ],
+    "en": [
+      "Power 1800W×4 @8Ω, 3350W×4 @4Ω",
+      "Agasound flagship amplifier line for stadiums, large shows, theaters and bars",
+      "High-efficiency switching power supply with a Class TD output stage",
+      "Soft start, overload, thermal, short-circuit, DC and peak-voltage protection"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "1800W×4"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "3350W×4"
+      },
+      {
+        "label": "Công suất @2Ω",
+        "value": "5050W×4"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": ">100dB"
+      },
+      {
+        "label": "Độ lợi điện áp (8Ω)",
+        "value": "32/35/38/41dB"
+      },
+      {
+        "label": "Mạch khuếch đại",
+        "value": "Class TD"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20-20000Hz ±0,5dB"
+      },
+      {
+        "label": "Hệ số damping",
+        "value": ">300"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "88mm×483mm×475mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "16 kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "1800W×4"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "3350W×4"
+      },
+      {
+        "label": "Power @2Ω",
+        "value": "5050W×4"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": ">100dB"
+      },
+      {
+        "label": "Voltage gain (8Ω)",
+        "value": "32/35/38/41dB"
+      },
+      {
+        "label": "Output circuit",
+        "value": "Class TD"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20-20000Hz ±0.5dB"
+      },
+      {
+        "label": "Damping factor",
+        "value": ">300"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "88mm×483mm×475mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "16 kg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-cj-8",
+  "enSlug": "agasound-cj-8-power-amplifier",
+  "published": true,
+  "order": 69,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "CJ-8",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound CJ-8",
+    "en": "Agasound CJ-8 Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-cj-8",
+    "en": "/en/products/amplifiers/agasound-cj-8-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-cj-8",
+    "en": "/en/products/amplifiers/agasound-cj-8-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "cj-series",
+    "name": "CJ Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CJ-8/cuc-day-cong-suat-agasound-cj-8.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CJ-8/cuc-day-cong-suat-agasound-cj-8-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CJ-8/cuc-day-cong-suat-agasound-cj-8-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CJ-8/cuc-day-cong-suat-agasound-cj-8.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound CJ-8 chính hãng",
+        "en": "Genuine Agasound CJ-8 Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound CJ-8",
+        "en": "Agasound CJ-8 Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for commercial and home karaoke."
+  },
+  "video": [],
+  "overview": {
+    "vi": "CJ-8 thuộc dòng CJ, cục đẩy Class H được thiết kế riêng cho hệ thống karaoke, cân bằng tốt giữa độ ổn định, tiếng ấm, hiệu suất và giá thành. Mạch giữ được chất tiếng ấm của ampli Class AB truyền thống trong khi hiệu suất tiệm cận Class D. Công suất 800W x 2 ở 8Ω, 1200W x 2 ở 4Ω. Máy sản xuất bằng công nghệ dán bề mặt (SMT) hoàn toàn, dùng biến áp xuyến truyền thống, chất lượng đồng đều và chạy ổn định. Hệ tản nhiệt thiết kế riêng giúp máy yên tâm chạy dài giờ. Dòng CJ có hai mức 600W và 800W, phối hợp tốt với loa karaoke 10 inch và 12 inch phổ biến.",
+    "en": "CJ-8 belongs to the CJ Series of Class H amplifiers built specifically for karaoke, balancing stability, warm tone, efficiency and value. The circuit keeps the warmth of traditional Class AB amplifiers while approaching Class D efficiency. Power is 800W x 2 at 8Ω and 1200W x 2 at 4Ω. Fully SMT manufacturing and a traditional toroidal transformer ensure consistency and stable operation, and a purpose-designed cooling system allows worry-free long sessions. Available in 600W and 800W ratings, the series matches mainstream 10-inch and 12-inch karaoke speakers."
+  },
+  "features": [
+    {
+      "vi": "Công suất 800W x 2 ở 8Ω, 1200W x 2 ở 4Ω",
+      "en": "Power: 800W x 2 at 8Ω, 1200W x 2 at 4Ω"
+    },
+    {
+      "vi": "Class H, tiếng ấm như Class AB",
+      "en": "Class H with Class AB-like warmth"
+    },
+    {
+      "vi": "Biến áp xuyến, sản xuất SMT hoàn toàn",
+      "en": "Toroidal transformer, full SMT build"
+    },
+    {
+      "vi": "Hợp loa karaoke 10 inch và 12 inch",
+      "en": "Matches 10-inch and 12-inch karaoke speakers"
+    },
+    {
+      "vi": "Chạy dài giờ ổn định",
+      "en": "Stable for long sessions"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "800 W × 2",
+        "en": "800 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "1200 W × 2",
+        "en": "1200 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @2 Ω",
+        "en": "Power @2 Ω"
+      },
+      "value": {
+        "vi": "1600 W × 2",
+        "en": "1600 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất bridge @8 Ω",
+        "en": "Bridge mode @8 Ω"
+      },
+      "value": {
+        "vi": "2400 W",
+        "en": "2400 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất bridge @4 Ω",
+        "en": "Bridge mode @4 Ω"
+      },
+      "value": {
+        "vi": "3000 W",
+        "en": "3000 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": "100 dB",
+        "en": "100 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy đầu vào",
+        "en": "Input sensitivity"
+      },
+      "value": {
+        "vi": "0,775 V / 1,4 V",
+        "en": "0.775 V / 1.4 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số khuếch đại điện áp (8 Ω)",
+        "en": "Voltage gain (8 Ω)"
+      },
+      "value": {
+        "vi": "39,5 dB",
+        "en": "39.5 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mạch khuếch đại",
+        "en": "Output circuit"
+      },
+      "value": {
+        "vi": "Class H",
+        "en": "Class H"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài (dưới công suất định mức 1 dB)",
+        "en": "Distortion (1 dB below rated power)"
+      },
+      "value": {
+        "vi": "8 Ω dưới 0,05%; 4 Ω dưới 0,1%",
+        "en": "8 Ω less than 0.05%; 4 Ω less than 0.1%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20-20 kHz, +0, -1 dB",
+        "en": "20-20 kHz, +0, -1 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": "500",
+        "en": "500"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "10 kΩ / 20 kΩ, cân bằng hoặc không cân bằng",
+        "en": "10 kΩ / 20 kΩ, balanced or unbalanced"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức tín hiệu vào tối đa",
+        "en": "Max input level"
+      },
+      "value": {
+        "vi": "+24 dB (16Vrms)",
+        "en": "+24 dB (16Vrms)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào mỗi kênh",
+        "en": "Input connectors per channel"
+      },
+      "value": {
+        "vi": "XLR 3 chân đực/cái",
+        "en": "3-pin XLR male/female"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ra mỗi kênh",
+        "en": "Output connectors per channel"
+      },
+      "value": {
+        "vi": "Canon XLR, jack 6,35 mm, cọc đấu dây",
+        "en": "XLR, 1/4\", terminal"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ ampli và tải",
+        "en": "Amplifier and load protection"
+      },
+      "value": {
+        "vi": "Bảo vệ tải khỏi lỗi DC: ngắn mạch, hở mạch, quá nhiệt, nhiễu RF",
+        "en": "Short circuit, open circuit, thermal and RF protection; DC fault load protection"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển và đèn báo (mặt trước)",
+        "en": "Controls and indicators (front panel)"
+      },
+      "value": {
+        "vi": "Núm gain, đèn clip đỏ (ngưỡng THD 0,1%), đèn tín hiệu xanh lá, đèn quá nhiệt",
+        "en": "Gain control, red clip LED (0.1% THD threshold), green signal LED, over-temperature LED"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển (mặt sau)",
+        "en": "Controls (rear panel)"
+      },
+      "value": {
+        "vi": "Stereo, song song, bridge",
+        "en": "Stereo, parallel, bridge"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "88 × 483 × 450 mm",
+        "en": "88 × 483 × 450 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "145 × 560 × 552 mm",
+        "en": "145 × 560 × 552 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "19,3 kg",
+        "en": "19.3 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "20,5 kg",
+        "en": "20.5 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound CJ-8 chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound CJ-8 chính hãng: công suất 800W×2 @8Ω, 1200W×2 @4Ω. Phù hợp karaoke kinh doanh, phòng hát gia đình. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound cj-8",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-cj-8",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CJ-8/cuc-day-cong-suat-agasound-cj-8.webp"
+    },
+    "en": {
+      "title": "Agasound CJ-8 Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound CJ-8 Power Amplifier: power 800W×2 @8Ω, 1200W×2 @4Ω. Suited to commercial and home karaoke. View specifications and request a quote.",
+      "focusKeyword": "agasound cj-8 power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-cj-8-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CJ-8/cuc-day-cong-suat-agasound-cj-8.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "CJ-8 thuộc dòng CJ, cục đẩy Class H được thiết kế riêng cho hệ thống karaoke, cân bằng tốt giữa độ ổn định, tiếng ấm, hiệu suất và giá thành.",
+        "en": "CJ-8 belongs to the CJ Series of Class H amplifiers built specifically for karaoke, balancing stability, warm tone, efficiency and value."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "CJ-8",
+  "contentSource": "https://en.agasound.com/products-detail/cj-8.html",
+  "source": "https://en.agasound.com/products-detail/cj-8.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 800W×2 @8Ω, 1200W×2 @4Ω",
+      "Cục đẩy Class H thiết kế riêng cho dàn karaoke",
+      "Cân bằng giữa độ ổn định, tiếng ấm, hiệu suất và chi phí",
+      "Bảo vệ ngắn mạch, hở mạch, nhiệt, nhiễu RF"
+    ],
+    "en": [
+      "Power 800W×2 @8Ω, 1200W×2 @4Ω",
+      "Class H amplifier tailored for karaoke systems",
+      "Balances stability, warm tone, efficiency and value",
+      "Short-circuit, open-circuit, thermal and RF protection"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "800W×2"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "1200W×2"
+      },
+      {
+        "label": "Công suất @2Ω",
+        "value": "1600W×2"
+      },
+      {
+        "label": "Công suất bridge @8Ω",
+        "value": "2400W"
+      },
+      {
+        "label": "Công suất bridge @4Ω",
+        "value": "3000W"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "100dB"
+      },
+      {
+        "label": "Độ nhạy ngõ vào",
+        "value": "0,775V/1,4V"
+      },
+      {
+        "label": "Độ lợi điện áp (8Ω)",
+        "value": "39,5dB"
+      },
+      {
+        "label": "Mạch khuếch đại",
+        "value": "Class H"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20-20kHz, +0, -1dB"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "800W×2"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "1200W×2"
+      },
+      {
+        "label": "Power @2Ω",
+        "value": "1600W×2"
+      },
+      {
+        "label": "Bridge mode @8Ω",
+        "value": "2400W"
+      },
+      {
+        "label": "Bridge mode @4Ω",
+        "value": "3000W"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "100dB"
+      },
+      {
+        "label": "Input sensitivity",
+        "value": "0.775V/1.4V"
+      },
+      {
+        "label": "Voltage gain (8Ω)",
+        "value": "39.5dB"
+      },
+      {
+        "label": "Output circuit",
+        "value": "Class H"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20-20kHz, +0, -1dB"
+      }
+    ]
+  }
+}

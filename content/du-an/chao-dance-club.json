@@ -1,0 +1,191 @@
+{
+  "slug": "chao-dance-club",
+  "enSlug": "chao-dance-club",
+  "published": true,
+  "order": 75,
+  "category": "nha-hang-quan-bar",
+  "enCategory": "restaurant-bar",
+  "enCategoryName": "Restaurant & Bar",
+  "date": "2022-05-28",
+  "title": {
+    "vi": "CHAO DANCE CLUB",
+    "en": "CHAO DANCE CLUB"
+  },
+  "h1": {
+    "vi": "CHAO DANCE CLUB",
+    "en": "CHAO DANCE CLUB"
+  },
+  "location": {
+    "vi": "Trung Quốc",
+    "en": "China"
+  },
+  "summary": {
+    "vi": "CHAO DANCE CLUB là dự án nhà hàng và quán bar tại Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 9 hình ảnh thực tế của công trình.",
+    "en": "CHAO DANCE CLUB is a restaurant and bar project in China using an Agasound (A+) audio solution. This page features 9 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-01.webp",
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-02.webp",
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-03.webp",
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-04.webp",
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-05.webp",
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-06.webp",
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-07.webp",
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-08.webp",
+    "du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-09.webp"
+  ],
+  "sizes": [
+    [
+      766,
+      265
+    ],
+    [
+      719,
+      499
+    ],
+    [
+      733,
+      488
+    ],
+    [
+      1080,
+      506
+    ],
+    [
+      1080,
+      506
+    ],
+    [
+      1080,
+      506
+    ],
+    [
+      1080,
+      506
+    ],
+    [
+      1080,
+      506
+    ],
+    [
+      1080,
+      506
+    ]
+  ],
+  "coverAlt": {
+    "vi": "CHAO DANCE CLUB - dự án âm thanh Agasound",
+    "en": "CHAO DANCE CLUB - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 1",
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 2",
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 3",
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 4",
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 5",
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 6",
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 7",
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 8",
+      "CHAO DANCE CLUB - hệ thống âm thanh Agasound, ảnh 9"
+    ],
+    "en": [
+      "CHAO DANCE CLUB - Agasound sound system, photo 1",
+      "CHAO DANCE CLUB - Agasound sound system, photo 2",
+      "CHAO DANCE CLUB - Agasound sound system, photo 3",
+      "CHAO DANCE CLUB - Agasound sound system, photo 4",
+      "CHAO DANCE CLUB - Agasound sound system, photo 5",
+      "CHAO DANCE CLUB - Agasound sound system, photo 6",
+      "CHAO DANCE CLUB - Agasound sound system, photo 7",
+      "CHAO DANCE CLUB - Agasound sound system, photo 8",
+      "CHAO DANCE CLUB - Agasound sound system, photo 9"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "CHAO DANCE CLUB là dự án nhà hàng và quán bar tại Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 9 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình nhà hàng, quán bar",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-nha-hang-quan-bar"
+      },
+      {
+        "type": "p",
+        "text": "Nhà hàng và quán bar cần nhạc nền dễ chịu khi khách dùng bữa và đủ lực khi có biểu diễn trực tiếp. Hệ thống thường chia vùng âm thanh, dùng loa treo tường hoặc loa full kết hợp loa siêu trầm, có thể chỉnh âm lượng riêng từng khu vực."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình nhà hàng, quán bar? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "CHAO DANCE CLUB is a restaurant and bar project in China using an Agasound (A+) audio solution. This page features 9 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Restaurants and bars",
+        "id": "audio-requirements-for-restaurants-and-bars"
+      },
+      {
+        "type": "p",
+        "text": "Restaurants and bars need pleasant background music while guests dine and enough power for live performances. Systems are typically zoned, using wall-mount or full-range speakers with subwoofers, and volume can be set separately for each area."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for restaurants and bars? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh CHAO DANCE CLUB",
+      "metaDescription": "CHAO DANCE CLUB (Trung Quốc): dự án nhà hàng và quán bar sử dụng hệ thống âm thanh Agasound. Xem 9 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh nhà hàng",
+      "canonicalPath": "/du-an/nha-hang-quan-bar/chao-dance-club",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-01.webp"
+    },
+    "en": {
+      "title": "CHAO DANCE CLUB | Agasound Project",
+      "metaDescription": "CHAO DANCE CLUB (China): a restaurant and bar project using an Agasound sound system. See 9 real photos and get advice on a similar solution.",
+      "focusKeyword": "restaurants sound system",
+      "canonicalPath": "/en/projects/restaurant-bar/chao-dance-club",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/nha-hang-quan-bar/chao-dance-club/chao-dance-club-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/nha-hang-quan-bar/chao-dance-club",
+    "en": "/en/projects/restaurant-bar/chao-dance-club"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2089580808049963008.html"
+}

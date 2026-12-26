@@ -1,0 +1,26 @@
+{
+  "key": "loa-lien-cong-suat",
+  "published": true,
+  "order": 7,
+  "parent": "loa",
+  "vi": {
+    "path": "/san-pham/loa/loa-lien-cong-suat",
+    "seo": {
+      "title": "Loa liền công suất Agasound: loa active | Agasound",
+      "metaDescription": "Loa liền công suất Agasound tích hợp sẵn ampli và xử lý, cắm là chạy, gọn cho sự kiện lưu động, hội nghị, quán cafe và sân khấu nhỏ. Xem thông số, nhận báo giá.",
+      "canonicalPath": "/san-pham/loa/loa-lien-cong-suat"
+    },
+    "h1": "Loa liền công suất Agasound",
+    "intro": "Loa liền công suất (loa active) tích hợp sẵn ampli và bộ xử lý trong thùng loa, chỉ cần cắm nguồn và tín hiệu là chạy. Gọn, dễ lắp, phù hợp sự kiện lưu động, hội nghị, quán cafe và sân khấu nhỏ."
+  },
+  "en": {
+    "path": "/en/products/speakers/active-speakers",
+    "seo": {
+      "title": "Agasound Active Speakers – Built-in Amplification",
+      "metaDescription": "Agasound active speakers with built-in amplification and processing: plug in and play, ideal for mobile events, conferences, cafes and small stages.",
+      "canonicalPath": "/en/products/speakers/active-speakers"
+    },
+    "h1": "Agasound Active Speakers",
+    "intro": "Active speakers integrate the amplifier and processing inside the cabinet, so they only need power and a signal to run. Compact and easy to set up, they suit mobile events, conferences, cafes and small stages."
+  }
+}

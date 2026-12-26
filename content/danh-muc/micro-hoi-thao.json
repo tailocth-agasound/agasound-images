@@ -1,0 +1,26 @@
+{
+  "key": "micro-hoi-thao",
+  "published": true,
+  "order": 17,
+  "parent": "micro",
+  "vi": {
+    "path": "/san-pham/micro/micro-hoi-thao",
+    "seo": {
+      "title": "Micro hội thảo Agasound cho phòng họp, hội trường | Agasound",
+      "metaDescription": "Hệ thống micro hội thảo Agasound cho phòng họp, hội trường, hội nghị: micro chủ tọa, đại biểu, tiếng nói rõ, dễ điều khiển. Xem thông số và nhận tư vấn lắp đặt.",
+      "canonicalPath": "/san-pham/micro/micro-hoi-thao"
+    },
+    "h1": "Micro hội thảo Agasound",
+    "intro": "Hệ thống micro hội thảo gồm micro chủ tọa và micro đại biểu, cho tiếng nói rõ và dễ điều khiển lượt phát biểu. Phù hợp phòng họp, hội trường và hội nghị của cơ quan, doanh nghiệp."
+  },
+  "en": {
+    "path": "/en/products/microphones/conference-microphones",
+    "seo": {
+      "title": "Agasound Conference Microphone Systems",
+      "metaDescription": "Agasound conference microphone systems for meeting rooms, halls and conferences: chairman and delegate units, clear speech and easy control. Get advice.",
+      "canonicalPath": "/en/products/microphones/conference-microphones"
+    },
+    "h1": "Agasound Conference Microphones",
+    "intro": "Conference microphone systems include chairman and delegate units for clear speech and easy control of who speaks. Ideal for meeting rooms, halls and conferences in government and business."
+  }
+}

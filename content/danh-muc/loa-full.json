@@ -1,0 +1,26 @@
+{
+  "key": "loa-full",
+  "published": true,
+  "order": 5,
+  "parent": "loa",
+  "vi": {
+    "path": "/san-pham/loa/loa-full",
+    "seo": {
+      "title": "Loa full Agasound chính hãng: karaoke, sân khấu | Agasound",
+      "metaDescription": "Loa full Agasound chính hãng cho karaoke gia đình, kinh doanh, nhà hàng tiệc cưới, hội trường và sân khấu. Nhiều cỡ bass, xem thông số chi tiết và nhận báo giá.",
+      "canonicalPath": "/san-pham/loa/loa-full"
+    },
+    "h1": "Loa full Agasound",
+    "intro": "Loa full là loa chính tái tạo cả dải trầm, trung và cao trong một thùng. Agasound có nhiều dòng và nhiều cỡ bass cho karaoke gia đình, phòng karaoke kinh doanh, nhà hàng tiệc cưới, hội trường và sân khấu."
+  },
+  "en": {
+    "path": "/en/products/speakers/full-range-speakers",
+    "seo": {
+      "title": "Agasound Full-Range Speakers for Karaoke and Stages",
+      "metaDescription": "Genuine Agasound full-range speakers for home and commercial karaoke, wedding venues, halls and stages. Multiple woofer sizes; view specs and get a quote.",
+      "canonicalPath": "/en/products/speakers/full-range-speakers"
+    },
+    "h1": "Agasound Full-Range Speakers",
+    "intro": "Full-range speakers reproduce lows, mids and highs from a single cabinet. Agasound offers several series and woofer sizes for home karaoke, commercial karaoke rooms, wedding venues, halls and stages."
+  }
+}

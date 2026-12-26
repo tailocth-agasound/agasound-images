@@ -1,0 +1,131 @@
+{
+  "key": "mixer",
+  "published": true,
+  "order": 18,
+  "parent": null,
+  "vi": {
+    "path": "/san-pham/mixer",
+    "seo": {
+      "title": "Mixer Agasound chính hãng: bàn trộn analog, số | Agasound",
+      "metaDescription": "Mixer Agasound chính hãng: dòng analog MT-M có sẵn vang số, Bluetooth và dòng số MT-D màn hình cảm ứng cho karaoke, hội trường, sân khấu. Nhận báo giá.",
+      "canonicalPath": "/san-pham/mixer"
+    },
+    "h1": "Mixer Agasound - bàn trộn âm thanh analog và kỹ thuật số",
+    "intro": "Mixer là trung tâm của cả dàn âm thanh: nơi gom micro, nhạc nền và nhạc cụ rồi chia ra loa chính, loa kiểm âm. Agasound có dòng MT-M analog dễ dùng, có sẵn hiệu ứng và Bluetooth, và dòng MT-D kỹ thuật số màn hình cảm ứng, lưu cảnh, điều khiển qua iPad."
+  },
+  "en": {
+    "path": "/en/products/mixers",
+    "seo": {
+      "title": "Agasound Mixers – Analog and Digital Mixing Consoles",
+      "metaDescription": "Genuine Agasound mixers: MT-M analog consoles with built-in effects and Bluetooth, and MT-D digital touchscreen consoles for karaoke, halls and stages.",
+      "canonicalPath": "/en/products/mixers"
+    },
+    "h1": "Agasound Mixers – Analog and Digital",
+    "intro": "The mixer is the heart of the sound system, combining microphones, backing tracks and instruments and sending them to main and monitor speakers. Agasound offers easy-to-use MT-M analog mixers with built-in effects and Bluetooth, and MT-D digital touchscreen consoles with scene memory and iPad control."
+  },
+  "cardImage": {
+    "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
+    "srcset": [
+      {
+        "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
+        "width": 800
+      }
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Mixer kỹ thuật số Agasound MT-32D - danh mục bàn trộn âm thanh"
+  },
+  "mixerCategory": {
+    "category": "mixer",
+    "vi": {
+      "name": "Mixer",
+      "cardLabel": "Mixer (bàn trộn âm thanh)",
+      "url": "/san-pham/mixer",
+      "h1": "Mixer Agasound - bàn trộn âm thanh analog và kỹ thuật số",
+      "seo": {
+        "title": "Mixer Agasound chính hãng: bàn trộn analog, số | Agasound",
+        "metaDescription": "7 mẫu mixer Agasound chính hãng: dòng analog MT-08M, MT-12M, MT-16M và dòng số MT-12D đến MT-32D cho karaoke, hội trường, sân khấu. Xem thông số, nhận báo giá.",
+        "canonicalPath": "/san-pham/mixer",
+        "focusKeyword": "mixer agasound"
+      },
+      "intro": "Mixer là trung tâm của cả dàn âm thanh: nơi gom micro, nhạc nền và nhạc cụ rồi chia ra loa chính, loa kiểm âm. Agasound có 2 dòng: MT-M (analog, có sẵn vang số và Bluetooth, dễ dùng cho phòng hát, quán, sự kiện nhỏ) và MT-D (kỹ thuật số, màn hình cảm ứng, lưu cảnh, điều khiển bằng iPad cho hội trường, sân khấu).",
+      "cardImage": {
+        "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
+        "srcset": [
+          {
+            "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-480w.webp",
+            "width": 480
+          },
+          {
+            "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
+            "width": 800
+          }
+        ],
+        "width": 800,
+        "height": 600,
+        "alt": "Mixer kỹ thuật số Agasound MT-32D - danh mục bàn trộn âm thanh"
+      },
+      "series": [
+        {
+          "slug": "mt-m-series",
+          "name": "MT-M Series",
+          "label": "Mixer analog",
+          "count": 3
+        },
+        {
+          "slug": "mt-d-series",
+          "name": "MT-D Series",
+          "label": "Mixer số",
+          "count": 4
+        }
+      ]
+    },
+    "en": {
+      "name": "Mixers",
+      "cardLabel": "Mixers",
+      "url": "/en/products/mixers",
+      "h1": "Agasound Mixers - Analog and Digital Mixing Consoles",
+      "seo": {
+        "title": "Agasound Mixers: Analog and Digital Consoles | Agasound",
+        "metaDescription": "7 genuine Agasound mixers: analog MT-08M, MT-12M, MT-16M and digital MT-12D to MT-32D for karaoke, auditoriums and stages. View specifications, request a quote.",
+        "canonicalPath": "/en/products/mixers",
+        "focusKeyword": "agasound mixer"
+      },
+      "intro": "The mixer is the heart of a sound system: it gathers microphones, backing tracks and instruments, then sends them to the main and monitor speakers. Agasound offers two lines: MT-M (analog, with built-in effects and Bluetooth, easy for karaoke rooms, venues and small events) and MT-D (digital, touchscreen, scene memory and iPad control for auditoriums and stages).",
+      "cardImage": {
+        "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
+        "srcset": [
+          {
+            "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-480w.webp",
+            "width": 480
+          },
+          {
+            "src": "san-pham/danh-muc/the-danh-muc-mixer-agasound-800w.webp",
+            "width": 800
+          }
+        ],
+        "width": 800,
+        "height": 600,
+        "alt": "Agasound MT-32D digital mixer - mixing console category"
+      },
+      "series": [
+        {
+          "slug": "mt-m-series",
+          "name": "MT-M Series",
+          "label": "Analog mixers",
+          "count": 3
+        },
+        {
+          "slug": "mt-d-series",
+          "name": "MT-D Series",
+          "label": "Digital mixers",
+          "count": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "page-du-an",
+  "kind": "pageBanner",
+  "key": "du-an",
+  "published": true,
+  "order": 3,
+  "desktop": {
+    "src": "banner/banner-du-an-am-thanh-agasound-1920w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-du-an-am-thanh-agasound-768w.webp",
+        "width": 768
+      },
+      {
+        "src": "banner/banner-du-an-am-thanh-agasound-1280w.webp",
+        "width": 1280
+      },
+      {
+        "src": "banner/banner-du-an-am-thanh-agasound-1920w.webp",
+        "width": 1920
+      }
+    ],
+    "width": 1920,
+    "height": 500
+  },
+  "mobile": {
+    "src": "banner/banner-du-an-am-thanh-agasound-mobile-800w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-du-an-am-thanh-agasound-mobile-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "banner/banner-du-an-am-thanh-agasound-mobile-800w.webp",
+        "width": 800
+      }
+    ],
+    "width": 800,
+    "height": 600
+  },
+  "alt": {
+    "vi": "Lễ hội âm nhạc ngoài trời với hệ thống âm thanh và ánh sáng laser",
+    "en": "Outdoor music festival with sound system and laser lighting"
+  },
+  "text": {
+    "vi": {
+      "eyebrow": "Dự án",
+      "lead": "Các công trình âm thanh tiêu biểu sử dụng thiết bị Agasound."
+    },
+    "en": {
+      "eyebrow": "Projects",
+      "lead": "Featured sound installations using Agasound equipment."
+    }
+  }
+}

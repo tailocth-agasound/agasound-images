@@ -1,0 +1,365 @@
+{
+  "slug": "loa-full-agasound-aus-152",
+  "enSlug": "agasound-aus-152-full-range-speaker",
+  "published": true,
+  "order": 138,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "AUS-152",
+  "name": {
+    "vi": "Loa full Agasound AUS-152",
+    "en": "Agasound AUS-152 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-aus-152",
+    "en": "/en/products/speakers/full-range-speakers/agasound-aus-152-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-aus-152",
+    "en": "/en/products/speakers/full-range-speakers/agasound-aus-152-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "aus-series",
+    "name": "AUS Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AUS-152/loa-full-agasound-aus-152.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AUS-152/loa-full-agasound-aus-152-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AUS-152/loa-full-agasound-aus-152-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AUS-152/loa-full-agasound-aus-152.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound AUS-152 chính hãng",
+        "en": "Genuine Agasound AUS-152 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound AUS-152",
+        "en": "Agasound AUS-152 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AUS-152/loa-full-agasound-aus-152-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 600W - Loa full Agasound AUS-152",
+        "en": "Agasound AUS-152 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound AUS-152 - tính năng nổi bật",
+        "en": "Agasound AUS-152 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AUS-152/loa-full-agasound-aus-152-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound AUS-152",
+        "en": "Agasound AUS-152 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound AUS-152 - thông số kỹ thuật",
+        "en": "Agasound AUS-152 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AUS-152 là loa full 15 inch, 2 đường tiếng, thùng bất đối xứng. Loa dùng củ trầm 15 inch ferrite và củ treble đặt riêng của Ý cuộn dây 2,5 inch (65 mm). Thùng gỗ bạch dương mật độ cao, kết cấu âm học riêng giúp giảm cộng hưởng và méo màu tiếng. Tối ưu cho áp lực âm cao và độ động lớn: trung cao xuyên thấu, trầm đầy và đàn hồi. Phù hợp phòng trà lớn, live house, quán bar lớn, hội trường và monitor sân khấu lớn; có bản chống nước dùng ngoài trời theo yêu cầu.",
+    "en": "AUS-152 is a 15-inch two-way full-range loudspeaker with an asymmetric cabinet. It uses a 15-inch ferrite woofer and a custom Italian high-frequency driver with a 2.5-inch (65 mm) voice coil. The high-density birch plywood cabinet and dedicated acoustic design reduce resonance and coloration. Optimized for high SPL and wide dynamics: penetrating mid-highs, full and punchy lows. Suited to large concert halls, live houses, large bars, auditoriums and large-stage monitoring; an outdoor waterproof version is available."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 15 inch ferrite, treble Ý cuộn dây 2,5 inch (65 mm)",
+      "en": "15-inch ferrite woofer, Italian HF driver with 2.5-inch (65 mm) voice coil"
+    },
+    {
+      "vi": "Thùng bất đối xứng, lắp đặt linh hoạt",
+      "en": "Asymmetric cabinet for flexible installation"
+    },
+    {
+      "vi": "Thùng gỗ bạch dương mật độ cao, giảm méo màu tiếng",
+      "en": "High-density birch plywood cabinet, low coloration"
+    },
+    {
+      "vi": "Hợp phòng trà lớn",
+      "en": "For large concert halls"
+    },
+    {
+      "vi": "Có bản chống nước dùng ngoài trời theo yêu cầu",
+      "en": "Outdoor waterproof version available on request"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 15″ (380 mm), cuộn dây 3″ (75 mm)\nTreble: 1 × 1,4″ (35 mm họng), cuộn dây 2,5″ (65 mm)",
+        "en": "LF: 1 × 15″ (380 mm), 3″ (75 mm) voice coil\nHF: 1 × 1.4″ (35 mm exit), 2.5″ (65 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "52-18000 Hz",
+        "en": "52-18000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "80° ngang × 50° dọc(xoay được)",
+        "en": "80° H × 50° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "101 dB",
+        "en": "101 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "128,8 dB AES / 134,8 dB đỉnh",
+        "en": "128.8 dB AES / 134.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "600 W AES / 2400 W đỉnh",
+        "en": "600 W AES / 2400 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "900 W-1100 W@8 Ω",
+        "en": "900 W-1100 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1250 Hz",
+        "en": "1250 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "665 × 419 × 384 mm",
+        "en": "665 × 419 × 384 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "740 × 490 × 455 mm",
+        "en": "740 × 490 × 455 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "30,35 kg",
+        "en": "30.35 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "33,75 kg",
+        "en": "33.75 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ lục giác, bên trong lưới lọt âm chuyên dụng",
+        "en": "Hexagonal steel mesh with special acoustically transparent inner mesh"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "19 điểm treo ren M8",
+        "en": "19 M8 screw lifting holes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Đế đỡ chuẩn φ35 mm bằng hợp kim",
+        "en": "φ35 mm alloy standard support base"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Phòng hòa nhạc, club, phòng tiệc, karaoke, bar, hội trường đa năng, khán phòng, phòng họp, rạp phim gia đình",
+        "en": "Concert halls, clubs, party rooms, KTV, bars, multi-function halls, auditoriums, meeting rooms, home cinemas"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound AUS-152 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound AUS-152 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 600W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound aus-152",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-aus-152",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AUS-152/loa-full-agasound-aus-152.webp"
+    },
+    "en": {
+      "title": "Agasound AUS-152 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AUS-152 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 600W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound aus-152 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-aus-152-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AUS-152/loa-full-agasound-aus-152.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AUS-152 là loa full 15 inch, 2 đường tiếng, thùng bất đối xứng. Loa dùng củ trầm 15 inch ferrite và củ treble đặt riêng của Ý cuộn dây 2,5 inch (65 mm).",
+        "en": "AUS-152 is a 15-inch two-way full-range loudspeaker with an asymmetric cabinet. It uses a 15-inch ferrite woofer and a custom Italian high-frequency..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AUS-152",
+  "contentSource": "https://en.agasound.com/products-detail/aus-152.html",
+  "source": "loa-full.json",
+  "catalogPage": "P34",
+  "highlight": {
+    "vi": "Công suất định mức 600W",
+    "en": "Rated power 600W"
+  }
+}

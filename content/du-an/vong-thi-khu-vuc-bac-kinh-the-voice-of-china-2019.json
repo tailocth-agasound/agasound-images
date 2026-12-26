@@ -1,0 +1,156 @@
+{
+  "slug": "vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019",
+  "enSlug": "the-voice-of-china-2019-beijing-regional-round",
+  "published": true,
+  "order": 119,
+  "category": "van-hoa-du-lich",
+  "enCategory": "culture-tourism",
+  "enCategoryName": "Culture & Tourism",
+  "date": "2019-05-27",
+  "title": {
+    "vi": "Vòng thi khu vực Bắc Kinh, The Voice of China 2019",
+    "en": "The Voice of China 2019, Beijing Regional Round"
+  },
+  "h1": {
+    "vi": "Vòng thi khu vực Bắc Kinh, The Voice of China 2019",
+    "en": "The Voice of China 2019, Beijing Regional Round"
+  },
+  "location": {
+    "vi": "Bắc Kinh, Trung Quốc",
+    "en": "Beijing, China"
+  },
+  "summary": {
+    "vi": "Agasound đồng hành cùng vòng thi khu vực Bắc Kinh của The Voice of China 2019, cung cấp hệ thống âm thanh cho sân khấu chính.",
+    "en": "Agasound supported the Beijing regional round of The Voice of China 2019, supplying the sound system for the main stage."
+  },
+  "summaryAuto": false,
+  "images": [
+    "du-an/van-hoa-du-lich/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019-01.webp",
+    "du-an/van-hoa-du-lich/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019-02.webp",
+    "du-an/van-hoa-du-lich/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019-03.webp",
+    "du-an/van-hoa-du-lich/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019-04.webp"
+  ],
+  "sizes": [
+    [
+      634,
+      319
+    ],
+    [
+      650,
+      487
+    ],
+    [
+      650,
+      487
+    ],
+    [
+      650,
+      487
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Vòng thi khu vực Bắc Kinh, The Voice of China 2019 - dự án âm thanh Agasound",
+    "en": "The Voice of China 2019, Beijing Regional Round - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Vòng thi khu vực Bắc Kinh, The Voice of China 2019 - hệ thống âm thanh Agasound, ảnh 1",
+      "Vòng thi khu vực Bắc Kinh, The Voice of China 2019 - hệ thống âm thanh Agasound, ảnh 2",
+      "Vòng thi khu vực Bắc Kinh, The Voice of China 2019 - hệ thống âm thanh Agasound, ảnh 3",
+      "Vòng thi khu vực Bắc Kinh, The Voice of China 2019 - hệ thống âm thanh Agasound, ảnh 4"
+    ],
+    "en": [
+      "The Voice of China 2019, Beijing Regional Round - Agasound sound system, photo 1",
+      "The Voice of China 2019, Beijing Regional Round - Agasound sound system, photo 2",
+      "The Voice of China 2019, Beijing Regional Round - Agasound sound system, photo 3",
+      "The Voice of China 2019, Beijing Regional Round - Agasound sound system, photo 4"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Agasound đồng hành cùng vòng thi khu vực Bắc Kinh của The Voice of China 2019, cung cấp hệ thống âm thanh cho sân khấu chính."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình văn hóa, du lịch, biểu diễn",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-van-hoa-du-lich-bieu-dien"
+      },
+      {
+        "type": "p",
+        "text": "Công trình văn hóa và biểu diễn cần lời nói, giọng hát rõ ràng tới hàng ghế cuối, vùng phủ đều và độ ổn định cao trong suốt chương trình. Hệ thống thường dùng loa line array, loa siêu trầm, loa monitor sân khấu và bộ xử lý tín hiệu số."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình văn hóa, du lịch, biểu diễn? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Agasound supported the Beijing regional round of The Voice of China 2019, supplying the sound system for the main stage."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Cultural venues and performances",
+        "id": "audio-requirements-for-cultural-venues-and-performances"
+      },
+      {
+        "type": "p",
+        "text": "Cultural and performance venues need clear speech and vocals to the last row, even coverage and high stability throughout the show. Systems typically use line arrays, subwoofers, stage monitors and digital signal processors."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for cultural venues and performances? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Vòng thi khu vực Bắc Kinh, The Voice of China 2019",
+      "metaDescription": "Vòng thi khu vực Bắc Kinh, The Voice of China 2019: dự án văn hóa và du lịch sử dụng hệ thống âm thanh Agasound. Xem 4 ảnh thực tế và nhận tư vấn giải pháp.",
+      "focusKeyword": "dự án âm thanh văn hóa",
+      "canonicalPath": "/du-an/van-hoa-du-lich/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/van-hoa-du-lich/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019-01.webp"
+    },
+    "en": {
+      "title": "The Voice of China 2019, Beijing Regional Round",
+      "metaDescription": "The Voice of China 2019, Beijing Regional Round: a culture and tourism project using an Agasound sound system. See 4 real photos and get expert advice.",
+      "focusKeyword": "cultural venues sound system",
+      "canonicalPath": "/en/projects/culture-tourism/the-voice-of-china-2019-beijing-regional-round",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/van-hoa-du-lich/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/van-hoa-du-lich/vong-thi-khu-vuc-bac-kinh-the-voice-of-china-2019",
+    "en": "/en/projects/culture-tourism/the-voice-of-china-2019-beijing-regional-round"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2095390730717450240.html"
+}

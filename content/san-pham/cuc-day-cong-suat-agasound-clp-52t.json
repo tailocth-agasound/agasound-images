@@ -1,0 +1,444 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-clp-52t",
+  "enSlug": "agasound-clp-52t-power-amplifier",
+  "published": true,
+  "order": 53,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "CLP-52T",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound CLP-52T",
+    "en": "Agasound CLP-52T Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-clp-52t",
+    "en": "/en/products/amplifiers/agasound-clp-52t-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-clp-52t",
+    "en": "/en/products/amplifiers/agasound-clp-52t-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "clp-series",
+    "name": "CLP Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-52T/cuc-day-cong-suat-agasound-clp-52t.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-52T/cuc-day-cong-suat-agasound-clp-52t-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-52T/cuc-day-cong-suat-agasound-clp-52t-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-52T/cuc-day-cong-suat-agasound-clp-52t.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound CLP-52T chính hãng",
+        "en": "Genuine Agasound CLP-52T Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound CLP-52T",
+        "en": "Agasound CLP-52T Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for large installations and touring."
+  },
+  "video": [],
+  "overview": {
+    "vi": "CLP-52T thuộc dòng CLP, cục đẩy công suất nguồn xung chuyên nghiệp dành cho công trình lắp cố định lớn và biểu diễn lưu động. Máy kết hợp nguồn xung hiệu suất cao (R.SMPS) với tầng ra Class D bám nguồn (TD), công suất dồi dào, hiệu suất toàn máy trên 90%, méo thấp. Công suất 1300W x 4 ở 8Ω, 2100W x 4 ở 4Ω. Tản nhiệt đồng cùng đường gió thổi thẳng được tối ưu giúp máy mát và chạy ổn định; nguồn vào điện áp rộng thích ứng nhiều điều kiện điện tại công trình. Linh kiện từ các hãng uy tín thế giới, sản xuất tự động hoàn toàn nên chất lượng đồng đều giữa các lô. Tiếng sạch, kiểm soát loa tốt, là trung tâm công suất tin cậy cho nhiều ứng dụng thương mại và biểu diễn.",
+    "en": "CLP-52T belongs to the CLP Series of professional switching power amplifiers for large fixed installations and touring. It pairs a high-efficiency switching power supply (R.SMPS) with a tracking Class D (TD) output stage for ample power, over 90% overall efficiency and low distortion. Power is 1300W x 4 at 8Ω and 2100W x 4 at 4Ω. A copper heatsink and optimized direct-exhaust airflow keep it cool and reliable, while wide-voltage input adapts to difficult site power. Components from renowned global suppliers and fully automated manufacturing ensure batch-to-batch consistency. With clean sound and strong speaker control, it is a dependable power core for commercial and live applications."
+  },
+  "features": [
+    {
+      "vi": "Công suất 1300W x 4 ở 8Ω, 2100W x 4 ở 4Ω",
+      "en": "Power: 1300W x 4 at 8Ω, 2100W x 4 at 4Ω"
+    },
+    {
+      "vi": "Nguồn xung R.SMPS, tầng ra Class D bám nguồn",
+      "en": "R.SMPS supply with tracking Class D output"
+    },
+    {
+      "vi": "Hiệu suất trên 90%, tản nhiệt đồng",
+      "en": "Over 90% efficiency, copper heatsink"
+    },
+    {
+      "vi": "Nguồn vào điện áp rộng",
+      "en": "Wide-voltage power input"
+    },
+    {
+      "vi": "Hợp công trình lớn và biểu diễn lưu động",
+      "en": "For large installations and touring"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "1300 W × 4",
+        "en": "1300 W×4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "2100 W × 4",
+        "en": "2100 W×4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @2 Ω",
+        "en": "Power @2 Ω"
+      },
+      "value": {
+        "vi": "2500 W × 4",
+        "en": "2500 W×4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất bridge @8 Ω",
+        "en": "Bridge mode @8 Ω"
+      },
+      "value": {
+        "vi": "4200 W × 2",
+        "en": "4200 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất bridge @4 Ω",
+        "en": "Bridge mode @4 Ω"
+      },
+      "value": {
+        "vi": "5000 W × 2",
+        "en": "5000 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": ">112 dBA",
+        "en": ">112 dBA"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số khuếch đại điện áp (8 Ω)",
+        "en": "Voltage gain (8 Ω)"
+      },
+      "value": {
+        "vi": "23, 26, 29, 32, 35, 38, 41, 44 dB",
+        "en": "23, 26, 29, 32, 35, 38, 41, 44 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mạch khuếch đại",
+        "en": "Output circuit"
+      },
+      "value": {
+        "vi": "Class TD",
+        "en": "Class TD"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài (dưới công suất định mức 1 dB)",
+        "en": "Distortion (1 dB below rated power)"
+      },
+      "value": {
+        "vi": "8 Ω toàn công suất < 0,1%; 8 Ω dưới ngưỡng clip < 0,05%",
+        "en": "8 Ω full power < 0.1%; 8 Ω below clipping < 0.05%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "6,8-34 kHz",
+        "en": "6.8-34 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": ">200:1",
+        "en": ">200:1"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "20 kΩ cân bằng / 10 kΩ không cân bằng",
+        "en": "20 kΩ balanced / 10 kΩ unbalanced"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức tín hiệu vào tối đa",
+        "en": "Max input level"
+      },
+      "value": {
+        "vi": "150 V / 54A đỉnh",
+        "en": "150 V / 54A peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào mỗi kênh",
+        "en": "Input connectors per channel"
+      },
+      "value": {
+        "vi": "Neutrik XLR 3 chân, đầu vào",
+        "en": "Neutrik 3-pin XLR, input"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ra mỗi kênh",
+        "en": "Output connectors per channel"
+      },
+      "value": {
+        "vi": "Neutrik XLR hoặc cọc đấu dây (theo yêu cầu), mặc định Neutrik XLR",
+        "en": "Neutrik XLR or terminal (custom), Neutrik XLR by default"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ ampli và tải",
+        "en": "Amplifier and load protection"
+      },
+      "value": {
+        "vi": "Khởi động mềm, quá tải, quá nhiệt, ngắn mạch, dòng DC đầu ra, giới hạn điện áp đỉnh, chống clip thông minh, công tắc dòng ra bằng không",
+        "en": "Soft start, overload, overheating, short circuit, DC output, peak voltage limiting, intelligent clip protection, output zero-current switch"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển và đèn báo (mặt trước)",
+        "en": "Controls and indicators (front panel)"
+      },
+      "value": {
+        "vi": "Núm gain, công tắc nguồn, đèn bridge (vàng), đèn tín hiệu SIG (xanh lá), đèn quá tải VPL/CPL (vàng, nhấp nháy), đèn bảo vệ mute (đỏ), đèn quá áp (đỏ), đèn quá nhiệt TEM (vàng), đèn nguồn PWR (xanh lá), đèn mức ra -20/-15/-10/-4 dB",
+        "en": "Gain control, AC switch, bridge (yellow), SIG (green), VPL/CPL overload (yellow, flashing), mute protection (red), over-voltage (red), TEM over-temperature (yellow), PWR (green), output meter -20/-15/-10/-4 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển (mặt sau)",
+        "en": "Controls (rear panel)"
+      },
+      "value": {
+        "vi": "Công tắc chỉnh độ nhạy đầu vào, bridge, chỉnh gain đầu ra, công tắc limiter; cổng vào/ra tín hiệu",
+        "en": "Input sensitivity switch, bridge, output gain switch, limiter switch; signal input/output jacks"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "89 × 483 × 398 mm",
+        "en": "89 × 483 × 398 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "180 × 580 × 620 mm",
+        "en": "180 × 580 × 620 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "14,00 kg",
+        "en": "14.00 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "18,50 kg",
+        "en": "18.50 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound CLP-52T chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound CLP-52T chính hãng: công suất 1300W×4 @8Ω, 2100W×4 @4Ω. Phù hợp công trình lớn, biểu diễn lưu động. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound clp-52t",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-clp-52t",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-52T/cuc-day-cong-suat-agasound-clp-52t.webp"
+    },
+    "en": {
+      "title": "Agasound CLP-52T Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound CLP-52T Power Amplifier: power 1300W×4 @8Ω, 2100W×4 @4Ω. Suited to large installations and touring. View specifications and request a quote.",
+      "focusKeyword": "agasound clp-52t power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-clp-52t-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20CLP-52T/cuc-day-cong-suat-agasound-clp-52t.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "CLP-52T thuộc dòng CLP, cục đẩy công suất nguồn xung chuyên nghiệp dành cho công trình lắp cố định lớn và biểu diễn lưu động.",
+        "en": "CLP-52T belongs to the CLP Series of professional switching power amplifiers for large fixed installations and touring."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "CLP-52T",
+  "contentSource": "https://en.agasound.com/products-detail/clp-52t.html",
+  "source": "https://en.agasound.com/products-detail/clp-52t.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 1300W×4 @8Ω, 2100W×4 @4Ω",
+      "Cục đẩy nguồn xung cho công trình lắp cố định lớn và biểu diễn lưu động",
+      "Nguồn xung hiệu suất cao (R.SMPS) kết hợp tầng ra Class TD",
+      "Bảo vệ khởi động mềm, quá tải, quá nhiệt, ngắn mạch, DC"
+    ],
+    "en": [
+      "Power 1300W×4 @8Ω, 2100W×4 @4Ω",
+      "Switching amplifier for large fixed installations and touring",
+      "High-efficiency R.SMPS power supply with a tracking Class D (TD) output stage",
+      "Soft start, overload, thermal, short-circuit and DC protection"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "1300W×4"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "2100W×4"
+      },
+      {
+        "label": "Công suất @2Ω",
+        "value": "2500W×4"
+      },
+      {
+        "label": "Công suất bridge @8Ω",
+        "value": "4200W×2"
+      },
+      {
+        "label": "Công suất bridge @4Ω",
+        "value": "5000W×2"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": ">112dBA"
+      },
+      {
+        "label": "Độ lợi điện áp (8Ω)",
+        "value": "23/26/29/32/35/38/41/44dB"
+      },
+      {
+        "label": "Mạch khuếch đại",
+        "value": "Class TD"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "6,8-34kHz"
+      },
+      {
+        "label": "Hệ số damping",
+        "value": ">200:1"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "1300W×4"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "2100W×4"
+      },
+      {
+        "label": "Power @2Ω",
+        "value": "2500W×4"
+      },
+      {
+        "label": "Bridge mode @8Ω",
+        "value": "4200W×2"
+      },
+      {
+        "label": "Bridge mode @4Ω",
+        "value": "5000W×2"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": ">112dBA"
+      },
+      {
+        "label": "Voltage gain (8Ω)",
+        "value": "23/26/29/32/35/38/41/44dB"
+      },
+      {
+        "label": "Output circuit",
+        "value": "Class TD"
+      },
+      {
+        "label": "Frequency response",
+        "value": "6.8-34kHz"
+      },
+      {
+        "label": "Damping factor",
+        "value": ">200:1"
+      }
+    ]
+  }
+}

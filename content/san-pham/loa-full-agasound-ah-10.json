@@ -1,0 +1,424 @@
+{
+  "slug": "loa-full-agasound-ah-10",
+  "enSlug": "agasound-ah-10-full-range-speaker",
+  "published": true,
+  "order": 165,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "AH-10",
+  "name": {
+    "vi": "Loa full Agasound AH-10",
+    "en": "Agasound AH-10 Full-Range Speaker"
+  },
+  "type": {
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ah-10",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ah-10-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ah-10",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ah-10-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "ah-series",
+    "name": "AH Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AH-10/loa-full-agasound-ah-10.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AH-10/loa-full-agasound-ah-10-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AH-10/loa-full-agasound-ah-10-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AH-10/loa-full-agasound-ah-10.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound AH-10 chính hãng",
+        "en": "Genuine Agasound AH-10 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound AH-10",
+        "en": "Agasound AH-10 Full-Range Speaker"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, party rooms, home cinema and meeting rooms."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AH-10 là loa full thụ động 10 inch, 2 đường tiếng, dùng củ trầm 10 inch cuộn dây 2 inch (50 mm) và củ treble họng 1 inch cuộn dây 1,5 inch (38 mm). Đáp tuyến 62-20.000 Hz, góc phủ 100° x 50° với họng xoay được, độ nhạy 98 dB, công suất 300W AES / 1200W đỉnh. Thùng gỗ bạch dương nhiều lớp, sơn xanh đậm, có bản chống nước IP55 theo yêu cầu. Loa có điểm treo M8, dễ lắp treo tường hoặc treo trần. Phù hợp karaoke kinh doanh, karaoke gia đình.",
+    "en": "AH-10 is a 10-inch two-way passive full-range loudspeaker with a 10-inch woofer (2-inch (50 mm) voice coil) and a 1-inch-exit HF driver (1.5-inch (38 mm) voice coil). Frequency response is 62-20.000 Hz, coverage 100° x 50° with a rotatable horn, sensitivity 98 dB and power 300W AES / 1200W peak. The multi-layer birch plywood cabinet has a dark green finish, with an optional IP55 version. M8 rigging points allow easy wall or ceiling mounting. Suited to commercial karaoke, home karaoke."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 10 inch, treble cuộn dây 1,5 inch (38 mm)",
+      "en": "10-inch woofer, HF driver with 1.5-inch (38 mm) voice coil"
+    },
+    {
+      "vi": "Công suất 300W AES / 1200W đỉnh",
+      "en": "Power: 300W AES / 1200W peak"
+    },
+    {
+      "vi": "Góc phủ 100° x 50°, họng xoay được",
+      "en": "100° x 50° coverage, rotatable horn"
+    },
+    {
+      "vi": "Điểm treo M8, lắp tường hoặc trần",
+      "en": "M8 rigging points for wall or ceiling mounting"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh",
+      "en": "For commercial karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 10″ (250 mm), cuộn dây 2″ (50 mm)\nTreble: 1 × 1″ (25 mm họng), cuộn dây 1,5″ (38 mm)",
+        "en": "LF: 1 × 10″ (250 mm), 2″ (50 mm) voice coil\nHF: 1 × 1″ (25 mm exit), 1.5″ (38 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "62-20000 Hz",
+        "en": "62-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "100° ngang × 50° dọc (xoay được)",
+        "en": "100° H × 50° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "98 dB",
+        "en": "98 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "122,8 dB AES / 128,8 dB đỉnh",
+        "en": "122.8 dB AES / 128.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "300 W AES / 1200 W đỉnh",
+        "en": "300 W AES / 1200 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "400 W-600 W@8 Ω",
+        "en": "400 W-600 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "2200 Hz",
+        "en": "2200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "575 × 320 × 340 mm",
+        "en": "575 × 320 × 340 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "620 × 385 × 405 mm",
+        "en": "620 × 385 × 405 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "17 kg",
+        "en": "17 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "18,5 kg",
+        "en": "18.5 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót vải lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "20 điểm treo ren M8",
+        "en": "20 M8 screw lifting holes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Karaoke cao cấp, karaoke kinh doanh, phòng tiệc, rạp phim gia đình, phòng họp, hội trường đa năng",
+        "en": "High-end KTV, commercial KTV, party rooms, home cinemas, meeting rooms, multi-function halls"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound AH-10 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound AH-10 chính hãng: công suất 300W AES / 1200W PEAK. Phù hợp karaoke, phòng tiệc, phòng xem phim, phòng họp. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound ah-10",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-ah-10",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AH-10/loa-full-agasound-ah-10.webp"
+    },
+    "en": {
+      "title": "Agasound AH-10 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AH-10 Full-Range Speaker: power handling 300W AES / 1200W PEAK. View specifications and request a quote.",
+      "focusKeyword": "agasound ah-10 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-ah-10-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AH-10/loa-full-agasound-ah-10.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AH-10 là loa full thụ động 10 inch, 2 đường tiếng, dùng củ trầm 10 inch cuộn dây 2 inch (50 mm) và củ treble họng 1 inch cuộn dây 1,5 inch (38 mm).",
+        "en": "AH-10 is a 10-inch two-way passive full-range loudspeaker with a 10-inch woofer (2-inch (50 mm) voice coil) and a 1-inch-exit HF driver (1.5-inch (38 mm)..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AH-10",
+  "contentSource": "https://en.agasound.com/products-detail/ah-10.html",
+  "source": "https://en.agasound.com/products-detail/ah-10.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 300W AES / 1200W PEAK",
+      "Loa full 2 đường tiếng thụ động cho karaoke",
+      "Thùng gỗ bạch dương nhiều lớp, sơn xanh đậm, có bản chống nước IP55 theo yêu cầu",
+      "Họng loa xoay được, có điểm treo M8"
+    ],
+    "en": [
+      "Power handling 300W AES / 1200W PEAK",
+      "Passive 2-way full-range speaker for karaoke",
+      "Multi-layer birch plywood, dark green finish, IP55 version on request",
+      "Rotatable horn, M8 rigging points"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "LF:1×10″(250mm)/2″(50mm) cuộn dây; HF:1×1″(25mm) họng/1,5″(38mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "62-20000Hz"
+      },
+      {
+        "label": "Góc phủ",
+        "value": "100°H×50°V (xoay được)"
+      },
+      {
+        "label": "Độ nhạy (1W/1m)",
+        "value": "98dB"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "122,8dB AES /128,8dB PEAK"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Công suất",
+        "value": "300W AES / 1200W PEAK"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "400W-600W@8Ω"
+      },
+      {
+        "label": "Điểm cắt tần",
+        "value": "2200Hz"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "575mm×320mm×340mm"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "LF:1×10″(250mm)/2″(50mm)Voice-coil; HF:1×1″(25mm)exit/1.5″(38mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "62-20000Hz"
+      },
+      {
+        "label": "Dispersion",
+        "value": "100°H×50°V(rotatable)"
+      },
+      {
+        "label": "Sensitivity (1W/1m)",
+        "value": "98dB"
+      },
+      {
+        "label": "Max SPL",
+        "value": "122.8dB AES /128.8dB PEAK"
+      },
+      {
+        "label": "Impedance",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Power",
+        "value": "300W AES / 1200W PEAK"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "400W-600W@8Ω"
+      },
+      {
+        "label": "Crossover point",
+        "value": "2200Hz"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "575mm×320mm×340mm"
+      }
+    ]
+  }
+}

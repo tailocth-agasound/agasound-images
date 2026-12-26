@@ -1,0 +1,64 @@
+{
+  "id": "home-slide-4",
+  "kind": "homeSlider",
+  "published": true,
+  "order": 4,
+  "desktop": {
+    "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1920w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-768w.webp",
+        "width": 768
+      },
+      {
+        "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1280w.webp",
+        "width": 1280
+      },
+      {
+        "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1920w.webp",
+        "width": 1920
+      }
+    ],
+    "width": 1920,
+    "height": 880
+  },
+  "mobile": {
+    "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-720w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-720w.webp",
+        "width": 720
+      }
+    ],
+    "width": 720,
+    "height": 900
+  },
+  "alt": {
+    "vi": "Nhóm leo núi tiến lên đỉnh núi tuyết lúc bình minh",
+    "en": "Climbers ascending a snowy mountain peak at sunrise"
+  },
+  "text": {
+    "vi": {
+      "eyebrow": "Định hướng chất lượng",
+      "title": "Vươn tới đỉnh cao âm thanh",
+      "lead": "Nhà phân phối Agasound tại Việt Nam, showroom Hà Nội, Thanh Hóa, Quảng Trị và TP.HCM.",
+      "cta": {
+        "label": "Liên hệ tư vấn",
+        "href": "/lien-he"
+      }
+    },
+    "en": {
+      "eyebrow": "Quality orientation",
+      "title": "Reaching New Heights in Sound",
+      "lead": "Agasound distributor in Vietnam with showrooms in Hanoi, Thanh Hoa, Quang Tri and Ho Chi Minh City.",
+      "cta": {
+        "label": "Contact us",
+        "href": "/en/contact"
+      }
+    }
+  }
+}

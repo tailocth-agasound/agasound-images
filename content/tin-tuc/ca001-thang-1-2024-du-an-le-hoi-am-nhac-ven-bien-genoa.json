@@ -1,0 +1,174 @@
+{
+  "slug": "ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa",
+  "enSlug": "ca001-january-2024-genoa-s-first-seaside-music-festival",
+  "published": true,
+  "order": 31,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-01-01",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "CA001 tháng 1/2024: Dự án lễ hội âm nhạc ven biển đầu tiên tại Genoa",
+    "en": "CA001 January 2024: Genoa's First Seaside Music Festival"
+  },
+  "h1": {
+    "vi": "CA001 tháng 1/2024: Dự án lễ hội âm nhạc ven biển đầu tiên tại Genoa",
+    "en": "CA001 January 2024: Genoa's First Seaside Music Festival"
+  },
+  "summary": {
+    "vi": "Tạp chí CA001 số tháng 1/2024 giới thiệu dự án lễ hội âm nhạc ven biển đầu tiên tại Genoa (Ý) sử dụng hệ thống loa Outline.",
+    "en": "The January 2024 issue of CA001 featured Genoa's (Italy) first seaside music festival, which used an Outline loudspeaker system."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "dự án",
+      "CA001",
+      "lễ hội âm nhạc"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa-anh-dai-dien.webp",
+      "alt": "CA001 tháng 1/2024: Dự án lễ hội âm nhạc ven biển đầu tiên tại Genoa",
+      "width": 1200,
+      "height": 674,
+      "title": "CA001 1/2024: Lễ hội âm nhạc ven biển Genoa dùng Outline",
+      "caption": "CA001 tháng 1/2024: Dự án lễ hội âm nhạc ven biển đầu tiên tại Genoa (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa-anh-dai-dien.webp",
+      "alt": "CA001 January 2024: Genoa's First Seaside Music Festival",
+      "width": 1200,
+      "height": 674,
+      "title": "CA001 01/2024: Genoa Seaside Music Festival with Outline",
+      "caption": "CA001 January 2024: Genoa's First Seaside Music Festival (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "trang-tap-chi-ca001-thang-1-2024",
+        "text": "Trang tạp chí CA001 tháng 1/2024"
+      }
+    ],
+    "en": [
+      {
+        "id": "ca001-january-2024-magazine-page",
+        "text": "CA001 January 2024 Magazine Page"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Lễ hội âm nhạc ven biển đầu tiên tại Genoa, Ý là một trong các dự án sân khấu ngoài trời sử dụng hệ thống loa Outline, được tạp chí CA001 giới thiệu trong số tháng 1/2024."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa-01.webp",
+        "alt": "CA001 tháng 1/2024: Dự án lễ hội âm nhạc ven biển đầu tiên tại Genoa - ảnh 1",
+        "width": 1276,
+        "height": 1790,
+        "title": "CA001 tháng 1/2024: Dự án lễ hội âm nhạc ven biển đầu tiên tại Genoa",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trang tạp chí CA001 tháng 1/2024",
+        "id": "trang-tap-chi-ca001-thang-1-2024"
+      },
+      {
+        "type": "p",
+        "text": "Trang tạp chí được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "The first seaside music festival in Genoa, Italy is one of the outdoor stage projects using an Outline loudspeaker system, featured in the January 2024 issue of CA001."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa-01.webp",
+        "alt": "CA001 January 2024: Genoa's First Seaside Music Festival - image 1",
+        "width": 1276,
+        "height": 1790,
+        "title": "CA001 January 2024: Genoa's First Seaside Music Festival",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "CA001 January 2024 Magazine Page",
+        "id": "ca001-january-2024-magazine-page"
+      },
+      {
+        "type": "p",
+        "text": "The magazine page is shown below."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 51,
+    "en": 39
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "CA001 1/2024: Lễ hội âm nhạc ven biển Genoa dùng Outline",
+      "metaDescription": "Tạp chí CA001 tháng 1/2024 giới thiệu lễ hội âm nhạc ven biển đầu tiên tại Genoa (Ý), dự án sân khấu ngoài trời sử dụng hệ thống loa Outline.",
+      "focusKeyword": "lễ hội Genoa loa Outline",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 674,
+      "ogImageAlt": "CA001 tháng 1/2024: Dự án lễ hội âm nhạc ven biển đầu tiên tại Genoa",
+      "keywords": [
+        "lễ hội Genoa loa Outline",
+        "Outline",
+        "dự án",
+        "CA001",
+        "lễ hội âm nhạc"
+      ]
+    },
+    "en": {
+      "title": "CA001 01/2024: Genoa Seaside Music Festival with Outline",
+      "metaDescription": "CA001 January 2024 featured the first seaside music festival in Genoa, Italy, an outdoor stage project using an Outline loudspeaker system.",
+      "focusKeyword": "ca001 01/2024",
+      "canonicalPath": "/en/news/publications/ca001-january-2024-genoa-s-first-seaside-music-festival",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 674,
+      "ogImageAlt": "CA001 January 2024: Genoa's First Seaside Music Festival",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/ca001-thang-1-2024-du-an-le-hoi-am-nhac-ven-bien-genoa",
+    "en": "/en/news/publications/ca001-january-2024-genoa-s-first-seaside-music-festival"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/ca001-january-2024-case-genoa-seaside-first-music-festival.html"
+  }
+}

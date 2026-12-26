@@ -1,0 +1,466 @@
+{
+  "slug": "nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound",
+  "enSlug": "major-media-outlets-cover-agasound-staying-on-course-moving-steadily-forward",
+  "published": true,
+  "order": 2,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2026-10-29",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên",
+    "en": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward"
+  },
+  "h1": {
+    "vi": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên",
+    "en": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward"
+  },
+  "summary": {
+    "vi": "Thời gian gần đây, sự phát triển thương hiệu, sản phẩm và các dự án của Agasound (A+) được nhiều cơ quan truyền thông lớn tại Trung Quốc như Sina News, Sohu, Eastmoney đưa tin chi tiết.",
+    "en": "Agasound (A+) brand development, products and projects have recently been covered in detail by major Chinese media outlets including Sina News, Sohu and Eastmoney."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "truyền thông",
+      "thương hiệu"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-anh-dai-dien.webp",
+      "alt": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên",
+      "width": 819,
+      "height": 461,
+      "title": "Truyền thông lớn đưa tin về thương hiệu âm thanh Agasound",
+      "caption": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-anh-dai-dien.webp",
+      "alt": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward",
+      "width": 819,
+      "height": 461,
+      "title": "Major Media Outlets Report on the Agasound Audio Brand",
+      "caption": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "chien-luoc-song-hanh-cua-aga-audio",
+        "text": "Chiến lược song hành của Aga Audio"
+      },
+      {
+        "id": "chat-luong-la-nen-tang-cua-agasound",
+        "text": "Chất lượng là nền tảng của Agasound"
+      },
+      {
+        "id": "danh-muc-san-pham-cho-nhieu-khong-gian",
+        "text": "Danh mục sản phẩm cho nhiều không gian"
+      },
+      {
+        "id": "giai-phap-am-hoc-tron-vong-doi",
+        "text": "Giải pháp âm học trọn vòng đời"
+      }
+    ],
+    "en": [
+      {
+        "id": "aga-audio-s-dual-strategy",
+        "text": "Aga Audio's Dual Strategy"
+      },
+      {
+        "id": "quality-as-the-foundation-of-agasound",
+        "text": "Quality as the Foundation of Agasound"
+      },
+      {
+        "id": "a-product-range-for-many-spaces",
+        "text": "A Product Range for Many Spaces"
+      },
+      {
+        "id": "full-lifecycle-acoustic-solutions",
+        "text": "Full-Lifecycle Acoustic Solutions"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Thời gian gần đây, hàng trăm kênh truyền thông lớn tại Trung Quốc, trong đó có Sina News, Sohu, China Fortune Net, China Economic Report, Global Finance và Eastmoney, đã đưa tin về Agasound (A+), từ chiến lược thương hiệu, nghiên cứu sản phẩm đến các dự án thực tế và hệ sinh thái dịch vụ."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-01.webp",
+        "alt": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên - ảnh 1",
+        "width": 1177,
+        "height": 461,
+        "title": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-02.webp",
+        "alt": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên - ảnh 2",
+        "width": 1280,
+        "height": 905,
+        "title": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-03.webp",
+        "alt": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên - ảnh 3",
+        "width": 1273,
+        "height": 915,
+        "title": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Chiến lược song hành của Aga Audio",
+        "id": "chien-luoc-song-hanh-cua-aga-audio"
+      },
+      {
+        "type": "p",
+        "text": "Song hành hai hướng: Aga Audio vừa làm đại lý cho các thương hiệu quốc tế nổi tiếng, tham gia nhiều dự án lớn và tiếp cận xu hướng âm học thế giới, vừa phát triển thương hiệu riêng Agasound bằng cách tích hợp chuỗi cung ứng toàn cầu và đưa kinh nghiệm kỹ thuật vào sản phẩm."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-04.webp",
+        "alt": "Chiến lược song hành của Aga Audio - ảnh 1",
+        "width": 1201,
+        "height": 913,
+        "title": "Chiến lược song hành của Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-05.webp",
+        "alt": "Chiến lược song hành của Aga Audio - ảnh 2",
+        "width": 744,
+        "height": 558,
+        "title": "Chiến lược song hành của Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-06.webp",
+        "alt": "Chiến lược song hành của Aga Audio - ảnh 3",
+        "width": 1243,
+        "height": 929,
+        "title": "Chiến lược song hành của Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Chất lượng là nền tảng của Agasound",
+        "id": "chat-luong-la-nen-tang-cua-agasound"
+      },
+      {
+        "type": "p",
+        "text": "Chất lượng là nền tảng: mọi khâu từ nghiên cứu, thiết kế, chọn vật liệu, sản xuất đến kiểm tra thành phẩm đều được kiểm soát theo tiêu chuẩn. Hãng có hệ thống chứng nhận quản lý và nhiều bằng sáng chế kỹ thuật, với quan điểm thông số trên giấy chỉ là điểm khởi đầu, còn công trình thực tế mới là thước đo cuối cùng."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-07.webp",
+        "alt": "Chất lượng là nền tảng của Agasound - ảnh 1",
+        "width": 1060,
+        "height": 896,
+        "title": "Chất lượng là nền tảng của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-08.webp",
+        "alt": "Chất lượng là nền tảng của Agasound - ảnh 2",
+        "width": 863,
+        "height": 868,
+        "title": "Chất lượng là nền tảng của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-09.webp",
+        "alt": "Chất lượng là nền tảng của Agasound - ảnh 3",
+        "width": 671,
+        "height": 503,
+        "title": "Chất lượng là nền tảng của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Danh mục sản phẩm cho nhiều không gian",
+        "id": "danh-muc-san-pham-cho-nhieu-khong-gian"
+      },
+      {
+        "type": "p",
+        "text": "Danh mục sản phẩm phủ rộng nhiều không gian: line array cho địa điểm lớn, phòng giải trí, không gian thương mại, du lịch văn hóa, sự kiện lưu động và loa kiểm âm chuyên nghiệp. Hãng có hơn ba mươi năm tích lũy kinh nghiệm và hơn mười năm xây dựng thương hiệu."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-10.webp",
+        "alt": "Danh mục sản phẩm cho nhiều không gian - ảnh 1",
+        "width": 755,
+        "height": 707,
+        "title": "Danh mục sản phẩm cho nhiều không gian",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-11.webp",
+        "alt": "Danh mục sản phẩm cho nhiều không gian - ảnh 2",
+        "width": 803,
+        "height": 623,
+        "title": "Danh mục sản phẩm cho nhiều không gian",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-12.webp",
+        "alt": "Danh mục sản phẩm cho nhiều không gian - ảnh 3",
+        "width": 871,
+        "height": 923,
+        "title": "Danh mục sản phẩm cho nhiều không gian",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Giải pháp âm học trọn vòng đời",
+        "id": "giai-phap-am-hoc-tron-vong-doi"
+      },
+      {
+        "type": "p",
+        "text": "Về dịch vụ, Agasound định vị là nhà cung cấp giải pháp âm học trọn vòng đời: khảo sát âm trường, thiết kế theo yêu cầu, lắp đặt, căn chỉnh và hỗ trợ vận hành, vì mỗi khâu đều ảnh hưởng đến chất lượng âm thanh cuối cùng."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-13.webp",
+        "alt": "Giải pháp âm học trọn vòng đời - ảnh 1",
+        "width": 854,
+        "height": 851,
+        "title": "Giải pháp âm học trọn vòng đời",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Hundreds of major Chinese media channels, including Sina News, Sohu, China Fortune Net, China Economic Report, Global Finance and Eastmoney, have recently reported on Agasound (A+), from brand strategy and product research to real projects and its service ecosystem."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-01.webp",
+        "alt": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward - image 1",
+        "width": 1177,
+        "height": 461,
+        "title": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-02.webp",
+        "alt": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward - image 2",
+        "width": 1280,
+        "height": 905,
+        "title": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-03.webp",
+        "alt": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward - image 3",
+        "width": 1273,
+        "height": 915,
+        "title": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Aga Audio's Dual Strategy",
+        "id": "aga-audio-s-dual-strategy"
+      },
+      {
+        "type": "p",
+        "text": "Two parallel paths: Aga Audio distributes well-known international brands, takes part in major projects and follows global acoustic trends, while developing its own Agasound brand by integrating the global supply chain and building engineering experience into its products."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-04.webp",
+        "alt": "Aga Audio's Dual Strategy - image 1",
+        "width": 1201,
+        "height": 913,
+        "title": "Aga Audio's Dual Strategy",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-05.webp",
+        "alt": "Aga Audio's Dual Strategy - image 2",
+        "width": 744,
+        "height": 558,
+        "title": "Aga Audio's Dual Strategy",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-06.webp",
+        "alt": "Aga Audio's Dual Strategy - image 3",
+        "width": 1243,
+        "height": 929,
+        "title": "Aga Audio's Dual Strategy",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Quality as the Foundation of Agasound",
+        "id": "quality-as-the-foundation-of-agasound"
+      },
+      {
+        "type": "p",
+        "text": "Quality is the foundation: every step from research, design and material selection to production and final inspection is controlled to standard. The company holds management system certifications and many technical patents, and believes that specifications on paper are only the starting point, while real installations are the final measure."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-07.webp",
+        "alt": "Quality as the Foundation of Agasound - image 1",
+        "width": 1060,
+        "height": 896,
+        "title": "Quality as the Foundation of Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-08.webp",
+        "alt": "Quality as the Foundation of Agasound - image 2",
+        "width": 863,
+        "height": 868,
+        "title": "Quality as the Foundation of Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-09.webp",
+        "alt": "Quality as the Foundation of Agasound - image 3",
+        "width": 671,
+        "height": 503,
+        "title": "Quality as the Foundation of Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "A Product Range for Many Spaces",
+        "id": "a-product-range-for-many-spaces"
+      },
+      {
+        "type": "p",
+        "text": "The product range covers many spaces: line arrays for large venues, entertainment rooms, commercial spaces, cultural tourism, touring events and professional monitors. The company has more than thirty years of accumulated experience and more than ten years of brand building."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-10.webp",
+        "alt": "A Product Range for Many Spaces - image 1",
+        "width": 755,
+        "height": 707,
+        "title": "A Product Range for Many Spaces",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-11.webp",
+        "alt": "A Product Range for Many Spaces - image 2",
+        "width": 803,
+        "height": 623,
+        "title": "A Product Range for Many Spaces",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-12.webp",
+        "alt": "A Product Range for Many Spaces - image 3",
+        "width": 871,
+        "height": 923,
+        "title": "A Product Range for Many Spaces",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Full-Lifecycle Acoustic Solutions",
+        "id": "full-lifecycle-acoustic-solutions"
+      },
+      {
+        "type": "p",
+        "text": "On the service side, Agasound positions itself as a full-lifecycle acoustic solutions provider: acoustic surveys, custom design, installation, tuning and operational support, because every step affects the final sound quality."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-13.webp",
+        "alt": "Full-Lifecycle Acoustic Solutions - image 1",
+        "width": 854,
+        "height": 851,
+        "title": "Full-Lifecycle Acoustic Solutions",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 13,
+  "wordCount": {
+    "vi": 312,
+    "en": 215
+  },
+  "readingMinutes": {
+    "vi": 2,
+    "en": 2
+  },
+  "seo": {
+    "vi": {
+      "title": "Truyền thông lớn đưa tin về thương hiệu âm thanh Agasound",
+      "metaDescription": "Sina News, Sohu và hàng trăm kênh truyền thông đưa tin về Agasound (A+): chiến lược song hành, chất lượng sản phẩm và giải pháp âm học trọn vòng đời.",
+      "focusKeyword": "thương hiệu âm thanh Agasound",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-anh-dai-dien.webp",
+      "ogImageWidth": 819,
+      "ogImageHeight": 461,
+      "ogImageAlt": "Nhiều cơ quan truyền thông lớn đưa tin về Agasound: Giữ vững định hướng, bền bỉ tiến lên",
+      "keywords": [
+        "thương hiệu âm thanh Agasound",
+        "Agasound",
+        "truyền thông",
+        "thương hiệu"
+      ]
+    },
+    "en": {
+      "title": "Major Media Outlets Report on the Agasound Audio Brand",
+      "metaDescription": "Sina News, Sohu and hundreds of media outlets covered Agasound (A+): its dual strategy, product quality and full-lifecycle acoustic solutions.",
+      "focusKeyword": "major media outlets report on the agasound audio b",
+      "canonicalPath": "/en/news/news-events/major-media-outlets-cover-agasound-staying-on-course-moving-steadily-forward",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound-anh-dai-dien.webp",
+      "ogImageWidth": 819,
+      "ogImageHeight": 461,
+      "ogImageAlt": "Major Media Outlets Cover Agasound: Staying on Course, Moving Steadily Forward",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/nhieu-co-quan-truyen-thong-lon-dua-tin-ve-agasound",
+    "en": "/en/news/news-events/major-media-outlets-cover-agasound-staying-on-course-moving-steadily-forward"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/gaining-industry-attention-several-leading-media-outlets-report-on-aijia-audio-staying-true-to-our-original-vision-pressing-on-without-hesitation.html"
+  }
+}

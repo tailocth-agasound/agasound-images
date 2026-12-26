@@ -1,0 +1,262 @@
+{
+  "slug": "bo-trung-tam-hoi-thao-agasound-m-450a",
+  "enSlug": "agasound-m-450a-conference-central-unit",
+  "published": true,
+  "order": 127,
+  "category": "micro",
+  "enCategory": "microphones",
+  "series": "micro-hoi-thao",
+  "enSeries": "conference-microphones",
+  "seriesName": {
+    "vi": "Micro hội thảo",
+    "en": "Conference Microphones"
+  },
+  "model": "M-450A",
+  "name": {
+    "vi": "Bộ trung tâm hội thảo Agasound M-450A",
+    "en": "Agasound M-450A Conference Central Unit"
+  },
+  "type": {
+    "en": "Conference Central Unit"
+  },
+  "url": {
+    "vi": "/san-pham/micro/bo-trung-tam-hoi-thao-agasound-m-450a",
+    "en": "/en/products/microphones/agasound-m-450a-conference-central-unit"
+  },
+  "alternate": {
+    "vi": "/san-pham/micro/bo-trung-tam-hoi-thao-agasound-m-450a",
+    "en": "/en/products/microphones/agasound-m-450a-conference-central-unit"
+  },
+  "productSeries": {
+    "slug": "conference-series",
+    "name": "Conference Series"
+  },
+  "images": {
+    "cover": {
+      "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20trung%20t%C3%A2m%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450A/bo-trung-tam-hoi-thao-agasound-m-450a.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20trung%20t%C3%A2m%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450A/bo-trung-tam-hoi-thao-agasound-m-450a-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20trung%20t%C3%A2m%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450A/bo-trung-tam-hoi-thao-agasound-m-450a-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20trung%20t%C3%A2m%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450A/bo-trung-tam-hoi-thao-agasound-m-450a.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ trung tâm hội thảo Agasound M-450A chính hãng",
+        "en": "Genuine Agasound M-450A Conference Central Unit"
+      },
+      "title": {
+        "vi": "Bộ trung tâm hội thảo Agasound M-450A",
+        "en": "Agasound M-450A Conference Central Unit"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound conference central unit for meeting rooms, halls and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "M-450A là bộ điều khiển trung tâm của hệ thống hội thảo có dây M-450. Máy kết nối tối đa 60 micro bằng cáp mạng Cat6 dài 20 m, tối đa 128 micro khi thêm bộ cấp nguồn mở rộng, và tới 1200 micro khi đấu nối tiếp các bộ mở rộng. Có 4 cổng RJ45, micro nối tiếp kiểu “tay nắm tay”, cắm rút nóng, hỗ trợ cấp nguồn vòng để hệ thống ổn định hơn. Màn hình cảm ứng 5 inch giúp chỉnh thông số trực quan. DSP xử lý EQ 32 băng và giảm ồn, chống hú hiệu quả. Máy hỗ trợ các chế độ FIFO, thường, tự do, đăng ký phát biểu và kích hoạt bằng giọng nói; giới hạn 1-6 người nói cùng lúc (chủ tọa không giới hạn), điểm danh, biểu quyết, bám camera tự động, ghi âm ra USB và họp từ xa qua bộ ghép điện thoại. Vỏ kim loại 2U lắp rack 19 inch.",
+    "en": "M-450A is the central controller of the M-450 wired conference system. It connects up to 60 units over 20 m Cat6 cable, up to 128 with an extension power supply, and up to 1200 by daisy-chaining extension units. Four RJ45 ports feed units connected hand-in-hand with hot-plug support and loop power for greater reliability. A 5-inch capacitive touchscreen makes adjustment intuitive. A DSP provides 32-band EQ and noise reduction to suppress feedback effectively. It supports FIFO, normal, free, request and voice-activated modes, limits of 1 to 6 simultaneous speakers (chairperson unlimited), sign-in, voting, automatic camera tracking, USB recording and remote meetings via a telephone coupler. Housed in a 2U metal 19-inch rack chassis."
+  },
+  "features": [
+    {
+      "vi": "Kết nối 60 micro, mở rộng tới 1200 micro",
+      "en": "60 units, expandable to 1200"
+    },
+    {
+      "vi": "Cáp mạng Cat6, nối tiếp, cắm rút nóng",
+      "en": "Cat6 daisy-chain with hot plug"
+    },
+    {
+      "vi": "Màn hình cảm ứng 5 inch, DSP EQ 32 băng",
+      "en": "5-inch touchscreen, 32-band DSP EQ"
+    },
+    {
+      "vi": "Biểu quyết, điểm danh, bám camera, ghi âm USB",
+      "en": "Voting, sign-in, camera tracking, USB recording"
+    },
+    {
+      "vi": "Hợp hội trường, phòng họp lớn, cơ quan nhà nước",
+      "en": "For halls, large meeting rooms and government venues"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ trung tâm hội thảo có dây",
+        "en": "Wired conference central unit"
+      }
+    },
+    {
+      "label": {
+        "vi": "Số micro kết nối",
+        "en": "Unit capacity"
+      },
+      "value": {
+        "vi": "60 (cáp Cat6 20 m); 128 với bộ cấp nguồn mở rộng; tối đa 1200 qua bộ mở rộng",
+        "en": "60 (20 m Cat6); 128 with extension power; up to 1200 via extension units"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối micro",
+        "en": "Unit ports"
+      },
+      "value": {
+        "vi": "4 × RJ45",
+        "en": "4 × RJ45"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "Cảm ứng điện dung 5 inch",
+        "en": "5-inch capacitive touchscreen"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ ra âm thanh",
+        "en": "Audio outputs"
+      },
+      "value": {
+        "vi": "2 ngõ ra kênh gốc; 2 ngõ ra XLR chuẩn",
+        "en": "2 original-signal outputs; 2 standard XLR outputs"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "110 V / 220 V",
+        "en": "110 V / 220 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power"
+      },
+      "value": {
+        "vi": "Tĩnh 10 W; tối đa 150 W; ≤ 40 W / 24 V mỗi nhánh",
+        "en": "10 W idle; 150 W max; ≤ 40 W / 24 V per branch"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "30 Hz-16 kHz",
+        "en": "30 Hz-16 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu",
+        "en": "Signal-to-noise ratio"
+      },
+      "value": {
+        "vi": "> 80 dB",
+        "en": "> 80 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài",
+        "en": "Harmonic distortion"
+      },
+      "value": {
+        "vi": "< 0,5%",
+        "en": "< 0.5%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Suy giảm xuyên âm (1 kHz)",
+        "en": "Crosstalk attenuation (1 kHz)"
+      },
+      "value": {
+        "vi": "> 50 dB",
+        "en": "> 50 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vỏ máy",
+        "en": "Chassis"
+      },
+      "value": {
+        "vi": "Kim loại 2U, rack 19 inch",
+        "en": "2U metal, 19-inch rack"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ trung tâm hội thảo Agasound M-450A chính hãng | Agasound",
+      "metaDescription": "Bộ trung tâm hội thảo Agasound M-450A chính hãng, phù hợp phòng họp, hội trường, hội nghị. Xem ảnh, thông số kỹ thuật và nhận báo giá.",
+      "focusKeyword": "bộ trung tâm hội thảo agasound m-450a",
+      "canonicalPath": "/san-pham/micro/bo-trung-tam-hoi-thao-agasound-m-450a",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/B%E1%BB%99%20trung%20t%C3%A2m%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450A/bo-trung-tam-hoi-thao-agasound-m-450a.webp"
+    },
+    "en": {
+      "title": "Agasound M-450A Conference Central Unit | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound M-450A Conference Central Unit for meeting rooms, halls and conferences. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound m-450a conference central unit",
+      "canonicalPath": "/en/products/microphones/agasound-m-450a-conference-central-unit",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/B%E1%BB%99%20trung%20t%C3%A2m%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450A/bo-trung-tam-hoi-thao-agasound-m-450a.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "M-450A là bộ điều khiển trung tâm của hệ thống hội thảo có dây M-450. Máy kết nối tối đa 60 micro bằng cáp mạng Cat6 dài 20 m, tối đa 128 micro khi thêm...",
+        "en": "M-450A is the central controller of the M-450 wired conference system. It connects up to 60 units over 20 m Cat6 cable, up to 128 with an extension power..."
+      }
+    }
+  },
+  "contentCategory": "micro",
+  "hasContentEntry": true,
+  "contentModel": "M-450A",
+  "contentSource": "https://en.agasound.com/products-detail/m-450a.html",
+  "source": "https://en.agasound.com/products-detail/m-450a.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Kết nối tới 60 micro bằng cáp mạng Cat6 (128 khi thêm bộ cấp nguồn mở rộng), màn hình cảm ứng 5 inch",
+      "Hệ thống micro hội thảo cho phòng họp, hội trường",
+      "Micro tụ định hướng, tiếng nói rõ",
+      "Hỗ trợ chế độ phát biểu của chủ toạ và đại biểu"
+    ],
+    "en": [
+      "Connects up to 60 units over Cat6 cable (128 with extension power), 5-inch touchscreen",
+      "Conference microphone system for meeting rooms and halls",
+      "Directional condenser capsule for clear speech",
+      "Chairman and delegate speaking modes"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [],
+    "en": []
+  }
+}

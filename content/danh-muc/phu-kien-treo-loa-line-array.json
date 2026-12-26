@@ -1,0 +1,26 @@
+{
+  "key": "phu-kien-treo-loa-line-array",
+  "published": true,
+  "order": 20,
+  "parent": "phu-kien",
+  "vi": {
+    "path": "/san-pham/phu-kien/phu-kien-treo-loa-line-array",
+    "seo": {
+      "title": "Khung treo loa line array Agasound chính hãng | Agasound",
+      "metaDescription": "Khung treo, khung chữ T và pát nối chính hãng cho loa line array Agasound Aline, Dline: treo hoặc kê chồng an toàn, đúng góc ghép. Xem tải trọng, kích thước.",
+      "canonicalPath": "/san-pham/phu-kien/phu-kien-treo-loa-line-array"
+    },
+    "h1": "Phụ kiện treo loa line array Agasound",
+    "intro": "Khung treo, khung chữ T và pát nối được sản xuất đồng bộ với từng dòng loa line array và loa matrix Agasound, giúp treo hoặc kê chồng an toàn, đúng góc ghép thiết kế. Mỗi trang ghi rõ loa tương thích và số thùng tối đa."
+  },
+  "en": {
+    "path": "/en/products/accessories/line-array-rigging",
+    "seo": {
+      "title": "Agasound Line Array Rigging – Frames, T-Bars, Brackets",
+      "metaDescription": "Genuine flying frames, T-bars and brackets for Agasound Aline and Dline line arrays: safe flown or stacked rigging at designed angles. See load and dimensions.",
+      "canonicalPath": "/en/products/accessories/line-array-rigging"
+    },
+    "h1": "Agasound Line Array Rigging",
+    "intro": "Flying frames, T-bars and brackets are built to match each Agasound line array and matrix range for safe flown or stacked rigging at the designed angles. Each page lists compatible speakers and maximum cabinet counts."
+  }
+}

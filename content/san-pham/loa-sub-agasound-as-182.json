@@ -1,0 +1,349 @@
+{
+  "slug": "loa-sub-agasound-as-182",
+  "enSlug": "agasound-as-182-subwoofer",
+  "published": true,
+  "order": 15,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "AS-182",
+  "name": {
+    "vi": "Loa siêu trầm (sub) Agasound AS-182",
+    "en": "Agasound AS-182 Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-182",
+    "en": "/en/products/speakers/subwoofers/agasound-as-182-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-182",
+    "en": "/en/products/speakers/subwoofers/agasound-as-182-subwoofer"
+  },
+  "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-182/loa-sub-agasound-as-182.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-182/loa-sub-agasound-as-182-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-182/loa-sub-agasound-as-182-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-182/loa-sub-agasound-as-182.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-182 chính hãng",
+        "en": "Genuine Agasound AS-182 Subwoofer"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-182",
+        "en": "Agasound AS-182 Subwoofer"
+      }
+    },
+    "feature": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-182/loa-sub-agasound-as-182-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-182 - tính năng nổi bật",
+        "en": "Agasound AS-182 Subwoofer - key features"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-182 - tính năng nổi bật",
+        "en": "Agasound AS-182 Subwoofer - key features"
+      }
+    },
+    "spec": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-182/loa-sub-agasound-as-182-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-182 - thông số kỹ thuật",
+        "en": "Agasound AS-182 Subwoofer - specifications"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-182 - thông số kỹ thuật",
+        "en": "Agasound AS-182 Subwoofer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for karaoke, bars and halls that need tight, deep bass."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AS-182 là loa sub đôi 18 inch đề cao tính thực dụng và hiệu quả chi phí. Thùng bass-reflex được tối ưu âm học giúp tăng lượng trầm và độ sâu. Loa dùng 2 củ trầm 18 inch hành trình dài đặt riêng, mỗi củ công suất danh định 2000W, cho tiếng trầm ổn định và tin cậy. Thùng gỗ bạch dương có gia cường, kiểm soát rung và méo màu tiếng. Phù hợp phòng tiệc, câu lạc bộ, hội trường đa năng và các mô hình kinh doanh giải trí cần hệ thống trầm đầy đặn với ngân sách hợp lý.",
+    "en": "AS-182 is a dual 18-inch subwoofer focused on practicality and value. Its acoustically optimized bass-reflex cabinet increases low-frequency output and extension. Two custom 18-inch long-excursion woofers, each rated at 2000W, provide stable and reliable bass. The braced birch plywood cabinet controls vibration and coloration. Designed for party rooms, clubs, multi-purpose halls and other budget-conscious entertainment venues that need a full-sounding low end."
+  },
+  "features": [
+    {
+      "vi": "2 củ trầm 18 inch, mỗi củ công suất danh định 2000W",
+      "en": "Two 18-inch woofers, each rated at 2000W"
+    },
+    {
+      "vi": "Bass-reflex tối ưu, trầm sâu và nhiều lực",
+      "en": "Optimized bass-reflex for deep, powerful bass"
+    },
+    {
+      "vi": "Hiệu quả chi phí cho mô hình kinh doanh giải trí",
+      "en": "Strong value for entertainment venues"
+    },
+    {
+      "vi": "Gỗ bạch dương có gia cường, giảm rung",
+      "en": "Braced birch plywood to control vibration"
+    },
+    {
+      "vi": "Thùng sơn xanh đậm thân thiện môi trường, có bản chống nước theo yêu cầu",
+      "en": "Dark green eco-friendly finish, waterproof version available"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Siêu trầm đảo pha",
+        "en": "Phase-inverted subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 2 × 18″ (457 mm), cuộn dây 4″ (100 mm)",
+        "en": "LF: 2 × 18″ (457 mm), 4″ (100 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "41-200 Hz",
+        "en": "41-200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "101 dB",
+        "en": "101 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "134 dB AES / 140 dB đỉnh",
+        "en": "134 dB AES / 140 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "4 Ω",
+        "en": "4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "2000 W AES / 8000 W đỉnh",
+        "en": "2000 W AES / 8000 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "2400 W-3000 W@4 Ω",
+        "en": "2400 W-3000 W@4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤150",
+        "en": "≤150"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "560 × 1066 × 780 mm",
+        "en": "560 × 1066 × 780 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "675 × 1175 × 895 mm",
+        "en": "675 × 1175 × 895 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "79 kg",
+        "en": "79 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "85 kg",
+        "en": "85 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "Không",
+        "en": "No"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Không",
+        "en": "No"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Ghép với loa full hoặc loa trung-cao, dùng cho biểu diễn lưu động và lắp đặt cố định",
+        "en": "Pairs with full-range or mid-high speakers for touring and fixed installations"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa siêu trầm (sub) Agasound AS-182 chính hãng | Agasound",
+      "metaDescription": "Loa siêu trầm (sub) Agasound AS-182 chính hãng, dùng cho karaoke, bar, hội trường cần tiếng trầm chắc, sâu. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa siêu trầm agasound as-182",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-182",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-182/loa-sub-agasound-as-182.webp"
+    },
+    "en": {
+      "title": "Agasound AS-182 Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AS-182 Subwoofer for karaoke, bars and halls that need tight, deep bass. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound as-182 subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-as-182-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-182/loa-sub-agasound-as-182.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AS-182 là loa sub đôi 18 inch đề cao tính thực dụng và hiệu quả chi phí. Thùng bass-reflex được tối ưu âm học giúp tăng lượng trầm và độ sâu.",
+        "en": "AS-182 is a dual 18-inch subwoofer focused on practicality and value. Its acoustically optimized bass-reflex cabinet increases low-frequency output and..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AS-182",
+  "contentSource": "https://en.agasound.com/products-detail/as-182.html",
+  "source": "lenh-11"
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "southern-livehouse",
+  "enSlug": "southern-livehouse",
+  "published": true,
+  "order": 9,
+  "category": "bar",
+  "enCategory": "bars",
+  "enCategoryName": "Bar & Club",
+  "date": "2026-04-02",
+  "title": {
+    "vi": "Southern Livehouse",
+    "en": "Southern livehouse"
+  },
+  "h1": {
+    "vi": "Southern Livehouse",
+    "en": "Southern livehouse"
+  },
+  "location": {
+    "vi": "Trung Quốc",
+    "en": "China"
+  },
+  "summary": {
+    "vi": "Southern Livehouse là dự án bar và club tại Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình.",
+    "en": "Southern livehouse is a bar and club project in China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/bar/southern-livehouse/southern-livehouse-01.webp",
+    "du-an/bar/southern-livehouse/southern-livehouse-02.webp",
+    "du-an/bar/southern-livehouse/southern-livehouse-03.webp",
+    "du-an/bar/southern-livehouse/southern-livehouse-04.webp",
+    "du-an/bar/southern-livehouse/southern-livehouse-05.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Southern Livehouse - dự án âm thanh Agasound",
+    "en": "Southern livehouse - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Southern Livehouse - hệ thống âm thanh Agasound, ảnh 1",
+      "Southern Livehouse - hệ thống âm thanh Agasound, ảnh 2",
+      "Southern Livehouse - hệ thống âm thanh Agasound, ảnh 3",
+      "Southern Livehouse - hệ thống âm thanh Agasound, ảnh 4",
+      "Southern Livehouse - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "Southern livehouse - Agasound sound system, photo 1",
+      "Southern livehouse - Agasound sound system, photo 2",
+      "Southern livehouse - Agasound sound system, photo 3",
+      "Southern livehouse - Agasound sound system, photo 4",
+      "Southern livehouse - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Southern Livehouse là dự án bar và club tại Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình bar, club",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-bar-club"
+      },
+      {
+        "type": "p",
+        "text": "Bar và club cần áp suất âm lớn, tiếng trầm sâu và lực, vùng phủ đều trên sàn nhảy, đồng thời hạn chế âm thanh lọt ra ngoài. Hệ thống thường kết hợp loa line array hoặc loa full công suất lớn, loa siêu trầm, bộ xử lý tín hiệu và cục đẩy có dự phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình bar, club? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Southern livehouse is a bar and club project in China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Bars and clubs",
+        "id": "audio-requirements-for-bars-and-clubs"
+      },
+      {
+        "type": "p",
+        "text": "Bars and clubs need high sound pressure, deep and punchy bass, even coverage across the dance floor and limited sound leakage outside. Systems typically combine line arrays or high-power full-range speakers, subwoofers, signal processors and amplifiers with redundancy."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for bars and clubs? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Southern Livehouse",
+      "metaDescription": "Southern Livehouse (Trung Quốc): dự án bar và club sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh bar",
+      "canonicalPath": "/du-an/bar/southern-livehouse",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/southern-livehouse/southern-livehouse-01.webp"
+    },
+    "en": {
+      "title": "Southern livehouse | Agasound Project",
+      "metaDescription": "Southern livehouse (China): a bar and club project using an Agasound sound system. See 5 real photos and get advice on a similar solution.",
+      "focusKeyword": "bars sound system",
+      "canonicalPath": "/en/projects/bars/southern-livehouse",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/southern-livehouse/southern-livehouse-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/bar/southern-livehouse",
+    "en": "/en/projects/bars/southern-livehouse"
+  },
+  "enSource": "https://en.agasound.com/projects-detail/southern-livehouse.html"
+}

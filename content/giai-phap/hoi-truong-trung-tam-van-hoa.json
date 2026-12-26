@@ -1,0 +1,56 @@
+{
+  "slug": "hoi-truong-trung-tam-van-hoa",
+  "enSlug": "auditoriums-cultural-centers",
+  "published": true,
+  "order": 3,
+  "name": {
+    "vi": "Hội trường & trung tâm văn hoá",
+    "en": "Auditoriums & Cultural Centers"
+  },
+  "title": {
+    "vi": "Giải pháp âm thanh Hội trường & trung tâm văn hoá",
+    "en": "Sound Solutions for Auditoriums & Cultural Centers"
+  },
+  "alt": {
+    "vi": "Giải pháp âm thanh hội trường và trung tâm văn hóa – hệ thống loa Agasound",
+    "en": "Sound solution for auditoriums and cultural centers - Agasound loudspeaker system"
+  },
+  "image": "giai-phap/giai-phap-am-thanh-hoi-truong-trung-tam-van-hoa-1200w.webp",
+  "width": 1200,
+  "height": 800,
+  "srcset": [
+    {
+      "w": 480,
+      "src": "giai-phap/giai-phap-am-thanh-hoi-truong-trung-tam-van-hoa-480w.webp"
+    },
+    {
+      "w": 800,
+      "src": "giai-phap/giai-phap-am-thanh-hoi-truong-trung-tam-van-hoa-800w.webp"
+    },
+    {
+      "w": 1200,
+      "src": "giai-phap/giai-phap-am-thanh-hoi-truong-trung-tam-van-hoa-1200w.webp"
+    }
+  ],
+  "kb": {
+    "480": 13,
+    "800": 27,
+    "1200": 46
+  },
+  "sourceProject": {
+    "vi": {
+      "slug": "nha-hat-an-khang-thuoc-cuc-duong-sat-thiem-tay",
+      "title": "Nhà hát An Khang thuộc Cục Đường sắt Thiểm Tây",
+      "category": "co-quan-doanh-nghiep",
+      "url": "/du-an/co-quan-doanh-nghiep/nha-hat-an-khang-thuoc-cuc-duong-sat-thiem-tay"
+    },
+    "en": {
+      "slug": "ankang-theater-of-the-shaanxi-railway-bureau",
+      "title": "Ankang Theater of the Shaanxi Railway Bureau",
+      "category": "government-corporate",
+      "url": "/en/projects/government-corporate/ankang-theater-of-the-shaanxi-railway-bureau"
+    }
+  },
+  "enCaption": "Photo: project Ankang Theater of the Shaanxi Railway Bureau",
+  "enUrl": "/en/solutions/auditoriums-cultural-centers"
+}

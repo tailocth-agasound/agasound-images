@@ -1,0 +1,434 @@
+{
+  "slug": "loa-full-agasound-ex-10plus",
+  "enSlug": "agasound-ex-10plus-full-range-speaker",
+  "published": true,
+  "order": 168,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "EX-10Plus",
+  "name": {
+    "vi": "Loa full Agasound EX-10Plus",
+    "en": "Agasound EX-10Plus Full-Range Speaker"
+  },
+  "type": {
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ex-10plus",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ex-10plus-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ex-10plus",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ex-10plus-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "ex-series",
+    "name": "EX Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20EX-10Plus/loa-full-agasound-ex-10plus.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20EX-10Plus/loa-full-agasound-ex-10plus-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20EX-10Plus/loa-full-agasound-ex-10plus-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20EX-10Plus/loa-full-agasound-ex-10plus.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound EX-10Plus chính hãng",
+        "en": "Genuine Agasound EX-10Plus Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound EX-10Plus",
+        "en": "Agasound EX-10Plus Full-Range Speaker"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, meeting rooms, halls and bars."
+  },
+  "video": [],
+  "overview": {
+    "vi": "EX-10Plus là loa full thụ động 10 inch, 2 đường tiếng, dùng củ trầm 10 inch cuộn dây 2,5 inch (65 mm) và củ treble họng 1 inch cuộn dây 1,4 inch (34 mm). Đáp tuyến 58-20.000 Hz, góc phủ 100° x 70° với họng xoay được, độ nhạy 95 dB, công suất 600W chương trình / 1200W đỉnh. Thùng gỗ bạch dương nhiều lớp, sơn xanh đậm, có bản chống nước IP55 theo yêu cầu. Loa có điểm treo M8, dễ lắp treo tường hoặc treo trần. Phù hợp karaoke, hội trường.",
+    "en": "EX-10Plus is a 10-inch two-way passive full-range loudspeaker with a 10-inch woofer (2.5-inch (65 mm) voice coil) and a 1-inch-exit HF driver (1.4-inch (34 mm) voice coil). Frequency response is 58-20.000 Hz, coverage 100° x 70° with a rotatable horn, sensitivity 95 dB and power 600W program / 1200W peak. The multi-layer birch plywood cabinet has a dark green finish, with an optional IP55 version. M8 rigging points allow easy wall or ceiling mounting. Suited to karaoke, halls."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 10 inch, treble cuộn dây 1,4 inch (34 mm)",
+      "en": "10-inch woofer, HF driver with 1.4-inch (34 mm) voice coil"
+    },
+    {
+      "vi": "Công suất 600W chương trình / 1200W đỉnh",
+      "en": "Power: 600W program / 1200W peak"
+    },
+    {
+      "vi": "Góc phủ 100° x 70°, họng xoay được",
+      "en": "100° x 70° coverage, rotatable horn"
+    },
+    {
+      "vi": "Điểm treo M8, lắp tường hoặc trần",
+      "en": "M8 rigging points for wall or ceiling mounting"
+    },
+    {
+      "vi": "Hợp karaoke",
+      "en": "For karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 10″ (260 mm), cuộn dây 2,5″ (65 mm)\nTreble: 1 × 1″ (25 mm họng), cuộn dây 1,4″ (34 mm)",
+        "en": "LF: 1 × 10″ (260 mm), 2.5″ (65 mm) voice coil\nHF: 1 × 1″ (25 mm exit), 1.4″ (34 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "58-20000 Hz",
+        "en": "58-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "100° ngang × 70° dọc (xoay được)",
+        "en": "100° H × 70° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "95 dB",
+        "en": "95 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "124 dB chương trình / 127 dB đỉnh",
+        "en": "124 dB program / 127 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "600 W chương trình / 1200 W đỉnh",
+        "en": "600 W program / 1200 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "500 W-700 W@8 Ω",
+        "en": "500 W-700 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1600 Hz",
+        "en": "1600 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "527 × 306 × 353 mm",
+        "en": "527 × 306 × 353 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "600 × 380 × 420 mm",
+        "en": "600 × 380 × 420 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "15,6 kg",
+        "en": "15.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "17,4 kg",
+        "en": "17.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép hình thoi, lót mút lọt âm",
+        "en": "Diamond-pattern steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "17 điểm treo ren M8",
+        "en": "17* M8 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim φ35 mm",
+        "en": "φ35 mm alloy pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Karaoke cao cấp, karaoke kinh doanh, phòng tiệc karaoke, phòng họp, hội trường đa năng, bar",
+        "en": "High-end KTV, commercial KTV, KTV party rooms, conference rooms, multi-function halls, bars"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound EX-10Plus chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound EX-10Plus chính hãng: công suất 600W program / 1200W peak. Phù hợp karaoke, phòng họp, hội trường, bar. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound ex-10plus",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-ex-10plus",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20EX-10Plus/loa-full-agasound-ex-10plus.webp"
+    },
+    "en": {
+      "title": "Agasound EX-10Plus Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound EX-10Plus Full-Range Speaker: power handling 600W program / 1200W peak. View specifications and request a quote.",
+      "focusKeyword": "agasound ex-10plus full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-ex-10plus-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20EX-10Plus/loa-full-agasound-ex-10plus.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "EX-10Plus là loa full thụ động 10 inch, 2 đường tiếng, dùng củ trầm 10 inch cuộn dây 2,5 inch (65 mm) và củ treble họng 1 inch cuộn dây 1,4 inch (34 mm).",
+        "en": "EX-10Plus is a 10-inch two-way passive full-range loudspeaker with a 10-inch woofer (2.5-inch (65 mm) voice coil) and a 1-inch-exit HF driver (1.4-inch..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "EX-10Plus",
+  "contentSource": "https://en.agasound.com/products-detail/ex-10plus.html",
+  "source": "https://en.agasound.com/products-detail/ex-10plus.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 600W program / 1200W peak",
+      "Loa full 2 đường tiếng thụ động cho karaoke và hội trường",
+      "Thùng gỗ bạch dương nhiều lớp, sơn xanh đậm, có bản chống nước IP55 theo yêu cầu",
+      "Họng loa xoay được, có điểm treo M8"
+    ],
+    "en": [
+      "Power handling 600W program / 1200W peak",
+      "Passive 2-way full-range speaker for karaoke and halls",
+      "Multi-layer birch plywood, dark green finish, IP55 version on request",
+      "Rotatable horn, M8 rigging points"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "LF:1×10″(260mm)/2,5″(65mm) cuộn dây; HF:1×1″(25mm) họng/1,4″(34mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "58-20000Hz"
+      },
+      {
+        "label": "Góc phủ",
+        "value": "100°H×70°V (xoay được)"
+      },
+      {
+        "label": "Độ nhạy (1W/1m)",
+        "value": "95dB"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "124dB program/127dB peak"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Công suất",
+        "value": "600W program / 1200W peak"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "500W-700W@8Ω"
+      },
+      {
+        "label": "Điểm cắt tần",
+        "value": "1600Hz"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "527mm×306mm×353mm"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "LF:1×10″(260mm)/2.5″(65mm)Voice-coil; HF:1×1″(25mm)exit/1.4″(34mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "58-20000Hz"
+      },
+      {
+        "label": "Dispersion",
+        "value": "100°H×70°V(rotatable)"
+      },
+      {
+        "label": "Sensitivity (1W/1m)",
+        "value": "95dB"
+      },
+      {
+        "label": "Max SPL",
+        "value": "124dB program/127dB peak"
+      },
+      {
+        "label": "Impedance",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Power",
+        "value": "600W program / 1200W peak"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "500W-700W@8Ω"
+      },
+      {
+        "label": "Crossover point",
+        "value": "1600Hz"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "527mm×306mm×353mm"
+      }
+    ]
+  }
+}

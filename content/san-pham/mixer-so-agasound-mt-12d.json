@@ -1,0 +1,315 @@
+{
+  "slug": "mixer-so-agasound-mt-12d",
+  "enSlug": "agasound-mt-12d-digital-mixer",
+  "published": true,
+  "order": 208,
+  "category": "mixer",
+  "enCategory": "mixers",
+  "series": "mixer",
+  "enSeries": "mixers",
+  "seriesName": {
+    "vi": "Mixer (bàn trộn âm thanh)",
+    "en": "Mixers"
+  },
+  "model": "MT-12D",
+  "name": {
+    "vi": "Mixer số Agasound MT-12D",
+    "en": "Agasound MT-12D Digital Mixer"
+  },
+  "type": {
+    "en": "Digital Mixer"
+  },
+  "url": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-12d",
+    "en": "/en/products/mixers/agasound-mt-12d-digital-mixer"
+  },
+  "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-12d",
+    "en": "/en/products/mixers/agasound-mt-12d-digital-mixer"
+  },
+  "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+  },
+  "images": {
+    "cover": {
+      "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Mixer số Agasound MT-12D chính hãng",
+        "en": "Genuine Agasound MT-12D Digital Mixer"
+      },
+      "title": {
+        "vi": "Mixer số Agasound MT-12D",
+        "en": "Agasound MT-12D Digital Mixer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound digital mixer for auditoriums, stages, bars, churches and cultural centers."
+  },
+  "video": [],
+  "overview": {
+    "vi": "MT-12D là mixer số 12 kênh vào gồm 8 kênh micro, 2 kênh stereo và 1 kênh số (card âm thanh/MP3 và quang). Mỗi kênh vào có gain điện tử, tiền khuếch đại, lọc cao/thấp, EQ tham số 4 băng, nén, delay và cân bằng trái phải; phantom 48V bật riêng từng kênh micro. Máy có 3 bộ EQ đồ họa 9 băng chèn tự do vào kênh 1-6. Tất cả kênh dùng fader điện hành trình 100 mm (9 fader điện, 1 fader analog). 8 kênh ra gồm ra chính stereo và 6 AUX, mỗi kênh ra có lọc cao/thấp, EQ tham số 13 băng, nén, delay và pha. Máy có thu âm số 2 track, card âm thanh tích hợp, 2 bộ hiệu ứng DSP, lưu 12 cảnh, màn hình cảm ứng màu 3,2 inch, ngõ quang vào/ra, điều khiển qua mạng dây hoặc không dây qua router và khóa thông số.",
+    "en": "MT-12D is a digital mixer with 12 inputs: 8 mic, 2 stereo and 1 digital (sound card/MP3 and optical). Each input has electronic gain, preamp, high/low-pass, 4-band parametric EQ, compressor, delay and pan; 48V phantom is switchable per mic channel. Three 9-band graphic EQs can be inserted freely on channels 1-6. All channels use 100 mm motorized faders (9 motorized, 1 analog). Eight outputs (stereo main plus 6 AUX) each offer high/low-pass, 13-band parametric EQ, compressor, delay and phase. It includes 2-track digital recording, a built-in sound card, dual DSP effects, 12 scene memories, a 3.2-inch color touchscreen, optical I/O, wired network or router-based wireless control, and parameter lock."
+  },
+  "features": [
+    {
+      "vi": "12 kênh vào: 8 micro, 2 stereo, 1 số",
+      "en": "12 inputs: 8 mic, 2 stereo, 1 digital"
+    },
+    {
+      "vi": "Fader điện 100 mm",
+      "en": "100 mm motorized faders"
+    },
+    {
+      "vi": "EQ tham số 13 băng mỗi kênh ra, 6 AUX",
+      "en": "13-band PEQ per output, 6 AUX"
+    },
+    {
+      "vi": "Thu âm số 2 track, card âm thanh tích hợp",
+      "en": "2-track digital recording, built-in sound card"
+    },
+    {
+      "vi": "Điều khiển qua mạng, lưu 12 cảnh",
+      "en": "Network control, 12 scenes"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Mixer số",
+        "en": "Digital mixer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kênh vào",
+        "en": "Inputs"
+      },
+      "value": {
+        "vi": "8 micro, 2 stereo, 1 số (card âm thanh/MP3 + quang)",
+        "en": "8 mic, 2 stereo, 1 digital (sound card/MP3 + optical)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý kênh vào",
+        "en": "Input processing"
+      },
+      "value": {
+        "vi": "Gain điện tử, lọc cao/thấp, EQ tham số 4 băng, nén, delay, cân bằng",
+        "en": "Electronic gain, high/low-pass, 4-band PEQ, compressor, delay, pan"
+      }
+    },
+    {
+      "label": {
+        "vi": "EQ đồ họa",
+        "en": "Graphic EQ"
+      },
+      "value": {
+        "vi": "3 bộ 9 băng, chèn vào kênh 1-6",
+        "en": "3 × 9-band, insertable on channels 1-6"
+      }
+    },
+    {
+      "label": {
+        "vi": "Fader",
+        "en": "Faders"
+      },
+      "value": {
+        "vi": "9 fader điện + 1 fader analog, 100 mm",
+        "en": "9 motorized + 1 analog, 100 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kênh ra",
+        "en": "Outputs"
+      },
+      "value": {
+        "vi": "Ra chính stereo + 6 AUX (trước/sau fader)",
+        "en": "Stereo main + 6 AUX (pre/post fader)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý kênh ra",
+        "en": "Output processing"
+      },
+      "value": {
+        "vi": "Lọc cao/thấp, EQ tham số 13 băng, nén, delay, pha",
+        "en": "High/low-pass, 13-band PEQ, compressor, delay, phase"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cảnh lưu",
+        "en": "Scenes"
+      },
+      "value": {
+        "vi": "12 cảnh, 4 nút gọi nhanh",
+        "en": "12 scenes, 4 quick-recall buttons"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hiệu ứng",
+        "en": "Effects"
+      },
+      "value": {
+        "vi": "2 bộ DSP tích hợp",
+        "en": "Dual built-in DSP effects"
+      }
+    },
+    {
+      "label": {
+        "vi": "Thu âm / phát",
+        "en": "Recording / playback"
+      },
+      "value": {
+        "vi": "Thu số 2 track; card âm thanh phát MP3/máy tính",
+        "en": "2-track digital recording; sound card for MP3/PC playback"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "Cảm ứng màu 3,2 inch, 400 × 240",
+        "en": "3.2-inch color touchscreen, 400 × 240"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kết nối khác",
+        "en": "Other connections"
+      },
+      "value": {
+        "vi": "Quang vào/ra, cổng pedal FX, cổng mạng",
+        "en": "Optical I/O, FX pedal jack, network port"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Mixer số Agasound MT-12D chính hãng | Agasound",
+      "metaDescription": "Mixer số Agasound MT-12D chính hãng: 12 kênh vào: 8 MIC, 2 stereo, 1 ngõ số (sound card/MP3 và quang). Xem thông số và nhận báo giá.",
+      "focusKeyword": "mixer số agasound mt-12d",
+      "canonicalPath": "/san-pham/mixer/mixer-so-agasound-mt-12d",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp"
+    },
+    "en": {
+      "title": "Agasound MT-12D Digital Mixer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound MT-12D Digital Mixer: 12 inputs: 8 MIC, 2 stereo, 1 digital (sound card/MP3 and optical). View specifications and request a quote.",
+      "focusKeyword": "agasound mt-12d digital mixer",
+      "canonicalPath": "/en/products/mixers/agasound-mt-12d-digital-mixer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-12D/mixer-so-agasound-mt-12d.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "MT-12D là mixer số 12 kênh vào gồm 8 kênh micro, 2 kênh stereo và 1 kênh số (card âm thanh/MP3 và quang). Mỗi kênh vào có gain điện tử, tiền khuếch đại...",
+        "en": "MT-12D is a digital mixer with 12 inputs: 8 mic, 2 stereo and 1 digital (sound card/MP3 and optical). Each input has electronic gain, preamp..."
+      }
+    }
+  },
+  "contentCategory": "mixer",
+  "hasContentEntry": true,
+  "contentModel": "MT-12D",
+  "contentSource": "https://en.agasound.com/products-detail/mt-12d.html",
+  "source": "https://en.agasound.com/products-detail/mt-12d.html",
+  "highlights": {
+    "vi": [
+      "12 kênh vào: 8 MIC, 2 stereo, 1 ngõ số (sound card/MP3 và quang)",
+      "Mỗi kênh vào: EQ tham số 4 dải, nén, delay, lọc cao/thấp",
+      "10 cần gạt 100mm (9 cần gạt điện), phantom 48V bật riêng từng kênh MIC",
+      "8 kênh ra: stereo tổng và 6 AUX, EQ tham số 13 dải trên ngõ ra",
+      "2 bộ xử lý hiệu ứng DSP, 3 EQ đồ hoạ 9 băng",
+      "Màn hình cảm ứng 3,2 inch, ghi âm 2 track, điều khiển qua mạng"
+    ],
+    "en": [
+      "12 inputs: 8 MIC, 2 stereo, 1 digital (sound card/MP3 and optical)",
+      "Per input: 4-band parametric EQ, compressor, delay, high/low-pass filters",
+      "10 x 100mm faders (9 motorized), switchable 48V phantom per MIC channel",
+      "8 outputs: stereo main plus 6 AUX, 13-band parametric EQ on outputs",
+      "Dual DSP effects processors, three 9-band graphic EQs",
+      "3.2-inch touchscreen, 2-track recording, network control"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Ngõ vào",
+        "value": "8 MIC, 2 stereo, 1 số (sound card/MP3 + quang)"
+      },
+      {
+        "label": "Ngõ ra",
+        "value": "Stereo tổng + 6 AUX"
+      },
+      {
+        "label": "Cần gạt",
+        "value": "100mm, 9 điện + 1 cơ"
+      },
+      {
+        "label": "Bộ nhớ cảnh",
+        "value": "12 cảnh, 4 phím gọi nhanh"
+      },
+      {
+        "label": "Màn hình",
+        "value": "Cảm ứng 3,2 inch 400×240"
+      },
+      {
+        "label": "Điều khiển",
+        "value": "Cổng mạng có dây hoặc Wi-Fi qua router"
+      }
+    ],
+    "en": [
+      {
+        "label": "Inputs",
+        "value": "8 MIC, 2 stereo, 1 digital (sound card/MP3 + optical)"
+      },
+      {
+        "label": "Outputs",
+        "value": "Stereo main + 6 AUX"
+      },
+      {
+        "label": "Faders",
+        "value": "100mm, 9 motorized + 1 analog"
+      },
+      {
+        "label": "Scene memory",
+        "value": "12 scenes, 4 quick-recall keys"
+      },
+      {
+        "label": "Display",
+        "value": "3.2-inch 400×240 touchscreen"
+      },
+      {
+        "label": "Control",
+        "value": "Wired network or Wi-Fi via external router"
+      }
+    ]
+  }
+}

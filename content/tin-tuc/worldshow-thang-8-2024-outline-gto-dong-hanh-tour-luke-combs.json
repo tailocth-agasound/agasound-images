@@ -1,0 +1,192 @@
+{
+  "slug": "worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs",
+  "enSlug": "worldshow-august-2024-outline-gto-on-luke-combs-world-tour",
+  "published": true,
+  "order": 15,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-08-09",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Worldshow tháng 8/2024: Hệ thống Outline GTO đồng hành cùng tour diễn của Luke Combs",
+    "en": "Worldshow August 2024: Outline GTO on Luke Combs' World Tour"
+  },
+  "h1": {
+    "vi": "Worldshow tháng 8/2024: Hệ thống Outline GTO đồng hành cùng tour diễn của Luke Combs",
+    "en": "Worldshow August 2024: Outline GTO on Luke Combs' World Tour"
+  },
+  "summary": {
+    "vi": "Tạp chí Worldshow số tháng 8/2024 cũng giới thiệu dự án hệ thống loa Outline GTO phục vụ tour diễn của Luke Combs.",
+    "en": "The August 2024 issue of Worldshow also featured the Outline GTO loudspeaker system on Luke Combs' tour."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "GTO",
+      "Worldshow",
+      "tour diễn"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs-anh-dai-dien.webp",
+      "alt": "Worldshow tháng 8/2024: Hệ thống Outline GTO đồng hành cùng tour diễn của Luke Combs",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 8/2024: Outline GTO đồng hành tour Luke Combs",
+      "caption": "Worldshow tháng 8/2024: Hệ thống Outline GTO đồng hành cùng tour diễn của Luke Combs (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs-anh-dai-dien.webp",
+      "alt": "Worldshow August 2024: Outline GTO on Luke Combs' World Tour",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 08/2024: Outline GTO on Luke Combs' Tour",
+      "caption": "Worldshow August 2024: Outline GTO on Luke Combs' World Tour (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "trang-tap-chi-worldshow-thang-8-2024",
+        "text": "Trang tạp chí Worldshow tháng 8/2024"
+      }
+    ],
+    "en": [
+      {
+        "id": "worldshow-august-2024-magazine-page",
+        "text": "Worldshow August 2024 Magazine Page"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Tạp chí Worldshow số tháng 8/2024 đăng bài giới thiệu dự án Outline GTO trong tour diễn của Luke Combs, một ví dụ tiêu biểu về hệ thống loa line array cho sân vận động hàng chục nghìn khán giả."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs-01.webp",
+        "alt": "Worldshow tháng 8/2024: Hệ thống Outline GTO đồng hành cùng tour diễn của Luke Combs - ảnh 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "Worldshow tháng 8/2024: Hệ thống Outline GTO đồng hành cùng tour diễn của Luke Combs",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trang tạp chí Worldshow tháng 8/2024",
+        "id": "trang-tap-chi-worldshow-thang-8-2024"
+      },
+      {
+        "type": "p",
+        "text": "Trang tạp chí được đăng kèm dưới đây."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs-02.webp",
+        "alt": "Trang tạp chí Worldshow tháng 8/2024 - ảnh 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "Trang tạp chí Worldshow tháng 8/2024",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "The August 2024 issue of Worldshow featured the Outline GTO project on Luke Combs' tour, a showcase line array system for stadiums with tens of thousands of fans."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs-01.webp",
+        "alt": "Worldshow August 2024: Outline GTO on Luke Combs' World Tour - image 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "Worldshow August 2024: Outline GTO on Luke Combs' World Tour",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Worldshow August 2024 Magazine Page",
+        "id": "worldshow-august-2024-magazine-page"
+      },
+      {
+        "type": "p",
+        "text": "The magazine page is shown below."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs-02.webp",
+        "alt": "Worldshow August 2024 Magazine Page - image 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "Worldshow August 2024 Magazine Page",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 2,
+  "wordCount": {
+    "vi": 54,
+    "en": 39
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Worldshow 8/2024: Outline GTO đồng hành tour Luke Combs",
+      "metaDescription": "Tạp chí Worldshow tháng 8/2024 giới thiệu dự án hệ thống loa line array Outline GTO trong tour diễn thế giới của ca sĩ Luke Combs.",
+      "focusKeyword": "Worldshow Outline GTO",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow tháng 8/2024: Hệ thống Outline GTO đồng hành cùng tour diễn của Luke Combs",
+      "keywords": [
+        "Worldshow Outline GTO",
+        "Outline",
+        "GTO",
+        "Worldshow",
+        "tour diễn"
+      ]
+    },
+    "en": {
+      "title": "Worldshow 08/2024: Outline GTO on Luke Combs' Tour",
+      "metaDescription": "Worldshow August 2024 featured the Outline GTO line array system on Luke Combs' world tour, a showcase stadium system for tens of thousands of fans.",
+      "focusKeyword": "worldshow 08/2024",
+      "canonicalPath": "/en/news/publications/worldshow-august-2024-outline-gto-on-luke-combs-world-tour",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow August 2024: Outline GTO on Luke Combs' World Tour",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-outline-gto-dong-hanh-tour-luke-combs",
+    "en": "/en/news/publications/worldshow-august-2024-outline-gto-on-luke-combs-world-tour"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/worldshow-august-2024-issue-case-study-outline-oulang-the-gto-system-supports-luke-combs-world-tour.html"
+  }
+}

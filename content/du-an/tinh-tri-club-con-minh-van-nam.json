@@ -1,0 +1,156 @@
+{
+  "slug": "tinh-tri-club-con-minh-van-nam",
+  "enSlug": "xingchi-club-kunming-yunnan",
+  "published": true,
+  "order": 117,
+  "category": "bar",
+  "enCategory": "bars",
+  "enCategoryName": "Bar & Club",
+  "date": "2019-06-24",
+  "title": {
+    "vi": "Tinh Trì Club, Côn Minh, Vân Nam",
+    "en": "Xingchi Club, Kunming, Yunnan"
+  },
+  "h1": {
+    "vi": "Tinh Trì Club, Côn Minh, Vân Nam",
+    "en": "Xingchi Club, Kunming, Yunnan"
+  },
+  "location": {
+    "vi": "Vân Nam, Trung Quốc",
+    "en": "Yunnan, China"
+  },
+  "summary": {
+    "vi": "Tinh Trì Club, Côn Minh, Vân Nam là dự án bar và club tại Vân Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 4 hình ảnh thực tế của công trình.",
+    "en": "Xingchi Club, Kunming, Yunnan is a bar and club project in Yunnan, China using an Agasound (A+) audio solution. This page features 4 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/bar/tinh-tri-club-con-minh-van-nam/tinh-tri-club-con-minh-van-nam-01.webp",
+    "du-an/bar/tinh-tri-club-con-minh-van-nam/tinh-tri-club-con-minh-van-nam-02.webp",
+    "du-an/bar/tinh-tri-club-con-minh-van-nam/tinh-tri-club-con-minh-van-nam-03.webp",
+    "du-an/bar/tinh-tri-club-con-minh-van-nam/tinh-tri-club-con-minh-van-nam-04.webp"
+  ],
+  "sizes": [
+    [
+      650,
+      433
+    ],
+    [
+      650,
+      433
+    ],
+    [
+      650,
+      433
+    ],
+    [
+      650,
+      433
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Tinh Trì Club, Côn Minh, Vân Nam - dự án âm thanh Agasound",
+    "en": "Xingchi Club, Kunming, Yunnan - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Tinh Trì Club, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 1",
+      "Tinh Trì Club, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 2",
+      "Tinh Trì Club, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 3",
+      "Tinh Trì Club, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 4"
+    ],
+    "en": [
+      "Xingchi Club, Kunming, Yunnan - Agasound sound system, photo 1",
+      "Xingchi Club, Kunming, Yunnan - Agasound sound system, photo 2",
+      "Xingchi Club, Kunming, Yunnan - Agasound sound system, photo 3",
+      "Xingchi Club, Kunming, Yunnan - Agasound sound system, photo 4"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Tinh Trì Club, Côn Minh, Vân Nam là dự án bar và club tại Vân Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 4 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình bar, club",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-bar-club"
+      },
+      {
+        "type": "p",
+        "text": "Bar và club cần áp suất âm lớn, tiếng trầm sâu và lực, vùng phủ đều trên sàn nhảy, đồng thời hạn chế âm thanh lọt ra ngoài. Hệ thống thường kết hợp loa line array hoặc loa full công suất lớn, loa siêu trầm, bộ xử lý tín hiệu và cục đẩy có dự phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình bar, club? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Xingchi Club, Kunming, Yunnan is a bar and club project in Yunnan, China using an Agasound (A+) audio solution. This page features 4 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Bars and clubs",
+        "id": "audio-requirements-for-bars-and-clubs"
+      },
+      {
+        "type": "p",
+        "text": "Bars and clubs need high sound pressure, deep and punchy bass, even coverage across the dance floor and limited sound leakage outside. Systems typically combine line arrays or high-power full-range speakers, subwoofers, signal processors and amplifiers with redundancy."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for bars and clubs? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Tinh Trì Club, Côn Minh, Vân Nam",
+      "metaDescription": "Tinh Trì Club, Côn Minh, Vân Nam: dự án bar và club sử dụng hệ thống âm thanh Agasound. Xem 4 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh bar",
+      "canonicalPath": "/du-an/bar/tinh-tri-club-con-minh-van-nam",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/tinh-tri-club-con-minh-van-nam/tinh-tri-club-con-minh-van-nam-01.webp"
+    },
+    "en": {
+      "title": "Xingchi Club, Kunming, Yunnan | Agasound Project",
+      "metaDescription": "Xingchi Club, Kunming, Yunnan: a bar and club project using an Agasound sound system. See 4 real photos and get advice on a similar solution.",
+      "focusKeyword": "bars sound system",
+      "canonicalPath": "/en/projects/bars/xingchi-club-kunming-yunnan",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/tinh-tri-club-con-minh-van-nam/tinh-tri-club-con-minh-van-nam-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/bar/tinh-tri-club-con-minh-van-nam",
+    "en": "/en/projects/bars/xingchi-club-kunming-yunnan"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2093156050013958144.html"
+}

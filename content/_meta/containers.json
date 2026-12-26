@@ -1,0 +1,889 @@
+{
+  "products": {
+    "vi": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "seriesFilterTemplate": [
+        {
+          "subcategory": "line-array",
+          "series": [
+            {
+              "slug": "aline-series",
+              "name": "Aline Series"
+            },
+            {
+              "slug": "dline-series",
+              "name": "Dline Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "matrix",
+          "series": [
+            {
+              "slug": "aline-series",
+              "name": "Aline Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "sub",
+          "series": [
+            {
+              "slug": "as-series",
+              "name": "AS Series"
+            },
+            {
+              "slug": "aline-series",
+              "name": "Aline Series"
+            },
+            {
+              "slug": "dline-series",
+              "name": "Dline Series"
+            },
+            {
+              "slug": "u-series",
+              "name": "U Series"
+            },
+            {
+              "slug": "elegant-series",
+              "name": "Elegant Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "thuong-mai",
+          "series": [
+            {
+              "slug": "elegant-series",
+              "name": "Elegant Series"
+            },
+            {
+              "slug": "f-series",
+              "name": "F Series"
+            },
+            {
+              "slug": "ti-series",
+              "name": "Ti Series"
+            },
+            {
+              "slug": "mk-series",
+              "name": "MK Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "cong-suat",
+          "series": [
+            {
+              "slug": "clp-xt-series",
+              "name": "CLP-XT Series"
+            },
+            {
+              "slug": "clp-series",
+              "name": "CLP Series"
+            },
+            {
+              "slug": "dcp-series",
+              "name": "DCP Series"
+            },
+            {
+              "slug": "fp-series",
+              "name": "FP Series"
+            },
+            {
+              "slug": "hd-series",
+              "name": "HD Series"
+            },
+            {
+              "slug": "b-series",
+              "name": "B Series"
+            },
+            {
+              "slug": "a-series",
+              "name": "A Series"
+            },
+            {
+              "slug": "cj-series",
+              "name": "CJ Series"
+            },
+            {
+              "slug": "adk-series",
+              "name": "ADK Series"
+            },
+            {
+              "slug": "ak-series",
+              "name": "AK Series"
+            },
+            {
+              "slug": "hta-series",
+              "name": "HTA Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "vang-so-dsp",
+          "series": [
+            {
+              "slug": "md-series",
+              "name": "MD Series"
+            },
+            {
+              "slug": "dp-series",
+              "name": "DP Series"
+            },
+            {
+              "slug": "dpk-series",
+              "name": "DPK Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "quan-ly-nguon",
+          "series": [
+            {
+              "slug": "pdu-series",
+              "name": "PDU Series"
+            },
+            {
+              "slug": "psc-series",
+              "name": "PSC Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "xu-ly-ma-tran",
+          "series": [
+            {
+              "slug": "dp-matrix-series",
+              "name": "DP Matrix Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "chong-hu",
+          "series": [
+            {
+              "slug": "dp-f-series",
+              "name": "DP-F Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "micro-khong-day",
+          "series": [
+            {
+              "slug": "m-z1000-series",
+              "name": "M-Z1000 Series"
+            },
+            {
+              "slug": "m-z800-series",
+              "name": "M-Z800 Series"
+            },
+            {
+              "slug": "m-850-series",
+              "name": "M-850 Series"
+            },
+            {
+              "slug": "m-980-series",
+              "name": "M-980 Series"
+            },
+            {
+              "slug": "m-300a-series",
+              "name": "M-300A Series"
+            },
+            {
+              "slug": "m-401-series",
+              "name": "M-401 Series"
+            },
+            {
+              "slug": "m-200-series",
+              "name": "M-200 Series"
+            },
+            {
+              "slug": "m-500a",
+              "name": "M-500A"
+            }
+          ]
+        },
+        {
+          "subcategory": "micro-hoi-thao",
+          "series": [
+            {
+              "slug": "conference-series",
+              "name": "Conference Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "loa-full",
+          "series": [
+            {
+              "slug": "ac-series",
+              "name": "AC Series"
+            },
+            {
+              "slug": "am-series",
+              "name": "AM Series"
+            },
+            {
+              "slug": "aus-series",
+              "name": "AUS Series"
+            },
+            {
+              "slug": "ax-f-series",
+              "name": "AX-F Series"
+            },
+            {
+              "slug": "ax-q-series",
+              "name": "AX-Q Series"
+            },
+            {
+              "slug": "cx-series",
+              "name": "CX Series"
+            },
+            {
+              "slug": "k-series",
+              "name": "K Series"
+            },
+            {
+              "slug": "kh-series",
+              "name": "KH Series"
+            },
+            {
+              "slug": "nx-series",
+              "name": "NX Series"
+            },
+            {
+              "slug": "vx-series",
+              "name": "VX Series"
+            },
+            {
+              "slug": "ah-series",
+              "name": "AH Series"
+            },
+            {
+              "slug": "ex-series",
+              "name": "EX Series"
+            },
+            {
+              "slug": "s-series",
+              "name": "S Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "loa-lien-cong-suat",
+          "series": [
+            {
+              "slug": "tc-series",
+              "name": "TC Series"
+            },
+            {
+              "slug": "tf-series",
+              "name": "TF Series"
+            },
+            {
+              "slug": "git-series",
+              "name": "GIT Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "phu-kien-treo-loa-line-array",
+          "series": [
+            {
+              "slug": "pro-a-series",
+              "name": "PRO-A Series"
+            },
+            {
+              "slug": "pro-t-series",
+              "name": "PRO-T Series"
+            },
+            {
+              "slug": "pro-s-series",
+              "name": "PRO-S Series"
+            },
+            {
+              "slug": "pro-g-series",
+              "name": "PRO-G Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "phu-kien-lap-dat",
+          "series": [
+            {
+              "slug": "sp-series",
+              "name": "SP Series"
+            },
+            {
+              "slug": "mounting-accessories",
+              "name": "Mounting Accessories"
+            }
+          ]
+        },
+        {
+          "subcategory": "tai-nghe-kiem-am",
+          "series": [
+            {
+              "slug": "earphone",
+              "name": "Earphone"
+            }
+          ]
+        },
+        {
+          "subcategory": "mixer",
+          "series": [
+            {
+              "slug": "mt-m-series",
+              "name": "MT-M Series"
+            },
+            {
+              "slug": "mt-d-series",
+              "name": "MT-D Series"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "language": "en",
+      "seriesFilterTemplate": [
+        {
+          "subcategory": "line-array-speakers",
+          "series": [
+            {
+              "slug": "aline-series",
+              "name": "Aline Series"
+            },
+            {
+              "slug": "dline-series",
+              "name": "Dline Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "matrix-speakers",
+          "series": [
+            {
+              "slug": "aline-series",
+              "name": "Aline Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "subwoofers",
+          "series": [
+            {
+              "slug": "as-series",
+              "name": "AS Series"
+            },
+            {
+              "slug": "aline-series",
+              "name": "Aline Series"
+            },
+            {
+              "slug": "dline-series",
+              "name": "Dline Series"
+            },
+            {
+              "slug": "u-series",
+              "name": "U Series"
+            },
+            {
+              "slug": "elegant-series",
+              "name": "Elegant Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "commercial-speakers",
+          "series": [
+            {
+              "slug": "elegant-series",
+              "name": "Elegant Series"
+            },
+            {
+              "slug": "f-series",
+              "name": "F Series"
+            },
+            {
+              "slug": "ti-series",
+              "name": "Ti Series"
+            },
+            {
+              "slug": "mk-series",
+              "name": "MK Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "power-amplifiers",
+          "series": [
+            {
+              "slug": "clp-xt-series",
+              "name": "CLP-XT Series"
+            },
+            {
+              "slug": "clp-series",
+              "name": "CLP Series"
+            },
+            {
+              "slug": "dcp-series",
+              "name": "DCP Series"
+            },
+            {
+              "slug": "fp-series",
+              "name": "FP Series"
+            },
+            {
+              "slug": "hd-series",
+              "name": "HD Series"
+            },
+            {
+              "slug": "b-series",
+              "name": "B Series"
+            },
+            {
+              "slug": "a-series",
+              "name": "A Series"
+            },
+            {
+              "slug": "cj-series",
+              "name": "CJ Series"
+            },
+            {
+              "slug": "adk-series",
+              "name": "ADK Series"
+            },
+            {
+              "slug": "ak-series",
+              "name": "AK Series"
+            },
+            {
+              "slug": "hta-series",
+              "name": "HTA Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "signal-processors",
+          "series": [
+            {
+              "slug": "md-series",
+              "name": "MD Series"
+            },
+            {
+              "slug": "dp-series",
+              "name": "DP Series"
+            },
+            {
+              "slug": "dpk-series",
+              "name": "DPK Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "power-management",
+          "series": [
+            {
+              "slug": "pdu-series",
+              "name": "PDU Series"
+            },
+            {
+              "slug": "psc-series",
+              "name": "PSC Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "matrix-processors",
+          "series": [
+            {
+              "slug": "dp-matrix-series",
+              "name": "DP Matrix Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "feedback-suppressors",
+          "series": [
+            {
+              "slug": "dp-f-series",
+              "name": "DP-F Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "wireless-microphones",
+          "series": [
+            {
+              "slug": "m-z1000-series",
+              "name": "M-Z1000 Series"
+            },
+            {
+              "slug": "m-z800-series",
+              "name": "M-Z800 Series"
+            },
+            {
+              "slug": "m-850-series",
+              "name": "M-850 Series"
+            },
+            {
+              "slug": "m-980-series",
+              "name": "M-980 Series"
+            },
+            {
+              "slug": "m-300a-series",
+              "name": "M-300A Series"
+            },
+            {
+              "slug": "m-401-series",
+              "name": "M-401 Series"
+            },
+            {
+              "slug": "m-200-series",
+              "name": "M-200 Series"
+            },
+            {
+              "slug": "m-500a",
+              "name": "M-500A"
+            }
+          ]
+        },
+        {
+          "subcategory": "conference-microphones",
+          "series": [
+            {
+              "slug": "conference-series",
+              "name": "Conference Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "full-range-speakers",
+          "series": [
+            {
+              "slug": "ac-series",
+              "name": "AC Series"
+            },
+            {
+              "slug": "am-series",
+              "name": "AM Series"
+            },
+            {
+              "slug": "aus-series",
+              "name": "AUS Series"
+            },
+            {
+              "slug": "ax-f-series",
+              "name": "AX-F Series"
+            },
+            {
+              "slug": "ax-q-series",
+              "name": "AX-Q Series"
+            },
+            {
+              "slug": "cx-series",
+              "name": "CX Series"
+            },
+            {
+              "slug": "k-series",
+              "name": "K Series"
+            },
+            {
+              "slug": "kh-series",
+              "name": "KH Series"
+            },
+            {
+              "slug": "nx-series",
+              "name": "NX Series"
+            },
+            {
+              "slug": "vx-series",
+              "name": "VX Series"
+            },
+            {
+              "slug": "ah-series",
+              "name": "AH Series"
+            },
+            {
+              "slug": "ex-series",
+              "name": "EX Series"
+            },
+            {
+              "slug": "s-series",
+              "name": "S Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "active-speakers",
+          "series": [
+            {
+              "slug": "tc-series",
+              "name": "TC Series"
+            },
+            {
+              "slug": "tf-series",
+              "name": "TF Series"
+            },
+            {
+              "slug": "git-series",
+              "name": "GIT Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "line-array-rigging",
+          "series": [
+            {
+              "slug": "pro-a-series",
+              "name": "PRO-A Series"
+            },
+            {
+              "slug": "pro-t-series",
+              "name": "PRO-T Series"
+            },
+            {
+              "slug": "pro-s-series",
+              "name": "PRO-S Series"
+            },
+            {
+              "slug": "pro-g-series",
+              "name": "PRO-G Series"
+            }
+          ]
+        },
+        {
+          "subcategory": "installation-accessories",
+          "series": [
+            {
+              "slug": "sp-series",
+              "name": "SP Series"
+            },
+            {
+              "slug": "mounting-accessories",
+              "name": "Mounting Accessories"
+            }
+          ]
+        },
+        {
+          "subcategory": "in-ear-monitors",
+          "series": [
+            {
+              "slug": "earphone",
+              "name": "Earphone"
+            }
+          ]
+        },
+        {
+          "subcategory": "mixers",
+          "series": [
+            {
+              "slug": "mt-m-series",
+              "name": "MT-M Series"
+            },
+            {
+              "slug": "mt-d-series",
+              "name": "MT-D Series"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "noiDung": {
+    "loa": {
+      "_huongDan": "Noi dung san pham song ngu VI/EN theo slug. Hien thi: H2 Tong quan (overview), H2 Tinh nang noi bat (features, dat canh anh tinh nang hien co), H2 Thong so ky thuat (specs). Khong thay doi anh hien co. JSON-LD Product dung overview lam description va specs lam additionalProperty, khong co gia.",
+      "category": "loa"
+    },
+    "cong-suat": {
+      "_huongDan": "Noi dung san pham song ngu VI/EN theo slug. Hien thi: H2 Tong quan (overview), H2 Tinh nang noi bat (features, dat canh anh tinh nang hien co), H2 Thong so ky thuat (specs). Khong thay doi anh hien co. JSON-LD Product dung overview lam description va specs lam additionalProperty, khong co gia.",
+      "category": "cong-suat"
+    },
+    "xu-ly-tin-hieu": {
+      "_huongDan": "Noi dung san pham song ngu VI/EN theo slug. Hien thi: H2 Tong quan (overview), H2 Tinh nang noi bat (features, dat canh anh tinh nang hien co), H2 Thong so ky thuat (specs). Khong thay doi anh hien co. JSON-LD Product dung overview lam description va specs lam additionalProperty, khong co gia.",
+      "category": "xu-ly-tin-hieu"
+    },
+    "micro": {
+      "_huongDan": "Noi dung san pham song ngu VI/EN theo slug. Hien thi: H2 Tong quan (overview), H2 Tinh nang noi bat (features, dat canh anh tinh nang hien co), H2 Thong so ky thuat (specs). Khong thay doi anh hien co. JSON-LD Product dung overview lam description va specs lam additionalProperty, khong co gia.",
+      "category": "micro"
+    },
+    "mixer": {
+      "_huongDan": "Noi dung san pham song ngu VI/EN theo slug. Hien thi: H2 Tong quan (overview), H2 Tinh nang noi bat (features, dat canh anh tinh nang hien co), H2 Thong so ky thuat (specs). Khong thay doi anh hien co. JSON-LD Product dung overview lam description va specs lam additionalProperty, khong co gia.",
+      "category": "mixer"
+    },
+    "phu-kien": {
+      "_huongDan": "Noi dung san pham song ngu VI/EN theo slug. Hien thi: H2 Tong quan (overview), H2 Tinh nang noi bat (features, dat canh anh tinh nang hien co), H2 Thong so ky thuat (specs). Khong thay doi anh hien co. JSON-LD Product dung overview lam description va specs lam additionalProperty, khong co gia.",
+      "category": "phu-kien"
+    }
+  },
+  "videos": {
+    "huongDan": "Moi san pham mot muc theo slug. youtubeId la ma video YouTube (phan sau v= hoac sau youtu.be/). Co the them nhieu video cho mot san pham.",
+    "examples": {
+      "_vi-du-loa-line-array-agasound-dline-g10": [
+        {
+          "youtubeId": "MA_VIDEO_YOUTUBE",
+          "title": {
+            "vi": "Giới thiệu loa line array Agasound Dline-G10",
+            "en": "Agasound Dline-G10 line array speaker overview"
+          },
+          "uploadDate": "2026-12-23",
+          "durationIso": null
+        }
+      ]
+    }
+  },
+  "categorySeo": {
+    "_huongDan": "SEO cho trang danh muc san pham. Moi muc: key, parent, vi/en {path, seo{title, metaDescription, canonicalPath}, h1, intro}. So luong san pham dem dong tu san-pham.json, khong ghi cung."
+  },
+  "projects": {
+    "vi": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "source": "https://en.agasound.com/project.html",
+      "seoVersion": 2,
+      "categories": [
+        {
+          "slug": "bar",
+          "name": "Bar & Club"
+        },
+        {
+          "slug": "ktv",
+          "name": "KTV"
+        },
+        {
+          "slug": "nha-hang-quan-bar",
+          "name": "Nhà hàng & Quán bar"
+        },
+        {
+          "slug": "van-hoa-du-lich",
+          "name": "Văn hóa & Du lịch"
+        },
+        {
+          "slug": "khach-san",
+          "name": "Khách sạn"
+        },
+        {
+          "slug": "sanh-tiec",
+          "name": "Sảnh tiệc"
+        },
+        {
+          "slug": "co-quan-doanh-nghiep",
+          "name": "Cơ quan & Doanh nghiệp"
+        }
+      ]
+    },
+    "en": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "source": "https://en.agasound.com/project.html",
+      "seoVersion": 2,
+      "language": "en",
+      "categories": [
+        {
+          "slug": "bars",
+          "name": "Bar & Club",
+          "viSlug": "bar"
+        },
+        {
+          "slug": "ktv",
+          "name": "KTV",
+          "viSlug": "ktv"
+        },
+        {
+          "slug": "restaurant-bar",
+          "name": "Restaurant & Bar",
+          "viSlug": "nha-hang-quan-bar"
+        },
+        {
+          "slug": "culture-tourism",
+          "name": "Culture & Tourism",
+          "viSlug": "van-hoa-du-lich"
+        },
+        {
+          "slug": "hotels",
+          "name": "Hotel",
+          "viSlug": "khach-san"
+        },
+        {
+          "slug": "banquet-halls",
+          "name": "Banquet Hall",
+          "viSlug": "sanh-tiec"
+        },
+        {
+          "slug": "government-corporate",
+          "name": "Government & Corporate",
+          "viSlug": "co-quan-doanh-nghiep"
+        }
+      ]
+    }
+  },
+  "news": {
+    "vi": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "seoVersion": 2,
+      "categories": [
+        {
+          "slug": "tin-tuc-su-kien",
+          "name": "Tin tức & sự kiện"
+        },
+        {
+          "slug": "an-pham-truyen-thong",
+          "name": "Ấn phẩm truyền thông"
+        }
+      ]
+    },
+    "en": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "seoVersion": 2,
+      "language": "en",
+      "categories": [
+        {
+          "slug": "news-events",
+          "name": "News & Events"
+        },
+        {
+          "slug": "publications",
+          "name": "Publications"
+        }
+      ]
+    }
+  },
+  "solutions": {
+    "vi": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/"
+    },
+    "en": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "language": "en"
+    }
+  },
+  "process": {
+    "vi": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "section": {
+        "h2": "Quy trình triển khai 5 bước",
+        "id": "quy-trinh-trien-khai",
+        "intro": "Quy trình triển khai hệ thống âm thanh của Agasound Việt Nam gồm 5 bước, từ khảo sát công trình đến bảo hành, bảo trì dài hạn."
+      },
+      "note": "Ảnh minh hoạ lấy từ thư viện ảnh sự kiện và công trình của Agasound."
+    },
+    "en": {
+      "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+      "section": {
+        "h2": "Our 5-Step Delivery Process",
+        "id": "delivery-process",
+        "intro": "Agasound Vietnam delivers every sound system project in 5 steps, from site survey to long-term warranty and maintenance."
+      },
+      "note": "Ảnh minh hoạ lấy từ thư viện ảnh sự kiện và công trình của Agasound.",
+      "language": "en"
+    }
+  },
+  "software": {
+    "category": "Phần mềm"
+  },
+  "banner": {
+    "homeSliderInterval": 5000
+  }
+}

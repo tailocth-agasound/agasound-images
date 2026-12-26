@@ -1,0 +1,26 @@
+{
+  "key": "micro-khong-day",
+  "published": true,
+  "order": 16,
+  "parent": "micro",
+  "vi": {
+    "path": "/san-pham/micro/micro-khong-day",
+    "seo": {
+      "title": "Micro không dây Agasound chính hãng | Agasound",
+      "metaDescription": "Micro không dây Agasound cho karaoke gia đình, kinh doanh, sân khấu và sự kiện: bắt sóng xa, chống nhiễu, tiếng hát rõ và ấm. Xem thông số, nhận báo giá.",
+      "canonicalPath": "/san-pham/micro/micro-khong-day"
+    },
+    "h1": "Micro không dây Agasound",
+    "intro": "Micro không dây Agasound bắt sóng ổn định, chống nhiễu, cho tiếng hát rõ và ấm. Phù hợp karaoke gia đình, phòng hát kinh doanh, sân khấu và sự kiện."
+  },
+  "en": {
+    "path": "/en/products/microphones/wireless-microphones",
+    "seo": {
+      "title": "Agasound Wireless Microphones",
+      "metaDescription": "Agasound wireless microphones for home and commercial karaoke, stages and events: long range, interference resistance and clear, warm vocals. Get a quote.",
+      "canonicalPath": "/en/products/microphones/wireless-microphones"
+    },
+    "h1": "Agasound Wireless Microphones",
+    "intro": "Agasound wireless microphones offer stable reception, interference resistance and clear, warm vocals. Ideal for home karaoke, commercial karaoke rooms, stages and events."
+  }
+}

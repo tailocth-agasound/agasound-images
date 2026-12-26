@@ -1,0 +1,404 @@
+{
+  "slug": "loa-sub-agasound-aline-sub",
+  "enSlug": "agasound-aline-sub-subwoofer",
+  "published": true,
+  "order": 26,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "Aline-SUB",
+  "name": {
+    "vi": "Loa sub Agasound Aline-SUB",
+    "en": "Agasound Aline-SUB Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-aline-sub",
+    "en": "/en/products/speakers/subwoofers/agasound-aline-sub-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-aline-sub",
+    "en": "/en/products/speakers/subwoofers/agasound-aline-sub-subwoofer"
+  },
+  "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-SUB/loa-sub-agasound-aline-sub.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-SUB/loa-sub-agasound-aline-sub-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-SUB/loa-sub-agasound-aline-sub-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-SUB/loa-sub-agasound-aline-sub.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa sub Agasound Aline-SUB chính hãng",
+        "en": "Genuine Agasound Aline-SUB Subwoofer"
+      },
+      "title": {
+        "vi": "Loa sub Agasound Aline-SUB",
+        "en": "Agasound Aline-SUB Subwoofer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for stages, touring and large halls."
+  },
+  "video": [],
+  "overview": {
+    "vi": "Aline-SUB là loa siêu trầm đôi 18 inch bức xạ trực tiếp, thùng ghép cặp có gia cường. Bên trong là 2 củ trầm 18 inch công suất lớn của Ý, cho tiếng trầm đánh xa, lực mạnh và đàn hồi, công suất danh định 2400W mỗi thùng. Phù hợp không gian cần phóng trầm ở cự ly trung bình đến xa. Từ 3 thùng trở lên có thể xếp mảng sub cardioid để kiểm soát hướng, giảm năng lượng ra phía sau loa. Thùng gỗ bạch dương Nga, sơn polyurea đen, chống nước IP55.",
+    "en": "Aline-SUB is a dual 18-inch direct-radiating subwoofer with a coupled, braced cabinet. Two high-power Italian 18-inch woofers deliver long-throw, punchy and elastic bass, with 2400W rated power per cabinet. It suits venues needing low-frequency projection at medium to long distances. Three or more units can form a cardioid array to control directivity and reduce rear radiation. Russian birch plywood cabinet, black polyurea finish, IP55 rated."
+  },
+  "features": [
+    {
+      "vi": "2 củ trầm 18 inch của Ý, 2400W danh định",
+      "en": "Two Italian 18-inch woofers, 2400W rated"
+    },
+    {
+      "vi": "Trầm đánh xa, lực mạnh, đàn hồi",
+      "en": "Long-throw, punchy, elastic bass"
+    },
+    {
+      "vi": "Xếp mảng cardioid từ 3 thùng",
+      "en": "Cardioid arrays from three units"
+    },
+    {
+      "vi": "Dùng cho cự ly trung bình đến xa",
+      "en": "For medium to long-distance coverage"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga, polyurea đen, IP55",
+      "en": "Russian birch plywood, black polyurea, IP55"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa sub thùng hở (bass-reflex)",
+        "en": "Bass-reflex subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 2 × 18″ (457 mm), cuộn dây 4″ (100 mm)",
+        "en": "LF: 2 × 18″ (457 mm), 4″ (100 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "40-200 Hz",
+        "en": "40-200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "101 dB",
+        "en": "101 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "134,8 dB AES / 140,8 dB đỉnh",
+        "en": "134.8 dB AES / 140.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "4 Ω",
+        "en": "4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "2400 W AES / 9600 W đỉnh",
+        "en": "2400 W AES / 9600 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "2400 W-3000 W@4 Ω",
+        "en": "2400 W-3000 W@4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤150 Hz",
+        "en": "≤150 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "576 × 1076 × 735 mm",
+        "en": "576 × 1076 × 735 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "675 × 1175 × 895 mm",
+        "en": "675 × 1175 × 895 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "67 kg",
+        "en": "67 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "73 kg",
+        "en": "73 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ tròn, lót vải lọt âm",
+        "en": "Round-hole steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn polyurea đen",
+        "en": "Black polyurea coating"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Biểu diễn lưu động và lắp đặt cố định cần áp lực âm cao: sân khấu, sự kiện, hội trường lớn, tăng cường tiếng nói và âm nhạc",
+        "en": "Touring and fixed installations demanding high SPL: stages, events, large venues, speech and music reinforcement"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa sub Agasound Aline-SUB chính hãng | Agasound",
+      "metaDescription": "Loa sub Agasound Aline-SUB chính hãng: công suất 2400W AES / 9600W PEAK. Phù hợp sân khấu, lưu diễn, hội trường lớn. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa sub agasound aline-sub",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-aline-sub",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-SUB/loa-sub-agasound-aline-sub.webp"
+    },
+    "en": {
+      "title": "Agasound Aline-SUB Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound Aline-SUB Subwoofer: power handling 2400W AES / 9600W PEAK. Suited to stages, touring and large halls. View specifications and request a quote.",
+      "focusKeyword": "agasound aline-sub subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-aline-sub-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-SUB/loa-sub-agasound-aline-sub.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "Aline-SUB là loa siêu trầm đôi 18 inch bức xạ trực tiếp, thùng ghép cặp có gia cường. Bên trong là 2 củ trầm 18 inch công suất lớn của Ý, cho tiếng trầm...",
+        "en": "Aline-SUB is a dual 18-inch direct-radiating subwoofer with a coupled, braced cabinet. Two high-power Italian 18-inch woofers deliver long-throw, punchy..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "Aline-SUB",
+  "contentSource": "https://en.agasound.com/products-detail/aline-sub.html",
+  "source": "https://en.agasound.com/products-detail/aline-sub.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 2400W AES / 9600W PEAK",
+      "Loa sub đi kèm hệ thống line array Aline",
+      "Thùng gỗ bạch dương Nga, sơn polyurea đen, chống nước IP55",
+      "Dùng cho lưu diễn và lắp đặt cố định"
+    ],
+    "en": [
+      "Power handling 2400W AES / 9600W PEAK",
+      "Subwoofer designed to pair with the Aline line array",
+      "Russian birch plywood, black polyurea coating, IP55",
+      "For touring and fixed installation"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "LF:2×18″(457mm)/4″(100mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "40-200Hz"
+      },
+      {
+        "label": "Độ nhạy (1W/1m)",
+        "value": "101dB"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "134,8dB AES /140,8dB PEAK"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "4 Ω"
+      },
+      {
+        "label": "Công suất",
+        "value": "2400W AES / 9600W PEAK"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "2400W-3000W@4Ω"
+      },
+      {
+        "label": "Điểm cắt tần",
+        "value": "≤150Hz"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "576mm×1076mm×735mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "67kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "LF:2×18″(457mm)/4″(100mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "40-200Hz"
+      },
+      {
+        "label": "Sensitivity (1W/1m)",
+        "value": "101dB"
+      },
+      {
+        "label": "Max SPL",
+        "value": "134.8dB AES /140.8dB PEAK"
+      },
+      {
+        "label": "Impedance",
+        "value": "4 Ω"
+      },
+      {
+        "label": "Power",
+        "value": "2400W AES / 9600W PEAK"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "2400W-3000W@4Ω"
+      },
+      {
+        "label": "Crossover point",
+        "value": "≤150Hz"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "576mm×1076mm×735mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "67kg"
+      }
+    ]
+  }
+}

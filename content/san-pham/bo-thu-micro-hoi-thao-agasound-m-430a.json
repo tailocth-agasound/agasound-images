@@ -1,0 +1,202 @@
+{
+  "slug": "bo-thu-micro-hoi-thao-agasound-m-430a",
+  "enSlug": "agasound-m-430a-conference-mic-receiver",
+  "published": true,
+  "order": 119,
+  "category": "micro",
+  "enCategory": "microphones",
+  "series": "micro-hoi-thao",
+  "enSeries": "conference-microphones",
+  "seriesName": {
+    "vi": "Micro hội thảo",
+    "en": "Conference Microphones"
+  },
+  "model": "M-430A",
+  "name": {
+    "vi": "Bộ thu micro hội thảo Agasound M-430A",
+    "en": "Agasound M-430A Conference Microphone Receiver"
+  },
+  "type": {
+    "en": "Conference Microphone Receiver"
+  },
+  "url": {
+    "vi": "/san-pham/micro/bo-thu-micro-hoi-thao-agasound-m-430a",
+    "en": "/en/products/microphones/agasound-m-430a-conference-mic-receiver"
+  },
+  "alternate": {
+    "vi": "/san-pham/micro/bo-thu-micro-hoi-thao-agasound-m-430a",
+    "en": "/en/products/microphones/agasound-m-430a-conference-mic-receiver"
+  },
+  "productSeries": {
+    "slug": "conference-series",
+    "name": "Conference Series"
+  },
+  "images": {
+    "cover": {
+      "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20thu%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-430A/bo-thu-micro-hoi-thao-agasound-m-430a.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20thu%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-430A/bo-thu-micro-hoi-thao-agasound-m-430a-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20thu%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-430A/bo-thu-micro-hoi-thao-agasound-m-430a-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20thu%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-430A/bo-thu-micro-hoi-thao-agasound-m-430a.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ thu micro hội thảo Agasound M-430A chính hãng",
+        "en": "Genuine Agasound M-430A Conference Microphone Receiver"
+      },
+      "title": {
+        "vi": "Bộ thu micro hội thảo Agasound M-430A",
+        "en": "Agasound M-430A Conference Microphone Receiver"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound conference microphone receiver for meeting rooms, halls and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "M-430A là bộ thu trung tâm của hệ thống micro hội thảo không dây, truyền tín hiệu âm thanh số cho độ trung thực cao, tỷ số tín hiệu/nhiễu cao và không trễ tiếng. Thuật toán truyền dữ liệu phát triển riêng cho hội nghị giúp tốc độ phản hồi không phụ thuộc số micro trong vùng phủ sóng, dễ tăng giảm số đại biểu. Máy hỗ trợ nhiều chế độ phát biểu: luân phiên, giới hạn từ 1 đến 6 người nói cùng lúc và các chế độ riêng của chủ tọa. Màn hình màu TFT 2,4 inch với menu phân cấp dễ dùng, có chức năng ghi âm; khi tắt bộ thu 5 phút, các micro tự tắt để tiết kiệm pin. Có thể chạy độc lập hoặc kết nối máy tính và phần mềm để quản lý hội nghị.",
+    "en": "M-430A is the central receiver of a wireless conference microphone system, using digital audio transmission for high fidelity, high signal-to-noise ratio and no audible delay. A data protocol developed for conferencing keeps response speed independent of the number of units in range, so delegates can be added or removed freely. It supports several speech modes: rotation, a limit of 1 to 6 simultaneous speakers, and chairperson-only modes. A 2.4-inch TFT color display with layered menus makes operation simple, recording is built in, and units switch off automatically 5 minutes after the receiver is turned off to save battery. It can run standalone or with a computer and software for meeting management."
+  },
+  "features": [
+    {
+      "vi": "Truyền âm thanh số, không trễ tiếng",
+      "en": "Digital audio transmission with no delay"
+    },
+    {
+      "vi": "Giới hạn 1-6 người nói, ưu tiên chủ tọa",
+      "en": "1-6 speaker limit, chairperson priority"
+    },
+    {
+      "vi": "Màn hình TFT 2,4 inch, có ghi âm",
+      "en": "2.4-inch TFT display, built-in recording"
+    },
+    {
+      "vi": "Micro tự tắt khi tắt bộ thu 5 phút",
+      "en": "Units auto-off 5 minutes after receiver shutdown"
+    },
+    {
+      "vi": "Kết nối máy tính quản lý hội nghị",
+      "en": "Computer-based meeting management"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ thu trung tâm micro hội thảo không dây",
+        "en": "Wireless conference system receiver"
+      }
+    },
+    {
+      "label": {
+        "vi": "Truyền tín hiệu",
+        "en": "Transmission"
+      },
+      "value": {
+        "vi": "Âm thanh số, không trễ tiếng",
+        "en": "Digital audio, no audible delay"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chế độ phát biểu",
+        "en": "Speech modes"
+      },
+      "value": {
+        "vi": "Luân phiên, giới hạn 1-6 người, chế độ chủ tọa, tự do, vào trước ra trước",
+        "en": "Rotation, 1-6 speaker limit, chairperson modes, free, first-in-first-out"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "TFT màu 2,4 inch",
+        "en": "2.4-inch color TFT"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ghi âm",
+        "en": "Recording"
+      },
+      "value": {
+        "vi": "Có",
+        "en": "Built-in"
+      }
+    },
+    {
+      "label": {
+        "vi": "Quản lý",
+        "en": "Management"
+      },
+      "value": {
+        "vi": "Chạy độc lập hoặc kết nối máy tính",
+        "en": "Standalone or computer-linked"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ thu micro hội thảo Agasound M-430A chính hãng | Agasound",
+      "metaDescription": "Bộ thu micro hội thảo Agasound M-430A chính hãng: nhiều chế độ phát biểu: luân phiên, giới hạn số người, ưu tiên chủ toạ. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ thu micro hội thảo agasound m-430a",
+      "canonicalPath": "/san-pham/micro/bo-thu-micro-hoi-thao-agasound-m-430a",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/B%E1%BB%99%20thu%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-430A/bo-thu-micro-hoi-thao-agasound-m-430a.webp"
+    },
+    "en": {
+      "title": "Agasound M-430A Conference Microphone Receiver | Agasound",
+      "metaDescription": "Genuine Agasound M-430A Conference Microphone Receiver: rotation, limit and chairman-priority speaking modes. View specifications and request a quote.",
+      "focusKeyword": "agasound m-430a conference microphone receiver",
+      "canonicalPath": "/en/products/microphones/agasound-m-430a-conference-mic-receiver",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/B%E1%BB%99%20thu%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-430A/bo-thu-micro-hoi-thao-agasound-m-430a.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "M-430A là bộ thu trung tâm của hệ thống micro hội thảo không dây, truyền tín hiệu âm thanh số cho độ trung thực cao, tỷ số tín hiệu/nhiễu cao và không trễ...",
+        "en": "M-430A is the central receiver of a wireless conference microphone system, using digital audio transmission for high fidelity, high signal-to-noise ratio..."
+      }
+    }
+  },
+  "contentCategory": "micro",
+  "hasContentEntry": true,
+  "contentModel": "M-430A",
+  "contentSource": "https://en.agasound.com/products-detail/m-430a.html",
+  "source": "https://en.agasound.com/products-detail/m-430a.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Nhiều chế độ phát biểu: luân phiên, giới hạn số người, ưu tiên chủ toạ",
+      "Hệ thống micro hội thảo cho phòng họp, hội trường",
+      "Micro tụ định hướng, tiếng nói rõ",
+      "Hỗ trợ chế độ phát biểu của chủ toạ và đại biểu"
+    ],
+    "en": [
+      "Rotation, limit and chairman-priority speaking modes",
+      "Conference microphone system for meeting rooms and halls",
+      "Directional condenser capsule for clear speech",
+      "Chairman and delegate speaking modes"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [],
+    "en": []
+  }
+}

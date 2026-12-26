@@ -1,0 +1,414 @@
+{
+  "slug": "loa-sub-agasound-as-115",
+  "enSlug": "agasound-as-115-subwoofer",
+  "published": true,
+  "order": 31,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "AS-115",
+  "name": {
+    "vi": "Loa sub Agasound AS-115",
+    "en": "Agasound AS-115 Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-115",
+    "en": "/en/products/speakers/subwoofers/agasound-as-115-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-115",
+    "en": "/en/products/speakers/subwoofers/agasound-as-115-subwoofer"
+  },
+  "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20AS-115/loa-sub-agasound-as-115.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20AS-115/loa-sub-agasound-as-115-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20AS-115/loa-sub-agasound-as-115-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20AS-115/loa-sub-agasound-as-115.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa sub Agasound AS-115 chính hãng",
+        "en": "Genuine Agasound AS-115 Subwoofer"
+      },
+      "title": {
+        "vi": "Loa sub Agasound AS-115",
+        "en": "Agasound AS-115 Subwoofer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for theaters, auditoriums, bars and party rooms."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AS-115 là loa sub đơn 15 inch cho công trình lắp cố định có diện tích hạn chế và các mô hình kinh doanh coi trọng chất âm. Thùng bass-reflex tinh chỉnh chính xác cho tiếng trầm rõ và nhanh trong kích thước gọn. Loa dùng 1 củ trầm 15 inch hành trình dài của Ý đặt riêng, công suất danh định 800W, dải trung trầm tách bạch và động tốt. Thùng gỗ bạch dương Nga có gia cường. Phù hợp phòng trà, sân khấu nhỏ, nhà hàng, quán bar nhỏ, karaoke kinh doanh, karaoke gia đình và phòng xem phim riêng.",
+    "en": "AS-115 is a single 15-inch subwoofer for space-constrained fixed installations and quality-focused commercial venues. Its precisely tuned bass-reflex cabinet delivers clear, fast bass from a compact size. One custom Italian 15-inch long-excursion woofer rated at 800W offers good low-mid resolution and dynamics. The Russian birch plywood cabinet is internally braced. Suited to quiet bars, small stages, music restaurants, small bars, commercial and home karaoke, and private home theaters."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 15 inch của Ý, 800W danh định",
+      "en": "Italian 15-inch woofer, 800W rated"
+    },
+    {
+      "vi": "Thùng gọn, trầm rõ và nhanh",
+      "en": "Compact cabinet with clear, fast bass"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga có gia cường",
+      "en": "Braced Russian birch plywood"
+    },
+    {
+      "vi": "Hợp karaoke gia đình, phòng trà, phòng xem phim",
+      "en": "For home karaoke, music lounges and home theaters"
+    },
+    {
+      "vi": "Thùng sơn xanh đậm thân thiện môi trường, có bản chống nước theo yêu cầu",
+      "en": "Dark green eco-friendly finish, waterproof version available"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Siêu trầm đảo pha",
+        "en": "Phase-inverted subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 15″ (380 mm), cuộn dây 3″ (75 mm)",
+        "en": "LF: 1 × 15″ (380 mm), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "44-200 Hz",
+        "en": "44-200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "97 dB",
+        "en": "97 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "126 dB liên tục / 132 dB đỉnh",
+        "en": "126 dB continuous / 132 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ohms",
+        "en": "8 Ohms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "800 W AES / 3200 W đỉnh",
+        "en": "800 W AES / 3200 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "1200 W-1600 W@8 Ω",
+        "en": "1200 W-1600 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤150",
+        "en": "≤150"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "610 × 490 × 550 mm",
+        "en": "610 × 490 × 550 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "690 × 555 × 615 mm",
+        "en": "690 × 555 × 615 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "35 kg",
+        "en": "35 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "38,2 kg",
+        "en": "38.2 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương cao cấp",
+        "en": "High-quality birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường (có thể đặt màu khác)",
+        "en": "Dark green wear-resistant, eco-friendly water-based paint (custom colors available)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim φ35 mm",
+        "en": "φ35 mm alloy pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Ghép với loa full hoặc loa trung-cao, dùng cho biểu diễn lưu động và lắp đặt cố định",
+        "en": "Pairs with full-range or mid-high speakers for touring and fixed installations"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa sub Agasound AS-115 chính hãng | Agasound",
+      "metaDescription": "Loa sub Agasound AS-115 chính hãng: công suất 800W AES / 3200W PEAK. Phù hợp nhà hát, hội trường, bar, phòng tiệc. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa sub agasound as-115",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-115",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20sub%20Agasound%20AS-115/loa-sub-agasound-as-115.webp"
+    },
+    "en": {
+      "title": "Agasound AS-115 Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AS-115 Subwoofer: power handling 800W AES / 3200W PEAK. View specifications and request a quote.",
+      "focusKeyword": "agasound as-115 subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-as-115-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20sub%20Agasound%20AS-115/loa-sub-agasound-as-115.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AS-115 là loa sub đơn 15 inch cho công trình lắp cố định có diện tích hạn chế và các mô hình kinh doanh coi trọng chất âm.",
+        "en": "AS-115 is a single 15-inch subwoofer for space-constrained fixed installations and quality-focused commercial venues."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AS-115",
+  "contentSource": "https://en.agasound.com/products-detail/as-115.html",
+  "source": "https://en.agasound.com/products-detail/as-115.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 800W AES / 3200W PEAK",
+      "Loa sub thùng bass-reflex, củ bass Ý hành trình dài",
+      "Thùng gỗ bạch dương Nga gia cường, sơn xanh đậm gốc nước, có bản chống nước theo yêu cầu",
+      "Ghép với loa full hoặc loa mid-high"
+    ],
+    "en": [
+      "Power handling 800W AES / 3200W PEAK",
+      "Bass-reflex subwoofer with long-excursion Italian woofers",
+      "Reinforced Russian birch plywood, dark green water-based paint, waterproof version on request",
+      "Pairs with full-range or mid-high speakers"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "LF:1×15″(380mm)/3″(75mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "44-200Hz"
+      },
+      {
+        "label": "Độ nhạy (1W/1m)",
+        "value": "97dB"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "126dB continuous/132dB peak"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "8 Ohms"
+      },
+      {
+        "label": "Công suất",
+        "value": "800W AES / 3200W PEAK"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "1200W-1600W@8Ω"
+      },
+      {
+        "label": "Điểm cắt tần",
+        "value": "≤150"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "610mm×490mm×550mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "35kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "LF:1×15″(380mm)/3″(75mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "44-200Hz"
+      },
+      {
+        "label": "Sensitivity (1W/1m)",
+        "value": "97dB"
+      },
+      {
+        "label": "Max SPL",
+        "value": "126dB continuous/132dB peak"
+      },
+      {
+        "label": "Impedance",
+        "value": "8 Ohms"
+      },
+      {
+        "label": "Power",
+        "value": "800W AES / 3200W PEAK"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "1200W-1600W@8Ω"
+      },
+      {
+        "label": "Crossover point",
+        "value": "≤150"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "610mm×490mm×550mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "35kg"
+      }
+    ]
+  }
+}

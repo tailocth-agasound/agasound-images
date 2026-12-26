@@ -1,0 +1,191 @@
+{
+  "slug": "amazing-wave-con-minh-van-nam",
+  "enSlug": "amazing-wave-kunming-yunnan",
+  "published": true,
+  "order": 54,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2024-05-15",
+  "title": {
+    "vi": "AMAZING WAVE, Côn Minh, Vân Nam",
+    "en": "AMAZING WAVE, Kunming, Yunnan"
+  },
+  "h1": {
+    "vi": "AMAZING WAVE, Côn Minh, Vân Nam",
+    "en": "AMAZING WAVE, Kunming, Yunnan"
+  },
+  "location": {
+    "vi": "Vân Nam, Trung Quốc",
+    "en": "Yunnan, China"
+  },
+  "summary": {
+    "vi": "AMAZING WAVE, Côn Minh, Vân Nam là dự án karaoke (KTV) tại Vân Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 9 hình ảnh thực tế của công trình.",
+    "en": "AMAZING WAVE, Kunming, Yunnan is a commercial karaoke (KTV) project in Yunnan, China using an Agasound (A+) audio solution. This page features 9 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-01.webp",
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-02.webp",
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-03.webp",
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-04.webp",
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-05.webp",
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-06.webp",
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-07.webp",
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-08.webp",
+    "du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-09.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ]
+  ],
+  "coverAlt": {
+    "vi": "AMAZING WAVE, Côn Minh, Vân Nam - dự án âm thanh Agasound",
+    "en": "AMAZING WAVE, Kunming, Yunnan - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 1",
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 2",
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 3",
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 4",
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 5",
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 6",
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 7",
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 8",
+      "AMAZING WAVE, Côn Minh, Vân Nam - hệ thống âm thanh Agasound, ảnh 9"
+    ],
+    "en": [
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 1",
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 2",
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 3",
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 4",
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 5",
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 6",
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 7",
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 8",
+      "AMAZING WAVE, Kunming, Yunnan - Agasound sound system, photo 9"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "AMAZING WAVE, Côn Minh, Vân Nam là dự án karaoke (KTV) tại Vân Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 9 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "AMAZING WAVE, Kunming, Yunnan is a commercial karaoke (KTV) project in Yunnan, China using an Agasound (A+) audio solution. This page features 9 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh AMAZING WAVE, Côn Minh, Vân Nam",
+      "metaDescription": "AMAZING WAVE, Côn Minh, Vân Nam: dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 9 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/amazing-wave-con-minh-van-nam",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-01.webp"
+    },
+    "en": {
+      "title": "AMAZING WAVE, Kunming, Yunnan | Agasound Project",
+      "metaDescription": "AMAZING WAVE, Kunming, Yunnan: a commercial karaoke (KTV) project using an Agasound sound system. See 9 real photos and get advice on a similar solution.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/amazing-wave-kunming-yunnan",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/amazing-wave-con-minh-van-nam/amazing-wave-con-minh-van-nam-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/amazing-wave-con-minh-van-nam",
+    "en": "/en/projects/ktv/amazing-wave-kunming-yunnan"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2082356707486277632.html"
+}

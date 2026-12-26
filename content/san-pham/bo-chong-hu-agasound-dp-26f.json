@@ -1,0 +1,304 @@
+{
+  "slug": "bo-chong-hu-agasound-dp-26f",
+  "enSlug": "agasound-dp-26f-feedback-suppressor",
+  "published": true,
+  "order": 100,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "chong-hu",
+  "enSeries": "feedback-suppressors",
+  "seriesName": {
+    "vi": "Chống hú",
+    "en": "Feedback Suppressors"
+  },
+  "model": "DP-26F",
+  "name": {
+    "vi": "Bộ chống hú Agasound DP-26F",
+    "en": "Agasound DP-26F Feedback Suppressor"
+  },
+  "type": {
+    "en": "Feedback Suppressor"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-chong-hu-agasound-dp-26f",
+    "en": "/en/products/signal-processing/feedback-suppressors/agasound-dp-26f-feedback-suppressor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-chong-hu-agasound-dp-26f",
+    "en": "/en/products/signal-processing/feedback-suppressors/agasound-dp-26f-feedback-suppressor"
+  },
+  "productSeries": {
+    "slug": "dp-f-series",
+    "name": "DP-F Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-26F/bo-chong-hu-agasound-dp-26f.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-26F/bo-chong-hu-agasound-dp-26f-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-26F/bo-chong-hu-agasound-dp-26f-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-26F/bo-chong-hu-agasound-dp-26f.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ chống hú Agasound DP-26F chính hãng",
+        "en": "Genuine Agasound DP-26F Feedback Suppressor"
+      },
+      "title": {
+        "vi": "Bộ chống hú Agasound DP-26F",
+        "en": "Agasound DP-26F Feedback Suppressor"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound feedback suppressor for auditoriums and meeting rooms."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DP-26F là bộ chống hú kèm trộn micro 6 kênh. Máy có 6 ngõ vào micro cân bằng XLR, mỗi micro chỉnh âm lượng và có nguồn 48V riêng. Chức năng chọn 1 trong 5 cho micro 2 đến 6 (có thể bỏ qua) và micro 1 được ưu tiên cao nhất (có thể bỏ qua), rất tiện cho bục chủ tọa. Máy có ngõ vào line và nhạc (RCA), ngõ ra line và ngõ ra thu âm (RCA) chỉnh âm lượng riêng, chỉnh tăng giảm âm cao cho micro và line. Module chống hú số chuyên nghiệp chuyển được giữa chế độ trực tiếp và chống hú, đồng hồ hiển thị mức ra giúp theo dõi nhanh. Phù hợp phòng họp, hội trường xã, trường học và nhà văn hóa.",
+    "en": "DP-26F is a feedback suppressor with a 6-channel microphone mixer. It has six balanced XLR mic inputs, each with its own volume and 48V phantom power. A one-of-five function for mics 2 to 6 (bypassable) and top priority for mic 1 (bypassable) suit chairperson setups. Line and music inputs (RCA) and line and recording outputs (RCA) have independent volume, with treble boost/cut for mic and line. A professional digital feedback suppression module switches between direct and suppression modes, and a level meter shows output at a glance. Suited to meeting rooms, community halls, schools and cultural centers."
+  },
+  "features": [
+    {
+      "vi": "6 ngõ vào micro XLR, phantom 48V riêng",
+      "en": "6 XLR mic inputs with individual 48V phantom"
+    },
+    {
+      "vi": "Micro 1 ưu tiên, chọn 1 trong 5 cho micro 2-6",
+      "en": "Mic 1 priority, one-of-five for mics 2-6"
+    },
+    {
+      "vi": "Chống hú số, chuyển chế độ trực tiếp",
+      "en": "Digital feedback suppression with direct mode"
+    },
+    {
+      "vi": "Ngõ ra line và thu âm riêng",
+      "en": "Separate line and recording outputs"
+    },
+    {
+      "vi": "Hợp phòng họp, hội trường, trường học",
+      "en": "For meeting rooms, halls and schools"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ chống hú kèm trộn micro 6 kênh",
+        "en": "Feedback suppressor with 6-channel mic mixer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ vào micro",
+        "en": "Mic inputs"
+      },
+      "value": {
+        "vi": "6 kênh XLR cân bằng, phantom 48 V riêng",
+        "en": "6 balanced XLR, individual 48 V phantom"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ vào/ra khác",
+        "en": "Other I/O"
+      },
+      "value": {
+        "vi": "Vào line, nhạc (RCA); ra line, thu âm (RCA)",
+        "en": "Line and music inputs (RCA); line and recording outputs (RCA)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tần số lấy mẫu",
+        "en": "Sample rate"
+      },
+      "value": {
+        "vi": "32 kHz",
+        "en": "32 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "125 Hz-15 kHz",
+        "en": "125 Hz-15 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài tổng",
+        "en": "THD"
+      },
+      "value": {
+        "vi": "< 0,1% (1 kHz)",
+        "en": "< 0.1% (1 kHz)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu",
+        "en": "SNR"
+      },
+      "value": {
+        "vi": "> 90 dB",
+        "en": "> 90 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ trễ tín hiệu",
+        "en": "Signal delay"
+      },
+      "value": {
+        "vi": "< 11 ms",
+        "en": "< 11 ms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dịch tần",
+        "en": "Frequency shift"
+      },
+      "value": {
+        "vi": "Tối đa 5 Hz",
+        "en": "Up to 5 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "CMRR",
+        "en": "CMRR"
+      },
+      "value": {
+        "vi": "> 25 dB (50 Hz-20 kHz)",
+        "en": "> 25 dB (50 Hz-20 kHz)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (D × R × C)",
+        "en": "Dimensions (L × W × H)"
+      },
+      "value": {
+        "vi": "483 × 225 × 52 mm",
+        "en": "483 × 225 × 52 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "3,9 kg",
+        "en": "3.9 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ chống hú Agasound DP-26F chính hãng | Agasound",
+      "metaDescription": "Bộ chống hú Agasound DP-26F chính hãng: 6 ngõ vào micro cân bằng, phantom 48V riêng, ưu tiên micro 1. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ chống hú agasound dp-26f",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-chong-hu-agasound-dp-26f",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-26F/bo-chong-hu-agasound-dp-26f.webp"
+    },
+    "en": {
+      "title": "Agasound DP-26F Feedback Suppressor | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound DP-26F Feedback Suppressor: 6 balanced mic inputs with individual 48V phantom, mic 1 priority. View specifications and request a quote.",
+      "focusKeyword": "agasound dp-26f feedback suppressor",
+      "canonicalPath": "/en/products/signal-processing/feedback-suppressors/agasound-dp-26f-feedback-suppressor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-26F/bo-chong-hu-agasound-dp-26f.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DP-26F là bộ chống hú kèm trộn micro 6 kênh. Máy có 6 ngõ vào micro cân bằng XLR, mỗi micro chỉnh âm lượng và có nguồn 48V riêng.",
+        "en": "DP-26F is a feedback suppressor with a 6-channel microphone mixer. It has six balanced XLR mic inputs, each with its own volume and 48V phantom power."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DP-26F",
+  "contentSource": "https://en.agasound.com/products-detail/dp-26f.html",
+  "source": "https://en.agasound.com/products-detail/dp-26f.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "6 ngõ vào micro cân bằng, phantom 48V riêng, ưu tiên micro 1",
+      "Bộ chống hú số cho hội trường, phòng họp",
+      "Giúp tăng độ lợi micro trước khi xảy ra hú",
+      "Dùng cho hệ thống nhiều micro"
+    ],
+    "en": [
+      "6 balanced mic inputs with individual 48V phantom, mic 1 priority",
+      "Digital feedback suppressor for halls and meeting rooms",
+      "Increases microphone gain before feedback",
+      "For multi-microphone systems"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Tần số lấy mẫu",
+        "value": "32kHz"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "125hz-15khz"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "> 90 dB"
+      },
+      {
+        "label": "Trọng lượng cả hộp",
+        "value": "3,9kg"
+      },
+      {
+        "label": "Kích thước",
+        "value": "D × R × C: 483x225x52mm"
+      }
+    ],
+    "en": [
+      {
+        "label": "Sampling rate",
+        "value": "32kHz"
+      },
+      {
+        "label": "Frequency response",
+        "value": "125hz-15khz"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "> 90 dB"
+      },
+      {
+        "label": "Gross weight",
+        "value": "3.9kg"
+      },
+      {
+        "label": "Dimensions",
+        "value": "l x W x H: 483x225x52mm"
+      }
+    ]
+  }
+}

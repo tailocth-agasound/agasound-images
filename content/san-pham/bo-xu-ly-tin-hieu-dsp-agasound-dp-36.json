@@ -1,0 +1,299 @@
+{
+  "slug": "bo-xu-ly-tin-hieu-dsp-agasound-dp-36",
+  "enSlug": "agasound-dp-36-digital-signal-processor",
+  "published": true,
+  "order": 79,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "vang-so-dsp",
+  "enSeries": "signal-processors",
+  "seriesName": {
+    "vi": "Xử lý tín hiệu, vang số",
+    "en": "Karaoke Processors & DSP"
+  },
+  "model": "DP-36",
+  "name": {
+    "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36",
+    "en": "Agasound DP-36 Digital Signal Processor (DSP)"
+  },
+  "type": {
+    "en": "Digital Signal Processor (DSP)"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-36",
+    "en": "/en/products/signal-processing/signal-processors/agasound-dp-36-digital-signal-processor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-36",
+    "en": "/en/products/signal-processing/signal-processors/agasound-dp-36-digital-signal-processor"
+  },
+  "productSeries": {
+    "slug": "dp-series",
+    "name": "DP Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-36/bo-xu-ly-tin-hieu-dsp-agasound-dp-36.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-36/bo-xu-ly-tin-hieu-dsp-agasound-dp-36-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-36/bo-xu-ly-tin-hieu-dsp-agasound-dp-36-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-36/bo-xu-ly-tin-hieu-dsp-agasound-dp-36.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36 chính hãng",
+        "en": "Genuine Agasound DP-36 Digital Signal Processor (DSP)"
+      },
+      "title": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36",
+        "en": "Agasound DP-36 Digital Signal Processor (DSP)"
+      }
+    },
+    "feature": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-36/bo-xu-ly-tin-hieu-dsp-agasound-dp-36-tinh-nang.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36 - tính năng nổi bật",
+        "en": "Agasound DP-36 Digital Signal Processor (DSP) - key features"
+      },
+      "title": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36 - tính năng nổi bật",
+        "en": "Agasound DP-36 Digital Signal Processor (DSP) - key features"
+      }
+    },
+    "spec": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-36/bo-xu-ly-tin-hieu-dsp-agasound-dp-36-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36 - thông số kỹ thuật",
+        "en": "Agasound DP-36 Digital Signal Processor (DSP) - specifications"
+      },
+      "title": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36 - thông số kỹ thuật",
+        "en": "Agasound DP-36 Digital Signal Processor (DSP) - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound digital signal processor (DSP) for karaoke, halls and loudspeaker system tuning."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DP-36 là bộ xử lý tín hiệu số (DSP) 3 vào 6 ra, dùng chip DSP SHARC 32-bit, tần số lấy mẫu 96 kHz, chuyển đổi AD/DA 24-bit. Kênh vào có lọc cao/thấp, EQ tham số 8 băng, EQ đồ họa 31 băng, noise gate, gain, mute, pha, delay và liên kết kênh; kênh ra có phân tần, EQ tham số 9 băng, nén, giới hạn, pha và delay. Bộ lọc chọn được Butterworth, Linkwitz-Riley hoặc Bessel, độ dốc 6 đến 48 dB/oct; delay tối đa 680 ms mỗi kênh. Máy có bộ phát tín hiệu thử (pink noise, white noise, sóng sin), cổng USB, RS-232, RS-485 và Ethernet, lưu 20 preset, điều khiển liên hoàn tới 255 máy và có mật khẩu bảo vệ.",
+    "en": "DP-36 is a 3-in/6-out digital signal processor using a 32-bit SHARC DSP, 96 kHz sampling and 24-bit A/D and D/A conversion. Inputs offer high/low-pass filters, 8-band parametric EQ, 31-band graphic EQ, noise gate, gain, mute, polarity, delay and linking; outputs offer crossover, 9-band parametric EQ, compressor, limiter, polarity and delay. Filters can be Butterworth, Linkwitz-Riley or Bessel with 6 to 48 dB/oct slopes, and each channel has up to 680 ms of delay. It includes a test signal generator (pink noise, white noise, sine), USB, RS-232, RS-485 and Ethernet ports, 20 presets, cascade control of up to 255 units and password protection."
+  },
+  "features": [
+    {
+      "vi": "3 vào 6 ra, DSP SHARC 32-bit, 96 kHz",
+      "en": "3-in/6-out, 32-bit SHARC DSP, 96 kHz"
+    },
+    {
+      "vi": "EQ đồ họa 31 băng và EQ tham số mỗi kênh",
+      "en": "31-band graphic EQ and parametric EQ per channel"
+    },
+    {
+      "vi": "Phân tần Butterworth, Linkwitz-Riley, Bessel",
+      "en": "Butterworth, Linkwitz-Riley and Bessel crossovers"
+    },
+    {
+      "vi": "Ethernet, RS-232, RS-485, USB; 20 preset",
+      "en": "Ethernet, RS-232, RS-485, USB; 20 presets"
+    },
+    {
+      "vi": "Hợp hội trường, sân khấu, karaoke kinh doanh",
+      "en": "For halls, stages and commercial karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ xử lý tín hiệu số (DSP)",
+        "en": "Digital signal processor"
+      }
+    },
+    {
+      "label": {
+        "vi": "Số kênh",
+        "en": "Channels"
+      },
+      "value": {
+        "vi": "3 vào 6 ra",
+        "en": "3-in/6-out"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý số",
+        "en": "Digital processing"
+      },
+      "value": {
+        "vi": "DSP SHARC 32-bit, lấy mẫu 96 kHz, AD/DA sigma-delta 24-bit",
+        "en": "32-bit SHARC DSP, 96 kHz sampling, 24-bit sigma-delta A/D and D/A"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20 Hz-20 kHz, -0,3 dB",
+        "en": "20 Hz-20 kHz, -0.3 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải động",
+        "en": "Dynamic range"
+      },
+      "value": {
+        "vi": "115 dB",
+        "en": "115 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ méo",
+        "en": "Distortion"
+      },
+      "value": {
+        "vi": "< 0,008% tại 1 kHz (0 dBu)",
+        "en": "< 0.008% at 1 kHz (0 dBu)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức vào tối đa",
+        "en": "Maximum input level"
+      },
+      "value": {
+        "vi": "+18 dBu",
+        "en": "+18 dBu"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào/ra",
+        "en": "Connectors"
+      },
+      "value": {
+        "vi": "XLR cân bằng",
+        "en": "Balanced XLR"
+      }
+    },
+    {
+      "label": {
+        "vi": "Delay",
+        "en": "Delay"
+      },
+      "value": {
+        "vi": "Tối đa 680 ms mỗi kênh",
+        "en": "Up to 680 ms per channel"
+      }
+    },
+    {
+      "label": {
+        "vi": "Preset",
+        "en": "Presets"
+      },
+      "value": {
+        "vi": "20 preset người dùng",
+        "en": "20 user presets"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển",
+        "en": "Control"
+      },
+      "value": {
+        "vi": "USB, RS-232, RS-485, Ethernet; liên hoàn tới 255 máy",
+        "en": "USB, RS-232, RS-485, Ethernet; cascade up to 255 units"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "LCD 20 × 2 ký tự",
+        "en": "20 × 2 character LCD"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "AC 95 V-250 V, 50/60 Hz",
+        "en": "AC 95 V-250 V, 50/60 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước",
+        "en": "Dimensions"
+      },
+      "value": {
+        "vi": "482 × 245 × 44 mm",
+        "en": "482 × 245 × 44 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "2,8 kg",
+        "en": "2.8 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36 chính hãng",
+      "metaDescription": "Bộ xử lý tín hiệu số (DSP) Agasound DP-36 chính hãng, dùng cho karaoke, hội trường, cân chỉnh và quản lý hệ thống loa. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "xử lý tín hiệu agasound dp-36",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-36",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-36/bo-xu-ly-tin-hieu-dsp-agasound-dp-36.webp"
+    },
+    "en": {
+      "title": "Agasound DP-36 Digital Signal Processor (DSP) | Agasound",
+      "metaDescription": "Genuine Agasound DP-36 Digital Signal Processor (DSP) for karaoke, halls and loudspeaker system tuning. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound dp-36 digital signal processor",
+      "canonicalPath": "/en/products/signal-processing/signal-processors/agasound-dp-36-digital-signal-processor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-36/bo-xu-ly-tin-hieu-dsp-agasound-dp-36.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DP-36 là bộ xử lý tín hiệu số (DSP) 3 vào 6 ra, dùng chip DSP SHARC 32-bit, tần số lấy mẫu 96 kHz, chuyển đổi AD/DA 24-bit.",
+        "en": "DP-36 is a 3-in/6-out digital signal processor using a 32-bit SHARC DSP, 96 kHz sampling and 24-bit A/D and D/A conversion."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DP-36",
+  "contentSource": "https://en.agasound.com/products-detail/dp-36.html",
+  "source": "lenh-11"
+}

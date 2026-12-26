@@ -1,0 +1,365 @@
+{
+  "slug": "loa-full-agasound-ax-f210",
+  "enSlug": "agasound-ax-f210-full-range-speaker",
+  "published": true,
+  "order": 140,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "AX-F210",
+  "name": {
+    "vi": "Loa full Agasound AX-F210",
+    "en": "Agasound AX-F210 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-f210",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ax-f210-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-f210",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ax-f210-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "ax-f-series",
+    "name": "AX-F Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-F210/loa-full-agasound-ax-f210.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-F210/loa-full-agasound-ax-f210-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-F210/loa-full-agasound-ax-f210-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-F210/loa-full-agasound-ax-f210.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound AX-F210 chính hãng",
+        "en": "Genuine Agasound AX-F210 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound AX-F210",
+        "en": "Agasound AX-F210 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-F210/loa-full-agasound-ax-f210-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 350W - Loa full Agasound AX-F210",
+        "en": "Agasound AX-F210 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound AX-F210 - tính năng nổi bật",
+        "en": "Agasound AX-F210 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-F210/loa-full-agasound-ax-f210-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound AX-F210",
+        "en": "Agasound AX-F210 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound AX-F210 - thông số kỹ thuật",
+        "en": "Agasound AX-F210 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AX-F210 là loa full bass-reflex 10 inch, 2 đường tiếng, dùng củ trầm 10 inch châu Âu đặt riêng và củ treble của Ý cuộn dây 1,4 inch (36 mm). Thiết kế bass-reflex giúp dải trung trầm nổi bật, sâu và chắc mà vẫn giữ màu âm chi tiết. Thùng gỗ bạch dương chất lượng cao, chắc chắn, ít méo màu tiếng. Phù hợp club cao cấp, phòng tiệc, karaoke kinh doanh, hội trường đa năng và quán bar nhỏ.",
+    "en": "AX-F210 is a 10-inch two-way bass-reflex full-range loudspeaker with a 10-inch custom European woofer and a Italian high-frequency driver with a 1.4-inch (36 mm) voice coil. The bass-reflex design gives outstanding low-mids, deep and solid, while keeping a detailed tone. The high-quality birch plywood cabinet is solid with low coloration. Suited to high-end clubs, party rooms, commercial karaoke, multi-purpose halls and small bars."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 10 inch châu Âu đặt riêng, treble cuộn dây 1,4 inch (36 mm)",
+      "en": "10-inch custom European woofer, HF driver with 1.4-inch (36 mm) voice coil"
+    },
+    {
+      "vi": "Thùng bass-reflex, trầm sâu và chắc",
+      "en": "Bass-reflex cabinet for deep, solid bass"
+    },
+    {
+      "vi": "Thùng gỗ bạch dương chất lượng cao",
+      "en": "High-quality birch plywood cabinet"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh, club, phòng tiệc",
+      "en": "For commercial karaoke, clubs and party rooms"
+    },
+    {
+      "vi": "Dải trầm mạnh, ít cần sub ở phòng nhỏ",
+      "en": "Strong low end for small rooms"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 10″ (250 mm), cuộn dây 2,5″ (63 mm)",
+        "en": "LF: 1 × 10″ (250 mm), 2.5″ (63 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "65-19000 Hz",
+        "en": "65-19000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "90° ngang × 50° dọc (xoay được)",
+        "en": "90° H × 50° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "97 dB",
+        "en": "97 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "122 dB AES / 128 dB đỉnh",
+        "en": "122 dB AES / 128 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "350 W AES / 1400 W đỉnh",
+        "en": "350 W AES / 1400 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "400 W-600 W@8 Ω",
+        "en": "400 W-600 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "2100 Hz",
+        "en": "2100 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "534 × 316 × 360 mm",
+        "en": "534 × 316 × 360 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "590 × 410 × 440 mm",
+        "en": "590 × 410 × 440 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "17,5 kg",
+        "en": "17.5 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "19,5 kg",
+        "en": "19.5 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Vải lọt âm, bên trong lưới thép lục giác",
+        "en": "Acoustically transparent fabric with inner hexagonal steel grille"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "17 điểm treo ren M8",
+        "en": "17* M8 screw lifting holes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim φ35 mm",
+        "en": "φ35 mm alloy pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Phòng hòa nhạc, club, phòng tiệc, karaoke, bar, hội trường đa năng, khán phòng, phòng họp, rạp phim gia đình",
+        "en": "Concert halls, clubs, party rooms, KTV, bars, multi-function halls, auditoriums, meeting rooms, home cinemas"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound AX-F210 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound AX-F210 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 350W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound ax-f210",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-ax-f210",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AX-F210/loa-full-agasound-ax-f210.webp"
+    },
+    "en": {
+      "title": "Agasound AX-F210 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AX-F210 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 350W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound ax-f210 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-ax-f210-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AX-F210/loa-full-agasound-ax-f210.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AX-F210 là loa full bass-reflex 10 inch, 2 đường tiếng, dùng củ trầm 10 inch châu Âu đặt riêng và củ treble của Ý cuộn dây 1,4 inch (36 mm).",
+        "en": "AX-F210 is a 10-inch two-way bass-reflex full-range loudspeaker with a 10-inch custom European woofer and a Italian high-frequency driver with a 1.4-inch..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AX-F210",
+  "contentSource": "https://en.agasound.com/products-detail/ax-f210.html",
+  "source": "loa-full.json",
+  "catalogPage": "P42",
+  "highlight": {
+    "vi": "Công suất định mức 350W",
+    "en": "Rated power 350W"
+  }
+}

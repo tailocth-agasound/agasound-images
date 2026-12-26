@@ -1,0 +1,177 @@
+{
+  "slug": "sanh-tiec-ninh-ha-thien-tan",
+  "enSlug": "tianjin-ninghe-banquet-hall",
+  "published": true,
+  "order": 19,
+  "category": "sanh-tiec",
+  "enCategory": "banquet-halls",
+  "enCategoryName": "Banquet Hall",
+  "date": "2025-08-27",
+  "title": {
+    "vi": "Sảnh tiệc Ninh Hà, Thiên Tân",
+    "en": "Tianjin Ninghe Banquet Hall"
+  },
+  "h1": {
+    "vi": "Sảnh tiệc Ninh Hà, Thiên Tân",
+    "en": "Tianjin Ninghe Banquet Hall"
+  },
+  "location": {
+    "vi": "Thiên Tân, Trung Quốc",
+    "en": "Tianjin, China"
+  },
+  "summary": {
+    "vi": "Sảnh tiệc Ninh Hà, Thiên Tân là dự án sảnh tiệc tại Thiên Tân, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 7 hình ảnh thực tế của công trình.",
+    "en": "Tianjin Ninghe Banquet Hall is a banquet hall project in Tianjin, China using an Agasound (A+) audio solution. This page features 7 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-01.webp",
+    "du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-02.webp",
+    "du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-03.webp",
+    "du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-04.webp",
+    "du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-05.webp",
+    "du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-06.webp",
+    "du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-07.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      960,
+      1280
+    ],
+    [
+      960,
+      1280
+    ],
+    [
+      960,
+      1280
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Sảnh tiệc Ninh Hà, Thiên Tân - dự án âm thanh Agasound",
+    "en": "Tianjin Ninghe Banquet Hall - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Sảnh tiệc Ninh Hà, Thiên Tân - hệ thống âm thanh Agasound, ảnh 1",
+      "Sảnh tiệc Ninh Hà, Thiên Tân - hệ thống âm thanh Agasound, ảnh 2",
+      "Sảnh tiệc Ninh Hà, Thiên Tân - hệ thống âm thanh Agasound, ảnh 3",
+      "Sảnh tiệc Ninh Hà, Thiên Tân - hệ thống âm thanh Agasound, ảnh 4",
+      "Sảnh tiệc Ninh Hà, Thiên Tân - hệ thống âm thanh Agasound, ảnh 5",
+      "Sảnh tiệc Ninh Hà, Thiên Tân - hệ thống âm thanh Agasound, ảnh 6",
+      "Sảnh tiệc Ninh Hà, Thiên Tân - hệ thống âm thanh Agasound, ảnh 7"
+    ],
+    "en": [
+      "Tianjin Ninghe Banquet Hall - Agasound sound system, photo 1",
+      "Tianjin Ninghe Banquet Hall - Agasound sound system, photo 2",
+      "Tianjin Ninghe Banquet Hall - Agasound sound system, photo 3",
+      "Tianjin Ninghe Banquet Hall - Agasound sound system, photo 4",
+      "Tianjin Ninghe Banquet Hall - Agasound sound system, photo 5",
+      "Tianjin Ninghe Banquet Hall - Agasound sound system, photo 6",
+      "Tianjin Ninghe Banquet Hall - Agasound sound system, photo 7"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Sảnh tiệc Ninh Hà, Thiên Tân là dự án sảnh tiệc tại Thiên Tân, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 7 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình sảnh tiệc, tiệc cưới",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-sanh-tiec-tiec-cuoi"
+      },
+      {
+        "type": "p",
+        "text": "Sảnh tiệc cưới cần giọng MC rõ ràng, nhạc sân khấu có lực và âm thanh phủ đều tới mọi bàn tiệc mà không chói ở hàng đầu. Hệ thống thường dùng loa line array hoặc loa full treo hai bên sân khấu, loa siêu trầm, micro không dây và vang số."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình sảnh tiệc, tiệc cưới? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Tianjin Ninghe Banquet Hall is a banquet hall project in Tianjin, China using an Agasound (A+) audio solution. This page features 7 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Banquet and wedding halls",
+        "id": "audio-requirements-for-banquet-and-wedding-halls"
+      },
+      {
+        "type": "p",
+        "text": "Wedding banquet halls need a clear MC voice, powerful stage music and even coverage to every table without harshness at the front. Systems typically use line arrays or full-range speakers flown on both sides of the stage, subwoofers, wireless microphones and a digital processor."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for banquet and wedding halls? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Sảnh tiệc Ninh Hà, Thiên Tân",
+      "metaDescription": "Sảnh tiệc Ninh Hà, Thiên Tân: dự án sảnh tiệc sử dụng hệ thống âm thanh Agasound. Xem 7 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh sảnh tiệc",
+      "canonicalPath": "/du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-01.webp"
+    },
+    "en": {
+      "title": "Tianjin Ninghe Banquet Hall | Agasound Project",
+      "metaDescription": "Tianjin Ninghe Banquet Hall: a banquet hall project using an Agasound sound system. See 7 real photos and get advice on a similar solution.",
+      "focusKeyword": "banquet sound system",
+      "canonicalPath": "/en/projects/banquet-halls/tianjin-ninghe-banquet-hall",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan/sanh-tiec-ninh-ha-thien-tan-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan",
+    "en": "/en/projects/banquet-halls/tianjin-ninghe-banquet-hall"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2077645133938462720.html"
+}

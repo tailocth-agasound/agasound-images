@@ -1,0 +1,177 @@
+{
+  "slug": "club-seven-san-dau",
+  "enSlug": "shantou-club-seven",
+  "published": true,
+  "order": 71,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2022-07-23",
+  "title": {
+    "vi": "CLUB SEVEN, Sán Đầu",
+    "en": "Shantou CLUB SEVEN"
+  },
+  "h1": {
+    "vi": "CLUB SEVEN, Sán Đầu",
+    "en": "Shantou CLUB SEVEN"
+  },
+  "location": {
+    "vi": "Quảng Đông, Trung Quốc",
+    "en": "Guangdong, China"
+  },
+  "summary": {
+    "vi": "CLUB SEVEN, Sán Đầu là dự án karaoke (KTV) tại Quảng Đông, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 7 hình ảnh thực tế của công trình.",
+    "en": "Shantou CLUB SEVEN is a commercial karaoke (KTV) project in Guangdong, China using an Agasound (A+) audio solution. This page features 7 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/club-seven-san-dau/club-seven-san-dau-01.webp",
+    "du-an/ktv/club-seven-san-dau/club-seven-san-dau-02.webp",
+    "du-an/ktv/club-seven-san-dau/club-seven-san-dau-03.webp",
+    "du-an/ktv/club-seven-san-dau/club-seven-san-dau-04.webp",
+    "du-an/ktv/club-seven-san-dau/club-seven-san-dau-05.webp",
+    "du-an/ktv/club-seven-san-dau/club-seven-san-dau-06.webp",
+    "du-an/ktv/club-seven-san-dau/club-seven-san-dau-07.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      676
+    ],
+    [
+      1280,
+      759
+    ],
+    [
+      1280,
+      853
+    ],
+    [
+      1280,
+      757
+    ],
+    [
+      1280,
+      760
+    ],
+    [
+      1280,
+      784
+    ],
+    [
+      1280,
+      768
+    ]
+  ],
+  "coverAlt": {
+    "vi": "CLUB SEVEN, Sán Đầu - dự án âm thanh Agasound",
+    "en": "Shantou CLUB SEVEN - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "CLUB SEVEN, Sán Đầu - hệ thống âm thanh Agasound, ảnh 1",
+      "CLUB SEVEN, Sán Đầu - hệ thống âm thanh Agasound, ảnh 2",
+      "CLUB SEVEN, Sán Đầu - hệ thống âm thanh Agasound, ảnh 3",
+      "CLUB SEVEN, Sán Đầu - hệ thống âm thanh Agasound, ảnh 4",
+      "CLUB SEVEN, Sán Đầu - hệ thống âm thanh Agasound, ảnh 5",
+      "CLUB SEVEN, Sán Đầu - hệ thống âm thanh Agasound, ảnh 6",
+      "CLUB SEVEN, Sán Đầu - hệ thống âm thanh Agasound, ảnh 7"
+    ],
+    "en": [
+      "Shantou CLUB SEVEN - Agasound sound system, photo 1",
+      "Shantou CLUB SEVEN - Agasound sound system, photo 2",
+      "Shantou CLUB SEVEN - Agasound sound system, photo 3",
+      "Shantou CLUB SEVEN - Agasound sound system, photo 4",
+      "Shantou CLUB SEVEN - Agasound sound system, photo 5",
+      "Shantou CLUB SEVEN - Agasound sound system, photo 6",
+      "Shantou CLUB SEVEN - Agasound sound system, photo 7"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "CLUB SEVEN, Sán Đầu là dự án karaoke (KTV) tại Quảng Đông, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 7 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Shantou CLUB SEVEN is a commercial karaoke (KTV) project in Guangdong, China using an Agasound (A+) audio solution. This page features 7 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh CLUB SEVEN, Sán Đầu",
+      "metaDescription": "CLUB SEVEN, Sán Đầu (Quảng Đông, Trung Quốc): dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 7 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/club-seven-san-dau",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/club-seven-san-dau/club-seven-san-dau-01.webp"
+    },
+    "en": {
+      "title": "Shantou CLUB SEVEN | Agasound Project",
+      "metaDescription": "Shantou CLUB SEVEN (Guangdong, China): a commercial karaoke (KTV) project using an Agasound sound system. See 7 real photos and get expert advice.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/shantou-club-seven",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/club-seven-san-dau/club-seven-san-dau-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/club-seven-san-dau",
+    "en": "/en/projects/ktv/shantou-club-seven"
+  },
+  "enSource": "https://en.agasound.com/projects-detail/shantou-club-seven.html"
+}

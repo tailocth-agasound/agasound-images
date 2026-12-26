@@ -1,0 +1,329 @@
+{
+  "slug": "loa-line-array-agasound-aline-212",
+  "enSlug": "agasound-aline-212-line-array-speaker",
+  "published": true,
+  "order": 3,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "line-array",
+  "enSeries": "line-array-speakers",
+  "seriesName": {
+    "vi": "Loa line array",
+    "en": "Line Array Speakers"
+  },
+  "model": "Aline-212",
+  "name": {
+    "vi": "Loa line array Agasound Aline-212",
+    "en": "Agasound Aline-212 Line Array Speaker"
+  },
+  "type": {
+    "en": "Line Array Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-212",
+    "en": "/en/products/speakers/line-array-speakers/agasound-aline-212-line-array-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-212",
+    "en": "/en/products/speakers/line-array-speakers/agasound-aline-212-line-array-speaker"
+  },
+  "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
+  },
+  "images": {
+    "cover": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-212/loa-line-array-agasound-aline-212.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-212/loa-line-array-agasound-aline-212-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-212/loa-line-array-agasound-aline-212-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-212/loa-line-array-agasound-aline-212.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa line array Agasound Aline-212 chính hãng",
+        "en": "Genuine Agasound Aline-212 Line Array Speaker"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Aline-212",
+        "en": "Agasound Aline-212 Line Array Speaker"
+      }
+    },
+    "feature": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-212/loa-line-array-agasound-aline-212-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa line array Agasound Aline-212 - tính năng nổi bật",
+        "en": "Agasound Aline-212 Line Array Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Aline-212 - tính năng nổi bật",
+        "en": "Agasound Aline-212 Line Array Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-212/loa-line-array-agasound-aline-212-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa line array Agasound Aline-212 - thông số kỹ thuật",
+        "en": "Agasound Aline-212 Line Array Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Aline-212 - thông số kỹ thuật",
+        "en": "Agasound Aline-212 Line Array Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound line array speaker for halls, stages and events that need long, even coverage."
+  },
+  "video": [],
+  "overview": {
+    "vi": "Aline-212 là loa line array 3 đường tiếng gồm 2 củ trầm 12 inch, 1 củ trung 10 inch và 2 củ treble nén 3 inch, góc phủ ngang 70°, góc ghép dọc 0° đến 7°. Thùng loa gọn, nhẹ, độ nhạy cao, hệ thống đơn giản, phù hợp cả lưu diễn lẫn lắp cố định ở hội trường, sân khấu vừa và lớn có yêu cầu cao. Các củ loa đều dùng nam châm neodymium, củ treble nén nhập từ Ý. Thùng gỗ bạch dương Nga, sơn polyurea đen, chống nước IP55, được sản xuất theo tiêu chuẩn kiểm soát chặt chẽ của Agasound.",
+    "en": "Aline-212 is a three-way line array element with two 12-inch woofers, one 10-inch midrange driver and two 3-inch compression drivers, offering 70° horizontal coverage and 0° to 7° vertical splay. Its compact, lightweight cabinet, high sensitivity and simple system setup suit both touring and fixed installation in demanding medium-to-large venues. All drivers use neodymium magnets, with Italian compression drivers on the high end. The Russian birch plywood cabinet carries a black polyurea finish rated IP55 and is built to Agasound's strict production standards."
+  },
+  "features": [
+    {
+      "vi": "Cấu hình 3 đường tiếng: 2 trầm 12 inch, 1 trung 10 inch, 2 treble nén 3 inch",
+      "en": "Three-way design: 2 x 12-inch LF, 1 x 10-inch MF, 2 x 3-inch HF"
+    },
+    {
+      "vi": "Góc phủ ngang 70°, góc ghép dọc 0° đến 7°",
+      "en": "70° horizontal coverage, 0° to 7° vertical splay"
+    },
+    {
+      "vi": "Thùng gọn nhẹ, độ nhạy cao, dễ triển khai",
+      "en": "Compact, lightweight cabinet with high sensitivity"
+    },
+    {
+      "vi": "Dùng cho lưu diễn và lắp cố định ở không gian vừa và lớn",
+      "en": "For touring and fixed installs in medium-to-large venues"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga, sơn polyurea đen, chống nước IP55",
+      "en": "Russian birch plywood, black polyurea finish, IP55 rated"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa line array 3 đường tiếng, chạy bi-amp",
+        "en": "Bi-amp 3-way line array speaker"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 2 × 12″ neodymium (300 mm), cuộn dây 3″ (75 mm)\nTrung: 1 × 10″ neodymium (250 mm), cuộn dây 3″ (75 mm)\nTreble: 2 × 1,4″ neodymium (36 mm họng), cuộn dây 3″ (75 mm)",
+        "en": "LF: 2 × 12″ neodymium (300 mm), 3″ (75 mm) voice coil\nMF: 1 × 10″ neodymium (250 mm), 3″ (75 mm) voice coil\nHF: 2 × 1.4″ neodymium (36 mm exit), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "48-17000 Hz",
+        "en": "48-17000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "Ngang: 80°; góc ghép dọc 0°-7° (mỗi nấc 1°)",
+        "en": "Horizontal: 80°; vertical splay 0°-7° (1° steps)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "Trung-cao: 112 dB / Bass: 104 dB",
+        "en": "MHF:112 dB / LF: 104 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "Trung-cao: 139 dB / 145 dB đỉnh Bass: 134 dB / 140 dB đỉnh",
+        "en": "MHF:139 dB / 145 dB peak LF: 134 dB / 140 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "Trung-cao: 12 Ω / Bass: 6 Ω",
+        "en": "MHF:12 Ω / LF: 6 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "Trung-cao: 500 W AES / 2000 W đỉnh Bass: 1000 W AES / 4000 W đỉnh",
+        "en": "MHF:500 W AES / 2000 W peak LF: 1000 W AES / 4000 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Amphenol EP5",
+        "en": "2 × Amphenol EP5"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "362 × 1100 × 575 mm",
+        "en": "362 × 1100 × 575 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "450 × 1175 × 665 mm",
+        "en": "450 × 1175 × 665 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "57,3 kg",
+        "en": "57.3 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "61,6 kg",
+        "en": "61.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ tròn, lót vải lọt âm",
+        "en": "Round-hole steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn polyurea đen",
+        "en": "Black polyurea coating"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "Hệ thống treo chuyên dụng",
+        "en": "Dedicated rigging system"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Biểu diễn lưu động và lắp đặt cố định cần áp lực âm cao: sân khấu, sự kiện, hội trường lớn, tăng cường tiếng nói và âm nhạc",
+        "en": "Touring and fixed installations demanding high SPL: stages, events, large venues, speech and music reinforcement"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa line array Agasound Aline-212 chính hãng | Agasound",
+      "metaDescription": "Loa line array Agasound Aline-212 chính hãng, dùng cho hội trường, sân khấu và sự kiện cần phủ âm xa, đều. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa line array agasound aline-212",
+      "canonicalPath": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-212",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-212/loa-line-array-agasound-aline-212.webp"
+    },
+    "en": {
+      "title": "Agasound Aline-212 Line Array Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound Aline-212 Line Array Speaker for halls, stages and events that need long, even coverage. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound aline-212 line array speaker",
+      "canonicalPath": "/en/products/speakers/line-array-speakers/agasound-aline-212-line-array-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-212/loa-line-array-agasound-aline-212.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "Aline-212 là loa line array 3 đường tiếng gồm 2 củ trầm 12 inch, 1 củ trung 10 inch và 2 củ treble nén 3 inch, góc phủ ngang 70°, góc ghép dọc 0° đến 7°.",
+        "en": "Aline-212 is a three-way line array element with two 12-inch woofers, one 10-inch midrange driver and two 3-inch compression drivers, offering 70°..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "Aline-212",
+  "contentSource": "https://en.agasound.com/products-detail/aline-212.html",
+  "source": "lenh-11"
+}

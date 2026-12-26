@@ -1,0 +1,339 @@
+{
+  "slug": "loa-sub-agasound-as-18b",
+  "enSlug": "agasound-as-18b-subwoofer",
+  "published": true,
+  "order": 16,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "AS-18B",
+  "name": {
+    "vi": "Loa siêu trầm (sub) Agasound AS-18B",
+    "en": "Agasound AS-18B Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-18b",
+    "en": "/en/products/speakers/subwoofers/agasound-as-18b-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-18b",
+    "en": "/en/products/speakers/subwoofers/agasound-as-18b-subwoofer"
+  },
+  "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-18B/loa-sub-agasound-as-18b.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-18B/loa-sub-agasound-as-18b-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-18B/loa-sub-agasound-as-18b-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-18B/loa-sub-agasound-as-18b.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-18B chính hãng",
+        "en": "Genuine Agasound AS-18B Subwoofer"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-18B",
+        "en": "Agasound AS-18B Subwoofer"
+      }
+    },
+    "feature": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-18B/loa-sub-agasound-as-18b-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-18B - tính năng nổi bật",
+        "en": "Agasound AS-18B Subwoofer - key features"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-18B - tính năng nổi bật",
+        "en": "Agasound AS-18B Subwoofer - key features"
+      }
+    },
+    "spec": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-18B/loa-sub-agasound-as-18b-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-18B - thông số kỹ thuật",
+        "en": "Agasound AS-18B Subwoofer - specifications"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-18B - thông số kỹ thuật",
+        "en": "Agasound AS-18B Subwoofer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for karaoke, bars and halls that need tight, deep bass."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AS-18B là loa sub đơn 18 inch dành cho kinh doanh giải trí và công trình lắp cố định quy mô nhỏ và vừa. Thùng bass-reflex được tối ưu âm học, cho tiếng trầm chắc trong kích thước gọn. Loa dùng 1 củ trầm 18 inch hành trình dài của Ý đặt riêng, công suất danh định 1200W, chịu tải tốt và chạy ổn định. Thùng gỗ ép cường độ cao có gia cường bên trong. Phù hợp karaoke, phòng tiệc, quán bar biểu diễn, phòng họp và hội trường đa năng, giúp dựng hệ thống trầm cân bằng với chi phí kiểm soát được.",
+    "en": "AS-18B is a single 18-inch subwoofer for commercial entertainment and small-to-medium fixed installations. Its acoustically optimized bass-reflex cabinet delivers solid bass from a compact size. One custom Italian 18-inch long-excursion woofer rated at 1200W offers stable output and good power handling. The high-strength composite plywood cabinet is internally braced. Suited to karaoke, party rooms, live bars, meeting rooms and multi-purpose halls, building a balanced low end at a controlled cost."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 18 inch hành trình dài của Ý, 1200W danh định",
+      "en": "Italian 18-inch long-excursion woofer, 1200W rated"
+    },
+    {
+      "vi": "Thùng gọn, tiếng trầm chắc",
+      "en": "Compact cabinet with solid bass"
+    },
+    {
+      "vi": "Gỗ ép cường độ cao, gia cường bên trong",
+      "en": "High-strength composite plywood, internally braced"
+    },
+    {
+      "vi": "Hợp karaoke, phòng tiệc, quán bar, hội trường",
+      "en": "For karaoke, party rooms, bars and halls"
+    },
+    {
+      "vi": "Thùng sơn xanh đậm thân thiện môi trường, có bản chống nước theo yêu cầu",
+      "en": "Dark green eco-friendly finish, waterproof version available"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa sub dải thông (bandpass)",
+        "en": "Bandpass subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 18″ (450 mm), cuộn dây 4″ (100 mm)",
+        "en": "LF: 1 × 18″ (450 mm), 4″ (100 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "38-200 Hz",
+        "en": "38-200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "98 dB",
+        "en": "98 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "129,8 dB AES / 135,8 dB đỉnh",
+        "en": "129.8 dB AES / 135.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "1200 W AES / 4800 W đỉnh",
+        "en": "1200 W AES / 4800 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "1200 W-1800 W@8 Ω",
+        "en": "1200 W-1800 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤150 Hz",
+        "en": "≤150 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "691 × 560 × 600 mm",
+        "en": "691 × 560 × 600 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "790 × 655 × 695 mm",
+        "en": "790 × 655 × 695 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "46 kg",
+        "en": "46 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "49,5 kg",
+        "en": "49.5 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim φ35 mm",
+        "en": "φ35 mm alloy pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Ghép với loa full hoặc loa trung-cao, dùng cho biểu diễn lưu động và lắp đặt cố định",
+        "en": "Pairs with full-range or mid-high speakers for touring and fixed installations"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa siêu trầm (sub) Agasound AS-18B chính hãng | Agasound",
+      "metaDescription": "Loa siêu trầm (sub) Agasound AS-18B chính hãng, dùng cho karaoke, bar, hội trường cần tiếng trầm chắc, sâu. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa siêu trầm agasound as-18b",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-18b",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-18B/loa-sub-agasound-as-18b.webp"
+    },
+    "en": {
+      "title": "Agasound AS-18B Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AS-18B Subwoofer for karaoke, bars and halls that need tight, deep bass. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound as-18b subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-as-18b-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-18B/loa-sub-agasound-as-18b.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AS-18B là loa sub đơn 18 inch dành cho kinh doanh giải trí và công trình lắp cố định quy mô nhỏ và vừa. Thùng bass-reflex được tối ưu âm học, cho tiếng...",
+        "en": "AS-18B is a single 18-inch subwoofer for commercial entertainment and small-to-medium fixed installations. Its acoustically optimized bass-reflex cabinet..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AS-18B",
+  "contentSource": "https://en.agasound.com/products-detail/as-18b.html",
+  "source": "lenh-11"
+}

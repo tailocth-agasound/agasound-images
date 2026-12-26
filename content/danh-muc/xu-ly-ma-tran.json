@@ -1,0 +1,26 @@
+{
+  "key": "xu-ly-ma-tran",
+  "published": true,
+  "order": 12,
+  "parent": "xu-ly-tin-hieu",
+  "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu/xu-ly-ma-tran",
+    "seo": {
+      "title": "Bộ xử lý ma trận Agasound cho hội trường, họp | Agasound",
+      "metaDescription": "Bộ xử lý ma trận âm thanh Agasound cho hội trường, phòng họp, hội nghị trực tuyến: định tuyến nhiều vào nhiều ra, chống hú, trộn tự động. Xem thông số chi tiết.",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/xu-ly-ma-tran"
+    },
+    "h1": "Bộ xử lý ma trận âm thanh Agasound",
+    "intro": "Bộ xử lý ma trận định tuyến nhiều ngõ vào tới nhiều ngõ ra, kèm chống hú, trộn tự động và lưu cảnh. Phù hợp hội trường, phòng họp và hội nghị trực tuyến cần chia vùng, điều khiển tập trung."
+  },
+  "en": {
+    "path": "/en/products/signal-processing/matrix-processors",
+    "seo": {
+      "title": "Agasound Matrix Processors for Halls and Conferences",
+      "metaDescription": "Agasound audio matrix processors for halls, meeting rooms and video conferencing: multi-in, multi-out routing, feedback suppression and auto-mixing.",
+      "canonicalPath": "/en/products/signal-processing/matrix-processors"
+    },
+    "h1": "Agasound Matrix Processors",
+    "intro": "Matrix processors route many inputs to many outputs with feedback suppression, auto-mixing and scene memory. They suit halls, meeting rooms and video conferencing that need zoning and central control."
+  }
+}

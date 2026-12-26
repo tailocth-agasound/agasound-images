@@ -1,0 +1,365 @@
+{
+  "slug": "loa-full-agasound-cx-62",
+  "enSlug": "agasound-cx-62-full-range-speaker",
+  "published": true,
+  "order": 149,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "CX-62",
+  "name": {
+    "vi": "Loa full Agasound CX-62",
+    "en": "Agasound CX-62 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-62",
+    "en": "/en/products/speakers/full-range-speakers/agasound-cx-62-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-62",
+    "en": "/en/products/speakers/full-range-speakers/agasound-cx-62-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-62/loa-full-agasound-cx-62.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-62/loa-full-agasound-cx-62-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-62/loa-full-agasound-cx-62-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-62/loa-full-agasound-cx-62.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound CX-62 chính hãng",
+        "en": "Genuine Agasound CX-62 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-62",
+        "en": "Agasound CX-62 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-62/loa-full-agasound-cx-62-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 250W - Loa full Agasound CX-62",
+        "en": "Agasound CX-62 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-62 - tính năng nổi bật",
+        "en": "Agasound CX-62 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-62/loa-full-agasound-cx-62-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound CX-62",
+        "en": "Agasound CX-62 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-62 - thông số kỹ thuật",
+        "en": "Agasound CX-62 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "CX-62 là loa full đồng trục 6.5 inch, 2 đường tiếng. Đây là loa dạng quả tạ với 2 củ 6,5 inch, thùng bất đối xứng; củ treble cuộn dây 1,75 inch (44 mm), củ trầm cuộn dây 2 inch (50 mm), họng đối xứng 90° x 50° xoay được. Thùng giảm méo khi chơi lớn, vùng phủ đều, giọng nói rõ. Phù hợp phòng họp, hội trường đa năng và loa lấp vùng mép sân khấu nhà hát, giảng đường; có bản chống nước dùng ngoài trời theo yêu cầu.",
+    "en": "CX-62 is a 6.5-inch two-way coaxial full-range loudspeaker. It is a dumbbell-style design with two 6.5-inch drivers in an asymmetric cabinet; the HF driver has a 1.75-inch (44 mm) voice coil and the LF drivers 2-inch (50 mm) voice coils, on a rotatable 90° x 50° symmetric horn. The cabinet reduces coloration at high levels, with even coverage and clear vocals. Suited to meeting rooms, multi-purpose halls and front fill in auditoriums and theaters; an outdoor waterproof version is available."
+  },
+  "features": [
+    {
+      "vi": "2 củ 6,5 inch dạng quả tạ, họng 90° x 50° xoay được",
+      "en": "Two 6.5-inch drivers, dumbbell layout, rotatable 90° x 50° horn"
+    },
+    {
+      "vi": "Củ đồng trục đặt riêng, âm phát ra từ một điểm",
+      "en": "Custom coaxial driver for point-source sound"
+    },
+    {
+      "vi": "Thùng thiết kế giảm méo màu tiếng",
+      "en": "Cabinet designed to minimize coloration"
+    },
+    {
+      "vi": "Hợp phòng họp",
+      "en": "For meeting rooms"
+    },
+    {
+      "vi": "Có bản chống nước dùng ngoài trời theo yêu cầu",
+      "en": "Outdoor waterproof version available on request"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 2 × 6,5″ (174 mm), cuộn dây 2″ (50 mm)",
+        "en": "LF: 2 × 6.5″ (174 mm), 2″ (50 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "80-18000 Hz",
+        "en": "80-18000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "90° ngang × 50° dọc (xoay được)",
+        "en": "90° H × 50° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "95 dB",
+        "en": "95 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "119 dB AES / 125 dB đỉnh",
+        "en": "119 dB AES / 125 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "250 W AES / 1000 W đỉnh",
+        "en": "250 W AES / 1000 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "400 W-600 W@8 Ω",
+        "en": "400 W-600 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1800 Hz",
+        "en": "1800 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "594 × 230 × 253 mm",
+        "en": "594 × 230 × 253 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "690 × 280 × 290 mm",
+        "en": "690 × 280 × 290 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "14,4 kg",
+        "en": "14.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "16,8 kg",
+        "en": "16.8 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "8 điểm treo ren M8",
+        "en": "8*M8 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim φ35 mm",
+        "en": "φ35 mm alloy pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Phòng hòa nhạc, hội trường đa năng, khán phòng, phòng họp, music bar, rạp phim gia đình, sân khấu",
+        "en": "Concert halls, multi-function halls, auditoriums, conference rooms, music bars, home theaters, stages"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound CX-62 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound CX-62 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 250W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound cx-62",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-cx-62",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20CX-62/loa-full-agasound-cx-62.webp"
+    },
+    "en": {
+      "title": "Agasound CX-62 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound CX-62 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 250W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound cx-62 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-cx-62-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20CX-62/loa-full-agasound-cx-62.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "CX-62 là loa full đồng trục 6.5 inch, 2 đường tiếng. Đây là loa dạng quả tạ với 2 củ 6,5 inch, thùng bất đối xứng; củ treble cuộn dây 1,75 inch (44 mm)...",
+        "en": "CX-62 is a 6.5-inch two-way coaxial full-range loudspeaker. It is a dumbbell-style design with two 6.5-inch drivers in an asymmetric cabinet; the HF..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "CX-62",
+  "contentSource": "https://en.agasound.com/products-detail/cx-62.html",
+  "source": "loa-full.json",
+  "catalogPage": "P48",
+  "highlight": {
+    "vi": "Công suất định mức 250W",
+    "en": "Rated power 250W"
+  }
+}

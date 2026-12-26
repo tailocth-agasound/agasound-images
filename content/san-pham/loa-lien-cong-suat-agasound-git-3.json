@@ -1,0 +1,213 @@
+{
+  "slug": "loa-lien-cong-suat-agasound-git-3",
+  "enSlug": "agasound-git-3-active-speaker",
+  "published": true,
+  "order": 178,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-lien-cong-suat",
+  "enSeries": "active-speakers",
+  "seriesName": {
+    "vi": "Loa liền công suất",
+    "en": "Active Speakers"
+  },
+  "model": "GIT-3",
+  "name": {
+    "vi": "Loa liền công suất Agasound GIT-3",
+    "en": "Agasound GIT-3 Active Speaker"
+  },
+  "type": {
+    "en": "Active Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-git-3",
+    "en": "/en/products/speakers/active-speakers/agasound-git-3-active-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-git-3",
+    "en": "/en/products/speakers/active-speakers/agasound-git-3-active-speaker"
+  },
+  "productSeries": {
+    "slug": "git-series",
+    "name": "GIT Series"
+  },
+  "images": {
+    "cover": {
+      "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-3/loa-lien-cong-suat-agasound-git-3.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-3/loa-lien-cong-suat-agasound-git-3-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-3/loa-lien-cong-suat-agasound-git-3-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-3/loa-lien-cong-suat-agasound-git-3.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa liền công suất Agasound GIT-3 chính hãng",
+        "en": "Genuine Agasound GIT-3 Active Speaker"
+      },
+      "title": {
+        "vi": "Loa liền công suất Agasound GIT-3",
+        "en": "Agasound GIT-3 Active Speaker"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound active speaker for street performance, camping and education."
+  },
+  "video": [],
+  "overview": {
+    "vi": "GIT-3 là loa biểu diễn ngoài trời tích hợp bộ xử lý âm thanh 4 vào 3 ra, dùng nền tảng xử lý số AT6835 với thuật toán DSP chính xác. Máy có DAC và ADC 24-bit, giải mã Bluetooth 5.3 và USB, gọi nhanh 16 preset đã lưu. Mỗi kênh vào và ra đều có EQ tham số 10 băng, lọc cao và thấp, delay, nén/giới hạn, đảo pha và tắt tiếng, cho phép tinh chỉnh âm thanh linh hoạt. Máy có EQ tham số riêng cho hiệu ứng echo và reverb, kết hợp mạch ampli số thế hệ mới. Phù hợp biểu diễn acoustic, sự kiện ngoài trời và hội họp lưu động.",
+    "en": "GIT-3 is an outdoor performance speaker with a built-in 4-in/3-out audio processor based on the AT6835 digital platform and precise DSP algorithms. It features 24-bit DAC and ADC, Bluetooth 5.3 and USB decoding, and instant recall of 16 stored presets. Every input and output has 10-band parametric EQ, high and low-pass filters, delay, compressor/limiter, phase and mute for flexible sound control. Dedicated parametric EQ for echo and reverb is combined with a new-generation digital amplifier circuit. Suited to acoustic performances, outdoor events and mobile meetings."
+  },
+  "features": [
+    {
+      "vi": "Bộ xử lý 4 vào 3 ra, nền tảng AT6835",
+      "en": "4-in/3-out processor on the AT6835 platform"
+    },
+    {
+      "vi": "DAC/ADC 24-bit, Bluetooth 5.3, USB",
+      "en": "24-bit DAC/ADC, Bluetooth 5.3, USB"
+    },
+    {
+      "vi": "EQ tham số 10 băng mỗi kênh, 16 preset",
+      "en": "10-band parametric EQ per channel, 16 presets"
+    },
+    {
+      "vi": "EQ riêng cho echo và reverb",
+      "en": "Dedicated EQ for echo and reverb"
+    },
+    {
+      "vi": "Hợp biểu diễn acoustic, sự kiện ngoài trời",
+      "en": "For acoustic shows and outdoor events"
+    }
+  ],
+  "specs": [],
+  "seo": {
+    "vi": {
+      "title": "Loa liền công suất Agasound GIT-3 chính hãng | Agasound",
+      "metaDescription": "Loa liền công suất Agasound GIT-3 chính hãng: loa biểu diễn ngoài trời có pin lithium, chạy 5-10 giờ không cần điện lưới. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa liền công suất agasound git-3",
+      "canonicalPath": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-git-3",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-3/loa-lien-cong-suat-agasound-git-3.webp"
+    },
+    "en": {
+      "title": "Agasound GIT-3 Active Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound GIT-3 Active Speaker: outdoor performance speaker with lithium battery, 5-10 hours without mains. View specifications and request a quote.",
+      "focusKeyword": "agasound git-3 active speaker",
+      "canonicalPath": "/en/products/speakers/active-speakers/agasound-git-3-active-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20GIT-3/loa-lien-cong-suat-agasound-git-3.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "GIT-3 là loa biểu diễn ngoài trời tích hợp bộ xử lý âm thanh 4 vào 3 ra, dùng nền tảng xử lý số AT6835 với thuật toán DSP chính xác.",
+        "en": "GIT-3 is an outdoor performance speaker with a built-in 4-in/3-out audio processor based on the AT6835 digital platform and precise DSP algorithms."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "GIT-3",
+  "contentSource": "https://en.agasound.com/products-detail/git-3.html",
+  "source": "https://en.agasound.com/products-detail/git-3.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Loa biểu diễn ngoài trời có pin lithium, chạy 5-10 giờ không cần điện lưới",
+      "Ngõ vào micro và nhạc cụ, vang số, Bluetooth, ghi âm",
+      "Tuỳ chọn 2 micro không dây UHF, thùng sơn polyurea chống nước"
+    ],
+    "en": [
+      "Outdoor performance speaker with lithium battery, 5-10 hours without mains",
+      "Mic and instrument inputs, digital effects, Bluetooth and recording",
+      "Optional two UHF wireless mics, waterproof polyurea cabinet"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "HF:1×1″(25mm) họng/1,75″(44mm) cuộn dây; LF:1×10″(260mm)/2,5″(65mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "60-18000Hz"
+      },
+      {
+        "label": "Góc phủ",
+        "value": "70°H×70°V"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "118dB"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "4Ω"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "100W+300W@4Ω"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "450mm×300mm×320mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "13kg"
+      },
+      {
+        "label": "Trọng lượng cả hộp",
+        "value": "14,5kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "HF:1×1″(25mm)exit/1.75″(44mm)Voice-coil; LF:1×10″(260mm)/2.5″(65mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "60-18000Hz"
+      },
+      {
+        "label": "Dispersion",
+        "value": "70°H×70°V"
+      },
+      {
+        "label": "Max SPL",
+        "value": "118dB"
+      },
+      {
+        "label": "Impedance",
+        "value": "4Ω"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "100W+300W@4Ω"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "450mm×300mm×320mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "13kg"
+      },
+      {
+        "label": "Gross weight",
+        "value": "14.5kg"
+      }
+    ]
+  }
+}

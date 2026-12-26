@@ -1,0 +1,302 @@
+{
+  "slug": "bo-micro-hoi-thao-khong-day-agasound-m-408d",
+  "enSlug": "agasound-m-408d-wireless-conference-mic-set",
+  "published": true,
+  "order": 126,
+  "category": "micro",
+  "enCategory": "microphones",
+  "series": "micro-hoi-thao",
+  "enSeries": "conference-microphones",
+  "seriesName": {
+    "vi": "Micro hội thảo",
+    "en": "Conference Microphones"
+  },
+  "model": "M-408D",
+  "name": {
+    "vi": "Bộ micro hội thảo không dây Agasound M-408D",
+    "en": "Agasound M-408D Wireless Conference Microphone Set"
+  },
+  "type": {
+    "en": "Wireless Conference Microphone Set"
+  },
+  "url": {
+    "vi": "/san-pham/micro/bo-micro-hoi-thao-khong-day-agasound-m-408d",
+    "en": "/en/products/microphones/agasound-m-408d-wireless-conference-mic-set"
+  },
+  "alternate": {
+    "vi": "/san-pham/micro/bo-micro-hoi-thao-khong-day-agasound-m-408d",
+    "en": "/en/products/microphones/agasound-m-408d-wireless-conference-mic-set"
+  },
+  "productSeries": {
+    "slug": "conference-series",
+    "name": "Conference Series"
+  },
+  "images": {
+    "cover": {
+      "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-408D/bo-micro-hoi-thao-khong-day-agasound-m-408d.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-408D/bo-micro-hoi-thao-khong-day-agasound-m-408d-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-408D/bo-micro-hoi-thao-khong-day-agasound-m-408d-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/B%E1%BB%99%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-408D/bo-micro-hoi-thao-khong-day-agasound-m-408d.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ micro hội thảo không dây Agasound M-408D chính hãng",
+        "en": "Genuine Agasound M-408D Wireless Conference Microphone Set"
+      },
+      "title": {
+        "vi": "Bộ micro hội thảo không dây Agasound M-408D",
+        "en": "Agasound M-408D Wireless Conference Microphone Set"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound wireless conference microphone set for meeting rooms, halls and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "M-408D là bộ micro hội thảo không dây UHF dải 500-900 MHz, độ ổn định tần số ±0,001%, điều chế FM. Bộ phát dùng 3 pin AA (4,5 V), dải động từ 100 dB, chống nhiễu kênh lân cận trên 80 dB. Bộ thu dùng nguồn DC 12-17 V, có ngõ ra âm thanh riêng từng kênh và ngõ ra trộn. Phù hợp phòng họp, hội nghị và hội trường.",
+    "en": "M-408D is a wireless conference microphone system operating on UHF 500-900 MHz with ±0.001% frequency stability and FM modulation. The transmitter runs on three AA batteries (4.5 V), with dynamic range of 100 dB or more and adjacent-channel rejection above 80 dB. The receiver runs on 12-17 V DC and provides individual and mixed audio outputs. Suited to meeting rooms, conferences and halls."
+  },
+  "features": [
+    {
+      "vi": "UHF 500-900 MHz, ổn định ±0,001%",
+      "en": "UHF 500-900 MHz, ±0.001% stability"
+    },
+    {
+      "vi": "Dải động từ 100 dB",
+      "en": "100 dB+ dynamic range"
+    },
+    {
+      "vi": "Chống nhiễu kênh lân cận trên 80 dB",
+      "en": "Over 80 dB adjacent-channel rejection"
+    },
+    {
+      "vi": "Ngõ ra riêng và ngõ ra trộn",
+      "en": "Individual and mixed outputs"
+    },
+    {
+      "vi": "Hợp phòng họp",
+      "en": "For meeting rooms"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Hệ thống micro không dây UHF",
+        "en": "UHF wireless microphone system"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải tần",
+        "en": "Frequency range"
+      },
+      "value": {
+        "vi": "UHF 500-900 MHz",
+        "en": "UHF 500-900 MHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ ổn định tần số",
+        "en": "Frequency stability"
+      },
+      "value": {
+        "vi": "±0,001%",
+        "en": "±0.001%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều chế",
+        "en": "Modulation"
+      },
+      "value": {
+        "vi": "FM, độ lệch tối đa ±30 kHz",
+        "en": "FM, ±30 kHz max deviation"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu",
+        "en": "Signal-to-noise ratio"
+      },
+      "value": {
+        "vi": "> 60 dB",
+        "en": "> 60 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ méo",
+        "en": "Distortion"
+      },
+      "value": {
+        "vi": "< 0,5% @1 kHz",
+        "en": "< 0.5% @1 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải động",
+        "en": "Dynamic range"
+      },
+      "value": {
+        "vi": "≥ 100 dB",
+        "en": "≥ 100 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chống nhiễu kênh lân cận",
+        "en": "Adjacent-channel rejection"
+      },
+      "value": {
+        "vi": "> 80 dB",
+        "en": "> 80 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ ra âm thanh",
+        "en": "Audio output"
+      },
+      "value": {
+        "vi": "Riêng từng kênh 0-400 mV; trộn 0-300 mV",
+        "en": "Individual 0-400 mV; mixed 0-300 mV"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn bộ thu",
+        "en": "Receiver power"
+      },
+      "value": {
+        "vi": "DC 12-17 V",
+        "en": "DC 12-17 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn bộ phát",
+        "en": "Transmitter power"
+      },
+      "value": {
+        "vi": "DC 4,5 V (3 pin AA), 100 mA",
+        "en": "DC 4.5 V (3 × AA), 100 mA"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ micro hội thảo không dây Agasound M-408D | Agasound",
+      "metaDescription": "Bộ micro hội thảo không dây Agasound M-408D chính hãng: UHF 500-900MHz, micro tụ định hướng, đáp tuyến 40Hz-20kHz. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ micro hội thảo không dây agasound m-408d",
+      "canonicalPath": "/san-pham/micro/bo-micro-hoi-thao-khong-day-agasound-m-408d",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/B%E1%BB%99%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-408D/bo-micro-hoi-thao-khong-day-agasound-m-408d.webp"
+    },
+    "en": {
+      "title": "Agasound M-408D Wireless Conference Microphone Set",
+      "metaDescription": "Genuine Agasound M-408D Wireless Conference Microphone Set for meeting rooms, halls and conferences. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound m-408d wireless conference microphone set",
+      "canonicalPath": "/en/products/microphones/agasound-m-408d-wireless-conference-mic-set",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/B%E1%BB%99%20micro%20h%E1%BB%99i%20th%E1%BA%A3o%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-408D/bo-micro-hoi-thao-khong-day-agasound-m-408d.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "M-408D là bộ micro hội thảo không dây UHF dải 500-900 MHz, độ ổn định tần số ±0,001%, điều chế FM. Bộ phát dùng 3 pin AA (4,5 V), dải động từ 100 dB...",
+        "en": "M-408D is a wireless conference microphone system operating on UHF 500-900 MHz with ±0.001% frequency stability and FM modulation."
+      }
+    }
+  },
+  "contentCategory": "micro",
+  "hasContentEntry": true,
+  "contentModel": "M-408D",
+  "contentSource": "https://en.agasound.com/products-detail/m-408d.html",
+  "source": "https://en.agasound.com/products-detail/m-408d.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "UHF 500-900MHz, micro tụ định hướng, đáp tuyến 40Hz-20kHz",
+      "Hệ thống micro hội thảo cho phòng họp, hội trường",
+      "Micro tụ định hướng, tiếng nói rõ",
+      "Hỗ trợ chế độ phát biểu của chủ toạ và đại biểu"
+    ],
+    "en": [
+      "UHF 500-900MHz, directional condenser capsule, 40Hz-20kHz response",
+      "Conference microphone system for meeting rooms and halls",
+      "Directional condenser capsule for clear speech",
+      "Chairman and delegate speaking modes"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Dải tần",
+        "value": "UHF 500mhz-900mhz"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "> 60dB"
+      },
+      {
+        "label": "Độ nhạy",
+        "value": "1,2/v"
+      },
+      {
+        "label": "Tần số sóng mang",
+        "value": "UHF 500mhz-900mhz"
+      },
+      {
+        "label": "Dải động",
+        "value": "≥ 100dB"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "40Hz-20KHz"
+      }
+    ],
+    "en": [
+      {
+        "label": "Frequency range",
+        "value": "UHF 500mhz-900mhz"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "> 60dB"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "1.2/v"
+      },
+      {
+        "label": "Carrier frequency",
+        "value": "UHF 500mhz-900mhz"
+      },
+      {
+        "label": "Dynamic range",
+        "value": "≥ 100dB"
+      },
+      {
+        "label": "Frequency response",
+        "value": "40Hz-20KHz"
+      }
+    ]
+  }
+}

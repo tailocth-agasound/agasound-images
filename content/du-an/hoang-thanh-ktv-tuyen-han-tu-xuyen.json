@@ -1,0 +1,156 @@
+{
+  "slug": "hoang-thanh-ktv-tuyen-han-tu-xuyen",
+  "enSlug": "sichuan-xuanhan-huangcheng-ktv",
+  "published": true,
+  "order": 143,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2017-05-17",
+  "title": {
+    "vi": "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên",
+    "en": "Sichuan Xuanhan Huangcheng KTV"
+  },
+  "h1": {
+    "vi": "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên",
+    "en": "Sichuan Xuanhan Huangcheng KTV"
+  },
+  "location": {
+    "vi": "Tứ Xuyên, Trung Quốc",
+    "en": "Sichuan, China"
+  },
+  "summary": {
+    "vi": "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên là dự án karaoke (KTV) tại Tứ Xuyên, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 4 hình ảnh thực tế của công trình.",
+    "en": "Sichuan Xuanhan Huangcheng KTV is a commercial karaoke (KTV) project in Sichuan, China using an Agasound (A+) audio solution. This page features 4 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/hoang-thanh-ktv-tuyen-han-tu-xuyen/hoang-thanh-ktv-tuyen-han-tu-xuyen-01.webp",
+    "du-an/ktv/hoang-thanh-ktv-tuyen-han-tu-xuyen/hoang-thanh-ktv-tuyen-han-tu-xuyen-02.webp",
+    "du-an/ktv/hoang-thanh-ktv-tuyen-han-tu-xuyen/hoang-thanh-ktv-tuyen-han-tu-xuyen-03.webp",
+    "du-an/ktv/hoang-thanh-ktv-tuyen-han-tu-xuyen/hoang-thanh-ktv-tuyen-han-tu-xuyen-04.webp"
+  ],
+  "sizes": [
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên - dự án âm thanh Agasound",
+    "en": "Sichuan Xuanhan Huangcheng KTV - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 1",
+      "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 2",
+      "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 3",
+      "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 4"
+    ],
+    "en": [
+      "Sichuan Xuanhan Huangcheng KTV - Agasound sound system, photo 1",
+      "Sichuan Xuanhan Huangcheng KTV - Agasound sound system, photo 2",
+      "Sichuan Xuanhan Huangcheng KTV - Agasound sound system, photo 3",
+      "Sichuan Xuanhan Huangcheng KTV - Agasound sound system, photo 4"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên là dự án karaoke (KTV) tại Tứ Xuyên, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 4 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Sichuan Xuanhan Huangcheng KTV is a commercial karaoke (KTV) project in Sichuan, China using an Agasound (A+) audio solution. This page features 4 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên",
+      "metaDescription": "Hoàng Thành KTV, Tuyên Hán, Tứ Xuyên: dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 4 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/hoang-thanh-ktv-tuyen-han-tu-xuyen",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/hoang-thanh-ktv-tuyen-han-tu-xuyen/hoang-thanh-ktv-tuyen-han-tu-xuyen-01.webp"
+    },
+    "en": {
+      "title": "Sichuan Xuanhan Huangcheng KTV | Agasound Project",
+      "metaDescription": "Sichuan Xuanhan Huangcheng KTV: a commercial karaoke (KTV) project using an Agasound sound system. See 4 real photos and get advice on a similar solution.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/sichuan-xuanhan-huangcheng-ktv",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/hoang-thanh-ktv-tuyen-han-tu-xuyen/hoang-thanh-ktv-tuyen-han-tu-xuyen-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/hoang-thanh-ktv-tuyen-han-tu-xuyen",
+    "en": "/en/projects/ktv/sichuan-xuanhan-huangcheng-ktv"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2090317859259068416.html"
+}

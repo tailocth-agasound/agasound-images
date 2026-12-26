@@ -1,0 +1,156 @@
+{
+  "slug": "finis-nam-ninh",
+  "enSlug": "nanning-finis",
+  "published": true,
+  "order": 125,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2019-03-18",
+  "title": {
+    "vi": "Finis, Nam Ninh",
+    "en": "Nanning Finis"
+  },
+  "h1": {
+    "vi": "Finis, Nam Ninh",
+    "en": "Nanning Finis"
+  },
+  "location": {
+    "vi": "Quảng Tây, Trung Quốc",
+    "en": "Guangxi, China"
+  },
+  "summary": {
+    "vi": "Finis, Nam Ninh là dự án karaoke (KTV) tại Quảng Tây, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 4 hình ảnh thực tế của công trình.",
+    "en": "Nanning Finis is a commercial karaoke (KTV) project in Guangxi, China using an Agasound (A+) audio solution. This page features 4 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/finis-nam-ninh/finis-nam-ninh-01.webp",
+    "du-an/ktv/finis-nam-ninh/finis-nam-ninh-02.webp",
+    "du-an/ktv/finis-nam-ninh/finis-nam-ninh-03.webp",
+    "du-an/ktv/finis-nam-ninh/finis-nam-ninh-04.webp"
+  ],
+  "sizes": [
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Finis, Nam Ninh - dự án âm thanh Agasound",
+    "en": "Nanning Finis - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Finis, Nam Ninh - hệ thống âm thanh Agasound, ảnh 1",
+      "Finis, Nam Ninh - hệ thống âm thanh Agasound, ảnh 2",
+      "Finis, Nam Ninh - hệ thống âm thanh Agasound, ảnh 3",
+      "Finis, Nam Ninh - hệ thống âm thanh Agasound, ảnh 4"
+    ],
+    "en": [
+      "Nanning Finis - Agasound sound system, photo 1",
+      "Nanning Finis - Agasound sound system, photo 2",
+      "Nanning Finis - Agasound sound system, photo 3",
+      "Nanning Finis - Agasound sound system, photo 4"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Finis, Nam Ninh là dự án karaoke (KTV) tại Quảng Tây, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 4 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Nanning Finis is a commercial karaoke (KTV) project in Guangxi, China using an Agasound (A+) audio solution. This page features 4 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Finis, Nam Ninh",
+      "metaDescription": "Finis, Nam Ninh (Quảng Tây, Trung Quốc): dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 4 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/finis-nam-ninh",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/finis-nam-ninh/finis-nam-ninh-01.webp"
+    },
+    "en": {
+      "title": "Nanning Finis | Agasound Project",
+      "metaDescription": "Nanning Finis (Guangxi, China): a commercial karaoke (KTV) project using an Agasound sound system. See 4 real photos and get advice on a similar solution.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/nanning-finis",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/finis-nam-ninh/finis-nam-ninh-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/finis-nam-ninh",
+    "en": "/en/projects/ktv/nanning-finis"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2089972217668390912.html"
+}

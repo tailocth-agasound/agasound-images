@@ -1,0 +1,550 @@
+{
+  "slug": "moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024",
+  "enSlug": "invitation-to-the-aga-audio-booth-at-getshow-3-6-march-2024",
+  "published": true,
+  "order": 29,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2024-02-20",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+    "en": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024"
+  },
+  "h1": {
+    "vi": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+    "en": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024"
+  },
+  "summary": {
+    "vi": "Aga Audio trân trọng mời quý khách tham quan gian hàng tại GETshow Quảng Châu từ 3 đến 6/3/2024, với các dòng Aline-206, Aline-208, Aline-210 & LOW và hệ thống TC-125.",
+    "en": "Aga Audio invites you to visit its booth at GETshow Guangzhou from 3 to 6 March 2024, featuring Aline-206, Aline-208, Aline-210 & LOW and the TC-125 system."
+  },
+  "tags": {
+    "vi": [
+      "Aga Audio",
+      "triển lãm",
+      "GETshow",
+      "thư mời"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-anh-dai-dien.webp",
+      "alt": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+      "width": 490,
+      "height": 276,
+      "title": "Thư mời gian hàng Aga Audio tại GETshow 3/2024",
+      "caption": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024 (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-anh-dai-dien.webp",
+      "alt": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024",
+      "width": 490,
+      "height": 276,
+      "title": "Invitation: Aga Audio Booth at GETshow March 2024",
+      "caption": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024 (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "gian-hang-aga-audio-tai-getshow",
+        "text": "Gian hàng Aga Audio tại GETshow"
+      },
+      {
+        "id": "dong-line-array-aline-cua-agasound",
+        "text": "Dòng line array Aline của Agasound"
+      },
+      {
+        "id": "gioi-thieu-thuong-hieu-outline-y",
+        "text": "Giới thiệu thương hiệu Outline (Ý)"
+      }
+    ],
+    "en": [
+      {
+        "id": "the-aga-audio-booth-at-getshow",
+        "text": "The Aga Audio Booth at GETshow"
+      },
+      {
+        "id": "the-agasound-aline-line-array-series",
+        "text": "The Agasound Aline Line Array Series"
+      },
+      {
+        "id": "about-outline-italy",
+        "text": "About Outline (Italy)"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "GETshow là một trong những triển lãm âm thanh ánh sáng chuyên nghiệp có ảnh hưởng nhất châu Á, diễn ra từ ngày 3 đến 6/3/2024 tại Quảng Châu."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-01.webp",
+        "alt": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024 - ảnh 1",
+        "width": 1080,
+        "height": 276,
+        "title": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-02.webp",
+        "alt": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024 - ảnh 2",
+        "width": 1080,
+        "height": 2337,
+        "title": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-03.webp",
+        "alt": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024 - ảnh 3",
+        "width": 591,
+        "height": 165,
+        "title": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-04.webp",
+        "alt": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024 - ảnh 4",
+        "width": 1080,
+        "height": 834,
+        "title": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-05.webp",
+        "alt": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024 - ảnh 5",
+        "width": 1000,
+        "height": 1138,
+        "title": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Gian hàng Aga Audio tại GETshow",
+        "id": "gian-hang-aga-audio-tai-getshow"
+      },
+      {
+        "type": "p",
+        "text": "Aga Audio tham gia cùng Outline (Ý) và Kling & Freitag (Đức), với gian hàng trong nhà 20.1-C7 và khu trình diễn line array ngoài trời số 12 bên ngoài sảnh 18.1."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-06.webp",
+        "alt": "Gian hàng Aga Audio tại GETshow - ảnh 1",
+        "width": 1080,
+        "height": 1079,
+        "title": "Gian hàng Aga Audio tại GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-07.webp",
+        "alt": "Gian hàng Aga Audio tại GETshow - ảnh 2",
+        "width": 1024,
+        "height": 1165,
+        "title": "Gian hàng Aga Audio tại GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-08.webp",
+        "alt": "Gian hàng Aga Audio tại GETshow - ảnh 3",
+        "width": 800,
+        "height": 795,
+        "title": "Gian hàng Aga Audio tại GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-09.webp",
+        "alt": "Gian hàng Aga Audio tại GETshow - ảnh 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Gian hàng Aga Audio tại GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-10.webp",
+        "alt": "Gian hàng Aga Audio tại GETshow - ảnh 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Gian hàng Aga Audio tại GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Dòng line array Aline của Agasound",
+        "id": "dong-line-array-aline-cua-agasound"
+      },
+      {
+        "type": "p",
+        "text": "Agasound giới thiệu dòng Aline gồm line array nhỏ gọn Aline-206 & 206SUB, line array tầm trung và xa Aline-208, Aline-210 & LOW, các dòng loa đa năng MK, F, U và hệ thống âm thanh di động kỹ thuật số TC-125."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-11.webp",
+        "alt": "Dòng line array Aline của Agasound - ảnh 1",
+        "width": 1080,
+        "height": 728,
+        "title": "Dòng line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-12.webp",
+        "alt": "Dòng line array Aline của Agasound - ảnh 2",
+        "width": 1080,
+        "height": 728,
+        "title": "Dòng line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-13.webp",
+        "alt": "Dòng line array Aline của Agasound - ảnh 3",
+        "width": 1080,
+        "height": 1553,
+        "title": "Dòng line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-14.webp",
+        "alt": "Dòng line array Aline của Agasound - ảnh 4",
+        "width": 1080,
+        "height": 1528,
+        "title": "Dòng line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-15.webp",
+        "alt": "Dòng line array Aline của Agasound - ảnh 5",
+        "width": 1080,
+        "height": 747,
+        "title": "Dòng line array Aline của Agasound",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Giới thiệu thương hiệu Outline (Ý)",
+        "id": "gioi-thieu-thuong-hieu-outline-y"
+      },
+      {
+        "type": "p",
+        "text": "Outline được thành lập năm 1973, trụ sở tại Brescia (Ý), có xưởng gỗ CNC, trung tâm gia công kim loại và phòng câm riêng; toàn bộ sản phẩm được sản xuất tại Ý."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-16.webp",
+        "alt": "Giới thiệu thương hiệu Outline (Ý) - ảnh 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Giới thiệu thương hiệu Outline (Ý)",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-17.webp",
+        "alt": "Giới thiệu thương hiệu Outline (Ý) - ảnh 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Giới thiệu thương hiệu Outline (Ý)",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-18.webp",
+        "alt": "Giới thiệu thương hiệu Outline (Ý) - ảnh 3",
+        "width": 1080,
+        "height": 276,
+        "title": "Giới thiệu thương hiệu Outline (Ý)",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-19.webp",
+        "alt": "Giới thiệu thương hiệu Outline (Ý) - ảnh 4",
+        "width": 1080,
+        "height": 276,
+        "title": "Giới thiệu thương hiệu Outline (Ý)",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "GETshow is one of the most influential professional audio and lighting exhibitions in Asia, held from 3 to 6 March 2024 in Guangzhou."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-01.webp",
+        "alt": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024 - image 1",
+        "width": 1080,
+        "height": 276,
+        "title": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-02.webp",
+        "alt": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024 - image 2",
+        "width": 1080,
+        "height": 2337,
+        "title": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-03.webp",
+        "alt": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024 - image 3",
+        "width": 591,
+        "height": 165,
+        "title": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-04.webp",
+        "alt": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024 - image 4",
+        "width": 1080,
+        "height": 834,
+        "title": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-05.webp",
+        "alt": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024 - image 5",
+        "width": 1000,
+        "height": 1138,
+        "title": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "The Aga Audio Booth at GETshow",
+        "id": "the-aga-audio-booth-at-getshow"
+      },
+      {
+        "type": "p",
+        "text": "Aga Audio exhibits with Outline (Italy) and Kling & Freitag (Germany), with indoor booth 20.1-C7 and outdoor line array demo area 12 outside hall 18.1."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-06.webp",
+        "alt": "The Aga Audio Booth at GETshow - image 1",
+        "width": 1080,
+        "height": 1079,
+        "title": "The Aga Audio Booth at GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-07.webp",
+        "alt": "The Aga Audio Booth at GETshow - image 2",
+        "width": 1024,
+        "height": 1165,
+        "title": "The Aga Audio Booth at GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-08.webp",
+        "alt": "The Aga Audio Booth at GETshow - image 3",
+        "width": 800,
+        "height": 795,
+        "title": "The Aga Audio Booth at GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-09.webp",
+        "alt": "The Aga Audio Booth at GETshow - image 4",
+        "width": 1080,
+        "height": 608,
+        "title": "The Aga Audio Booth at GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-10.webp",
+        "alt": "The Aga Audio Booth at GETshow - image 5",
+        "width": 1080,
+        "height": 608,
+        "title": "The Aga Audio Booth at GETshow",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "The Agasound Aline Line Array Series",
+        "id": "the-agasound-aline-line-array-series"
+      },
+      {
+        "type": "p",
+        "text": "Agasound presents the Aline series, including the compact Aline-206 & 206SUB line array, the mid- and long-throw Aline-208 and Aline-210 & LOW, the MK, F and U multi-purpose speakers and the TC-125 digital portable sound system."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-11.webp",
+        "alt": "The Agasound Aline Line Array Series - image 1",
+        "width": 1080,
+        "height": 728,
+        "title": "The Agasound Aline Line Array Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-12.webp",
+        "alt": "The Agasound Aline Line Array Series - image 2",
+        "width": 1080,
+        "height": 728,
+        "title": "The Agasound Aline Line Array Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-13.webp",
+        "alt": "The Agasound Aline Line Array Series - image 3",
+        "width": 1080,
+        "height": 1553,
+        "title": "The Agasound Aline Line Array Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-14.webp",
+        "alt": "The Agasound Aline Line Array Series - image 4",
+        "width": 1080,
+        "height": 1528,
+        "title": "The Agasound Aline Line Array Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-15.webp",
+        "alt": "The Agasound Aline Line Array Series - image 5",
+        "width": 1080,
+        "height": 747,
+        "title": "The Agasound Aline Line Array Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "About Outline (Italy)",
+        "id": "about-outline-italy"
+      },
+      {
+        "type": "p",
+        "text": "Outline was founded in 1973 and is based in Brescia (Italy), with its own CNC woodshop, metal workshop and anechoic chamber; all products are made in Italy."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-16.webp",
+        "alt": "About Outline (Italy) - image 1",
+        "width": 1080,
+        "height": 608,
+        "title": "About Outline (Italy)",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-17.webp",
+        "alt": "About Outline (Italy) - image 2",
+        "width": 1080,
+        "height": 608,
+        "title": "About Outline (Italy)",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-18.webp",
+        "alt": "About Outline (Italy) - image 3",
+        "width": 1080,
+        "height": 276,
+        "title": "About Outline (Italy)",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-19.webp",
+        "alt": "About Outline (Italy) - image 4",
+        "width": 1080,
+        "height": 276,
+        "title": "About Outline (Italy)",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 19,
+  "wordCount": {
+    "vi": 155,
+    "en": 126
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Thư mời gian hàng Aga Audio tại GETshow 3/2024",
+      "metaDescription": "Aga Audio mời quý khách tham quan gian hàng tại GETshow Quảng Châu 3–6/3/2024 với line array Aline-206, Aline-208, Aline-210 & LOW và Outline.",
+      "focusKeyword": "thư mời GETshow 2024",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-anh-dai-dien.webp",
+      "ogImageWidth": 490,
+      "ogImageHeight": 276,
+      "ogImageAlt": "Thư mời tham quan gian hàng Aga Audio tại GETshow 3–6/3/2024",
+      "keywords": [
+        "thư mời GETshow 2024",
+        "Aga Audio",
+        "triển lãm",
+        "GETshow",
+        "thư mời"
+      ]
+    },
+    "en": {
+      "title": "Invitation: Aga Audio Booth at GETshow March 2024",
+      "metaDescription": "Visit the Aga Audio booth at GETshow Guangzhou, 3–6 March 2024, featuring Aline-206, Aline-208 and Aline-210 & LOW line arrays and Outline systems.",
+      "focusKeyword": "invitation",
+      "canonicalPath": "/en/news/news-events/invitation-to-the-aga-audio-booth-at-getshow-3-6-march-2024",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024-anh-dai-dien.webp",
+      "ogImageWidth": 490,
+      "ogImageHeight": 276,
+      "ogImageAlt": "Invitation to the Aga Audio Booth at GETshow, 3–6 March 2024",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/moi-tham-quan-gian-hang-aga-audio-getshow-thang-3-2024",
+    "en": "/en/news/news-events/invitation-to-the-aga-audio-booth-at-getshow-3-6-march-2024"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/a-exhibition-informationaijia-audio-cordially-invites-you-to-visit-the-getshow-from-march-3rd-to-6th.html"
+  }
+}

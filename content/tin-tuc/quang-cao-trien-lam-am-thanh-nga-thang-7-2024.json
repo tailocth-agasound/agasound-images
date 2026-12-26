@@ -1,0 +1,174 @@
+{
+  "slug": "quang-cao-trien-lam-am-thanh-nga-thang-7-2024",
+  "enSlug": "advertisement-for-the-russian-audio-exhibition-july-2024",
+  "published": true,
+  "order": 21,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-06-26",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Quảng cáo tại Triển lãm Âm thanh Nga, tháng 7/2024",
+    "en": "Advertisement for the Russian Audio Exhibition, July 2024"
+  },
+  "h1": {
+    "vi": "Quảng cáo tại Triển lãm Âm thanh Nga, tháng 7/2024",
+    "en": "Advertisement for the Russian Audio Exhibition, July 2024"
+  },
+  "summary": {
+    "vi": "Ấn phẩm quảng cáo của Aga Audio dành cho Triển lãm Âm thanh tại Nga diễn ra vào tháng 7/2024.",
+    "en": "Aga Audio's advertising material for the audio exhibition in Russia held in July 2024."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "triển lãm",
+      "Nga",
+      "ấn phẩm"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024/quang-cao-trien-lam-am-thanh-nga-thang-7-2024-anh-dai-dien.webp",
+      "alt": "Quảng cáo tại Triển lãm Âm thanh Nga, tháng 7/2024",
+      "width": 1200,
+      "height": 675,
+      "title": "Ấn phẩm Aga Audio tại Triển lãm Âm thanh Nga 7/2024",
+      "caption": "Quảng cáo tại Triển lãm Âm thanh Nga, tháng 7/2024 (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024/quang-cao-trien-lam-am-thanh-nga-thang-7-2024-anh-dai-dien.webp",
+      "alt": "Advertisement for the Russian Audio Exhibition, July 2024",
+      "width": 1200,
+      "height": 675,
+      "title": "Aga Audio Advertising at the Russian Audio Show, July 2024",
+      "caption": "Advertisement for the Russian Audio Exhibition, July 2024 (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "an-pham-quang-cao-tai-nga",
+        "text": "Ấn phẩm quảng cáo tại Nga"
+      }
+    ],
+    "en": [
+      {
+        "id": "advertising-material-for-russia",
+        "text": "Advertising Material for Russia"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Nhằm mở rộng thị trường quốc tế, Aga Audio thực hiện chương trình quảng cáo theo từng thị trường, trong đó có Triển lãm Âm thanh tại Nga tháng 7/2024."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024/quang-cao-trien-lam-am-thanh-nga-thang-7-2024-01.webp",
+        "alt": "Quảng cáo tại Triển lãm Âm thanh Nga, tháng 7/2024 - ảnh 1",
+        "width": 1280,
+        "height": 1725,
+        "title": "Quảng cáo tại Triển lãm Âm thanh Nga, tháng 7/2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Ấn phẩm quảng cáo tại Nga",
+        "id": "an-pham-quang-cao-tai-nga"
+      },
+      {
+        "type": "p",
+        "text": "Ấn phẩm quảng cáo được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "To expand into international markets, Aga Audio runs market-specific advertising programs, including one for the audio exhibition in Russia in July 2024."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024/quang-cao-trien-lam-am-thanh-nga-thang-7-2024-01.webp",
+        "alt": "Advertisement for the Russian Audio Exhibition, July 2024 - image 1",
+        "width": 1280,
+        "height": 1725,
+        "title": "Advertisement for the Russian Audio Exhibition, July 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Advertising Material for Russia",
+        "id": "advertising-material-for-russia"
+      },
+      {
+        "type": "p",
+        "text": "The advertising material is shown below."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 45,
+    "en": 32
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Ấn phẩm Aga Audio tại Triển lãm Âm thanh Nga 7/2024",
+      "metaDescription": "Ấn phẩm quảng cáo của Aga Audio dành cho Triển lãm Âm thanh tại Nga tháng 7/2024, trong chương trình mở rộng thị trường quốc tế.",
+      "focusKeyword": "Aga Audio triển lãm Nga",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024/quang-cao-trien-lam-am-thanh-nga-thang-7-2024-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Quảng cáo tại Triển lãm Âm thanh Nga, tháng 7/2024",
+      "keywords": [
+        "Aga Audio triển lãm Nga",
+        "Agasound",
+        "triển lãm",
+        "Nga",
+        "ấn phẩm"
+      ]
+    },
+    "en": {
+      "title": "Aga Audio Advertising at the Russian Audio Show, July 2024",
+      "metaDescription": "Aga Audio's advertising material for the professional audio exhibition in Russia in July 2024, part of its program to expand into international markets.",
+      "focusKeyword": "aga audio advertising at the russian audio show, j",
+      "canonicalPath": "/en/news/publications/advertisement-for-the-russian-audio-exhibition-july-2024",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024/quang-cao-trien-lam-am-thanh-nga-thang-7-2024-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Advertisement for the Russian Audio Exhibition, July 2024",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/quang-cao-trien-lam-am-thanh-nga-thang-7-2024",
+    "en": "/en/news/publications/advertisement-for-the-russian-audio-exhibition-july-2024"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/segmented-advertising-advertisement-for-the-russia-audio-show-july-2024.html"
+  }
+}

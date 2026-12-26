@@ -1,0 +1,345 @@
+{
+  "slug": "loa-full-agasound-ac-75x",
+  "enSlug": "agasound-ac-75x-full-range-speaker",
+  "published": true,
+  "order": 133,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "AC-75X",
+  "name": {
+    "vi": "Loa full Agasound AC-75X",
+    "en": "Agasound AC-75X Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-75x",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ac-75x-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-75x",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ac-75x-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "ac-series",
+    "name": "AC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-75X/loa-full-agasound-ac-75x.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-75X/loa-full-agasound-ac-75x-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-75X/loa-full-agasound-ac-75x-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-75X/loa-full-agasound-ac-75x.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound AC-75X chính hãng",
+        "en": "Genuine Agasound AC-75X Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-75X",
+        "en": "Agasound AC-75X Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-75X/loa-full-agasound-ac-75x-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 700W - Loa full Agasound AC-75X",
+        "en": "Agasound AC-75X Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-75X - tính năng nổi bật",
+        "en": "Agasound AC-75X Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-75X/loa-full-agasound-ac-75x-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound AC-75X",
+        "en": "Agasound AC-75X Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-75X - thông số kỹ thuật",
+        "en": "Agasound AC-75X Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AC-75X là loa matrix 15 inch, 2 đường tiếng, dùng công nghệ họng dẫn sóng cho trường âm phân bố đều và mượt. Loa dùng củ trầm 15 inch neodymium của Ý nhẹ, mật độ từ cao, đáp ứng nhanh, hiệu suất lớn, đi cùng củ treble đặt riêng của Ý cuộn dây 3 inch (75 mm). Loa có hệ khung treo riêng, kết hợp thùng gọn nên ghép mảng linh hoạt, cho áp lực âm rất cao và đánh rất xa. Chạy 2 kênh, dải cao trong và chi tiết, trầm mượt mà vẫn có lực. Thùng gỗ bạch dương Nga, sơn xanh đậm, IP55 theo yêu cầu. Phù hợp bar nhạc điện tử, live house, nhà hát lớn và hội trường.",
+    "en": "AC-75X is a 15-inch two-way matrix loudspeaker using waveguide horn technology for smooth, even dispersion. A lightweight, high-flux Italian 15-inch neodymium woofer gives fast transients and high efficiency, paired with a custom Italian high-frequency driver with a 3-inch (75 mm) voice coil. Its own rigging system and compact cabinet allow flexible arrays with very high SPL and very long throw. Bi-amp driven, with transparent, detailed highs and smooth yet impactful lows. Russian birch plywood, dark green finish, IP55 optional. Ideal for EDM bars, live houses, large performance halls and multi-purpose halls."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 15 inch neodymium Ý, đáp ứng nhanh",
+      "en": "Italian 15-inch neodymium woofer with fast transients"
+    },
+    {
+      "vi": "Họng dẫn sóng, treble Ý cuộn dây 3 inch",
+      "en": "Waveguide horn, Italian 3-inch HF driver"
+    },
+    {
+      "vi": "Khung treo riêng, ghép mảng linh hoạt",
+      "en": "Own rigging system for flexible arrays"
+    },
+    {
+      "vi": "Áp lực âm rất cao, đánh rất xa",
+      "en": "Very high SPL and very long throw"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga, sơn xanh đậm, IP55 theo yêu cầu",
+      "en": "Russian birch plywood, dark green finish, IP55 optional"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa active, phân tần 2 đường tiếng thụ động",
+        "en": "Active, passive 2-way crossover"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 15″ (380 mm), cuộn dây 4″ (100 mm)\nTreble: 1 × 1,4″ (36 mm họng), cuộn dây 3″ (75 mm)",
+        "en": "LF: 1 × 15″ (380 mm), 4″ (100 mm) voice coil\nHF: 1 × 1.4″ (36 mm exit), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "51-19000 Hz",
+        "en": "51-19000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "60° ngang × 40° dọc (xoay được)",
+        "en": "60° H × 40° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "Bass: 102 dB / Treble: 108 dB",
+        "en": "LF: 102 dB / HF: 108 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "Bass: 130,5 dB / 136,5 dB đỉnh Treble: 128,4 dB / 134,4 dB đỉnh",
+        "en": "LF: 130.5 dB / 136.5 dB peak HF: 128.4 dB / 134.4 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "Bass: 8 Ω / Treble: 8 Ω",
+        "en": "LF: 8 Ω / HF: 8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "Bass: 700 W AES / 2800 W đỉnh Treble: 110 W AES / 440 W đỉnh",
+        "en": "LF: 700 W AES / 2800 W peak HF: 110 W AES / 440 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "Bass: 1100-1400 W@8 Ω Treble: 200-300 W@8 Ω",
+        "en": "LF: 1100-1400 W@8 Ω HF: 200-300 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "838 × 451 × 403 mm",
+        "en": "838 × 451 × 403 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "900 × 554 × 475 mm",
+        "en": "900 × 554 × 475 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "34 kg",
+        "en": "34 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "38,5 kg",
+        "en": "38.5 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "Có móc treo riêng",
+        "en": "Built-in hanger"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Nhà hát, phòng hòa nhạc, hội trường đa năng, khán phòng, phòng họp, music bar, bar, sân khấu biểu diễn, roadshow ngoài trời và các không gian lớn cần tái tạo âm thanh trung thực",
+        "en": "Theaters, concert halls, multi-function halls, auditoriums, meeting rooms, music bars, bars, performance halls, outdoor roadshows and large venues demanding faithful sound"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound AC-75X chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound AC-75X chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 700W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound ac-75x",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-ac-75x",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AC-75X/loa-full-agasound-ac-75x.webp"
+    },
+    "en": {
+      "title": "Agasound AC-75X Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AC-75X Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 700W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound ac-75x full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-ac-75x-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AC-75X/loa-full-agasound-ac-75x.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AC-75X là loa matrix 15 inch, 2 đường tiếng, dùng công nghệ họng dẫn sóng cho trường âm phân bố đều và mượt. Loa dùng củ trầm 15 inch neodymium của Ý nhẹ...",
+        "en": "AC-75X is a 15-inch two-way matrix loudspeaker using waveguide horn technology for smooth, even dispersion. A lightweight, high-flux Italian 15-inch..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AC-75X",
+  "contentSource": "https://en.agasound.com/products-detail/ac-75x.html",
+  "source": "loa-full.json",
+  "catalogPage": "P28",
+  "highlight": {
+    "vi": "Công suất định mức 700W",
+    "en": "Rated power 700W"
+  }
+}

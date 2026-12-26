@@ -1,0 +1,192 @@
+{
+  "slug": "ca001-2023-2024-quang-cao-gto-superfly-aline-210-low",
+  "enSlug": "ca001-2023-2024-gto-superfly-and-aline-210-low-advertisements",
+  "published": true,
+  "order": 32,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-01-01",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "CA001 năm 2023-2024: Quảng cáo GTO, Superfly và Aline-210 & LOW",
+    "en": "CA001 2023–2024: GTO, Superfly and Aline-210 & LOW Advertisements"
+  },
+  "h1": {
+    "vi": "CA001 năm 2023-2024: Quảng cáo GTO, Superfly và Aline-210 & LOW",
+    "en": "CA001 2023–2024: GTO, Superfly and Aline-210 & LOW Advertisements"
+  },
+  "summary": {
+    "vi": "Loạt trang quảng cáo trên tạp chí CA001 giai đoạn tháng 1/2023 đến 2024 giới thiệu các dòng GTO, Superfly của Outline và Aline-210 & LOW của Agasound.",
+    "en": "A series of advertisements in CA001 from January 2023 to 2024 presented Outline's GTO and Superfly and Agasound's Aline-210 & LOW."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "Outline",
+      "GTO",
+      "Aline-210"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low-anh-dai-dien.webp",
+      "alt": "CA001 năm 2023-2024: Quảng cáo GTO, Superfly và Aline-210 & LOW",
+      "width": 1200,
+      "height": 675,
+      "title": "CA001 2023-2024: Quảng cáo GTO, Superfly, Aline-210 & LOW",
+      "caption": "CA001 năm 2023-2024: Quảng cáo GTO, Superfly và Aline-210 & LOW (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low-anh-dai-dien.webp",
+      "alt": "CA001 2023–2024: GTO, Superfly and Aline-210 & LOW Advertisements",
+      "width": 1200,
+      "height": 675,
+      "title": "CA001 2023–2024: GTO, Superfly, Aline-210 & LOW Ads",
+      "caption": "CA001 2023–2024: GTO, Superfly and Aline-210 & LOW Advertisements (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "cac-trang-quang-cao-tren-ca001",
+        "text": "Các trang quảng cáo trên CA001"
+      }
+    ],
+    "en": [
+      {
+        "id": "the-advertisement-pages-in-ca001",
+        "text": "The Advertisement Pages in CA001"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Trong giai đoạn 2023-2024, Aga Audio quảng bá liên tục trên tạp chí CA001 với ba nhóm sản phẩm: hệ thống line array GTO và Superfly của Outline (Ý), cùng hệ thống Aline-210 & LOW của Agasound."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low-01.webp",
+        "alt": "CA001 năm 2023-2024: Quảng cáo GTO, Superfly và Aline-210 & LOW - ảnh 1",
+        "width": 1280,
+        "height": 1816,
+        "title": "CA001 năm 2023-2024: Quảng cáo GTO, Superfly và Aline-210 & LOW",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Các trang quảng cáo trên CA001",
+        "id": "cac-trang-quang-cao-tren-ca001"
+      },
+      {
+        "type": "p",
+        "text": "Các trang quảng cáo được đăng kèm dưới đây."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low-02.webp",
+        "alt": "Các trang quảng cáo trên CA001 - ảnh 1",
+        "width": 1280,
+        "height": 1822,
+        "title": "Các trang quảng cáo trên CA001",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Between 2023 and 2024, Aga Audio advertised continuously in CA001 with three product groups: the Outline (Italy) GTO and Superfly line arrays and Agasound's Aline-210 & LOW system."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low-01.webp",
+        "alt": "CA001 2023–2024: GTO, Superfly and Aline-210 & LOW Advertisements - image 1",
+        "width": 1280,
+        "height": 1816,
+        "title": "CA001 2023–2024: GTO, Superfly and Aline-210 & LOW Advertisements",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "The Advertisement Pages in CA001",
+        "id": "the-advertisement-pages-in-ca001"
+      },
+      {
+        "type": "p",
+        "text": "The advertisement pages are shown below."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low-02.webp",
+        "alt": "The Advertisement Pages in CA001 - image 1",
+        "width": 1280,
+        "height": 1822,
+        "title": "The Advertisement Pages in CA001",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 2,
+  "wordCount": {
+    "vi": 52,
+    "en": 39
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "CA001 2023-2024: Quảng cáo GTO, Superfly, Aline-210 & LOW",
+      "metaDescription": "Loạt quảng cáo trên tạp chí CA001 giai đoạn 2023-2024 giới thiệu loa Outline GTO, Superfly và line array Aline-210 & LOW của Agasound.",
+      "focusKeyword": "quảng cáo CA001 2023-2024",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "CA001 năm 2023-2024: Quảng cáo GTO, Superfly và Aline-210 & LOW",
+      "keywords": [
+        "quảng cáo CA001 2023-2024",
+        "Agasound",
+        "Outline",
+        "GTO",
+        "Aline-210"
+      ]
+    },
+    "en": {
+      "title": "CA001 2023–2024: GTO, Superfly, Aline-210 & LOW Ads",
+      "metaDescription": "A series of CA001 advertisements from 2023 to 2024 presented Outline GTO and Superfly and the Agasound Aline-210 & LOW line array system.",
+      "focusKeyword": "ca001 2023–2024",
+      "canonicalPath": "/en/news/publications/ca001-2023-2024-gto-superfly-and-aline-210-low-advertisements",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "CA001 2023–2024: GTO, Superfly and Aline-210 & LOW Advertisements",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/ca001-2023-2024-quang-cao-gto-superfly-aline-210-low",
+    "en": "/en/news/publications/ca001-2023-2024-gto-superfly-and-aline-210-low-advertisements"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/ca001-january-2023-2024-product-ad-gto-superfly-aline-210-low.html"
+  }
+}

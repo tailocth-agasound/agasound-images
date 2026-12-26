@@ -1,0 +1,412 @@
+{
+  "slug": "loa-lien-cong-suat-agasound-tc-8",
+  "enSlug": "agasound-tc-8-active-speaker",
+  "published": true,
+  "order": 172,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-lien-cong-suat",
+  "enSeries": "active-speakers",
+  "seriesName": {
+    "vi": "Loa liền công suất",
+    "en": "Active Speakers"
+  },
+  "model": "TC-8",
+  "name": {
+    "vi": "Loa liền công suất Agasound TC-8",
+    "en": "Agasound TC-8 Active Speaker"
+  },
+  "type": {
+    "en": "Active Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-tc-8",
+    "en": "/en/products/speakers/active-speakers/agasound-tc-8-active-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-tc-8",
+    "en": "/en/products/speakers/active-speakers/agasound-tc-8-active-speaker"
+  },
+  "productSeries": {
+    "slug": "tc-series",
+    "name": "TC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TC-8/loa-lien-cong-suat-agasound-tc-8.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TC-8/loa-lien-cong-suat-agasound-tc-8-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TC-8/loa-lien-cong-suat-agasound-tc-8-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TC-8/loa-lien-cong-suat-agasound-tc-8.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa liền công suất Agasound TC-8 chính hãng",
+        "en": "Genuine Agasound TC-8 Active Speaker"
+      },
+      "title": {
+        "vi": "Loa liền công suất Agasound TC-8",
+        "en": "Agasound TC-8 Active Speaker"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound active speaker for events, performances and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "TC-8 thuộc dòng loa có công suất (loa liền ampli) TC tích hợp DSP do đội kỹ sư Agasound nghiên cứu phát triển, kết hợp chất âm tốt với độ bền cao. Vỏ loa phủ sơn polyurea chống nước, chống trầy và chống mài mòn, giúp loa hoạt động ổn định lâu dài cả trong điều kiện khắc nghiệt. Bên trong tích hợp module ampli số công suất lớn và phân tần điện tử bằng DSP, xử lý chính xác từng dải tần cho âm thanh sạch, chi tiết. Loa có sẵn EQ và xử lý động, dễ chỉnh theo từng tình huống như tiệc nhỏ, biểu diễn, hội nghị và giảng dạy. Dòng TC còn có các bản 10, 12, 15 inch và sub có công suất 18 inch.",
+    "en": "TC-8 belongs to Agasound's TC Series of DSP active loudspeakers, developed in-house to combine strong acoustic performance with rugged durability. The cabinet is coated in waterproof, scratch-resistant and abrasion-resistant polyurea for long-term stable operation even in harsh conditions. A high-power digital amplifier module and DSP electronic crossover process each frequency band precisely for clean, detailed sound. Built-in EQ and dynamics processing make it easy to tailor the sound for small parties, performances, conferences and teaching. The TC Series also includes 10, 12 and 15-inch models and an 18-inch active subwoofer."
+  },
+  "features": [
+    {
+      "vi": "Loa có công suất, tích hợp ampli số và DSP",
+      "en": "Active loudspeaker with built-in digital amp and DSP"
+    },
+    {
+      "vi": "Phân tần điện tử DSP, âm thanh sạch, chi tiết",
+      "en": "DSP electronic crossover for clean, detailed sound"
+    },
+    {
+      "vi": "Có sẵn EQ và xử lý động",
+      "en": "Built-in EQ and dynamics processing"
+    },
+    {
+      "vi": "Sơn polyurea chống nước, chống trầy, chống mài mòn",
+      "en": "Waterproof, scratch and abrasion-resistant polyurea finish"
+    },
+    {
+      "vi": "Hợp tiệc nhỏ, hội nghị, giảng dạy, biểu diễn",
+      "en": "For parties, conferences, teaching and performances"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full có ampli tích hợp (loa active)",
+        "en": "Active full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 8″ (210 mm), cuộn dây 2″ (50 mm)\nTreble: 1 × 1″ (25 mm họng), cuộn dây 1″ (25 mm)",
+        "en": "LF: 1 × 8″ (210 mm), 2″ (50 mm) voice coil\nHF: 1 × 1″ (25 mm exit), 1″ (25 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "52-20000 Hz",
+        "en": "52-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "80° ngang × 80° dọc",
+        "en": "80° H × 80° V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "93 dB",
+        "en": "93 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "112 dB liên tục / 118 dB đỉnh",
+        "en": "112 dB continuous / 118 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ohms",
+        "en": "8 Ohms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "Ampli class D tích hợp, 300 W @4 Ω",
+        "en": "Class D powered, 300 W @4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "2800 Hz",
+        "en": "2800 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "AC 220 V ±10%, 50-60 Hz",
+        "en": "AC 220 V ±10%, 50-60 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "400 × 322 × 307 mm",
+        "en": "400 × 322 × 307 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "760 × 392 × 472 mm",
+        "en": "760 × 392 × 472 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "10,5 kg",
+        "en": "10.5 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "12 kg",
+        "en": "12 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ ép mật độ cao",
+        "en": "High-density plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót vải lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn polyurea đen chống trầy, thân thiện môi trường",
+        "en": "Black wear-resistant, eco-friendly polyurea coating"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Hội trường đa năng, khán phòng, phòng họp, music bar, biểu diễn acoustic",
+        "en": "Multi-function halls, auditoriums, conference rooms, music bars, acoustic performances"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa liền công suất Agasound TC-8 chính hãng | Agasound",
+      "metaDescription": "Loa liền công suất Agasound TC-8 chính hãng: loa liền công suất có DSP, ampli số tích hợp. Phù hợp sự kiện, biểu diễn, hội nghị. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa liền công suất agasound tc-8",
+      "canonicalPath": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-tc-8",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TC-8/loa-lien-cong-suat-agasound-tc-8.webp"
+    },
+    "en": {
+      "title": "Agasound TC-8 Active Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound TC-8 Active Speaker: active DSP speaker with built-in digital amplifier. View specifications and request a quote.",
+      "focusKeyword": "agasound tc-8 active speaker",
+      "canonicalPath": "/en/products/speakers/active-speakers/agasound-tc-8-active-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TC-8/loa-lien-cong-suat-agasound-tc-8.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "TC-8 thuộc dòng loa có công suất (loa liền ampli) TC tích hợp DSP do đội kỹ sư Agasound nghiên cứu phát triển, kết hợp chất âm tốt với độ bền cao.",
+        "en": "TC-8 belongs to Agasound's TC Series of DSP active loudspeakers, developed in-house to combine strong acoustic performance with rugged durability."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "TC-8",
+  "contentSource": "https://en.agasound.com/products-detail/tc-8.html",
+  "source": "https://en.agasound.com/products-detail/tc-8.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Loa liền công suất có DSP, ampli số tích hợp",
+      "Sơn polyurea chống nước, chống trầy",
+      "Phù hợp tiệc nhỏ, biểu diễn, hội nghị, giảng dạy"
+    ],
+    "en": [
+      "Active DSP speaker with built-in digital amplifier",
+      "Waterproof, scratch-resistant polyurea coating",
+      "For small parties, performances, conferences and education"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "LF:1×8″(210mm)/2″(50mm) cuộn dây; HF:1×1″(25mm) họng/1″(25mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "52-20000Hz"
+      },
+      {
+        "label": "Góc phủ",
+        "value": "80°H×80°V"
+      },
+      {
+        "label": "Độ nhạy (1W/1m)",
+        "value": "93dB"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "112dB continuous/118dB peak"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "8 Ohms"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "Class D, 300W@4Ω"
+      },
+      {
+        "label": "Điểm cắt tần",
+        "value": "2800Hz"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "400mm×322mm×307mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "10,5kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "LF:1×8″(210mm)/2″(50mm)Voice-coil; HF:1×1″(25mm)exit/1″(25mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "52-20000Hz"
+      },
+      {
+        "label": "Dispersion",
+        "value": "80°H×80°V"
+      },
+      {
+        "label": "Sensitivity (1W/1m)",
+        "value": "93dB"
+      },
+      {
+        "label": "Max SPL",
+        "value": "112dB continuous/118dB peak"
+      },
+      {
+        "label": "Impedance",
+        "value": "8 Ohms"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "Class-D powered, 300W@4Ω"
+      },
+      {
+        "label": "Crossover point",
+        "value": "2800Hz"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "400mm×322mm×307mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "10.5kg"
+      }
+    ]
+  }
+}

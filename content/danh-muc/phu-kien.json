@@ -1,0 +1,45 @@
+{
+  "key": "phu-kien",
+  "published": true,
+  "order": 19,
+  "parent": null,
+  "vi": {
+    "path": "/san-pham/phu-kien",
+    "seo": {
+      "title": "Phụ kiện âm thanh Agasound: khung treo, giá treo | Agasound",
+      "metaDescription": "Phụ kiện Agasound chính hãng: khung treo loa line array, giá treo loa, hộp phân phối nguồn và tín hiệu, tai nghe kiểm âm. Lắp đặt an toàn, đồng bộ với loa.",
+      "canonicalPath": "/san-pham/phu-kien"
+    },
+    "h1": "Phụ kiện âm thanh Agasound",
+    "intro": "Phụ kiện chính hãng giúp lắp đặt loa an toàn, đúng góc thiết kế và đi dây gọn gàng. Agasound có khung treo loa line array, giá treo, thanh nối chân loa, hộp phân phối nguồn và tín hiệu, tai nghe kiểm âm."
+  },
+  "en": {
+    "path": "/en/products/accessories",
+    "seo": {
+      "title": "Agasound Accessories – Rigging, Brackets, In-Ear Monitors",
+      "metaDescription": "Genuine Agasound accessories: line array rigging frames, speaker brackets, power and signal distribution boxes and in-ear monitors for safe, matched installs.",
+      "canonicalPath": "/en/products/accessories"
+    },
+    "h1": "Agasound Accessories",
+    "intro": "Genuine accessories ensure speakers are installed safely at their designed angles with tidy cabling. Agasound offers line array rigging, brackets, pole adapters, power and signal distribution boxes and in-ear monitors."
+  },
+  "cardImage": {
+    "src": "san-pham/danh-muc/the-danh-muc-phu-kien-agasound-800w.webp",
+    "srcset": [
+      {
+        "src": "san-pham/danh-muc/the-danh-muc-phu-kien-agasound-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "san-pham/danh-muc/the-danh-muc-phu-kien-agasound-800w.webp",
+        "width": 800
+      }
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": {
+      "vi": "Phụ kiện lắp đặt loa Agasound: giá treo, đế cắm chân loa",
+      "en": "Agasound speaker mounting accessories: brackets and pole sockets"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "page-san-pham",
+  "kind": "pageBanner",
+  "key": "san-pham",
+  "published": true,
+  "order": 1,
+  "desktop": {
+    "src": "banner/banner-san-pham-loa-line-array-agasound-1920w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-san-pham-loa-line-array-agasound-768w.webp",
+        "width": 768
+      },
+      {
+        "src": "banner/banner-san-pham-loa-line-array-agasound-1280w.webp",
+        "width": 1280
+      },
+      {
+        "src": "banner/banner-san-pham-loa-line-array-agasound-1920w.webp",
+        "width": 1920
+      }
+    ],
+    "width": 1920,
+    "height": 500
+  },
+  "mobile": {
+    "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-800w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-800w.webp",
+        "width": 800
+      }
+    ],
+    "width": 800,
+    "height": 600
+  },
+  "alt": {
+    "vi": "Hệ thống loa line array Agasound treo dàn nhiều tầng",
+    "en": "Agasound line array speaker system flown in multiple tiers"
+  },
+  "text": {
+    "vi": {
+      "eyebrow": "Sản phẩm",
+      "lead": "Loa chuyên nghiệp, cục đẩy công suất, xử lý tín hiệu, micro, mixer và phụ kiện Agasound chính hãng."
+    },
+    "en": {
+      "eyebrow": "Products",
+      "lead": "Genuine Agasound professional speakers, power amplifiers, signal processors, microphones, mixers and accessories."
+    }
+  }
+}

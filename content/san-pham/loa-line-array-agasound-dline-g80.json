@@ -1,0 +1,349 @@
+{
+  "slug": "loa-line-array-agasound-dline-g80",
+  "enSlug": "agasound-dline-g80-line-array-speaker",
+  "published": true,
+  "order": 8,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "line-array",
+  "enSeries": "line-array-speakers",
+  "seriesName": {
+    "vi": "Loa line array",
+    "en": "Line Array Speakers"
+  },
+  "model": "Dline-G80",
+  "name": {
+    "vi": "Loa line array Agasound Dline-G80",
+    "en": "Agasound Dline-G80 Line Array Speaker"
+  },
+  "type": {
+    "en": "Line Array Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-dline-g80",
+    "en": "/en/products/speakers/line-array-speakers/agasound-dline-g80-line-array-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-dline-g80",
+    "en": "/en/products/speakers/line-array-speakers/agasound-dline-g80-line-array-speaker"
+  },
+  "productSeries": {
+    "slug": "dline-series",
+    "name": "Dline Series"
+  },
+  "images": {
+    "cover": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Dline-G80/loa-line-array-agasound-dline-g80.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Dline-G80/loa-line-array-agasound-dline-g80-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Dline-G80/loa-line-array-agasound-dline-g80-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Dline-G80/loa-line-array-agasound-dline-g80.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa line array Agasound Dline-G80 chính hãng",
+        "en": "Genuine Agasound Dline-G80 Line Array Speaker"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Dline-G80",
+        "en": "Agasound Dline-G80 Line Array Speaker"
+      }
+    },
+    "feature": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Dline-G80/loa-line-array-agasound-dline-g80-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa line array Agasound Dline-G80 - tính năng nổi bật",
+        "en": "Agasound Dline-G80 Line Array Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Dline-G80 - tính năng nổi bật",
+        "en": "Agasound Dline-G80 Line Array Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Dline-G80/loa-line-array-agasound-dline-g80-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa line array Agasound Dline-G80 - thông số kỹ thuật",
+        "en": "Agasound Dline-G80 Line Array Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Dline-G80 - thông số kỹ thuật",
+        "en": "Agasound Dline-G80 Line Array Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound line array speaker for halls, stages and events that need long, even coverage."
+  },
+  "video": [],
+  "overview": {
+    "vi": "Dline-G80 là loa line array 2 đường tiếng gồm 2 củ trầm 8 inch ferrite công suất lớn và 1 củ treble nén 2,5 inch, góc phủ ngang 110°, góc ghép dọc 0° đến 10°. Củ 8 inch đặt riêng xuống tới 58 Hz, cho âm thanh rõ và chi tiết ở vùng khán giả gần và trung bình. Loa được thiết kế cho lắp cố định tại nhà hàng tiệc cưới, sảnh tiệc, hội trường đa năng, phòng họp và giảng đường. Dline-G80 cùng bề rộng và khung treo với Dline-G100, ghép cùng sub Dline-S180 để phủ đều; thùng gỗ bạch dương sơn xanh đậm, IP55 theo yêu cầu.",
+    "en": "Dline-G80 is a two-way line array element with two high-power 8-inch ferrite woofers and one 2.5-inch compression driver, offering 110° horizontal coverage and 0° to 10° vertical splay. The custom 8-inch drivers reach down to 58 Hz for clear, detailed sound in the near and mid field. It is designed for fixed installation in wedding venues, banquet halls, multi-purpose halls, meeting rooms and lecture halls. Sharing width and rigging with the Dline-G100, it pairs with the Dline-S180 for even coverage; birch plywood cabinet with dark green finish, IP55 optional."
+  },
+  "features": [
+    {
+      "vi": "Góc phủ ngang 110°, góc ghép dọc 0° đến 10°",
+      "en": "110° horizontal coverage, 0° to 10° vertical splay"
+    },
+    {
+      "vi": "2 củ trầm 8 inch ferrite xuống tới 58 Hz",
+      "en": "Two 8-inch ferrite woofers reaching down to 58 Hz"
+    },
+    {
+      "vi": "Phủ rõ vùng khán giả gần và trung bình",
+      "en": "Clear coverage for near- and mid-field audiences"
+    },
+    {
+      "vi": "Chuyên cho nhà hàng tiệc cưới, hội trường, giảng đường",
+      "en": "Built for wedding venues, halls and lecture rooms"
+    },
+    {
+      "vi": "Ghép cùng Dline-G100 và sub Dline-S180",
+      "en": "Combines with Dline-G100 and Dline-S180 subwoofer"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa line array 2 đường tiếng thụ động",
+        "en": "Passive 2-way line array"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 2 × 8″ (200 mm), cuộn dây 2″ (51 mm)\nTreble: 1 × 1,4″ (36 mm họng), cuộn dây 2,5″ (65 mm)",
+        "en": "LF: 2 × 8″ (200 mm), 2″ (51 mm) voice coil\nHF: 1 × 1.4″ (36 mm exit), 2.5″ (65 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "58-20000 Hz",
+        "en": "58-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "Ngang: 110°; góc ghép dọc 0°-10° (mỗi nấc 1°)",
+        "en": "Horizontal: 110°; vertical splay 0°-10° (1° steps)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "101 dB",
+        "en": "101 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "128 dB AES / 134 dB đỉnh",
+        "en": "128 dB AES / 134 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "550 W AES / 2200 W đỉnh",
+        "en": "550 W AES / 2200 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "800 W-1000 W@8 Ω",
+        "en": "800 W-1000 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "900 Hz",
+        "en": "900 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "246 × 700 × 400 mm",
+        "en": "246 × 700 × 400 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "322 × 775 × 470 mm",
+        "en": "322 × 775 × 470 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "26,55 kg",
+        "en": "26.55 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "29,55 kg",
+        "en": "29.55 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ tròn, lót vải lọt âm",
+        "en": "Round-hole steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "Hệ thống treo chuyên dụng",
+        "en": "Dedicated rigging system"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Biểu diễn lưu động và lắp đặt cố định cần áp lực âm cao: sân khấu, sự kiện, hội trường lớn, tăng cường tiếng nói và âm nhạc",
+        "en": "Touring and fixed installations demanding high SPL: stages, events, large venues, speech and music reinforcement"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa line array Agasound Dline-G80 chính hãng | Agasound",
+      "metaDescription": "Loa line array Agasound Dline-G80 chính hãng, dùng cho hội trường, sân khấu và sự kiện cần phủ âm xa, đều. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa line array agasound dline-g80",
+      "canonicalPath": "/san-pham/loa/loa-line-array/loa-line-array-agasound-dline-g80",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Dline-G80/loa-line-array-agasound-dline-g80.webp"
+    },
+    "en": {
+      "title": "Agasound Dline-G80 Line Array Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound Dline-G80 Line Array Speaker for halls, stages and events that need long, even coverage. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound dline-g80 line array speaker",
+      "canonicalPath": "/en/products/speakers/line-array-speakers/agasound-dline-g80-line-array-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Dline-G80/loa-line-array-agasound-dline-g80.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "Dline-G80 là loa line array 2 đường tiếng gồm 2 củ trầm 8 inch ferrite công suất lớn và 1 củ treble nén 2,5 inch, góc phủ ngang 110°, góc ghép dọc 0° đến 10°.",
+        "en": "Dline-G80 is a two-way line array element with two high-power 8-inch ferrite woofers and one 2.5-inch compression driver, offering 110° horizontal..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "Dline-G80",
+  "contentSource": "https://en.agasound.com/products-detail/dline-g80.html",
+  "source": "lenh-11"
+}

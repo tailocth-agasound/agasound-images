@@ -1,0 +1,174 @@
+{
+  "slug": "ca001-thang-6-2024-du-an-amazing-wave-con-minh",
+  "enSlug": "ca001-june-2024-amazing-wave-project-kunming",
+  "published": true,
+  "order": 20,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-07-01",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "CA001 tháng 6/2024: Dự án AMAZING WAVE, Côn Minh",
+    "en": "CA001 June 2024: AMAZING WAVE Project, Kunming"
+  },
+  "h1": {
+    "vi": "CA001 tháng 6/2024: Dự án AMAZING WAVE, Côn Minh",
+    "en": "CA001 June 2024: AMAZING WAVE Project, Kunming"
+  },
+  "summary": {
+    "vi": "Tạp chí CA001 số tháng 6/2024 giới thiệu dự án AMAZING WAVE tại Côn Minh, Vân Nam, một công trình giải trí sử dụng thiết bị âm thanh do Aga Audio cung cấp.",
+    "en": "The June 2024 issue of CA001 featured the AMAZING WAVE project in Kunming, Yunnan, an entertainment venue using audio equipment supplied by Aga Audio."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "dự án",
+      "CA001",
+      "Côn Minh"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh/ca001-thang-6-2024-du-an-amazing-wave-con-minh-anh-dai-dien.webp",
+      "alt": "CA001 tháng 6/2024: Dự án AMAZING WAVE, Côn Minh",
+      "width": 1200,
+      "height": 675,
+      "title": "CA001 6/2024: Dự án giải trí AMAZING WAVE, Côn Minh",
+      "caption": "CA001 tháng 6/2024: Dự án AMAZING WAVE, Côn Minh (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh/ca001-thang-6-2024-du-an-amazing-wave-con-minh-anh-dai-dien.webp",
+      "alt": "CA001 June 2024: AMAZING WAVE Project, Kunming",
+      "width": 1200,
+      "height": 675,
+      "title": "CA001 06/2024: AMAZING WAVE Entertainment Project, Kunming",
+      "caption": "CA001 June 2024: AMAZING WAVE Project, Kunming (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "hinh-anh-du-an-tren-tap-chi-ca001",
+        "text": "Hình ảnh dự án trên tạp chí CA001"
+      }
+    ],
+    "en": [
+      {
+        "id": "project-images-in-ca001",
+        "text": "Project Images in CA001"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "AMAZING WAVE tại Côn Minh, Vân Nam là một trong các dự án giải trí tiêu biểu được tạp chí CA001 giới thiệu trong số tháng 6/2024."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh/ca001-thang-6-2024-du-an-amazing-wave-con-minh-01.webp",
+        "alt": "CA001 tháng 6/2024: Dự án AMAZING WAVE, Côn Minh - ảnh 1",
+        "width": 1280,
+        "height": 1824,
+        "title": "CA001 tháng 6/2024: Dự án AMAZING WAVE, Côn Minh",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh dự án trên tạp chí CA001",
+        "id": "hinh-anh-du-an-tren-tap-chi-ca001"
+      },
+      {
+        "type": "p",
+        "text": "Hình ảnh và thông tin dự án được trình bày trong trang tạp chí đăng kèm dưới đây. Anh chị có thể xem thêm các dự án tương tự tại mục Dự án của website."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "AMAZING WAVE in Kunming, Yunnan is one of the showcase entertainment projects featured in the June 2024 issue of CA001."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh/ca001-thang-6-2024-du-an-amazing-wave-con-minh-01.webp",
+        "alt": "CA001 June 2024: AMAZING WAVE Project, Kunming - image 1",
+        "width": 1280,
+        "height": 1824,
+        "title": "CA001 June 2024: AMAZING WAVE Project, Kunming",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Project Images in CA001",
+        "id": "project-images-in-ca001"
+      },
+      {
+        "type": "p",
+        "text": "Project images and details are shown on the magazine page below. You can find more similar projects in the Projects section of this website."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 70,
+    "en": 48
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "CA001 6/2024: Dự án giải trí AMAZING WAVE, Côn Minh",
+      "metaDescription": "Tạp chí CA001 tháng 6/2024 giới thiệu dự án giải trí AMAZING WAVE tại Côn Minh, Vân Nam sử dụng thiết bị âm thanh do Aga Audio cung cấp.",
+      "focusKeyword": "dự án AMAZING WAVE Côn Minh",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh/ca001-thang-6-2024-du-an-amazing-wave-con-minh-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "CA001 tháng 6/2024: Dự án AMAZING WAVE, Côn Minh",
+      "keywords": [
+        "dự án AMAZING WAVE Côn Minh",
+        "Agasound",
+        "dự án",
+        "CA001",
+        "Côn Minh"
+      ]
+    },
+    "en": {
+      "title": "CA001 06/2024: AMAZING WAVE Entertainment Project, Kunming",
+      "metaDescription": "CA001 June 2024 featured the AMAZING WAVE entertainment project in Kunming, Yunnan, which uses audio equipment supplied by Aga Audio.",
+      "focusKeyword": "ca001 06/2024",
+      "canonicalPath": "/en/news/publications/ca001-june-2024-amazing-wave-project-kunming",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh/ca001-thang-6-2024-du-an-amazing-wave-con-minh-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "CA001 June 2024: AMAZING WAVE Project, Kunming",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/ca001-thang-6-2024-du-an-amazing-wave-con-minh",
+    "en": "/en/news/publications/ca001-june-2024-amazing-wave-project-kunming"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/ca001-june-2024-issue-case-study-kunming-amazing-wave.html"
+  }
+}

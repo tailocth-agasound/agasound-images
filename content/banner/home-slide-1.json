@@ -1,0 +1,64 @@
+{
+  "id": "home-slide-1",
+  "kind": "homeSlider",
+  "published": true,
+  "order": 1,
+  "desktop": {
+    "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1920w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-768w.webp",
+        "width": 768
+      },
+      {
+        "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1280w.webp",
+        "width": 1280
+      },
+      {
+        "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1920w.webp",
+        "width": 1920
+      }
+    ],
+    "width": 1920,
+    "height": 880
+  },
+  "mobile": {
+    "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-720w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-720w.webp",
+        "width": 720
+      }
+    ],
+    "width": 720,
+    "height": 900
+  },
+  "alt": {
+    "vi": "Loa line array Agasound kết hợp xử lý tín hiệu số DSP",
+    "en": "Agasound line array speaker with DSP digital signal processing"
+  },
+  "text": {
+    "vi": {
+      "eyebrow": "Đổi mới công nghệ",
+      "title": "Âm thanh chuyên nghiệp Agasound (A+)",
+      "lead": "Hệ thống loa line array, cục đẩy và xử lý tín hiệu số chính hãng, phân phối tại Việt Nam.",
+      "cta": {
+        "label": "Xem sản phẩm",
+        "href": "/san-pham"
+      }
+    },
+    "en": {
+      "eyebrow": "Technological innovation",
+      "title": "Agasound (A+) Professional Audio",
+      "lead": "Genuine line array speakers, power amplifiers and digital signal processors, distributed in Vietnam.",
+      "cta": {
+        "label": "View products",
+        "href": "/en/products"
+      }
+    }
+  }
+}

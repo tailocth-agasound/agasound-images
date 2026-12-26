@@ -1,0 +1,365 @@
+{
+  "slug": "loa-full-agasound-ax-q312-plus",
+  "enSlug": "agasound-ax-q312-plus-full-range-speaker",
+  "published": true,
+  "order": 144,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "AX-Q312+",
+  "name": {
+    "vi": "Loa full Agasound AX-Q312+",
+    "en": "Agasound AX-Q312+ Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-q312-plus",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ax-q312-plus-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ax-q312-plus",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ax-q312-plus-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "ax-q-series",
+    "name": "AX-Q Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-Q312%20Plus/loa-full-agasound-ax-q312-plus.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-Q312%20Plus/loa-full-agasound-ax-q312-plus-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-Q312%20Plus/loa-full-agasound-ax-q312-plus-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-Q312%20Plus/loa-full-agasound-ax-q312-plus.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound AX-Q312+ chính hãng",
+        "en": "Genuine Agasound AX-Q312+ Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound AX-Q312+",
+        "en": "Agasound AX-Q312+ Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-Q312%20Plus/loa-full-agasound-ax-q312-plus-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 450W - Loa full Agasound AX-Q312+",
+        "en": "Agasound AX-Q312+ Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound AX-Q312+ - tính năng nổi bật",
+        "en": "Agasound AX-Q312+ Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AX-Q312%20Plus/loa-full-agasound-ax-q312-plus-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound AX-Q312+",
+        "en": "Agasound AX-Q312+ Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound AX-Q312+ - thông số kỹ thuật",
+        "en": "Agasound AX-Q312+ Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AX-Q312+ là loa full 12 inch, 2 đường tiếng, dùng củ trầm 12 inch châu Âu đặt riêng và củ treble của Ý cuộn dây 1,75 inch (44 mm). Màu âm ngọt, chi tiết, trong và sạch, dành cho không gian đề cao chất âm; có bản chống nước theo yêu cầu. Thùng gỗ bạch dương chất lượng cao, chắc chắn, ít méo màu tiếng. Nên dùng cùng sub để có trải nghiệm toàn dải đầy đủ hơn. Phù hợp club cao cấp, phòng tiệc, karaoke kinh doanh, hội trường đa năng và quán bar nhỏ.",
+    "en": "AX-Q312+ is a 12-inch two-way full-range loudspeaker with a 12-inch custom European woofer and a Italian high-frequency driver with a 1.75-inch (44 mm) voice coil. Tone is sweet, detailed, clear and clean for venues that prize sound quality; waterproof version available. The high-quality birch plywood cabinet is solid with low coloration. Best paired with a subwoofer for fuller full-range performance. Suited to high-end clubs, party rooms, commercial karaoke, multi-purpose halls and small bars."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 12 inch châu Âu đặt riêng, treble cuộn dây 1,75 inch (44 mm)",
+      "en": "12-inch custom European woofer, HF driver with 1.75-inch (44 mm) voice coil"
+    },
+    {
+      "vi": "Âm thanh trong, sạch, ngọt và chi tiết",
+      "en": "Clear, clean, sweet and detailed sound"
+    },
+    {
+      "vi": "Thùng gỗ bạch dương chất lượng cao",
+      "en": "High-quality birch plywood cabinet"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh, club, phòng tiệc",
+      "en": "For commercial karaoke, clubs and party rooms"
+    },
+    {
+      "vi": "Nên ghép cùng sub để đủ dải",
+      "en": "Best paired with a subwoofer"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 12″ (300 mm), cuộn dây 3″ (75 mm)\nTreble: 1 × 1″ (25 mm họng), cuộn dây 1,75″ (44 mm)",
+        "en": "LF: 1 × 12″ (300 mm), 3″ (75 mm) voice coil\nHF: 1 × 1″ (25 mm exit), 1.75″ (44 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "60-20000 Hz",
+        "en": "60-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "90° ngang × 60° dọc (xoay được)",
+        "en": "90° H × 60° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "100 dB",
+        "en": "100 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "126,5 dB AES / 132,5 dB đỉnh",
+        "en": "126.5 dB AES / 132.5 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "4 Ω",
+        "en": "4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "450 W AES / 1800 W đỉnh",
+        "en": "450 W AES / 1800 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "700 W-900 W@4 Ω",
+        "en": "700 W-900 W@4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1800 Hz",
+        "en": "1800 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "610 × 368 × 400 mm",
+        "en": "610 × 368 × 400 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "685 × 480 × 460 mm",
+        "en": "685 × 480 × 460 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "21,2 kg",
+        "en": "21.2 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "23,7 kg",
+        "en": "23.7 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "16 điểm treo ren M8",
+        "en": "16 M8 screw lifting holes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Đế đỡ chuẩn φ35 mm bằng hợp kim",
+        "en": "φ35 mm alloy standard support base"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Phòng hòa nhạc, club, phòng tiệc, karaoke, bar, hội trường đa năng, khán phòng, phòng họp, rạp phim gia đình",
+        "en": "Concert halls, clubs, party rooms, KTV, bars, multi-function halls, auditoriums, meeting rooms, home cinemas"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound AX-Q312+ chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound AX-Q312+ chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 450W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound ax-q312+",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-ax-q312-plus",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AX-Q312%20Plus/loa-full-agasound-ax-q312-plus.webp"
+    },
+    "en": {
+      "title": "Agasound AX-Q312+ Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AX-Q312+ Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 450W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound ax-q312+ full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-ax-q312-plus-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AX-Q312%20Plus/loa-full-agasound-ax-q312-plus.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AX-Q312+ là loa full 12 inch, 2 đường tiếng, dùng củ trầm 12 inch châu Âu đặt riêng và củ treble của Ý cuộn dây 1,75 inch (44 mm).",
+        "en": "AX-Q312+ is a 12-inch two-way full-range loudspeaker with a 12-inch custom European woofer and a Italian high-frequency driver with a 1.75-inch (44 mm)..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AX-Q312+",
+  "contentSource": "https://en.agasound.com/products-detail/ax-q312.html",
+  "source": "loa-full.json",
+  "catalogPage": "P38",
+  "highlight": {
+    "vi": "Công suất định mức 450W",
+    "en": "Rated power 450W"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "happy-space-vu-han",
+  "enSlug": "wuhan-happy-space",
+  "published": true,
+  "order": 159,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2016-10-28",
+  "title": {
+    "vi": "Happy Space, Vũ Hán",
+    "en": "Wuhan Happy Space"
+  },
+  "h1": {
+    "vi": "Happy Space, Vũ Hán",
+    "en": "Wuhan Happy Space"
+  },
+  "location": {
+    "vi": "Hồ Bắc, Trung Quốc",
+    "en": "Hubei, China"
+  },
+  "summary": {
+    "vi": "Happy Space, Vũ Hán là dự án karaoke (KTV) tại Hồ Bắc, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 6 hình ảnh thực tế của công trình.",
+    "en": "Wuhan Happy Space is a commercial karaoke (KTV) project in Hubei, China using an Agasound (A+) audio solution. This page features 6 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/happy-space-vu-han/happy-space-vu-han-01.webp",
+    "du-an/ktv/happy-space-vu-han/happy-space-vu-han-02.webp",
+    "du-an/ktv/happy-space-vu-han/happy-space-vu-han-03.webp",
+    "du-an/ktv/happy-space-vu-han/happy-space-vu-han-04.webp",
+    "du-an/ktv/happy-space-vu-han/happy-space-vu-han-05.webp",
+    "du-an/ktv/happy-space-vu-han/happy-space-vu-han-06.webp"
+  ],
+  "sizes": [
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Happy Space, Vũ Hán - dự án âm thanh Agasound",
+    "en": "Wuhan Happy Space - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Happy Space, Vũ Hán - hệ thống âm thanh Agasound, ảnh 1",
+      "Happy Space, Vũ Hán - hệ thống âm thanh Agasound, ảnh 2",
+      "Happy Space, Vũ Hán - hệ thống âm thanh Agasound, ảnh 3",
+      "Happy Space, Vũ Hán - hệ thống âm thanh Agasound, ảnh 4",
+      "Happy Space, Vũ Hán - hệ thống âm thanh Agasound, ảnh 5",
+      "Happy Space, Vũ Hán - hệ thống âm thanh Agasound, ảnh 6"
+    ],
+    "en": [
+      "Wuhan Happy Space - Agasound sound system, photo 1",
+      "Wuhan Happy Space - Agasound sound system, photo 2",
+      "Wuhan Happy Space - Agasound sound system, photo 3",
+      "Wuhan Happy Space - Agasound sound system, photo 4",
+      "Wuhan Happy Space - Agasound sound system, photo 5",
+      "Wuhan Happy Space - Agasound sound system, photo 6"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Happy Space, Vũ Hán là dự án karaoke (KTV) tại Hồ Bắc, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 6 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Wuhan Happy Space is a commercial karaoke (KTV) project in Hubei, China using an Agasound (A+) audio solution. This page features 6 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Happy Space, Vũ Hán",
+      "metaDescription": "Happy Space, Vũ Hán (Hồ Bắc, Trung Quốc): dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 6 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/happy-space-vu-han",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/happy-space-vu-han/happy-space-vu-han-01.webp"
+    },
+    "en": {
+      "title": "Wuhan Happy Space | Agasound Project",
+      "metaDescription": "Wuhan Happy Space (Hubei, China): a commercial karaoke (KTV) project using an Agasound sound system. See 6 real photos and get advice on a similar solution.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/wuhan-happy-space",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/happy-space-vu-han/happy-space-vu-han-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/happy-space-vu-han",
+    "en": "/en/projects/ktv/wuhan-happy-space"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2090321163452370944.html"
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao",
+  "enSlug": "vientiane-splendid-international-entertainment-club-laos",
+  "published": true,
+  "order": 27,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2025-06-07",
+  "title": {
+    "vi": "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào",
+    "en": "Vientiane Splendid International Entertainment Club, Laos"
+  },
+  "h1": {
+    "vi": "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào",
+    "en": "Vientiane Splendid International Entertainment Club, Laos"
+  },
+  "location": {
+    "vi": "Lào",
+    "en": "Laos"
+  },
+  "summary": {
+    "vi": "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào là dự án karaoke (KTV) tại Lào, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình.",
+    "en": "Vientiane Splendid International Entertainment Club, Laos is a commercial karaoke (KTV) project in Laos using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao-01.webp",
+    "du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao-02.webp",
+    "du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao-03.webp",
+    "du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao-04.webp",
+    "du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao-05.webp"
+  ],
+  "sizes": [
+    [
+      960,
+      1280
+    ],
+    [
+      853,
+      1280
+    ],
+    [
+      960,
+      1280
+    ],
+    [
+      1280,
+      584
+    ],
+    [
+      1280,
+      584
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào - dự án âm thanh Agasound",
+    "en": "Vientiane Splendid International Entertainment Club, Laos - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào - hệ thống âm thanh Agasound, ảnh 1",
+      "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào - hệ thống âm thanh Agasound, ảnh 2",
+      "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào - hệ thống âm thanh Agasound, ảnh 3",
+      "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào - hệ thống âm thanh Agasound, ảnh 4",
+      "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "Vientiane Splendid International Entertainment Club, Laos - Agasound sound system, photo 1",
+      "Vientiane Splendid International Entertainment Club, Laos - Agasound sound system, photo 2",
+      "Vientiane Splendid International Entertainment Club, Laos - Agasound sound system, photo 3",
+      "Vientiane Splendid International Entertainment Club, Laos - Agasound sound system, photo 4",
+      "Vientiane Splendid International Entertainment Club, Laos - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào là dự án karaoke (KTV) tại Lào, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Vientiane Splendid International Entertainment Club, Laos is a commercial karaoke (KTV) project in Laos using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào",
+      "metaDescription": "Câu lạc bộ giải trí quốc tế Splendid, Viêng Chăn, Lào: dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao-01.webp"
+    },
+    "en": {
+      "title": "Vientiane Splendid International Entertainment Club, Laos",
+      "metaDescription": "Vientiane Splendid International Entertainment Club, Laos: a commercial karaoke (KTV) project with Agasound audio. See 5 real photos and get expert advice.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/vientiane-splendid-international-entertainment-club-laos",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/cau-lac-bo-giai-tri-quoc-te-splendid-vieng-chan-lao",
+    "en": "/en/projects/ktv/vientiane-splendid-international-entertainment-club-laos"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2077655613075656704.html"
+}

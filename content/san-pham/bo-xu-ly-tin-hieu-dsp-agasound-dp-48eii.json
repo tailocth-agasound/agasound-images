@@ -1,0 +1,339 @@
+{
+  "slug": "bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii",
+  "enSlug": "agasound-dp-48eii-digital-signal-processor",
+  "published": true,
+  "order": 81,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "vang-so-dsp",
+  "enSeries": "signal-processors",
+  "seriesName": {
+    "vi": "Xử lý tín hiệu, vang số",
+    "en": "Karaoke Processors & DSP"
+  },
+  "model": "DP-48eII",
+  "name": {
+    "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII",
+    "en": "Agasound DP-48eII Digital Signal Processor (DSP)"
+  },
+  "type": {
+    "en": "Digital Signal Processor (DSP)"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii",
+    "en": "/en/products/signal-processing/signal-processors/agasound-dp-48eii-digital-signal-processor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii",
+    "en": "/en/products/signal-processing/signal-processors/agasound-dp-48eii-digital-signal-processor"
+  },
+  "productSeries": {
+    "slug": "dp-series",
+    "name": "DP Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-48eII/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-48eII/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-48eII/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-48eII/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII chính hãng",
+        "en": "Genuine Agasound DP-48eII Digital Signal Processor (DSP)"
+      },
+      "title": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII",
+        "en": "Agasound DP-48eII Digital Signal Processor (DSP)"
+      }
+    },
+    "feature": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-48eII/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii-tinh-nang.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII - tính năng nổi bật",
+        "en": "Agasound DP-48eII Digital Signal Processor (DSP) - key features"
+      },
+      "title": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII - tính năng nổi bật",
+        "en": "Agasound DP-48eII Digital Signal Processor (DSP) - key features"
+      }
+    },
+    "spec": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-48eII/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII - thông số kỹ thuật",
+        "en": "Agasound DP-48eII Digital Signal Processor (DSP) - specifications"
+      },
+      "title": {
+        "vi": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII - thông số kỹ thuật",
+        "en": "Agasound DP-48eII Digital Signal Processor (DSP) - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound digital signal processor (DSP) for karaoke, halls and loudspeaker system tuning."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DP-48eII là bộ xử lý loa chuyên nghiệp 4 vào 8 ra, lấy mẫu 96 kHz/24-bit, dùng chip ADI SHARC 21489. Máy có 4 kênh vào analog, 4 kênh vào số AES/EBU và 8 kênh ra analog. Bộ lọc FIR tích hợp (4 x 512 tap ở kênh vào, 8 x 512 tap ở kênh ra) cho phép chỉnh pha và đáp tuyến loa theo thời gian thực bằng FIR Designer. Mỗi kênh vào có 3 băng EQ động và 15 băng EQ tham số, mỗi kênh ra có 10 băng EQ tham số; phân tần cao/thấp bậc 48, delay tới 2000 ms (bước 0,01 ms), nén và giới hạn ở mỗi kênh ra. Kết nối USB không cần driver, quản lý nhiều máy qua TCP/IP, điều khiển trung tâm RS-232, phần mềm MConsole hỗ trợ chỉnh offline. Phù hợp nhà hát, nhà thi đấu, biểu diễn, hội trường và hệ thống hội nghị.",
+    "en": "DP-48eII is a professional 4-in/8-out loudspeaker processor with 96 kHz/24-bit sampling and an ADI SHARC 21489 DSP. It provides four analog inputs, four AES/EBU digital inputs and eight analog outputs. Built-in FIR filters (4 x 512 taps on inputs, 8 x 512 taps on outputs) allow real-time phase and response correction with FIR Designer. Each input has 3-band dynamic EQ and 15-band PEQ, each output 10-band PEQ, with 48th-order crossovers, up to 2000 ms delay in 0.01 ms steps, and compressor plus limiter on every output. It offers driver-free USB, TCP/IP multi-unit management, RS-232 central control and MConsole software with offline editing. Suited to performing arts venues, arenas, live shows, auditoriums and conference systems."
+  },
+  "features": [
+    {
+      "vi": "4 vào 8 ra, thêm 4 kênh vào số AES/EBU",
+      "en": "4-in/8-out plus 4 AES/EBU digital inputs"
+    },
+    {
+      "vi": "Bộ lọc FIR chỉnh pha loa theo thời gian thực",
+      "en": "FIR filters for real-time loudspeaker phase correction"
+    },
+    {
+      "vi": "EQ động 3 băng, phân tần bậc 48, delay 2000 ms",
+      "en": "3-band dynamic EQ, 48th-order crossovers, 2000 ms delay"
+    },
+    {
+      "vi": "USB, TCP/IP, RS-232, phần mềm MConsole",
+      "en": "USB, TCP/IP, RS-232, MConsole software"
+    },
+    {
+      "vi": "Hợp nhà hát, nhà thi đấu, hội trường lớn",
+      "en": "For theaters, arenas and large halls"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ xử lý loa số",
+        "en": "Digital loudspeaker processor"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chip DSP",
+        "en": "DSP chip"
+      },
+      "value": {
+        "vi": "ADI SHARC 21489",
+        "en": "ADI SHARC 21489"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lấy mẫu",
+        "en": "Sampling"
+      },
+      "value": {
+        "vi": "96 kHz, AD/DA 24-bit",
+        "en": "96 kHz, 24-bit A/D and D/A"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ trễ hệ thống",
+        "en": "System latency"
+      },
+      "value": {
+        "vi": "2,1 ms",
+        "en": "2.1 ms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kênh vào",
+        "en": "Inputs"
+      },
+      "value": {
+        "vi": "4 analog cân bằng mức line (XLR đực/cái), 4 số AES/EBU",
+        "en": "4 balanced line-level analog (male/female XLR), 4 AES/EBU digital"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kênh ra",
+        "en": "Outputs"
+      },
+      "value": {
+        "vi": "8 analog cân bằng mức line",
+        "en": "8 balanced line-level analog"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào/ra",
+        "en": "Input/output impedance"
+      },
+      "value": {
+        "vi": "20 kΩ / 50 Ω",
+        "en": "20 kΩ / 50 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức vào tối đa",
+        "en": "Maximum input level"
+      },
+      "value": {
+        "vi": "20 dBu",
+        "en": "20 dBu"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20 Hz-20 kHz (±0,5 dB)",
+        "en": "20 Hz-20 kHz (±0.5 dB)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nền ồn",
+        "en": "Noise floor"
+      },
+      "value": {
+        "vi": "-93 dBu (A-wt)",
+        "en": "-93 dBu (A-wt)"
+      }
+    },
+    {
+      "label": {
+        "vi": "THD+N",
+        "en": "THD+N"
+      },
+      "value": {
+        "vi": "-92 dB (@0 dBu, 1 kHz, A-wt)",
+        "en": "-92 dB (@0 dBu, 1 kHz, A-wt)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải động",
+        "en": "Dynamic range"
+      },
+      "value": {
+        "vi": "113 dB",
+        "en": "113 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bộ lọc FIR",
+        "en": "FIR filters"
+      },
+      "value": {
+        "vi": "Vào 4 × 512 tap, ra 8 × 512 tap",
+        "en": "Inputs 4 × 512 taps, outputs 8 × 512 taps"
+      }
+    },
+    {
+      "label": {
+        "vi": "Delay",
+        "en": "Delay"
+      },
+      "value": {
+        "vi": "Tối đa 2000 ms, bước 0,01 ms",
+        "en": "Up to 2000 ms, 0.01 ms steps"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển",
+        "en": "Control"
+      },
+      "value": {
+        "vi": "USB Micro-B không cần driver, RS-232, RJ-45 (TCP/IP)",
+        "en": "Driver-free Micro-B USB, RS-232, RJ-45 (TCP/IP)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "AC 90-264 V, 50/60 Hz",
+        "en": "AC 90-264 V, 50/60 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước",
+        "en": "Dimensions"
+      },
+      "value": {
+        "vi": "483 × 265 × 44,5 mm",
+        "en": "483 × 265 × 44.5 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "3,6 kg",
+        "en": "3.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhiệt độ hoạt động",
+        "en": "Operating temperature"
+      },
+      "value": {
+        "vi": "-20 °C đến 80 °C",
+        "en": "-20 °C to 80 °C"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII chính hãng",
+      "metaDescription": "Bộ xử lý tín hiệu số (DSP) Agasound DP-48eII chính hãng, dùng cho karaoke, hội trường, cân chỉnh và quản lý hệ thống loa. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "xử lý tín hiệu agasound dp-48eii",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-48eII/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii.webp"
+    },
+    "en": {
+      "title": "Agasound DP-48eII Digital Signal Processor (DSP) | Agasound",
+      "metaDescription": "Genuine Agasound DP-48eII Digital Signal Processor (DSP) for karaoke, halls and loudspeaker system tuning. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound dp-48eii digital signal processor",
+      "canonicalPath": "/en/products/signal-processing/signal-processors/agasound-dp-48eii-digital-signal-processor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20t%C3%ADn%20hi%E1%BB%87u%20s%E1%BB%91%20%28DSP%29%20Agasound%20DP-48eII/bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DP-48eII là bộ xử lý loa chuyên nghiệp 4 vào 8 ra, lấy mẫu 96 kHz/24-bit, dùng chip ADI SHARC 21489. Máy có 4 kênh vào analog, 4 kênh vào số AES/EBU và 8...",
+        "en": "DP-48eII is a professional 4-in/8-out loudspeaker processor with 96 kHz/24-bit sampling and an ADI SHARC 21489 DSP."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DP-48eII",
+  "contentSource": null,
+  "source": "lenh-11"
+}

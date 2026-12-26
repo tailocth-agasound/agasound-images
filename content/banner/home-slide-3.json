@@ -1,0 +1,64 @@
+{
+  "id": "home-slide-3",
+  "kind": "homeSlider",
+  "published": true,
+  "order": 3,
+  "desktop": {
+    "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1920w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-768w.webp",
+        "width": 768
+      },
+      {
+        "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1280w.webp",
+        "width": 1280
+      },
+      {
+        "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1920w.webp",
+        "width": 1920
+      }
+    ],
+    "width": 1920,
+    "height": 880
+  },
+  "mobile": {
+    "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-720w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-720w.webp",
+        "width": 720
+      }
+    ],
+    "width": 720,
+    "height": 900
+  },
+  "alt": {
+    "vi": "Thợ lành nghề chế tác thùng loa gỗ thủ công",
+    "en": "Skilled craftsmen building wooden speaker cabinets by hand"
+  },
+  "text": {
+    "vi": {
+      "eyebrow": "Chú trọng chi tiết",
+      "title": "Chất lượng từ từng chi tiết",
+      "lead": "Mỗi thùng loa được chế tác và kiểm soát chất lượng tỉ mỉ trước khi xuất xưởng.",
+      "cta": {
+        "label": "Về Agasound",
+        "href": "/gioi-thieu"
+      }
+    },
+    "en": {
+      "eyebrow": "Thinking details",
+      "title": "Quality in Every Detail",
+      "lead": "Every speaker cabinet is carefully crafted and quality-checked before leaving the factory.",
+      "cta": {
+        "label": "About Agasound",
+        "href": "/en/about"
+      }
+    }
+  }
+}

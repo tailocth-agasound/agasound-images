@@ -1,0 +1,172 @@
+{
+  "slug": "agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025",
+  "enSlug": "agasound-advertises-in-ca001-magazine-in-2025",
+  "published": true,
+  "order": 6,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2025-03-11",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Agasound đăng quảng cáo trên tạp chí CA001 năm 2025",
+    "en": "Agasound Advertises in CA001 Magazine in 2025"
+  },
+  "h1": {
+    "vi": "Agasound đăng quảng cáo trên tạp chí CA001 năm 2025",
+    "en": "Agasound Advertises in CA001 Magazine in 2025"
+  },
+  "summary": {
+    "vi": "Agasound tiếp tục có mặt trên tạp chí chuyên ngành âm thanh CA001 trong năm 2025, giới thiệu các dòng sản phẩm chủ lực tới các nhà thầu và đơn vị tích hợp hệ thống.",
+    "en": "Agasound continues to appear in the professional audio magazine CA001 in 2025, presenting its core product lines to contractors and system integrators."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "CA001",
+      "ấn phẩm"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025-anh-dai-dien.webp",
+      "alt": "Agasound đăng quảng cáo trên tạp chí CA001 năm 2025",
+      "width": 1200,
+      "height": 675,
+      "title": "Quảng cáo Agasound trên tạp chí âm thanh CA001 năm 2025",
+      "caption": "Agasound đăng quảng cáo trên tạp chí CA001 năm 2025 (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025-anh-dai-dien.webp",
+      "alt": "Agasound Advertises in CA001 Magazine in 2025",
+      "width": 1200,
+      "height": 675,
+      "title": "Agasound Advertising in CA001 Audio Magazine 2025",
+      "caption": "Agasound Advertises in CA001 Magazine in 2025 (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "ke-hoach-quang-ba-agasound-nam-2025",
+        "text": "Kế hoạch quảng bá Agasound năm 2025"
+      }
+    ],
+    "en": [
+      {
+        "id": "agasound-s-2025-promotion-plan",
+        "text": "Agasound's 2025 Promotion Plan"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "CA001 là một trong những tạp chí chuyên ngành âm thanh, ánh sáng có uy tín tại Trung Quốc, được các nhà thầu, đơn vị thi công và chủ đầu tư thường xuyên theo dõi."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025-01.webp",
+        "alt": "Agasound đăng quảng cáo trên tạp chí CA001 năm 2025 - ảnh 1",
+        "width": 1280,
+        "height": 916,
+        "title": "Agasound đăng quảng cáo trên tạp chí CA001 năm 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Kế hoạch quảng bá Agasound năm 2025",
+        "id": "ke-hoach-quang-ba-agasound-nam-2025"
+      },
+      {
+        "type": "p",
+        "text": "Trong năm 2025, Agasound duy trì kế hoạch quảng bá định kỳ trên CA001 nhằm giới thiệu các dòng loa line array, loa full và giải pháp âm thanh trọn gói của hãng. Trang quảng cáo được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "CA001 is one of the most respected professional audio and lighting magazines in China, regularly followed by contractors, installers and project owners."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025-01.webp",
+        "alt": "Agasound Advertises in CA001 Magazine in 2025 - image 1",
+        "width": 1280,
+        "height": 916,
+        "title": "Agasound Advertises in CA001 Magazine in 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Agasound's 2025 Promotion Plan",
+        "id": "agasound-s-2025-promotion-plan"
+      },
+      {
+        "type": "p",
+        "text": "In 2025 Agasound maintains a regular promotion plan in CA001 to present its line array speakers, full-range speakers and complete audio solutions. The advertisement pages are shown below."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 83,
+    "en": 54
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Quảng cáo Agasound trên tạp chí âm thanh CA001 năm 2025",
+      "metaDescription": "Agasound quảng bá các dòng loa chủ lực trên tạp chí chuyên ngành âm thanh ánh sáng CA001 năm 2025, hướng tới nhà thầu và đơn vị tích hợp hệ thống.",
+      "focusKeyword": "Agasound tạp chí CA001",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Agasound đăng quảng cáo trên tạp chí CA001 năm 2025",
+      "keywords": [
+        "Agasound tạp chí CA001",
+        "Agasound",
+        "CA001",
+        "ấn phẩm"
+      ]
+    },
+    "en": {
+      "title": "Agasound Advertising in CA001 Audio Magazine 2025",
+      "metaDescription": "Agasound promotes its core speaker lines in CA001, a leading professional audio and lighting magazine, in 2025, reaching contractors and system integrators.",
+      "focusKeyword": "agasound advertising in ca001 audio magazine 2025",
+      "canonicalPath": "/en/news/publications/agasound-advertises-in-ca001-magazine-in-2025",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Agasound Advertises in CA001 Magazine in 2025",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/agasound-dang-quang-cao-tren-tap-chi-ca001-nam-2025",
+    "en": "/en/news/publications/agasound-advertises-in-ca001-magazine-in-2025"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/place-an-advertisement-in-ca001-in-2025.html"
+  }
+}

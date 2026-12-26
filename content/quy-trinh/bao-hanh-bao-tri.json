@@ -1,0 +1,35 @@
+{
+  "slug": "bao-hanh-bao-tri",
+  "enSlug": "warranty-maintenance",
+  "published": true,
+  "order": 5,
+  "step": 5,
+  "number": "05",
+  "title": {
+    "vi": "Bảo hành, bảo trì",
+    "en": "Warranty & Maintenance"
+  },
+  "description": {
+    "vi": "Hướng dẫn vận hành chi tiết, hỗ trợ kỹ thuật nhanh và kiểm tra bảo dưỡng định kỳ dài hạn.",
+    "en": "Detailed operating guidance, fast technical support and long-term scheduled maintenance checks."
+  },
+  "image": {
+    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-800w.webp",
+    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-800w.webp 800w",
+    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+    "width": 800,
+    "height": 600,
+    "alt": {
+      "vi": "Kỹ thuật viên Agasound kiểm tra thông số loa, hỗ trợ kỹ thuật bảo hành và bảo trì hệ thống âm thanh",
+      "en": "Agasound technician checking speaker settings and providing warranty and maintenance support"
+    },
+    "title": {
+      "vi": "Bước 5: Bảo hành, bảo trì - Quy trình triển khai hệ thống âm thanh Agasound",
+      "en": "Step 5: Warranty & Maintenance - Agasound sound system delivery process"
+    },
+    "fileSizeKB": {
+      "480w": 30,
+      "800w": 62
+    }
+  }
+}

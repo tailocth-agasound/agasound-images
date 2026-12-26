@@ -1,0 +1,177 @@
+{
+  "slug": "vu-truong-van-do-thieu-hung-chiet-giang",
+  "enSlug": "wandu-dance-hall-shaoxing-zhejiang",
+  "published": true,
+  "order": 7,
+  "category": "bar",
+  "enCategory": "bars",
+  "enCategoryName": "Bar & Club",
+  "date": "2026-05-20",
+  "title": {
+    "vi": "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang",
+    "en": "Wandu Dance Hall, Shaoxing, Zhejiang"
+  },
+  "h1": {
+    "vi": "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang",
+    "en": "Wandu Dance Hall, Shaoxing, Zhejiang"
+  },
+  "location": {
+    "vi": "Chiết Giang, Trung Quốc",
+    "en": "Zhejiang, China"
+  },
+  "summary": {
+    "vi": "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang là dự án bar và club tại Chiết Giang, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 7 hình ảnh thực tế của công trình.",
+    "en": "Wandu Dance Hall, Shaoxing, Zhejiang is a bar and club project in Zhejiang, China using an Agasound (A+) audio solution. This page features 7 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-01.webp",
+    "du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-02.webp",
+    "du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-03.webp",
+    "du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-04.webp",
+    "du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-05.webp",
+    "du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-06.webp",
+    "du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-07.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      960
+    ],
+    [
+      960,
+      1280
+    ],
+    [
+      960,
+      1280
+    ],
+    [
+      960,
+      1280
+    ],
+    [
+      960,
+      1280
+    ],
+    [
+      960,
+      1280
+    ],
+    [
+      960,
+      1280
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang - dự án âm thanh Agasound",
+    "en": "Wandu Dance Hall, Shaoxing, Zhejiang - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang - hệ thống âm thanh Agasound, ảnh 1",
+      "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang - hệ thống âm thanh Agasound, ảnh 2",
+      "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang - hệ thống âm thanh Agasound, ảnh 3",
+      "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang - hệ thống âm thanh Agasound, ảnh 4",
+      "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang - hệ thống âm thanh Agasound, ảnh 5",
+      "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang - hệ thống âm thanh Agasound, ảnh 6",
+      "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang - hệ thống âm thanh Agasound, ảnh 7"
+    ],
+    "en": [
+      "Wandu Dance Hall, Shaoxing, Zhejiang - Agasound sound system, photo 1",
+      "Wandu Dance Hall, Shaoxing, Zhejiang - Agasound sound system, photo 2",
+      "Wandu Dance Hall, Shaoxing, Zhejiang - Agasound sound system, photo 3",
+      "Wandu Dance Hall, Shaoxing, Zhejiang - Agasound sound system, photo 4",
+      "Wandu Dance Hall, Shaoxing, Zhejiang - Agasound sound system, photo 5",
+      "Wandu Dance Hall, Shaoxing, Zhejiang - Agasound sound system, photo 6",
+      "Wandu Dance Hall, Shaoxing, Zhejiang - Agasound sound system, photo 7"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang là dự án bar và club tại Chiết Giang, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 7 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình bar, club",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-bar-club"
+      },
+      {
+        "type": "p",
+        "text": "Bar và club cần áp suất âm lớn, tiếng trầm sâu và lực, vùng phủ đều trên sàn nhảy, đồng thời hạn chế âm thanh lọt ra ngoài. Hệ thống thường kết hợp loa line array hoặc loa full công suất lớn, loa siêu trầm, bộ xử lý tín hiệu và cục đẩy có dự phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình bar, club? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Wandu Dance Hall, Shaoxing, Zhejiang is a bar and club project in Zhejiang, China using an Agasound (A+) audio solution. This page features 7 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Bars and clubs",
+        "id": "audio-requirements-for-bars-and-clubs"
+      },
+      {
+        "type": "p",
+        "text": "Bars and clubs need high sound pressure, deep and punchy bass, even coverage across the dance floor and limited sound leakage outside. Systems typically combine line arrays or high-power full-range speakers, subwoofers, signal processors and amplifiers with redundancy."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for bars and clubs? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang",
+      "metaDescription": "Vũ trường Vạn Đô, Thiệu Hưng, Chiết Giang: dự án bar và club sử dụng hệ thống âm thanh Agasound. Xem 7 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh bar",
+      "canonicalPath": "/du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-01.webp"
+    },
+    "en": {
+      "title": "Wandu Dance Hall, Shaoxing, Zhejiang | Agasound Project",
+      "metaDescription": "Wandu Dance Hall, Shaoxing, Zhejiang: a bar and club project using an Agasound sound system. See 7 real photos and get advice on a similar solution.",
+      "focusKeyword": "bars sound system",
+      "canonicalPath": "/en/projects/bars/wandu-dance-hall-shaoxing-zhejiang",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang/vu-truong-van-do-thieu-hung-chiet-giang-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/bar/vu-truong-van-do-thieu-hung-chiet-giang",
+    "en": "/en/projects/bars/wandu-dance-hall-shaoxing-zhejiang"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2070412688407068672.html"
+}

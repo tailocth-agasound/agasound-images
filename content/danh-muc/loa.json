@@ -1,0 +1,26 @@
+{
+  "key": "loa",
+  "published": true,
+  "order": 2,
+  "parent": null,
+  "vi": {
+    "path": "/san-pham/loa",
+    "seo": {
+      "title": "Loa Agasound chính hãng: line array, full, sub | Agasound",
+      "metaDescription": "Loa Agasound chính hãng cho karaoke, hội trường, sân khấu: loa line array, loa matrix, loa full, loa sub, loa liền công suất và loa cột thương mại. Nhận tư vấn.",
+      "canonicalPath": "/san-pham/loa"
+    },
+    "h1": "Loa Agasound chính hãng",
+    "intro": "Các dòng loa Agasound cho mọi không gian: loa line array và loa matrix cho sân khấu, hội trường lớn; loa full và loa sub cho karaoke, nhà hàng tiệc cưới; loa liền công suất cho sự kiện lưu động; loa cột, loa treo tường cho phòng họp, quán cafe. Chọn dòng loa bên dưới để xem chi tiết."
+  },
+  "en": {
+    "path": "/en/products/speakers",
+    "seo": {
+      "title": "Agasound Speakers – Line Array, Full-Range, Subwoofers",
+      "metaDescription": "Genuine Agasound speakers for karaoke, halls and stages: line array, matrix, full-range, subwoofers, active speakers and commercial column speakers.",
+      "canonicalPath": "/en/products/speakers"
+    },
+    "h1": "Agasound Speakers",
+    "intro": "Agasound speakers for every space: line array and matrix systems for stages and large halls; full-range speakers and subwoofers for karaoke and wedding venues; active speakers for mobile events; column and wall speakers for meeting rooms and cafes. Choose a range below for details."
+  }
+}

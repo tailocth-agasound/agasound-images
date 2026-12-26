@@ -1,0 +1,35 @@
+{
+  "slug": "thiet-ke",
+  "enSlug": "design",
+  "published": true,
+  "order": 2,
+  "step": 2,
+  "number": "02",
+  "title": {
+    "vi": "Thiết kế",
+    "en": "Design"
+  },
+  "description": {
+    "vi": "Lập phương án bố trí loa, tủ thiết bị đồng bộ và dự toán cấu hình tối ưu theo từng quy mô.",
+    "en": "Planning the speaker layout, matched equipment racks and an optimized configuration and budget for each project size."
+  },
+  "image": {
+    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-800w.webp",
+    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-800w.webp 800w",
+    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+    "width": 800,
+    "height": 600,
+    "alt": {
+      "vi": "Kỹ sư âm thanh thiết kế phương án bố trí loa và cấu hình thiết bị trên máy tính",
+      "en": "Audio engineer designing the speaker layout and equipment configuration on a computer"
+    },
+    "title": {
+      "vi": "Bước 2: Thiết kế - Quy trình triển khai hệ thống âm thanh Agasound",
+      "en": "Step 2: Design - Agasound sound system delivery process"
+    },
+    "fileSizeKB": {
+      "480w": 40,
+      "800w": 87
+    }
+  }
+}

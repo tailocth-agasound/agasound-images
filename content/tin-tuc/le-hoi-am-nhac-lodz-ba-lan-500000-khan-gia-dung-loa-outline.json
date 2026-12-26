@@ -1,0 +1,568 @@
+{
+  "slug": "le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline",
+  "enSlug": "poland-s-biggest-music-festival-500-000-fans-with-outline-sound",
+  "published": true,
+  "order": 9,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2024-10-11",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+    "en": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound"
+  },
+  "h1": {
+    "vi": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+    "en": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound"
+  },
+  "summary": {
+    "vi": "Lễ hội Mùa hè Łódź tại Ba Lan quy tụ hàng trăm nghìn khán giả trong ba ngày, với hệ thống âm thanh Outline gồm GTO, GTO C-12, Superfly và DBS 18-2.",
+    "en": "The Łódź Summer Festival in Poland drew hundreds of thousands of fans over three days, with an Outline sound system including GTO, GTO C-12, Superfly and DBS 18-2."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "GTO",
+      "lễ hội âm nhạc",
+      "dự án"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-anh-dai-dien.webp",
+      "alt": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+      "width": 1080,
+      "height": 607,
+      "title": "Lễ hội Łódź Ba Lan: 500.000 khán giả với loa Outline",
+      "caption": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-anh-dai-dien.webp",
+      "alt": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound",
+      "width": 1080,
+      "height": 607,
+      "title": "Łódź Festival, Poland: 500,000 Fans with Outline Speakers",
+      "caption": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "dan-nghe-si-tai-le-hoi-mua-he-odz",
+        "text": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź"
+      },
+      {
+        "id": "he-thong-loa-outline-gto-va-superfly",
+        "text": "Hệ thống loa Outline GTO và Superfly"
+      },
+      {
+        "id": "truyen-tin-hieu-cap-quang-va-aes3-du-phong",
+        "text": "Truyền tín hiệu cáp quang và AES3 dự phòng"
+      }
+    ],
+    "en": [
+      {
+        "id": "artists-at-the-d-summer-festival",
+        "text": "Artists at the Łódź Summer Festival"
+      },
+      {
+        "id": "outline-gto-and-superfly-sound-system",
+        "text": "Outline GTO and Superfly Sound System"
+      },
+      {
+        "id": "fiber-optic-signal-transport-with-aes3-backup",
+        "text": "Fiber Optic Signal Transport with AES3 Backup"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Cuối mỗi mùa hè, thành phố Łódź (Ba Lan) tổ chức Lễ hội Mùa hè Łódź, sự kiện âm nhạc thường niên ra đời từ dịp kỷ niệm 600 năm thành lập thành phố. Năm trước, lễ hội đã thu hút khoảng một triệu lượt khách."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-01.webp",
+        "alt": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline - ảnh 1",
+        "width": 1080,
+        "height": 1350,
+        "title": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-02.webp",
+        "alt": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline - ảnh 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-03.webp",
+        "alt": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline - ảnh 3",
+        "width": 1080,
+        "height": 809,
+        "title": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-04.webp",
+        "alt": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline - ảnh 4",
+        "width": 960,
+        "height": 720,
+        "title": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-05.webp",
+        "alt": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline - ảnh 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź",
+        "id": "dan-nghe-si-tai-le-hoi-mua-he-odz"
+      },
+      {
+        "type": "p",
+        "text": "Lễ hội năm nay tiếp tục với nhiều nghệ sĩ quốc tế và Ba Lan như Milky Chance, Placebo, Kizo, Zalewski và Pro8l3m. Riêng buổi diễn của Kizo thu hút khoảng 50.000 khán giả."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-06.webp",
+        "alt": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź - ảnh 1",
+        "width": 1080,
+        "height": 810,
+        "title": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-07.webp",
+        "alt": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź - ảnh 2",
+        "width": 1080,
+        "height": 720,
+        "title": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-08.webp",
+        "alt": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź - ảnh 3",
+        "width": 1080,
+        "height": 720,
+        "title": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-09.webp",
+        "alt": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź - ảnh 4",
+        "width": 1080,
+        "height": 720,
+        "title": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-10.webp",
+        "alt": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź - ảnh 5",
+        "width": 1080,
+        "height": 720,
+        "title": "Dàn nghệ sĩ tại Lễ hội Mùa hè Łódź",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Hệ thống loa Outline GTO và Superfly",
+        "id": "he-thong-loa-outline-gto-va-superfly"
+      },
+      {
+        "type": "p",
+        "text": "Hệ thống âm thanh do Outline (Ý) hỗ trợ, gồm các dòng GTO, GTO-C12, Superfly và loa siêu trầm DBS 18-2. Khu vực tổ chức là con phố dài khoảng 400 m, hẹp và bao quanh bởi bê tông và kính, nên đội kỹ thuật bố trí ba hàng loa trễ, mỗi hàng phủ khoảng 100 m."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-11.webp",
+        "alt": "Hệ thống loa Outline GTO và Superfly - ảnh 1",
+        "width": 1080,
+        "height": 720,
+        "title": "Hệ thống loa Outline GTO và Superfly",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-12.webp",
+        "alt": "Hệ thống loa Outline GTO và Superfly - ảnh 2",
+        "width": 1080,
+        "height": 720,
+        "title": "Hệ thống loa Outline GTO và Superfly",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-13.webp",
+        "alt": "Hệ thống loa Outline GTO và Superfly - ảnh 3",
+        "width": 1080,
+        "height": 720,
+        "title": "Hệ thống loa Outline GTO và Superfly",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-14.webp",
+        "alt": "Hệ thống loa Outline GTO và Superfly - ảnh 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Hệ thống loa Outline GTO và Superfly",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-15.webp",
+        "alt": "Hệ thống loa Outline GTO và Superfly - ảnh 5",
+        "width": 1080,
+        "height": 1303,
+        "title": "Hệ thống loa Outline GTO và Superfly",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Truyền tín hiệu cáp quang và AES3 dự phòng",
+        "id": "truyen-tin-hieu-cap-quang-va-aes3-du-phong"
+      },
+      {
+        "type": "p",
+        "text": "Tín hiệu được truyền bằng cáp quang với đường AES3 dự phòng để đảm bảo ổn định. Toàn bộ hệ thống được cấp nguồn bằng các cục đẩy dòng GTA của Outline và xử lý bằng bộ Newton."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-16.webp",
+        "alt": "Truyền tín hiệu cáp quang và AES3 dự phòng - ảnh 1",
+        "width": 974,
+        "height": 1178,
+        "title": "Truyền tín hiệu cáp quang và AES3 dự phòng",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-17.webp",
+        "alt": "Truyền tín hiệu cáp quang và AES3 dự phòng - ảnh 2",
+        "width": 1080,
+        "height": 1552,
+        "title": "Truyền tín hiệu cáp quang và AES3 dự phòng",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-18.webp",
+        "alt": "Truyền tín hiệu cáp quang và AES3 dự phòng - ảnh 3",
+        "width": 1080,
+        "height": 1514,
+        "title": "Truyền tín hiệu cáp quang và AES3 dự phòng",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-19.webp",
+        "alt": "Truyền tín hiệu cáp quang và AES3 dự phòng - ảnh 4",
+        "width": 1080,
+        "height": 437,
+        "title": "Truyền tín hiệu cáp quang và AES3 dự phòng",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-20.webp",
+        "alt": "Truyền tín hiệu cáp quang và AES3 dự phòng - ảnh 5",
+        "width": 1079,
+        "height": 720,
+        "title": "Truyền tín hiệu cáp quang và AES3 dự phòng",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "At the end of every summer, the city of Łódź (Poland) holds the Łódź Summer Festival, an annual music event born from the city's 600th anniversary celebrations. The previous year the festival attracted around one million visitors."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-01.webp",
+        "alt": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound - image 1",
+        "width": 1080,
+        "height": 1350,
+        "title": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-02.webp",
+        "alt": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound - image 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-03.webp",
+        "alt": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound - image 3",
+        "width": 1080,
+        "height": 809,
+        "title": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-04.webp",
+        "alt": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound - image 4",
+        "width": 960,
+        "height": 720,
+        "title": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-05.webp",
+        "alt": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound - image 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Artists at the Łódź Summer Festival",
+        "id": "artists-at-the-d-summer-festival"
+      },
+      {
+        "type": "p",
+        "text": "This year's festival again featured many international and Polish artists such as Milky Chance, Placebo, Kizo, Zalewski and Pro8l3m. Kizo's show alone drew about 50,000 people."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-06.webp",
+        "alt": "Artists at the Łódź Summer Festival - image 1",
+        "width": 1080,
+        "height": 810,
+        "title": "Artists at the Łódź Summer Festival",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-07.webp",
+        "alt": "Artists at the Łódź Summer Festival - image 2",
+        "width": 1080,
+        "height": 720,
+        "title": "Artists at the Łódź Summer Festival",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-08.webp",
+        "alt": "Artists at the Łódź Summer Festival - image 3",
+        "width": 1080,
+        "height": 720,
+        "title": "Artists at the Łódź Summer Festival",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-09.webp",
+        "alt": "Artists at the Łódź Summer Festival - image 4",
+        "width": 1080,
+        "height": 720,
+        "title": "Artists at the Łódź Summer Festival",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-10.webp",
+        "alt": "Artists at the Łódź Summer Festival - image 5",
+        "width": 1080,
+        "height": 720,
+        "title": "Artists at the Łódź Summer Festival",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Outline GTO and Superfly Sound System",
+        "id": "outline-gto-and-superfly-sound-system"
+      },
+      {
+        "type": "p",
+        "text": "The sound system was supported by Outline (Italy), with GTO, GTO-C12 and Superfly line arrays and DBS 18-2 subwoofers. The venue was a narrow street about 400 m long surrounded by concrete and glass, so the team deployed three delay lines, each covering about 100 m."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-11.webp",
+        "alt": "Outline GTO and Superfly Sound System - image 1",
+        "width": 1080,
+        "height": 720,
+        "title": "Outline GTO and Superfly Sound System",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-12.webp",
+        "alt": "Outline GTO and Superfly Sound System - image 2",
+        "width": 1080,
+        "height": 720,
+        "title": "Outline GTO and Superfly Sound System",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-13.webp",
+        "alt": "Outline GTO and Superfly Sound System - image 3",
+        "width": 1080,
+        "height": 720,
+        "title": "Outline GTO and Superfly Sound System",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-14.webp",
+        "alt": "Outline GTO and Superfly Sound System - image 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Outline GTO and Superfly Sound System",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-15.webp",
+        "alt": "Outline GTO and Superfly Sound System - image 5",
+        "width": 1080,
+        "height": 1303,
+        "title": "Outline GTO and Superfly Sound System",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Fiber Optic Signal Transport with AES3 Backup",
+        "id": "fiber-optic-signal-transport-with-aes3-backup"
+      },
+      {
+        "type": "p",
+        "text": "The signal was carried over fiber optic cable with an AES3 backup line for stability. The whole system was powered by Outline GTA amplifiers and processed by Newton units."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-16.webp",
+        "alt": "Fiber Optic Signal Transport with AES3 Backup - image 1",
+        "width": 974,
+        "height": 1178,
+        "title": "Fiber Optic Signal Transport with AES3 Backup",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-17.webp",
+        "alt": "Fiber Optic Signal Transport with AES3 Backup - image 2",
+        "width": 1080,
+        "height": 1552,
+        "title": "Fiber Optic Signal Transport with AES3 Backup",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-18.webp",
+        "alt": "Fiber Optic Signal Transport with AES3 Backup - image 3",
+        "width": 1080,
+        "height": 1514,
+        "title": "Fiber Optic Signal Transport with AES3 Backup",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-19.webp",
+        "alt": "Fiber Optic Signal Transport with AES3 Backup - image 4",
+        "width": 1080,
+        "height": 437,
+        "title": "Fiber Optic Signal Transport with AES3 Backup",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-20.webp",
+        "alt": "Fiber Optic Signal Transport with AES3 Backup - image 5",
+        "width": 1079,
+        "height": 720,
+        "title": "Fiber Optic Signal Transport with AES3 Backup",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 20,
+  "wordCount": {
+    "vi": 200,
+    "en": 157
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Lễ hội Łódź Ba Lan: 500.000 khán giả với loa Outline",
+      "metaDescription": "Lễ hội Mùa hè Łódź (Ba Lan) phục vụ hàng trăm nghìn khán giả với hệ thống loa Outline GTO, GTO C-12, Superfly và siêu trầm DBS 18-2.",
+      "focusKeyword": "loa Outline lễ hội Ba Lan",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Lễ hội âm nhạc lớn nhất Ba Lan: 500.000 khán giả cùng hệ thống loa Outline",
+      "keywords": [
+        "loa Outline lễ hội Ba Lan",
+        "Outline",
+        "GTO",
+        "lễ hội âm nhạc",
+        "dự án"
+      ]
+    },
+    "en": {
+      "title": "Łódź Festival, Poland: 500,000 Fans with Outline Speakers",
+      "metaDescription": "The Łódź Summer Festival in Poland served hundreds of thousands of fans with Outline GTO, GTO C-12 and Superfly line arrays and DBS 18-2 subwoofers.",
+      "focusKeyword": "łódź festival, poland",
+      "canonicalPath": "/en/news/news-events/poland-s-biggest-music-festival-500-000-fans-with-outline-sound",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Poland's Biggest Music Festival: 500,000 Fans with Outline Sound",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/le-hoi-am-nhac-lodz-ba-lan-500000-khan-gia-dung-loa-outline",
+    "en": "/en/news/news-events/poland-s-biggest-music-festival-500-000-fans-with-outline-sound"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/polands-largest-music-festival-a-musical-extravaganza-for-500-000-people-resonating-through-a-centuries-old-city.html"
+  }
+}

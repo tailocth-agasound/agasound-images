@@ -1,0 +1,476 @@
+{
+  "slug": "lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio",
+  "enSlug": "outline-italy-leadership-visits-aga-audio",
+  "published": true,
+  "order": 23,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2024-06-06",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+    "en": "Outline (Italy) Leadership Visits Aga Audio"
+  },
+  "h1": {
+    "vi": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+    "en": "Outline (Italy) Leadership Visits Aga Audio"
+  },
+  "summary": {
+    "vi": "Ban lãnh đạo trụ sở Outline tại Ý cùng Giám đốc kỹ thuật Paolo Calza đến thăm Aga Audio, trao đổi về chiến lược thị trường và hợp tác kỹ thuật.",
+    "en": "Leaders from Outline's headquarters in Italy, together with Technical Director Paolo Calza, visited Aga Audio to discuss market strategy and technical cooperation."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "Aga Audio",
+      "hợp tác"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-anh-dai-dien.webp",
+      "alt": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+      "width": 1080,
+      "height": 607,
+      "title": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+      "caption": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-anh-dai-dien.webp",
+      "alt": "Outline (Italy) Leadership Visits Aga Audio",
+      "width": 1080,
+      "height": 607,
+      "title": "Outline (Italy) Leadership Visits Aga Audio",
+      "caption": "Outline (Italy) Leadership Visits Aga Audio (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "trao-doi-ky-thuat-voi-paolo-calza",
+        "text": "Trao đổi kỹ thuật với Paolo Calza"
+      },
+      {
+        "id": "aga-audio-tong-dai-ly-outline",
+        "text": "Aga Audio, tổng đại lý Outline"
+      },
+      {
+        "id": "ke-hoach-ho-tro-thi-truong",
+        "text": "Kế hoạch hỗ trợ thị trường"
+      }
+    ],
+    "en": [
+      {
+        "id": "technical-exchange-with-paolo-calza",
+        "text": "Technical Exchange with Paolo Calza"
+      },
+      {
+        "id": "aga-audio-general-distributor-of-outline",
+        "text": "Aga Audio, General Distributor of Outline"
+      },
+      {
+        "id": "market-support-plan",
+        "text": "Market Support Plan"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Nhân dịp triển lãm, các lãnh đạo trụ sở Outline tại Ý gồm Fernando Rey Mendez, Stefano Noselli, Andrea Zapponi và Giám đốc kỹ thuật Paolo Calza đã đến thăm Aga Audio để trao đổi sâu về thị trường và kinh doanh."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-01.webp",
+        "alt": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio - ảnh 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-02.webp",
+        "alt": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio - ảnh 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-03.webp",
+        "alt": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio - ảnh 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-04.webp",
+        "alt": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio - ảnh 4",
+        "width": 1080,
+        "height": 1920,
+        "title": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trao đổi kỹ thuật với Paolo Calza",
+        "id": "trao-doi-ky-thuat-voi-paolo-calza"
+      },
+      {
+        "type": "p",
+        "text": "Ông Paolo Calza trực tiếp làm việc với đội kỹ thuật của Aga Audio, giới thiệu công nghệ lõi, ứng dụng và xu hướng phát triển của Outline. Ông cũng đánh giá cao mẫu tai nghe kiểm âm Performer 1 do Aga Audio tự phát triển trong hai năm."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-05.webp",
+        "alt": "Trao đổi kỹ thuật với Paolo Calza - ảnh 1",
+        "width": 1080,
+        "height": 1920,
+        "title": "Trao đổi kỹ thuật với Paolo Calza",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-06.webp",
+        "alt": "Trao đổi kỹ thuật với Paolo Calza - ảnh 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Trao đổi kỹ thuật với Paolo Calza",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-07.webp",
+        "alt": "Trao đổi kỹ thuật với Paolo Calza - ảnh 3",
+        "width": 1080,
+        "height": 607,
+        "title": "Trao đổi kỹ thuật với Paolo Calza",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-08.webp",
+        "alt": "Trao đổi kỹ thuật với Paolo Calza - ảnh 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Trao đổi kỹ thuật với Paolo Calza",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Aga Audio, tổng đại lý Outline",
+        "id": "aga-audio-tong-dai-ly-outline"
+      },
+      {
+        "type": "p",
+        "text": "Aga Audio là tổng đại lý của Outline tại Trung Quốc đại lục, Hồng Kông và Ma Cao. Hai bên thảo luận về xu hướng thị trường, định vị sản phẩm, quảng bá thương hiệu và nội dung hợp tác trong thời gian tới."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-09.webp",
+        "alt": "Aga Audio, tổng đại lý Outline - ảnh 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio, tổng đại lý Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-10.webp",
+        "alt": "Aga Audio, tổng đại lý Outline - ảnh 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio, tổng đại lý Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-11.webp",
+        "alt": "Aga Audio, tổng đại lý Outline - ảnh 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio, tổng đại lý Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-12.webp",
+        "alt": "Aga Audio, tổng đại lý Outline - ảnh 4",
+        "width": 800,
+        "height": 600,
+        "title": "Aga Audio, tổng đại lý Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Kế hoạch hỗ trợ thị trường",
+        "id": "ke-hoach-ho-tro-thi-truong"
+      },
+      {
+        "type": "p",
+        "text": "Phía Outline cho biết sẽ hỗ trợ kỹ thuật và nguồn lực tiếp thị để Aga Audio mở rộng thị trường."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-13.webp",
+        "alt": "Kế hoạch hỗ trợ thị trường - ảnh 1",
+        "width": 800,
+        "height": 600,
+        "title": "Kế hoạch hỗ trợ thị trường",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-14.webp",
+        "alt": "Kế hoạch hỗ trợ thị trường - ảnh 2",
+        "width": 800,
+        "height": 340,
+        "title": "Kế hoạch hỗ trợ thị trường",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-15.webp",
+        "alt": "Kế hoạch hỗ trợ thị trường - ảnh 3",
+        "width": 800,
+        "height": 600,
+        "title": "Kế hoạch hỗ trợ thị trường",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "During the exhibition, leaders from Outline's headquarters in Italy, including Fernando Rey Mendez, Stefano Noselli, Andrea Zapponi and Technical Director Paolo Calza, visited Aga Audio for in-depth discussions on the market and business."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-01.webp",
+        "alt": "Outline (Italy) Leadership Visits Aga Audio - image 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Outline (Italy) Leadership Visits Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-02.webp",
+        "alt": "Outline (Italy) Leadership Visits Aga Audio - image 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Outline (Italy) Leadership Visits Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-03.webp",
+        "alt": "Outline (Italy) Leadership Visits Aga Audio - image 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Outline (Italy) Leadership Visits Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-04.webp",
+        "alt": "Outline (Italy) Leadership Visits Aga Audio - image 4",
+        "width": 1080,
+        "height": 1920,
+        "title": "Outline (Italy) Leadership Visits Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Technical Exchange with Paolo Calza",
+        "id": "technical-exchange-with-paolo-calza"
+      },
+      {
+        "type": "p",
+        "text": "Mr Paolo Calza worked directly with Aga Audio's technical team, presenting Outline's core technologies, applications and development trends. He also praised the Performer 1 studio monitor headphones developed in-house by Aga Audio over two years."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-05.webp",
+        "alt": "Technical Exchange with Paolo Calza - image 1",
+        "width": 1080,
+        "height": 1920,
+        "title": "Technical Exchange with Paolo Calza",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-06.webp",
+        "alt": "Technical Exchange with Paolo Calza - image 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Technical Exchange with Paolo Calza",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-07.webp",
+        "alt": "Technical Exchange with Paolo Calza - image 3",
+        "width": 1080,
+        "height": 607,
+        "title": "Technical Exchange with Paolo Calza",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-08.webp",
+        "alt": "Technical Exchange with Paolo Calza - image 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Technical Exchange with Paolo Calza",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Aga Audio, General Distributor of Outline",
+        "id": "aga-audio-general-distributor-of-outline"
+      },
+      {
+        "type": "p",
+        "text": "Aga Audio is the general distributor of Outline in mainland China, Hong Kong and Macau. The two sides discussed market trends, product positioning, brand promotion and upcoming cooperation."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-09.webp",
+        "alt": "Aga Audio, General Distributor of Outline - image 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio, General Distributor of Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-10.webp",
+        "alt": "Aga Audio, General Distributor of Outline - image 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio, General Distributor of Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-11.webp",
+        "alt": "Aga Audio, General Distributor of Outline - image 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio, General Distributor of Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-12.webp",
+        "alt": "Aga Audio, General Distributor of Outline - image 4",
+        "width": 800,
+        "height": 600,
+        "title": "Aga Audio, General Distributor of Outline",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Market Support Plan",
+        "id": "market-support-plan"
+      },
+      {
+        "type": "p",
+        "text": "Outline said it will provide technical and marketing support to help Aga Audio expand the market."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-13.webp",
+        "alt": "Market Support Plan - image 1",
+        "width": 800,
+        "height": 600,
+        "title": "Market Support Plan",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-14.webp",
+        "alt": "Market Support Plan - image 2",
+        "width": 800,
+        "height": 340,
+        "title": "Market Support Plan",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-15.webp",
+        "alt": "Market Support Plan - image 3",
+        "width": 800,
+        "height": 600,
+        "title": "Market Support Plan",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 15,
+  "wordCount": {
+    "vi": 175,
+    "en": 126
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+      "metaDescription": "Ban lãnh đạo Outline (Ý) và Giám đốc kỹ thuật Paolo Calza làm việc với Aga Audio về chiến lược thị trường, đào tạo và hợp tác kỹ thuật.",
+      "focusKeyword": "Outline Aga Audio hợp tác",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Lãnh đạo Outline (Ý) thăm và làm việc với Aga Audio",
+      "keywords": [
+        "Outline Aga Audio hợp tác",
+        "Outline",
+        "Aga Audio",
+        "hợp tác"
+      ]
+    },
+    "en": {
+      "title": "Outline (Italy) Leadership Visits Aga Audio",
+      "metaDescription": "Outline (Italy) leaders and Technical Director Paolo Calza met Aga Audio to discuss market strategy, training and technical cooperation.",
+      "focusKeyword": "outline (italy) leadership visits aga audio",
+      "canonicalPath": "/en/news/news-events/outline-italy-leadership-visits-aga-audio",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Outline (Italy) Leadership Visits Aga Audio",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/lanh-dao-outline-y-tham-va-lam-viec-voi-aga-audio",
+    "en": "/en/news/news-events/outline-italy-leadership-visits-aga-audio"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/aijia-news-senior-executives-from-outline-oulang-the-italian-headquarters-visited-aijia-audio-to-discuss-future-development-and-pursue-mutual-success.html"
+  }
+}

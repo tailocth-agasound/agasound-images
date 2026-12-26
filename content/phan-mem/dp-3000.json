@@ -1,0 +1,35 @@
+{
+  "published": true,
+  "order": 5,
+  "slug": "dp-3000",
+  "name": "Phần mềm điều khiển vang số Agasound DP-3000 (tiếng Anh)",
+  "models": "DP-3000",
+  "fileName": "agasound-dp-3000-phan-mem.rar",
+  "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-3000-phan-mem.rar",
+  "sizeBytes": 732476,
+  "sizeText": "0.7 MB",
+  "fileType": "RAR",
+  "os": "Windows",
+  "sha256": "e422a62bac2e81ab4ccf77de49bfd975ac018ed1558ed23d8aa18cd488effd8f",
+  "source": "https://en.agasound.com/download/software.html",
+  "releaseDate": "2026-04-02",
+  "productSlugs": [
+    "vang-so-karaoke-agasound-dp-3000"
+  ],
+  "note": null,
+  "driveUrl": null,
+  "version": null,
+  "includes": [
+    "Phần mềm điều khiển vang số DP-3000, giao diện tiếng Anh"
+  ],
+  "includesEn": [
+    "DP-3000 effector control software, English interface"
+  ],
+  "nameEn": "Agasound DP-3000 digital karaoke processor control software (English)",
+  "description": "Phần mềm chỉnh hiệu ứng micro, echo, reverb và lưu chế độ cho vang số karaoke DP-3000, giao diện tiếng Anh.",
+  "descriptionEn": "Control software for the DP-3000 digital karaoke processor: mic effects, echo, reverb and presets. English interface.",
+  "osEn": "Windows",
+  "type": "Phần mềm",
+  "typeEn": "Software",
+  "anchorId": "phan-mem-dp-3000"
+}

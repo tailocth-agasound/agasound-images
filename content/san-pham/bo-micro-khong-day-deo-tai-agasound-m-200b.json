@@ -1,0 +1,282 @@
+{
+  "slug": "bo-micro-khong-day-deo-tai-agasound-m-200b",
+  "enSlug": "agasound-m-200b-wireless-headset-mic-set",
+  "published": true,
+  "order": 116,
+  "category": "micro",
+  "enCategory": "microphones",
+  "series": "micro-khong-day",
+  "enSeries": "wireless-microphones",
+  "seriesName": {
+    "vi": "Micro không dây",
+    "en": "Wireless Microphones"
+  },
+  "model": "M-200B",
+  "name": {
+    "vi": "Bộ micro không dây đeo tai Agasound M-200B",
+    "en": "Agasound M-200B Wireless Headset Microphone Set"
+  },
+  "type": {
+    "en": "Wireless Headset Microphone Set"
+  },
+  "url": {
+    "vi": "/san-pham/micro/bo-micro-khong-day-deo-tai-agasound-m-200b",
+    "en": "/en/products/microphones/agasound-m-200b-wireless-headset-mic-set"
+  },
+  "alternate": {
+    "vi": "/san-pham/micro/bo-micro-khong-day-deo-tai-agasound-m-200b",
+    "en": "/en/products/microphones/agasound-m-200b-wireless-headset-mic-set"
+  },
+  "productSeries": {
+    "slug": "m-200-series",
+    "name": "M-200 Series"
+  },
+  "images": {
+    "cover": {
+      "src": "09%20Micro%20khong%20day/B%E1%BB%99%20micro%20kh%C3%B4ng%20d%C3%A2y%20%C4%91eo%20tai%20Agasound%20M-200B/bo-micro-khong-day-deo-tai-agasound-m-200b.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "09%20Micro%20khong%20day/B%E1%BB%99%20micro%20kh%C3%B4ng%20d%C3%A2y%20%C4%91eo%20tai%20Agasound%20M-200B/bo-micro-khong-day-deo-tai-agasound-m-200b-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "09%20Micro%20khong%20day/B%E1%BB%99%20micro%20kh%C3%B4ng%20d%C3%A2y%20%C4%91eo%20tai%20Agasound%20M-200B/bo-micro-khong-day-deo-tai-agasound-m-200b-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "09%20Micro%20khong%20day/B%E1%BB%99%20micro%20kh%C3%B4ng%20d%C3%A2y%20%C4%91eo%20tai%20Agasound%20M-200B/bo-micro-khong-day-deo-tai-agasound-m-200b.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ micro không dây đeo tai Agasound M-200B chính hãng",
+        "en": "Genuine Agasound M-200B Wireless Headset Microphone Set"
+      },
+      "title": {
+        "vi": "Bộ micro không dây đeo tai Agasound M-200B",
+        "en": "Agasound M-200B Wireless Headset Microphone Set"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound wireless headset microphone set for auditoriums, meeting rooms and events."
+  },
+  "video": [],
+  "overview": {
+    "vi": "M-200B là bộ micro không dây đeo tai UHF dải 774-780 MHz, 100 kênh cách nhau 250 kHz, dải chỉnh 25 MHz. Hệ thống có dải động 100 dB, đáp tuyến 80 Hz-18 kHz, thu đổi tần hai lần (trung tần 110 MHz và 10,7 MHz), độ nhạy 12 dBµV. Công suất phát chọn được 30 mW hoặc 3 mW. Phù hợp MC, giảng dạy và biểu diễn cần rảnh tay.",
+    "en": "M-200B is a headset wireless microphone system on UHF 774-780 MHz with 100 channels at 250 kHz spacing and a 25 MHz tuning range. It offers 100 dB dynamic range, 80 Hz-18 kHz response, dual-conversion reception (110 MHz and 10.7 MHz IF) and 12 dBµV sensitivity. Transmit power is selectable at 30 mW or 3 mW. Suited to MCs, teaching and hands-free performance."
+  },
+  "features": [
+    {
+      "vi": "UHF 774-780 MHz, 100 kênh",
+      "en": "UHF 774-780 MHz, 100 channels"
+    },
+    {
+      "vi": "Dải động 100 dB, đáp tuyến 80 Hz-18 kHz",
+      "en": "100 dB dynamic range, 80 Hz-18 kHz"
+    },
+    {
+      "vi": "Công suất phát 30 mW / 3 mW",
+      "en": "30 mW / 3 mW transmit power"
+    },
+    {
+      "vi": "Thu đổi tần hai lần, độ nhạy cao",
+      "en": "Dual-conversion, high sensitivity"
+    },
+    {
+      "vi": "Hợp MC",
+      "en": "For MCs"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Hệ thống micro không dây UHF",
+        "en": "UHF wireless microphone system"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tần số hoạt động",
+        "en": "Operating frequency"
+      },
+      "value": {
+        "vi": "774-780 MHz",
+        "en": "774-780 MHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải chỉnh",
+        "en": "Tuning range"
+      },
+      "value": {
+        "vi": "25 MHz",
+        "en": "25 MHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Số kênh",
+        "en": "Channels"
+      },
+      "value": {
+        "vi": "100, cách nhau 250 kHz",
+        "en": "100, 250 kHz spacing"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải động",
+        "en": "Dynamic range"
+      },
+      "value": {
+        "vi": "100 dB",
+        "en": "100 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến âm thanh",
+        "en": "Audio response"
+      },
+      "value": {
+        "vi": "80 Hz-18 kHz (±3 dB)",
+        "en": "80 Hz-18 kHz (±3 dB)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trung tần",
+        "en": "IF"
+      },
+      "value": {
+        "vi": "110 MHz, 10,7 MHz",
+        "en": "110 MHz, 10.7 MHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy",
+        "en": "Sensitivity"
+      },
+      "value": {
+        "vi": "12 dBµV (80 dB S/N)",
+        "en": "12 dBµV (80 dB S/N)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức ra tối đa",
+        "en": "Maximum output level"
+      },
+      "value": {
+        "vi": "+10 dBV",
+        "en": "+10 dBV"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất phát",
+        "en": "Output power"
+      },
+      "value": {
+        "vi": "30 mW (cao) / 3 mW (thấp)",
+        "en": "30 mW (high) / 3 mW (low)"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ micro không dây đeo tai Agasound M-200B | Agasound",
+      "metaDescription": "Bộ micro không dây đeo tai Agasound M-200B chính hãng: dải tần 774-780MHz, 100 kênh chọn được. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ micro không dây đeo tai agasound m-200b",
+      "canonicalPath": "/san-pham/micro/bo-micro-khong-day-deo-tai-agasound-m-200b",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/09%20Micro%20khong%20day/B%E1%BB%99%20micro%20kh%C3%B4ng%20d%C3%A2y%20%C4%91eo%20tai%20Agasound%20M-200B/bo-micro-khong-day-deo-tai-agasound-m-200b.webp"
+    },
+    "en": {
+      "title": "Agasound M-200B Wireless Headset Microphone Set | Agasound",
+      "metaDescription": "Genuine Agasound M-200B Wireless Headset Microphone Set: 774-780MHz band, 100 selectable channels. View specifications and request a quote.",
+      "focusKeyword": "agasound m-200b wireless headset microphone set",
+      "canonicalPath": "/en/products/microphones/agasound-m-200b-wireless-headset-mic-set",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/09%20Micro%20khong%20day/B%E1%BB%99%20micro%20kh%C3%B4ng%20d%C3%A2y%20%C4%91eo%20tai%20Agasound%20M-200B/bo-micro-khong-day-deo-tai-agasound-m-200b.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "M-200B là bộ micro không dây đeo tai UHF dải 774-780 MHz, 100 kênh cách nhau 250 kHz, dải chỉnh 25 MHz. Hệ thống có dải động 100 dB, đáp tuyến 80 Hz-18...",
+        "en": "M-200B is a headset wireless microphone system on UHF 774-780 MHz with 100 channels at 250 kHz spacing and a 25 MHz tuning range."
+      }
+    }
+  },
+  "contentCategory": "micro",
+  "hasContentEntry": true,
+  "contentModel": "M-200B",
+  "contentSource": "https://en.agasound.com/products-detail/m-200b.html",
+  "source": "https://en.agasound.com/products-detail/m-200b.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Dải tần 774-780MHz, 100 kênh chọn được",
+      "Hệ thống micro không dây UHF cho hội trường, phòng họp, sự kiện",
+      "Bộ thu gắn rack, hiển thị kênh và tín hiệu"
+    ],
+    "en": [
+      "774-780MHz band, 100 selectable channels",
+      "UHF wireless microphone system for halls, meeting rooms and events",
+      "Rack-mount receiver with channel and signal display"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Tần số hoạt động",
+        "value": "774-780mhz"
+      },
+      {
+        "label": "Số kênh",
+        "value": "100"
+      },
+      {
+        "label": "Dải động",
+        "value": "100dB"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "80Hz-18KHz (+ / - 3dB)"
+      },
+      {
+        "label": "Độ nhạy",
+        "value": "12dB V (80dbs / N)"
+      }
+    ],
+    "en": [
+      {
+        "label": "Operating frequency",
+        "value": "774-780mhz"
+      },
+      {
+        "label": "Number of channels",
+        "value": "100"
+      },
+      {
+        "label": "Dynamic range",
+        "value": "100dB"
+      },
+      {
+        "label": "Frequency response",
+        "value": "80Hz-18KHz (+ / - 3dB)"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "12dB V (80dbs / N)"
+      }
+    ]
+  }
+}

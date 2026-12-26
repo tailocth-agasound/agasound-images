@@ -1,0 +1,38 @@
+{
+  "published": true,
+  "order": 3,
+  "slug": "dp-48s-36s",
+  "name": "Phần mềm điều khiển DSP Agasound DP-48s / DP-36s",
+  "models": "DP-48s, DP-36s",
+  "fileName": "agasound-dp-48s-36s-phan-mem.rar",
+  "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-48s-36s-phan-mem.rar",
+  "sizeBytes": 12407269,
+  "sizeText": "11.8 MB",
+  "fileType": "RAR",
+  "os": "Windows",
+  "sha256": "fb2d48f82ae495c07d662b68a73aa6fa490c897b1bbbc6832851a589e8cc6af5",
+  "source": "https://en.agasound.com/download/software.html",
+  "releaseDate": "2026-04-02",
+  "productSlugs": [
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-48",
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-36"
+  ],
+  "note": "Dùng cho phiên bản DP-48s và DP-36s [Cần xác minh]",
+  "driveUrl": null,
+  "version": "V2.5.29",
+  "includes": [
+    "Phần mềm Mconsole V2.5.29",
+    "Thành phần hỗ trợ Dante"
+  ],
+  "includesEn": [
+    "Mconsole V2.5.29",
+    "Dante support components"
+  ],
+  "nameEn": "Agasound DP-48s / DP-36s DSP control software (Mconsole)",
+  "description": "Phần mềm Mconsole điều khiển và lưu cấu hình cho bộ xử lý DP-48s và DP-36s, có thành phần hỗ trợ Dante.",
+  "descriptionEn": "Mconsole control software for the DP-48s and DP-36s processors, including Dante support components.",
+  "osEn": "Windows",
+  "type": "Phần mềm",
+  "typeEn": "Software",
+  "anchorId": "phan-mem-dp-48s-36s"
+}

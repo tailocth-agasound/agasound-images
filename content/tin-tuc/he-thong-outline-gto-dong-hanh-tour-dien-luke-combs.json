@@ -1,0 +1,622 @@
+{
+  "slug": "he-thong-outline-gto-dong-hanh-tour-dien-luke-combs",
+  "enSlug": "outline-gto-on-luke-combs-world-tour",
+  "published": true,
+  "order": 18,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2024-07-10",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+    "en": "Outline GTO on Luke Combs' World Tour"
+  },
+  "h1": {
+    "vi": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+    "en": "Outline GTO on Luke Combs' World Tour"
+  },
+  "summary": {
+    "vi": "Ca sĩ nhạc đồng quê Luke Combs tiếp tục tour diễn tại các sân vận động sức chứa 65.000 chỗ với hệ thống loa Outline GTO, GTO C-12 và Mantas28.",
+    "en": "Country singer Luke Combs continues his tour of 65,000-capacity stadiums with an Outline GTO, GTO C-12 and Mantas28 sound system."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "GTO",
+      "tour diễn",
+      "sân vận động"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-anh-dai-dien.webp",
+      "alt": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+      "width": 821,
+      "height": 462,
+      "title": "Outline GTO đồng hành tour diễn thế giới của Luke Combs",
+      "caption": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-anh-dai-dien.webp",
+      "alt": "Outline GTO on Luke Combs' World Tour",
+      "width": 821,
+      "height": 462,
+      "title": "Outline GTO on the Luke Combs World Stadium Tour",
+      "caption": "Outline GTO on Luke Combs' World Tour (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "yeu-cau-am-thanh-san-van-dong-65-000-cho",
+        "text": "Yêu cầu âm thanh sân vận động 65.000 chỗ"
+      },
+      {
+        "id": "danh-gia-cua-ky-su-am-thanh",
+        "text": "Đánh giá của kỹ sư âm thanh"
+      },
+      {
+        "id": "vung-phu-va-do-tin-cay-cua-gto",
+        "text": "Vùng phủ và độ tin cậy của GTO"
+      }
+    ],
+    "en": [
+      {
+        "id": "sound-requirements-for-a-65-000-seat-stadium",
+        "text": "Sound Requirements for a 65,000-Seat Stadium"
+      },
+      {
+        "id": "what-the-sound-engineers-say",
+        "text": "What the Sound Engineers Say"
+      },
+      {
+        "id": "gto-coverage-and-reliability",
+        "text": "GTO Coverage and Reliability"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Luke Combs là nghệ sĩ nhạc đồng quê bốn lần đoạt giải ACM, hai năm liền nhận danh hiệu Nghệ sĩ giải trí của năm tại CMA và hai lần được đề cử Grammy. Sau chặng châu Âu cuối năm 2023, anh tiếp tục tour diễn tại các sân vận động lớn."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-01.webp",
+        "alt": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs - ảnh 1",
+        "width": 1080,
+        "height": 462,
+        "title": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-02.webp",
+        "alt": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs - ảnh 2",
+        "width": 768,
+        "height": 1024,
+        "title": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-03.webp",
+        "alt": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs - ảnh 3",
+        "width": 768,
+        "height": 1024,
+        "title": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-04.webp",
+        "alt": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs - ảnh 4",
+        "width": 1080,
+        "height": 1080,
+        "title": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-05.webp",
+        "alt": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs - ảnh 5",
+        "width": 1080,
+        "height": 1080,
+        "title": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-06.webp",
+        "alt": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs - ảnh 6",
+        "width": 1080,
+        "height": 1080,
+        "title": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh sân vận động 65.000 chỗ",
+        "id": "yeu-cau-am-thanh-san-van-dong-65-000-cho"
+      },
+      {
+        "type": "p",
+        "text": "Các buổi diễn được tổ chức ở sân vận động sức chứa 65.000 chỗ, yêu cầu vùng phủ 220 độ. Hệ thống âm thanh giữ nguyên cấu hình kết hợp Outline GTO, GTO C-12 và Mantas28 để phủ toàn bộ khán đài."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-07.webp",
+        "alt": "Yêu cầu âm thanh sân vận động 65.000 chỗ - ảnh 1",
+        "width": 1080,
+        "height": 1080,
+        "title": "Yêu cầu âm thanh sân vận động 65.000 chỗ",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-08.webp",
+        "alt": "Yêu cầu âm thanh sân vận động 65.000 chỗ - ảnh 2",
+        "width": 1080,
+        "height": 1080,
+        "title": "Yêu cầu âm thanh sân vận động 65.000 chỗ",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-09.webp",
+        "alt": "Yêu cầu âm thanh sân vận động 65.000 chỗ - ảnh 3",
+        "width": 1024,
+        "height": 703,
+        "title": "Yêu cầu âm thanh sân vận động 65.000 chỗ",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-10.webp",
+        "alt": "Yêu cầu âm thanh sân vận động 65.000 chỗ - ảnh 4",
+        "width": 1080,
+        "height": 1080,
+        "title": "Yêu cầu âm thanh sân vận động 65.000 chỗ",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-11.webp",
+        "alt": "Yêu cầu âm thanh sân vận động 65.000 chỗ - ảnh 5",
+        "width": 1080,
+        "height": 616,
+        "title": "Yêu cầu âm thanh sân vận động 65.000 chỗ",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-12.webp",
+        "alt": "Yêu cầu âm thanh sân vận động 65.000 chỗ - ảnh 6",
+        "width": 960,
+        "height": 960,
+        "title": "Yêu cầu âm thanh sân vận động 65.000 chỗ",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Đánh giá của kỹ sư âm thanh",
+        "id": "danh-gia-cua-ky-su-am-thanh"
+      },
+      {
+        "type": "p",
+        "text": "Các kỹ sư âm thanh tham gia tour đánh giá cao độ rõ và lực âm của hệ thống, kể cả ở những địa điểm khó như Alamodome. Kỹ sư Chris Miller cho biết hệ thống không cần EQ hiệu chỉnh mà giọng hát vẫn rất rõ, mức âm duy trì khoảng 96–97 dBA."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-13.webp",
+        "alt": "Đánh giá của kỹ sư âm thanh - ảnh 1",
+        "width": 960,
+        "height": 960,
+        "title": "Đánh giá của kỹ sư âm thanh",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-14.webp",
+        "alt": "Đánh giá của kỹ sư âm thanh - ảnh 2",
+        "width": 960,
+        "height": 640,
+        "title": "Đánh giá của kỹ sư âm thanh",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-15.webp",
+        "alt": "Đánh giá của kỹ sư âm thanh - ảnh 3",
+        "width": 960,
+        "height": 640,
+        "title": "Đánh giá của kỹ sư âm thanh",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-16.webp",
+        "alt": "Đánh giá của kỹ sư âm thanh - ảnh 4",
+        "width": 1080,
+        "height": 720,
+        "title": "Đánh giá của kỹ sư âm thanh",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-17.webp",
+        "alt": "Đánh giá của kỹ sư âm thanh - ảnh 5",
+        "width": 1080,
+        "height": 720,
+        "title": "Đánh giá của kỹ sư âm thanh",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-18.webp",
+        "alt": "Đánh giá của kỹ sư âm thanh - ảnh 6",
+        "width": 960,
+        "height": 720,
+        "title": "Đánh giá của kỹ sư âm thanh",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Vùng phủ và độ tin cậy của GTO",
+        "id": "vung-phu-va-do-tin-cay-cua-gto"
+      },
+      {
+        "type": "p",
+        "text": "Kỹ sư hệ thống Joe Lefebvre đánh giá cao vùng phủ, độ tin cậy và đáp ứng âm sắc của GTO, cùng hiệu suất của các cục đẩy Outline TTM12K4. Outline cũng đã phục vụ nhiều sự kiện lớn khác như tour của Justin Bieber tại Anh và Lễ hội âm nhạc Fukuoka (Nhật Bản)."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-19.webp",
+        "alt": "Vùng phủ và độ tin cậy của GTO - ảnh 1",
+        "width": 960,
+        "height": 720,
+        "title": "Vùng phủ và độ tin cậy của GTO",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-20.webp",
+        "alt": "Vùng phủ và độ tin cậy của GTO - ảnh 2",
+        "width": 1080,
+        "height": 720,
+        "title": "Vùng phủ và độ tin cậy của GTO",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-21.webp",
+        "alt": "Vùng phủ và độ tin cậy của GTO - ảnh 3",
+        "width": 1080,
+        "height": 721,
+        "title": "Vùng phủ và độ tin cậy của GTO",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-22.webp",
+        "alt": "Vùng phủ và độ tin cậy của GTO - ảnh 4",
+        "width": 960,
+        "height": 538,
+        "title": "Vùng phủ và độ tin cậy của GTO",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-23.webp",
+        "alt": "Vùng phủ và độ tin cậy của GTO - ảnh 5",
+        "width": 720,
+        "height": 405,
+        "title": "Vùng phủ và độ tin cậy của GTO",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Luke Combs is a four-time ACM award-winning country artist, a two-time CMA Entertainer of the Year and a two-time Grammy nominee. After the European leg at the end of 2023, he continued touring major stadiums."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-01.webp",
+        "alt": "Outline GTO on Luke Combs' World Tour - image 1",
+        "width": 1080,
+        "height": 462,
+        "title": "Outline GTO on Luke Combs' World Tour",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-02.webp",
+        "alt": "Outline GTO on Luke Combs' World Tour - image 2",
+        "width": 768,
+        "height": 1024,
+        "title": "Outline GTO on Luke Combs' World Tour",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-03.webp",
+        "alt": "Outline GTO on Luke Combs' World Tour - image 3",
+        "width": 768,
+        "height": 1024,
+        "title": "Outline GTO on Luke Combs' World Tour",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-04.webp",
+        "alt": "Outline GTO on Luke Combs' World Tour - image 4",
+        "width": 1080,
+        "height": 1080,
+        "title": "Outline GTO on Luke Combs' World Tour",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-05.webp",
+        "alt": "Outline GTO on Luke Combs' World Tour - image 5",
+        "width": 1080,
+        "height": 1080,
+        "title": "Outline GTO on Luke Combs' World Tour",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-06.webp",
+        "alt": "Outline GTO on Luke Combs' World Tour - image 6",
+        "width": 1080,
+        "height": 1080,
+        "title": "Outline GTO on Luke Combs' World Tour",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Sound Requirements for a 65,000-Seat Stadium",
+        "id": "sound-requirements-for-a-65-000-seat-stadium"
+      },
+      {
+        "type": "p",
+        "text": "The shows take place in 65,000-capacity stadiums requiring 220-degree coverage. The system keeps the same configuration combining Outline GTO, GTO C-12 and Mantas28 to cover all the stands."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-07.webp",
+        "alt": "Sound Requirements for a 65,000-Seat Stadium - image 1",
+        "width": 1080,
+        "height": 1080,
+        "title": "Sound Requirements for a 65,000-Seat Stadium",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-08.webp",
+        "alt": "Sound Requirements for a 65,000-Seat Stadium - image 2",
+        "width": 1080,
+        "height": 1080,
+        "title": "Sound Requirements for a 65,000-Seat Stadium",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-09.webp",
+        "alt": "Sound Requirements for a 65,000-Seat Stadium - image 3",
+        "width": 1024,
+        "height": 703,
+        "title": "Sound Requirements for a 65,000-Seat Stadium",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-10.webp",
+        "alt": "Sound Requirements for a 65,000-Seat Stadium - image 4",
+        "width": 1080,
+        "height": 1080,
+        "title": "Sound Requirements for a 65,000-Seat Stadium",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-11.webp",
+        "alt": "Sound Requirements for a 65,000-Seat Stadium - image 5",
+        "width": 1080,
+        "height": 616,
+        "title": "Sound Requirements for a 65,000-Seat Stadium",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-12.webp",
+        "alt": "Sound Requirements for a 65,000-Seat Stadium - image 6",
+        "width": 960,
+        "height": 960,
+        "title": "Sound Requirements for a 65,000-Seat Stadium",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "What the Sound Engineers Say",
+        "id": "what-the-sound-engineers-say"
+      },
+      {
+        "type": "p",
+        "text": "The tour's sound engineers praised the clarity and power of the system, even at difficult venues such as the Alamodome. Engineer Chris Miller said the system needs no corrective EQ and vocals remain very clear, with levels held at about 96 to 97 dBA."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-13.webp",
+        "alt": "What the Sound Engineers Say - image 1",
+        "width": 960,
+        "height": 960,
+        "title": "What the Sound Engineers Say",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-14.webp",
+        "alt": "What the Sound Engineers Say - image 2",
+        "width": 960,
+        "height": 640,
+        "title": "What the Sound Engineers Say",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-15.webp",
+        "alt": "What the Sound Engineers Say - image 3",
+        "width": 960,
+        "height": 640,
+        "title": "What the Sound Engineers Say",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-16.webp",
+        "alt": "What the Sound Engineers Say - image 4",
+        "width": 1080,
+        "height": 720,
+        "title": "What the Sound Engineers Say",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-17.webp",
+        "alt": "What the Sound Engineers Say - image 5",
+        "width": 1080,
+        "height": 720,
+        "title": "What the Sound Engineers Say",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-18.webp",
+        "alt": "What the Sound Engineers Say - image 6",
+        "width": 960,
+        "height": 720,
+        "title": "What the Sound Engineers Say",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "GTO Coverage and Reliability",
+        "id": "gto-coverage-and-reliability"
+      },
+      {
+        "type": "p",
+        "text": "System engineer Joe Lefebvre praised the coverage, reliability and tonal response of GTO, as well as the performance of the Outline TTM12K4 amplifiers. Outline has also served many other major events, such as Justin Bieber's UK tour and the Fukuoka music festival in Japan."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-19.webp",
+        "alt": "GTO Coverage and Reliability - image 1",
+        "width": 960,
+        "height": 720,
+        "title": "GTO Coverage and Reliability",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-20.webp",
+        "alt": "GTO Coverage and Reliability - image 2",
+        "width": 1080,
+        "height": 720,
+        "title": "GTO Coverage and Reliability",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-21.webp",
+        "alt": "GTO Coverage and Reliability - image 3",
+        "width": 1080,
+        "height": 721,
+        "title": "GTO Coverage and Reliability",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-22.webp",
+        "alt": "GTO Coverage and Reliability - image 4",
+        "width": 960,
+        "height": 538,
+        "title": "GTO Coverage and Reliability",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-23.webp",
+        "alt": "GTO Coverage and Reliability - image 5",
+        "width": 720,
+        "height": 405,
+        "title": "GTO Coverage and Reliability",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 23,
+  "wordCount": {
+    "vi": 227,
+    "en": 166
+  },
+  "readingMinutes": {
+    "vi": 2,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Outline GTO đồng hành tour diễn thế giới của Luke Combs",
+      "metaDescription": "Tour diễn của Luke Combs tại các sân vận động 65.000 chỗ dùng hệ thống loa Outline GTO, GTO C-12 và Mantas28 với vùng phủ 220 độ.",
+      "focusKeyword": "Outline GTO tour Luke Combs",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-anh-dai-dien.webp",
+      "ogImageWidth": 821,
+      "ogImageHeight": 462,
+      "ogImageAlt": "Hệ thống Outline GTO đồng hành cùng tour diễn thế giới của Luke Combs",
+      "keywords": [
+        "Outline GTO tour Luke Combs",
+        "Outline",
+        "GTO",
+        "tour diễn",
+        "sân vận động"
+      ]
+    },
+    "en": {
+      "title": "Outline GTO on the Luke Combs World Stadium Tour",
+      "metaDescription": "Luke Combs' tour of 65,000-seat stadiums uses an Outline GTO, GTO C-12 and Mantas28 loudspeaker system delivering 220-degree coverage.",
+      "focusKeyword": "outline gto on the luke combs world stadium tour",
+      "canonicalPath": "/en/news/news-events/outline-gto-on-luke-combs-world-tour",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs-anh-dai-dien.webp",
+      "ogImageWidth": 821,
+      "ogImageHeight": 462,
+      "ogImageAlt": "Outline GTO on Luke Combs' World Tour",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/he-thong-outline-gto-dong-hanh-tour-dien-luke-combs",
+    "en": "/en/news/news-events/outline-gto-on-luke-combs-world-tour"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/outline-oulang-gto-system-supports-luke-combs-world-tour.html"
+  }
+}

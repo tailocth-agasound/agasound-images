@@ -1,0 +1,26 @@
+{
+  "key": "thuong-mai",
+  "published": true,
+  "order": 8,
+  "parent": "loa",
+  "vi": {
+    "path": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai",
+    "seo": {
+      "title": "Loa cột, loa treo tường Agasound thương mại | Agasound",
+      "metaDescription": "Loa cột, loa treo tường Agasound chính hãng cho phòng họp, hội trường, quán cafe, nhà hàng và showroom: âm thanh rõ lời, kiểu dáng gọn, dễ lắp đặt. Nhận tư vấn.",
+      "canonicalPath": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai"
+    },
+    "h1": "Loa cột, loa treo tường, loa thương mại Agasound",
+    "intro": "Loa cột và loa treo tường cho âm thanh rõ lời, kiểu dáng gọn, hòa hợp với nội thất. Phù hợp phòng họp, hội trường, quán cafe, nhà hàng và showroom cần phát nhạc nền hoặc tiếng nói."
+  },
+  "en": {
+    "path": "/en/products/speakers/commercial-speakers",
+    "seo": {
+      "title": "Agasound Column and Wall Speakers for Commercial Use",
+      "metaDescription": "Genuine Agasound column and wall speakers for meeting rooms, halls, cafes, restaurants and showrooms: clear speech, slim design and easy installation.",
+      "canonicalPath": "/en/products/speakers/commercial-speakers"
+    },
+    "h1": "Agasound Column, Wall and Commercial Speakers",
+    "intro": "Column and wall speakers deliver clear speech in slim designs that blend with interiors. They suit meeting rooms, halls, cafes, restaurants and showrooms for background music or speech."
+  }
+}

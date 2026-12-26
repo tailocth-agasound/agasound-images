@@ -1,0 +1,276 @@
+{
+  "slug": "phu-kien-treo-loa-agasound-dg-100s",
+  "enSlug": "agasound-dg-100s-speaker-mount",
+  "published": true,
+  "order": 202,
+  "category": "phu-kien",
+  "enCategory": "accessories",
+  "series": "phu-kien-lap-dat",
+  "enSeries": "installation-accessories",
+  "seriesName": {
+    "vi": "Phụ kiện lắp đặt, phân phối nguồn",
+    "en": "Installation & Distribution Accessories"
+  },
+  "model": "DG-100S",
+  "name": {
+    "vi": "Phụ kiện treo loa Agasound DG-100S",
+    "en": "Agasound DG-100S Speaker Mounting Accessory"
+  },
+  "type": {
+    "en": "Speaker Mounting Accessory"
+  },
+  "url": {
+    "vi": "/san-pham/phu-kien/phu-kien-treo-loa-agasound-dg-100s",
+    "en": "/en/products/accessories/installation-accessories/agasound-dg-100s-speaker-mount"
+  },
+  "alternate": {
+    "vi": "/san-pham/phu-kien/phu-kien-treo-loa-agasound-dg-100s",
+    "en": "/en/products/accessories/installation-accessories/agasound-dg-100s-speaker-mount"
+  },
+  "productSeries": {
+    "slug": "mounting-accessories",
+    "name": "Mounting Accessories"
+  },
+  "images": {
+    "cover": {
+      "src": "14%20Phu%20kien%20khac/Ph%E1%BB%A5%20ki%E1%BB%87n%20treo%20loa%20Agasound%20DG-100S/phu-kien-treo-loa-agasound-dg-100s.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "14%20Phu%20kien%20khac/Ph%E1%BB%A5%20ki%E1%BB%87n%20treo%20loa%20Agasound%20DG-100S/phu-kien-treo-loa-agasound-dg-100s-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/Ph%E1%BB%A5%20ki%E1%BB%87n%20treo%20loa%20Agasound%20DG-100S/phu-kien-treo-loa-agasound-dg-100s-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/Ph%E1%BB%A5%20ki%E1%BB%87n%20treo%20loa%20Agasound%20DG-100S/phu-kien-treo-loa-agasound-dg-100s.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Phụ kiện treo loa Agasound DG-100S chính hãng",
+        "en": "Genuine Agasound DG-100S Speaker Mounting Accessory"
+      },
+      "title": {
+        "vi": "Phụ kiện treo loa Agasound DG-100S",
+        "en": "Agasound DG-100S Speaker Mounting Accessory"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound speaker mounting accessory for fixed installation."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DG-100S là phụ kiện treo cho 1 loa, treo dọc hoặc ngang, góc chỉnh 120° (từ +60° đến -60°). Khoảng cách lỗ bắt loa 80 đến 130 mm, vít bắt loa tối đa M10, thanh ty treo tối đa M12. Khung đế bằng sắt, móc chữ 7 bằng hợp kim nhôm, sơn tĩnh điện đen mờ (có màu khác theo yêu cầu), tải trọng 50 kg, tối đa 200 kg, nặng 0,45 kg. Phù hợp treo loa full, loa treo tường lên trần hoặc dầm.",
+    "en": "DG-100S is a hanging bracket for one speaker, vertical or horizontal, with 120° of adjustment (+60° to -60°). It fits speaker hole spacing of 80 to 130 mm, speaker screws up to M10 and hanging rods up to M12. The base frame is iron and the 7-shaped hook aluminum alloy, in black matte powder coat (other colors on request), with 50 kg load capacity (200 kg max) and a weight of 0.45 kg. Suited to hanging full-range or wall speakers from ceilings or beams."
+  },
+  "features": [
+    {
+      "vi": "Treo 1 loa, dọc hoặc ngang",
+      "en": "One speaker, vertical or horizontal"
+    },
+    {
+      "vi": "Góc chỉnh 120°",
+      "en": "120° adjustment"
+    },
+    {
+      "vi": "Tải 50 kg, tối đa 200 kg",
+      "en": "50 kg load, 200 kg max"
+    },
+    {
+      "vi": "Lỗ bắt loa 80-130 mm, vít tối đa M10",
+      "en": "80-130 mm hole spacing, up to M10 screws"
+    },
+    {
+      "vi": "Sơn tĩnh điện đen mờ",
+      "en": "Black matte powder coat"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Phụ kiện treo loa",
+        "en": "Speaker hanging bracket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Application"
+      },
+      "value": {
+        "vi": "1 loa, treo dọc/ngang",
+        "en": "1 speaker, vertical/horizontal"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc chỉnh",
+        "en": "Adjustment angle"
+      },
+      "value": {
+        "vi": "120° (+60° đến -60°)",
+        "en": "120° (+60° to -60°)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tải trọng",
+        "en": "Load capacity"
+      },
+      "value": {
+        "vi": "50 kg; tối đa 200 kg",
+        "en": "50 kg; 200 kg max"
+      }
+    },
+    {
+      "label": {
+        "vi": "Khoảng cách lỗ bắt loa",
+        "en": "Mounting hole spacing"
+      },
+      "value": {
+        "vi": "80-130 mm",
+        "en": "80-130 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vít bắt loa tối đa",
+        "en": "Max speaker screw"
+      },
+      "value": {
+        "vi": "M10",
+        "en": "M10"
+      }
+    },
+    {
+      "label": {
+        "vi": "Thanh ty treo tối đa",
+        "en": "Max hanging rod"
+      },
+      "value": {
+        "vi": "M12",
+        "en": "M12"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu",
+        "en": "Material"
+      },
+      "value": {
+        "vi": "Khung đế sắt; móc chữ 7 hợp kim nhôm",
+        "en": "Iron base frame; aluminum alloy 7-shaped hook"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màu",
+        "en": "Color"
+      },
+      "value": {
+        "vi": "Đen mờ sơn tĩnh điện (màu khác theo yêu cầu)",
+        "en": "Black matte powder coat (other colors on request)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "0,45 kg",
+        "en": "0.45 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Phụ kiện treo loa Agasound DG-100S chính hãng | Agasound",
+      "metaDescription": "Phụ kiện treo loa Agasound DG-100S chính hãng: treo 1 loa dọc hoặc ngang, góc chỉnh 120 độ. Phù hợp lắp đặt cố định. Xem thông số và nhận báo giá.",
+      "focusKeyword": "phụ kiện treo loa agasound dg-100s",
+      "canonicalPath": "/san-pham/phu-kien/phu-kien-treo-loa-agasound-dg-100s",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/Ph%E1%BB%A5%20ki%E1%BB%87n%20treo%20loa%20Agasound%20DG-100S/phu-kien-treo-loa-agasound-dg-100s.webp"
+    },
+    "en": {
+      "title": "Agasound DG-100S Speaker Mounting Accessory | Agasound",
+      "metaDescription": "Genuine Agasound DG-100S Speaker Mounting Accessory for fixed installation. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound dg-100s speaker mounting accessory",
+      "canonicalPath": "/en/products/accessories/installation-accessories/agasound-dg-100s-speaker-mount",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/Ph%E1%BB%A5%20ki%E1%BB%87n%20treo%20loa%20Agasound%20DG-100S/phu-kien-treo-loa-agasound-dg-100s.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DG-100S là phụ kiện treo cho 1 loa, treo dọc hoặc ngang, góc chỉnh 120° (từ +60° đến -60°). Khoảng cách lỗ bắt loa 80 đến 130 mm, vít bắt loa tối đa M10...",
+        "en": "DG-100S is a hanging bracket for one speaker, vertical or horizontal, with 120° of adjustment (+60° to -60°). It fits speaker hole spacing of 80 to 130..."
+      }
+    }
+  },
+  "contentCategory": "phu-kien",
+  "hasContentEntry": true,
+  "contentModel": "DG-100S",
+  "contentSource": "https://en.agasound.com/products-detail/dg-100s.html",
+  "source": "https://en.agasound.com/products-detail/dg-100s.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Treo 1 loa dọc hoặc ngang, góc chỉnh 120 độ",
+      "Phụ kiện lắp đặt, treo loa chính hãng Agasound",
+      "Dùng cho công trình lắp cố định",
+      "Thông số theo công bố của hãng"
+    ],
+    "en": [
+      "Hangs one speaker vertically or horizontally, 120-degree adjustment",
+      "Genuine Agasound speaker mounting accessory",
+      "For fixed installations",
+      "Specifications per manufacturer data"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Góc điều chỉnh",
+        "value": "120° (+60° ~ 0° ~ -60°)"
+      },
+      {
+        "label": "Tải trọng",
+        "value": "50kg, tối đa 200kg"
+      },
+      {
+        "label": "Chất liệu",
+        "value": "Khung đế sắt, móc chữ 7 hợp kim nhôm"
+      },
+      {
+        "label": "Trọng lượng",
+        "value": "0,45kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Adjustment angle",
+        "value": "120 degrees (+60° ~ 0° ~ -60°)"
+      },
+      {
+        "label": "Load capacity",
+        "value": "50KG / MAX – 200KG"
+      },
+      {
+        "label": "Material",
+        "value": "Base frame – Iron; 7-shaped hook – Aluminum alloy"
+      },
+      {
+        "label": "Weight",
+        "value": "0.45kg"
+      }
+    ]
+  }
+}

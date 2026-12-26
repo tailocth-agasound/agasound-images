@@ -1,0 +1,259 @@
+{
+  "slug": "bo-quan-ly-nguon-agasound-psc-8900",
+  "enSlug": "agasound-psc-8900-power-sequencer",
+  "published": true,
+  "order": 87,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "quan-ly-nguon",
+  "enSeries": "power-management",
+  "seriesName": {
+    "vi": "Quản lý nguồn",
+    "en": "Power Management"
+  },
+  "model": "PSC-8900",
+  "name": {
+    "vi": "Bộ quản lý nguồn Agasound PSC-8900",
+    "en": "Agasound PSC-8900 Power Sequencer"
+  },
+  "type": {
+    "en": "Power Sequencer"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-8900",
+    "en": "/en/products/signal-processing/power-management/agasound-psc-8900-power-sequencer"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-8900",
+    "en": "/en/products/signal-processing/power-management/agasound-psc-8900-power-sequencer"
+  },
+  "productSeries": {
+    "slug": "psc-series",
+    "name": "PSC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8900/bo-quan-ly-nguon-agasound-psc-8900.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8900/bo-quan-ly-nguon-agasound-psc-8900-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8900/bo-quan-ly-nguon-agasound-psc-8900-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8900/bo-quan-ly-nguon-agasound-psc-8900.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8900 chính hãng",
+        "en": "Genuine Agasound PSC-8900 Power Sequencer"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8900",
+        "en": "Agasound PSC-8900 Power Sequencer"
+      }
+    },
+    "feature": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8900/bo-quan-ly-nguon-agasound-psc-8900-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8900 - tính năng nổi bật",
+        "en": "Agasound PSC-8900 Power Sequencer - key features"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8900 - tính năng nổi bật",
+        "en": "Agasound PSC-8900 Power Sequencer - key features"
+      }
+    },
+    "spec": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8900/bo-quan-ly-nguon-agasound-psc-8900-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8900 - thông số kỹ thuật",
+        "en": "Agasound PSC-8900 Power Sequencer - specifications"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8900 - thông số kỹ thuật",
+        "en": "Agasound PSC-8900 Power Sequencer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power sequencer for sound systems that need safe, sequenced power-up."
+  },
+  "video": [],
+  "overview": {
+    "vi": "PSC-8900 là bộ quản lý nguồn số 8 kênh với màn hình màu 2,2 inch hiển thị theo thời gian thực thời gian, điện áp, dòng điện, công suất, hệ số công suất, trạng thái kênh và ID máy, chỉnh bằng núm xoay. Mỗi kênh chỉnh riêng thời gian trễ bật tắt từ 1 đến 999 giây. Máy có đồng hồ đo điện tích hợp, bảo vệ quá áp, quá dòng, thấp áp với ngưỡng tùy chỉnh, ghi nhớ khi mất điện và tự khởi động khi có điện trở lại. Hỗ trợ điều khiển trung tâm RS-232 và đấu liên hoàn nhiều máy, ổ cắm bằng đồng phốt pho, theo dõi thời gian hoạt động và điện năng tiêu thụ. Phù hợp sân khấu lưu động, quán bar, phòng tiệc, karaoke, phòng họp, rạp phim và nhà thông minh.",
+    "en": "PSC-8900 is an 8-channel digital power sequencer with a 2.2-inch color display showing time, voltage, current, power, power factor, channel status and device ID in real time, adjusted by a rotary knob. Each channel has an independent on/off delay of 1 to 999 seconds. It includes a built-in power meter, adjustable over-voltage, over-current and under-voltage protection, power-loss memory and automatic restart when power returns. RS-232 central control and multi-unit daisy-chaining are supported, with phosphor-bronze sockets and tracking of operating time and energy use. Suited to touring, bars, party rooms, karaoke, meeting rooms, cinemas and smart homes."
+  },
+  "features": [
+    {
+      "vi": "Màn hình màu 2,2 inch, đo điện áp, dòng, công suất",
+      "en": "2.2-inch color display with voltage, current, power readings"
+    },
+    {
+      "vi": "Trễ mỗi kênh 1-999 giây",
+      "en": "Per-channel delay 1-999 seconds"
+    },
+    {
+      "vi": "Bảo vệ quá áp, quá dòng, thấp áp",
+      "en": "Over-voltage, over-current, under-voltage protection"
+    },
+    {
+      "vi": "Tổng công suất 12.000 W",
+      "en": "12,000 W total capacity"
+    },
+    {
+      "vi": "RS-232, đấu liên hoàn, ghi nhớ khi mất điện",
+      "en": "RS-232, daisy-chain, power-loss memory"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ quản lý nguồn số 8 kênh",
+        "en": "8-channel digital power sequencer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điện áp hoạt động",
+        "en": "Operating voltage"
+      },
+      "value": {
+        "vi": "90-267 V",
+        "en": "90-267 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tổng công suất tối đa",
+        "en": "Max total power"
+      },
+      "value": {
+        "vi": "12.000 W",
+        "en": "12,000 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất tối đa mỗi kênh",
+        "en": "Max power per channel"
+      },
+      "value": {
+        "vi": "3500 W (ổ 16 A)",
+        "en": "3500 W (16 A socket)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trễ bật/tắt",
+        "en": "On/off delay"
+      },
+      "value": {
+        "vi": "1-999 giây mỗi kênh",
+        "en": "1-999 seconds per channel"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "Màu 2,2 inch, 376 × 240",
+        "en": "2.2-inch color, 376 × 240"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển",
+        "en": "Control"
+      },
+      "value": {
+        "vi": "RS-232 (baud 4800-921600, mặc định 9600), đấu liên hoàn tới 10 m",
+        "en": "RS-232 (4800-921600 baud, default 9600), daisy-chain up to 10 m"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước",
+        "en": "Dimensions"
+      },
+      "value": {
+        "vi": "485 × 217 × 44 mm",
+        "en": "485 × 217 × 44 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói",
+        "en": "Package"
+      },
+      "value": {
+        "vi": "540 × 360 × 105 mm",
+        "en": "540 × 360 × 105 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "3,5 kg",
+        "en": "3.5 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "3,8 kg",
+        "en": "3.8 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ quản lý nguồn Agasound PSC-8900 chính hãng | Agasound",
+      "metaDescription": "Bộ quản lý nguồn Agasound PSC-8900 chính hãng, dùng cho hệ thống âm thanh cần bật tắt thiết bị tuần tự, an toàn. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "quản lý nguồn agasound psc-8900",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-8900",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8900/bo-quan-ly-nguon-agasound-psc-8900.webp"
+    },
+    "en": {
+      "title": "Agasound PSC-8900 Power Sequencer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound PSC-8900 Power Sequencer for sound systems that need safe, sequenced power-up. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound psc-8900 power sequencer",
+      "canonicalPath": "/en/products/signal-processing/power-management/agasound-psc-8900-power-sequencer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8900/bo-quan-ly-nguon-agasound-psc-8900.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "PSC-8900 là bộ quản lý nguồn số 8 kênh với màn hình màu 2,2 inch hiển thị theo thời gian thực thời gian, điện áp, dòng điện, công suất, hệ số công suất...",
+        "en": "PSC-8900 is an 8-channel digital power sequencer with a 2.2-inch color display showing time, voltage, current, power, power factor, channel status and..."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "PSC-8900",
+  "contentSource": "https://en.agasound.com/products-detail/psc-8900.html",
+  "source": "lenh-11"
+}

@@ -1,0 +1,198 @@
+{
+  "slug": "gedi-pure-k",
+  "enSlug": "gedi-pure-k",
+  "published": true,
+  "order": 102,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2020-10-20",
+  "title": {
+    "vi": "GeDi Pure K",
+    "en": "GeDi Pure K"
+  },
+  "h1": {
+    "vi": "GeDi Pure K",
+    "en": "GeDi Pure K"
+  },
+  "location": {
+    "vi": "Trung Quốc",
+    "en": "China"
+  },
+  "summary": {
+    "vi": "GeDi Pure K là dự án karaoke (KTV) tại Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 10 hình ảnh thực tế của công trình.",
+    "en": "GeDi Pure K is a commercial karaoke (KTV) project in China using an Agasound (A+) audio solution. This page features 10 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-01.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-02.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-03.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-04.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-05.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-06.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-07.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-08.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-09.webp",
+    "du-an/ktv/gedi-pure-k/gedi-pure-k-10.webp"
+  ],
+  "sizes": [
+    [
+      650,
+      487
+    ],
+    [
+      649,
+      487
+    ],
+    [
+      649,
+      487
+    ],
+    [
+      649,
+      487
+    ],
+    [
+      649,
+      487
+    ],
+    [
+      649,
+      487
+    ],
+    [
+      649,
+      487
+    ],
+    [
+      649,
+      487
+    ],
+    [
+      649,
+      487
+    ],
+    [
+      649,
+      487
+    ]
+  ],
+  "coverAlt": {
+    "vi": "GeDi Pure K - dự án âm thanh Agasound",
+    "en": "GeDi Pure K - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 1",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 2",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 3",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 4",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 5",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 6",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 7",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 8",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 9",
+      "GeDi Pure K - hệ thống âm thanh Agasound, ảnh 10"
+    ],
+    "en": [
+      "GeDi Pure K - Agasound sound system, photo 1",
+      "GeDi Pure K - Agasound sound system, photo 2",
+      "GeDi Pure K - Agasound sound system, photo 3",
+      "GeDi Pure K - Agasound sound system, photo 4",
+      "GeDi Pure K - Agasound sound system, photo 5",
+      "GeDi Pure K - Agasound sound system, photo 6",
+      "GeDi Pure K - Agasound sound system, photo 7",
+      "GeDi Pure K - Agasound sound system, photo 8",
+      "GeDi Pure K - Agasound sound system, photo 9",
+      "GeDi Pure K - Agasound sound system, photo 10"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "GeDi Pure K là dự án karaoke (KTV) tại Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 10 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "GeDi Pure K is a commercial karaoke (KTV) project in China using an Agasound (A+) audio solution. This page features 10 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh GeDi Pure K",
+      "metaDescription": "GeDi Pure K (Trung Quốc): dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 10 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/gedi-pure-k",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/gedi-pure-k/gedi-pure-k-01.webp"
+    },
+    "en": {
+      "title": "GeDi Pure K | Agasound Project",
+      "metaDescription": "GeDi Pure K (China): a commercial karaoke (KTV) project using an Agasound sound system. See 10 real photos and get advice on a similar solution.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/gedi-pure-k",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/gedi-pure-k/gedi-pure-k-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/gedi-pure-k",
+    "en": "/en/projects/ktv/gedi-pure-k"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2089611477182795776.html"
+}

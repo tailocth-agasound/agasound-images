@@ -1,0 +1,242 @@
+{
+  "slug": "hop-phan-phoi-nguon-tin-hieu-agasound-sp-408",
+  "enSlug": "agasound-sp-408-power-signal-distribution",
+  "published": true,
+  "order": 197,
+  "category": "phu-kien",
+  "enCategory": "accessories",
+  "series": "phu-kien-lap-dat",
+  "enSeries": "installation-accessories",
+  "seriesName": {
+    "vi": "Phụ kiện lắp đặt, phân phối nguồn",
+    "en": "Installation & Distribution Accessories"
+  },
+  "model": "SP-408",
+  "name": {
+    "vi": "Hộp phân phối nguồn và tín hiệu Agasound SP-408",
+    "en": "Agasound SP-408 Power & Signal Distribution Box"
+  },
+  "type": {
+    "en": "Power & Signal Distribution Box"
+  },
+  "url": {
+    "vi": "/san-pham/phu-kien/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408",
+    "en": "/en/products/accessories/installation-accessories/agasound-sp-408-power-signal-distribution"
+  },
+  "alternate": {
+    "vi": "/san-pham/phu-kien/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408",
+    "en": "/en/products/accessories/installation-accessories/agasound-sp-408-power-signal-distribution"
+  },
+  "productSeries": {
+    "slug": "sp-series",
+    "name": "SP Series"
+  },
+  "images": {
+    "cover": {
+      "src": "14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-408/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-408/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-408/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-408/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Hộp phân phối nguồn và tín hiệu Agasound SP-408 chính hãng",
+        "en": "Genuine Agasound SP-408 Power & Signal Distribution Box"
+      },
+      "title": {
+        "vi": "Hộp phân phối nguồn và tín hiệu Agasound SP-408",
+        "en": "Agasound SP-408 Power & Signal Distribution Box"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power & signal distribution box for mobile performance."
+  },
+  "video": [],
+  "overview": {
+    "vi": "SP-408 là hộp đấu nối nguồn và tín hiệu giúp đơn giản hóa việc đi dây cho hệ thống âm thanh lưu diễn. Vỏ 2U gọn gộp cổng tín hiệu, cổng loa, cổng nguồn và cổng mạng RJ45 trong một khối, giúp lắp và tháo hệ thống nhanh, rõ ràng. Máy có 8 cổng XLR Neutrik vào/ra, 4 cổng loa speakON Neutrik 4 cực và 1 cổng ra đa chân 19 pin dòng lớn đấu song song với các cổng speakON. Một ổ cắm 220V chống nước cấp nguồn nối tiếp cho tủ ampli bên cạnh; 4 cầu dao riêng điều khiển 4 ổ cắm 220V 16A.",
+    "en": "SP-408 is a power and signal interface box that simplifies wiring for touring sound systems. Its compact 2U enclosure brings signal, loudspeaker, power and RJ45 network connections together, making setup and breakdown faster and clearer. It provides eight Neutrik XLR inputs/outputs, four four-pole Neutrik speakON outputs and one 19-pin high-current multipin output wired in parallel with the speakON outputs. A single-phase 220V waterproof outlet can feed an adjacent amplifier rack, and four individual breakers control four 220V 16A outlets."
+  },
+  "features": [
+    {
+      "vi": "8 cổng XLR Neutrik, 4 cổng speakON",
+      "en": "8 Neutrik XLR, 4 speakON connectors"
+    },
+    {
+      "vi": "Cổng đa chân 19 pin dòng lớn",
+      "en": "19-pin high-current multipin output"
+    },
+    {
+      "vi": "4 ổ cắm 220V 16A có cầu dao riêng",
+      "en": "4 × 220V 16A outlets with individual breakers"
+    },
+    {
+      "vi": "Cổng mạng RJ45, vỏ 2U",
+      "en": "RJ45 network port, 2U enclosure"
+    },
+    {
+      "vi": "Hợp hệ thống lưu diễn",
+      "en": "For touring systems"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Hộp đấu nối nguồn và tín hiệu",
+        "en": "Power and signal interface box"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chiều cao rack",
+        "en": "Rack height"
+      },
+      "value": {
+        "vi": "2U",
+        "en": "2U"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng âm thanh",
+        "en": "Audio connections"
+      },
+      "value": {
+        "vi": "8 cổng XLR Neutrik vào/ra",
+        "en": "8 Neutrik XLR inputs/outputs"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng loa",
+        "en": "Loudspeaker outputs"
+      },
+      "value": {
+        "vi": "4 cổng speakON Neutrik 4 cực",
+        "en": "4 four-pole Neutrik speakON"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng đa chân",
+        "en": "Multipin output"
+      },
+      "value": {
+        "vi": "1 cổng 19 pin dòng lớn, song song với speakON",
+        "en": "1 × 19-pin high-current, parallel with speakON"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phân phối nguồn",
+        "en": "Power distribution"
+      },
+      "value": {
+        "vi": "4 ổ cắm AC 220 V 16 A, cầu dao riêng",
+        "en": "4 × AC 220 V 16 A outlets, individual breakers"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn ra thêm",
+        "en": "Additional power output"
+      },
+      "value": {
+        "vi": "1 ổ 220 V chống nước cho tủ ampli kế bên",
+        "en": "1 × 220 V waterproof outlet for adjacent amp rack"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng mạng",
+        "en": "Network"
+      },
+      "value": {
+        "vi": "RJ45 Ethernet",
+        "en": "RJ45 Ethernet"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "88 × 483 × 480 mm",
+        "en": "88 × 483 × 480 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "11,45 kg",
+        "en": "11.45 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Hộp phân phối nguồn và tín hiệu Agasound SP-408 | Agasound",
+      "metaDescription": "Hộp phân phối nguồn và tín hiệu Agasound SP-408 chính hãng: 8 cổng XLR Neutrik, 4 cổng Speakon, 4 ổ cắm 220V 16A có aptomat. Xem thông số và nhận báo giá.",
+      "focusKeyword": "hộp phân phối nguồn và tín hiệu agasound sp-408",
+      "canonicalPath": "/san-pham/phu-kien/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-408/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408.webp"
+    },
+    "en": {
+      "title": "Agasound SP-408 Power & Signal Distribution Box | Agasound",
+      "metaDescription": "Genuine Agasound SP-408 Power & Signal Distribution Box for mobile performance. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound sp-408 power & signal distribution box",
+      "canonicalPath": "/en/products/accessories/installation-accessories/agasound-sp-408-power-signal-distribution",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-408/hop-phan-phoi-nguon-tin-hieu-agasound-sp-408.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "SP-408 là hộp đấu nối nguồn và tín hiệu giúp đơn giản hóa việc đi dây cho hệ thống âm thanh lưu diễn. Vỏ 2U gọn gộp cổng tín hiệu, cổng loa, cổng nguồn và...",
+        "en": "SP-408 is a power and signal interface box that simplifies wiring for touring sound systems. Its compact 2U enclosure brings signal, loudspeaker, power..."
+      }
+    }
+  },
+  "contentCategory": "phu-kien",
+  "hasContentEntry": true,
+  "contentModel": "SP-408",
+  "contentSource": "https://en.agasound.com/products-detail/sp-408.html",
+  "source": "https://en.agasound.com/products-detail/sp-408.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "8 cổng XLR Neutrik, 4 cổng Speakon, 4 ổ cắm 220V 16A có aptomat",
+      "Gom nguồn, tín hiệu và cổng loa trong một hộp",
+      "Thiết kế cho hệ thống biểu diễn lưu động",
+      "Cổng XLR và Speakon"
+    ],
+    "en": [
+      "8 Neutrik XLR, 4 Speakon outputs, four 16A 220V outlets with breakers",
+      "Combines power, signal and speaker connections in one box",
+      "Designed for mobile performance systems",
+      "XLR and Speakon connectors"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [],
+    "en": []
+  }
+}

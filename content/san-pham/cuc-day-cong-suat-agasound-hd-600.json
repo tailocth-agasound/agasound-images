@@ -1,0 +1,434 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-hd-600",
+  "enSlug": "agasound-hd-600-power-amplifier",
+  "published": true,
+  "order": 61,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "HD-600",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound HD-600",
+    "en": "Agasound HD-600 Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-hd-600",
+    "en": "/en/products/amplifiers/agasound-hd-600-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-hd-600",
+    "en": "/en/products/amplifiers/agasound-hd-600-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "hd-series",
+    "name": "HD Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HD-600/cuc-day-cong-suat-agasound-hd-600.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HD-600/cuc-day-cong-suat-agasound-hd-600-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HD-600/cuc-day-cong-suat-agasound-hd-600-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HD-600/cuc-day-cong-suat-agasound-hd-600.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound HD-600 chính hãng",
+        "en": "Genuine Agasound HD-600 Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound HD-600",
+        "en": "Agasound HD-600 Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for commercial and home karaoke."
+  },
+  "video": [],
+  "overview": {
+    "vi": "HD-600 thuộc dòng HD, cục đẩy độ trung thực cao dành cho karaoke kinh doanh cao cấp và công trình âm thanh chuyên nghiệp quy mô nhỏ. Công suất 600Wx2 ở 8Ω, 900Wx2 ở 4Ω. Dòng HD dùng hai công nghệ theo mức công suất: các model từ 800W trở xuống dùng mạch Class H hiệu suất cao, tiếng ấm; các model từ 1000W trở lên dùng Class D để đáp ứng công suất lớn hơn và tiết kiệm điện. Toàn dòng dùng nguồn tuyến tính chất lượng cao với dự trữ công suất dồi dào và linh kiện chọn lọc, cho tiếng trung thực. Máy có mạch bảo vệ đầy đủ, hệ tản nhiệt chống bụi riêng và màn hình LCD hiển thị trạng thái.",
+    "en": "HD-600 belongs to the HD Series of high-fidelity amplifiers for premium commercial karaoke and small professional installations. Power is 600Wx2 at 8Ω and 900Wx2 at 4Ω. The series uses two technologies by power rating: models of 800W and below use efficient, warm-sounding Class H circuits, while models of 1000W and above use Class D for higher output and energy savings. All models use a quality linear power supply with ample reserves and selected components for faithful sound. Comprehensive protection, a dust-proof cooling system and an LCD status display are included."
+  },
+  "features": [
+    {
+      "vi": "Công suất 600Wx2 ở 8Ω, 900Wx2 ở 4Ω",
+      "en": "Power: 600Wx2 at 8Ω, 900Wx2 at 4Ω"
+    },
+    {
+      "vi": "800W trở xuống dùng Class H, từ 1000W dùng Class D",
+      "en": "Class H up to 800W, Class D from 1000W"
+    },
+    {
+      "vi": "Nguồn tuyến tính, dự trữ công suất dồi dào",
+      "en": "Linear power supply with ample reserves"
+    },
+    {
+      "vi": "Tản nhiệt chống bụi, màn hình LCD trạng thái",
+      "en": "Dust-proof cooling, LCD status display"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh cao cấp",
+      "en": "For premium commercial karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "600 W × 2",
+        "en": "600Wx2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "900 W × 2",
+        "en": "900Wx2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất bridge @8 Ω",
+        "en": "Bridge mode @8 Ω"
+      },
+      "value": {
+        "vi": "1800 W",
+        "en": "1800 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": "118 dB",
+        "en": "118 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy đầu vào",
+        "en": "Input sensitivity"
+      },
+      "value": {
+        "vi": "1,0 Vrms",
+        "en": "1.0 Vrms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số khuếch đại điện áp (8 Ω)",
+        "en": "Voltage gain (8 Ω)"
+      },
+      "value": {
+        "vi": "37,44 dB",
+        "en": "37.44 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mạch khuếch đại",
+        "en": "Output circuit"
+      },
+      "value": {
+        "vi": "Class H",
+        "en": "Class H"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài (dưới công suất định mức 1 dB)",
+        "en": "Distortion (1 dB below rated power)"
+      },
+      "value": {
+        "vi": "Dưới 0,07% @8 Ω, dưới 0,1% @4 Ω",
+        "en": "Less than 0.07% @8 Ω, less than 0.1% @4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20-20 kHz, +0,5 dB / -0,5 dB",
+        "en": "20-20 kHz, +0.5 dB / -0.5 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": "250",
+        "en": "250"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "XLR 3 chân và jack 6,35 mm TRS, cân bằng/không cân bằng, đấu song song",
+        "en": "3-pin XLR and 1/4\" TRS, balanced/unbalanced, parallel link"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức tín hiệu vào tối đa",
+        "en": "Max input level"
+      },
+      "value": {
+        "vi": "+24 dB (16Vrms)",
+        "en": "+24 dB (16Vrms)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào mỗi kênh",
+        "en": "Input connectors per channel"
+      },
+      "value": {
+        "vi": "XLR 3 chân và jack 6,35 mm TRS, cân bằng/không cân bằng, đấu song song",
+        "en": "3-pin XLR and 1/4\" TRS, balanced/unbalanced, parallel link"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ra mỗi kênh",
+        "en": "Output connectors per channel"
+      },
+      "value": {
+        "vi": "Cọc đấu dây, cổng ra Speakon NL4",
+        "en": "Terminal, Speakon NL4 output"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ ampli và tải",
+        "en": "Amplifier and load protection"
+      },
+      "value": {
+        "vi": "Giới hạn đỉnh, quá tải, DC, ngắn mạch, quá nhiệt, khởi động mềm",
+        "en": "Peak limiting, overload, DC, short circuit, overheating, soft start"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển và đèn báo (mặt trước)",
+        "en": "Controls and indicators (front panel)"
+      },
+      "value": {
+        "vi": "Núm gain, đèn clip đỏ, ngưỡng THD 0,1%, đèn tín hiệu xanh lá (ngưỡng -37 dB), đèn nguồn xanh dương, công tắc nguồn",
+        "en": "Gain control, red clip LED (0.1% THD threshold), green signal LED (-37 dB threshold), blue power LED, AC switch"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển (mặt sau)",
+        "en": "Controls (rear panel)"
+      },
+      "value": {
+        "vi": "Công tắc song song, bridge, stereo, nối đất",
+        "en": "Parallel, bridge, stereo, ground lift switch"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "88 × 483 × 378 mm",
+        "en": "88 × 483 × 378 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "145 × 560 × 510 mm",
+        "en": "145 × 560 × 510 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "15 kg",
+        "en": "15 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "16,5 kg",
+        "en": "16.5 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound HD-600 chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound HD-600 chính hãng: công suất 600Wx2 @8Ω, 900Wx2 @4Ω. Phù hợp karaoke kinh doanh, phòng hát gia đình. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound hd-600",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-hd-600",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HD-600/cuc-day-cong-suat-agasound-hd-600.webp"
+    },
+    "en": {
+      "title": "Agasound HD-600 Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound HD-600 Power Amplifier: power 600Wx2 @8Ω, 900Wx2 @4Ω. Suited to commercial and home karaoke. View specifications and request a quote.",
+      "focusKeyword": "agasound hd-600 power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-hd-600-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20HD-600/cuc-day-cong-suat-agasound-hd-600.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "HD-600 thuộc dòng HD, cục đẩy độ trung thực cao dành cho karaoke kinh doanh cao cấp và công trình âm thanh chuyên nghiệp quy mô nhỏ.",
+        "en": "HD-600 belongs to the HD Series of high-fidelity amplifiers for premium commercial karaoke and small professional installations."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "HD-600",
+  "contentSource": "https://en.agasound.com/products-detail/hd-600.html",
+  "source": "https://en.agasound.com/products-detail/hd-600.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 600Wx2 @8Ω, 900Wx2 @4Ω",
+      "Cục đẩy cho KTV cao cấp và hệ thống âm thanh nhỏ chuyên nghiệp",
+      "Mẫu 800W trở xuống dùng Class H, mẫu 1000W trở lên dùng Class D theo hãng",
+      "Màn hình LCD trạng thái, tản nhiệt chống bụi, bảo vệ toàn diện"
+    ],
+    "en": [
+      "Power 600Wx2 @8Ω, 900Wx2 @4Ω",
+      "Amplifier for premium KTV and small professional systems",
+      "800W and below use Class H, 1000W and above use Class D (manufacturer data)",
+      "LCD status display, dust-proof cooling and full protection"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "600Wx2"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "900Wx2"
+      },
+      {
+        "label": "Công suất bridge @8Ω",
+        "value": "1800W"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "118dB"
+      },
+      {
+        "label": "Độ nhạy ngõ vào",
+        "value": "1,0Vms"
+      },
+      {
+        "label": "Độ lợi điện áp (8Ω)",
+        "value": "37,44dB"
+      },
+      {
+        "label": "Mạch khuếch đại",
+        "value": "Class H"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20-20kHz, +0,5dB/-0,5dB"
+      },
+      {
+        "label": "Hệ số damping",
+        "value": "250"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "88mm×483mm×378mm"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "600Wx2"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "900Wx2"
+      },
+      {
+        "label": "Bridge mode @8Ω",
+        "value": "1800W"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "118dB"
+      },
+      {
+        "label": "Input sensitivity",
+        "value": "1.0Vms"
+      },
+      {
+        "label": "Voltage gain (8Ω)",
+        "value": "37.44dB"
+      },
+      {
+        "label": "Output circuit",
+        "value": "Class H"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20-20kHz, +0.5dB/-0.5dB"
+      },
+      {
+        "label": "Damping factor",
+        "value": "250"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "88mm×483mm×378mm"
+      }
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "slug": "bo-phan-phoi-nguon-agasound-pdu-3800",
+  "enSlug": "agasound-pdu-3800-power-distributor",
+  "published": true,
+  "order": 85,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "quan-ly-nguon",
+  "enSeries": "power-management",
+  "seriesName": {
+    "vi": "Quản lý nguồn",
+    "en": "Power Management"
+  },
+  "model": "PDU-3800",
+  "name": {
+    "vi": "Bộ phân phối nguồn Agasound PDU-3800",
+    "en": "Agasound PDU-3800 Power Distributor"
+  },
+  "type": {
+    "en": "Power Distributor"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-phan-phoi-nguon-agasound-pdu-3800",
+    "en": "/en/products/signal-processing/power-management/agasound-pdu-3800-power-distributor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-phan-phoi-nguon-agasound-pdu-3800",
+    "en": "/en/products/signal-processing/power-management/agasound-pdu-3800-power-distributor"
+  },
+  "productSeries": {
+    "slug": "pdu-series",
+    "name": "PDU Series"
+  },
+  "images": {
+    "cover": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20Agasound%20PDU-3800/bo-phan-phoi-nguon-agasound-pdu-3800.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20Agasound%20PDU-3800/bo-phan-phoi-nguon-agasound-pdu-3800-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20Agasound%20PDU-3800/bo-phan-phoi-nguon-agasound-pdu-3800-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20Agasound%20PDU-3800/bo-phan-phoi-nguon-agasound-pdu-3800.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ phân phối nguồn Agasound PDU-3800 chính hãng",
+        "en": "Genuine Agasound PDU-3800 Power Distributor"
+      },
+      "title": {
+        "vi": "Bộ phân phối nguồn Agasound PDU-3800",
+        "en": "Agasound PDU-3800 Power Distributor"
+      }
+    },
+    "feature": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20Agasound%20PDU-3800/bo-phan-phoi-nguon-agasound-pdu-3800-tinh-nang.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ phân phối nguồn Agasound PDU-3800 - tính năng nổi bật",
+        "en": "Agasound PDU-3800 Power Distributor - key features"
+      },
+      "title": {
+        "vi": "Bộ phân phối nguồn Agasound PDU-3800 - tính năng nổi bật",
+        "en": "Agasound PDU-3800 Power Distributor - key features"
+      }
+    },
+    "spec": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20Agasound%20PDU-3800/bo-phan-phoi-nguon-agasound-pdu-3800-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ phân phối nguồn Agasound PDU-3800 - thông số kỹ thuật",
+        "en": "Agasound PDU-3800 Power Distributor - specifications"
+      },
+      "title": {
+        "vi": "Bộ phân phối nguồn Agasound PDU-3800 - thông số kỹ thuật",
+        "en": "Agasound PDU-3800 Power Distributor - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power distributor for sound systems that need safe, sequenced power-up."
+  },
+  "video": [],
+  "overview": {
+    "vi": "PDU-3800 là tủ phân phối nguồn 12 kênh dùng điện 3 pha 380V, đặt trong vỏ rack tiêu chuẩn 3U. Ngõ vào là điện 3 pha 5 dây (A, B, C, N và tiếp địa) đấu bằng cọc bắt vít. Ngõ ra gồm 12 ổ cắm đa năng 16A, mỗi nhóm có cầu dao 32A riêng, kèm một ngõ ra 3 pha A/B/C/N đi tiếp. Máy có đồng hồ đo điện áp và đèn báo riêng cho từng pha; cầu dao C32A độc lập tự ngắt khi quá tải hoặc ngắn mạch. Phù hợp sân khấu, sự kiện và công trình âm thanh ánh sáng cần chia nguồn 3 pha an toàn, gọn gàng.",
+    "en": "PDU-3800 is a 12-channel power distribution unit for three-phase 380V supply, housed in a standard 3U rack enclosure. Input is three-phase five-wire (A, B, C, N and earth) via screw terminals. Outputs are twelve 16A universal sockets, each group protected by its own 32A breaker, plus a three-phase A/B/C/N feed-through. Each phase has its own voltmeter and indicator, and independent C32A breakers trip automatically on overload or short circuit. Suited to stages, events and AV installations needing safe, tidy three-phase power distribution."
+  },
+  "features": [
+    {
+      "vi": "Điện 3 pha 5 dây AC 380V",
+      "en": "Three-phase five-wire AC 380V"
+    },
+    {
+      "vi": "12 ổ cắm 16A, cầu dao 32A riêng",
+      "en": "Twelve 16A sockets with individual 32A breakers"
+    },
+    {
+      "vi": "Đồng hồ điện áp và đèn báo từng pha",
+      "en": "Per-phase voltmeters and indicators"
+    },
+    {
+      "vi": "Tự ngắt khi quá tải, ngắn mạch",
+      "en": "Automatic overload and short-circuit protection"
+    },
+    {
+      "vi": "Vỏ rack 3U tiêu chuẩn",
+      "en": "Standard 3U rack enclosure"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Tủ phân phối nguồn 12 kênh",
+        "en": "12-channel power distribution unit"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn vào",
+        "en": "Power input"
+      },
+      "value": {
+        "vi": "3 pha 5 dây AC 380 V ±10%, 50 Hz ±5%",
+        "en": "Three-phase five-wire AC 380 V ±10%, 50 Hz ±5%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cáp vào",
+        "en": "Input cable"
+      },
+      "value": {
+        "vi": "Cáp 3 pha 5 dây 10-16 mm²",
+        "en": "10-16 mm² three-phase five-wire cable"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ ra",
+        "en": "Outputs"
+      },
+      "value": {
+        "vi": "12 ổ cắm đa năng 16 A; 1 ngõ ra 3 pha A/B/C/N",
+        "en": "12 × 16 A universal sockets; 1 × three-phase A/B/C/N feed-through"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ",
+        "en": "Protection"
+      },
+      "value": {
+        "vi": "Cầu dao C32A độc lập, tự ngắt khi quá tải, ngắn mạch",
+        "en": "Independent C32A breakers for overload and short-circuit"
+      }
+    },
+    {
+      "label": {
+        "vi": "Giám sát",
+        "en": "Monitoring"
+      },
+      "value": {
+        "vi": "Đồng hồ điện áp và đèn báo riêng từng pha",
+        "en": "Per-phase voltmeters and indicators"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vỏ máy",
+        "en": "Enclosure"
+      },
+      "value": {
+        "vi": "Rack 3U",
+        "en": "3U rack"
+      }
+    },
+    {
+      "label": {
+        "vi": "Môi trường hoạt động",
+        "en": "Operating environment"
+      },
+      "value": {
+        "vi": "0-45 °C, độ ẩm 40-80%",
+        "en": "0-45 °C, 40-80% relative humidity"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ phân phối nguồn Agasound PDU-3800 chính hãng | Agasound",
+      "metaDescription": "Bộ phân phối nguồn Agasound PDU-3800 chính hãng, dùng cho hệ thống âm thanh cần bật tắt thiết bị tuần tự, an toàn. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "quản lý nguồn agasound pdu-3800",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-phan-phoi-nguon-agasound-pdu-3800",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/B%E1%BB%99%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20Agasound%20PDU-3800/bo-phan-phoi-nguon-agasound-pdu-3800.webp"
+    },
+    "en": {
+      "title": "Agasound PDU-3800 Power Distributor | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound PDU-3800 Power Distributor for sound systems that need safe, sequenced power-up. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound pdu-3800 power distributor",
+      "canonicalPath": "/en/products/signal-processing/power-management/agasound-pdu-3800-power-distributor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/B%E1%BB%99%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20Agasound%20PDU-3800/bo-phan-phoi-nguon-agasound-pdu-3800.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "PDU-3800 là tủ phân phối nguồn 12 kênh dùng điện 3 pha 380V, đặt trong vỏ rack tiêu chuẩn 3U. Ngõ vào là điện 3 pha 5 dây (A, B, C, N và tiếp địa) đấu...",
+        "en": "PDU-3800 is a 12-channel power distribution unit for three-phase 380V supply, housed in a standard 3U rack enclosure."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "PDU-3800",
+  "contentSource": "https://en.agasound.com/products-detail/pdu-3800.html",
+  "source": "lenh-11"
+}

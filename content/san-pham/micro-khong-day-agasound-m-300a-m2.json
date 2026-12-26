@@ -1,0 +1,276 @@
+{
+  "slug": "micro-khong-day-agasound-m-300a-m2",
+  "enSlug": "agasound-m-300a-m2-wireless-microphone",
+  "published": true,
+  "order": 110,
+  "category": "micro",
+  "enCategory": "microphones",
+  "series": "micro-khong-day",
+  "enSeries": "wireless-microphones",
+  "seriesName": {
+    "vi": "Micro không dây",
+    "en": "Wireless Microphones"
+  },
+  "model": "M-300A-M2",
+  "name": {
+    "vi": "Micro không dây Agasound M-300A-M2",
+    "en": "Agasound M-300A-M2 Wireless Microphone"
+  },
+  "type": {
+    "en": "Wireless Microphone"
+  },
+  "url": {
+    "vi": "/san-pham/micro/micro-khong-day-agasound-m-300a-m2",
+    "en": "/en/products/microphones/agasound-m-300a-m2-wireless-microphone"
+  },
+  "alternate": {
+    "vi": "/san-pham/micro/micro-khong-day-agasound-m-300a-m2",
+    "en": "/en/products/microphones/agasound-m-300a-m2-wireless-microphone"
+  },
+  "productSeries": {
+    "slug": "m-300a-series",
+    "name": "M-300A Series"
+  },
+  "images": {
+    "cover": {
+      "src": "09%20Micro%20khong%20day/Micro%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-300A-M2/micro-khong-day-agasound-m-300a-m2.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "09%20Micro%20khong%20day/Micro%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-300A-M2/micro-khong-day-agasound-m-300a-m2-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "09%20Micro%20khong%20day/Micro%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-300A-M2/micro-khong-day-agasound-m-300a-m2-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "09%20Micro%20khong%20day/Micro%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-300A-M2/micro-khong-day-agasound-m-300a-m2.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Micro không dây Agasound M-300A-M2 chính hãng",
+        "en": "Genuine Agasound M-300A-M2 Wireless Microphone"
+      },
+      "title": {
+        "vi": "Micro không dây Agasound M-300A-M2",
+        "en": "Agasound M-300A-M2 Wireless Microphone"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound wireless microphone for stages and auditoriums."
+  },
+  "video": [],
+  "overview": {
+    "vi": "M-300A-M2 thuộc dòng micro không dây UHF M-300A, bộ thu vỏ kim loại 1U rộng 19 inch theo chuẩn EIA, lắp được vào tủ rack. Đế ăng-ten cấp nguồn, có thể nối hệ ăng-ten định hướng có khuếch đại để tăng tầm thu; trong điều kiện lý tưởng tầm thu khoảng 300 m. Bộ thu có 4 ăng-ten thu phân tập thật tự động chọn tín hiệu, mạch chặn kép bằng mã tone và khóa nhiễu, thu xa và khó rớt sóng. Màn hình hiển thị kênh, tần số, cường độ sóng, ăng-ten đang chọn, mức âm thanh ra và quét tần số. Dải tần UHF 640-690 MHz, tổng hợp tần số PLL, đáp tuyến 80 Hz-18 kHz, tỷ số tín hiệu/nhiễu trên 100 dB. Phù hợp hội trường, sân khấu và sự kiện.",
+    "en": "M-300A-M2 belongs to the M-300A UHF wireless microphone series, with a metal 1U, 19-inch EIA-standard receiver for rack mounting. Powered antenna ports accept directional gain antenna systems for extended range, reaching about 300 m under ideal conditions. Four-antenna true-diversity automatic selection and dual squelch using tone code and noise lock give long range and stable links. The display shows channel, frequency, RF strength, antenna selection, audio output level and frequency scanning. It operates on UHF 640-690 MHz with PLL synthesis, 80 Hz-18 kHz audio response and over 100 dB signal-to-noise ratio. Suited to halls, stages and events."
+  },
+  "features": [
+    {
+      "vi": "Bộ thu 1U chuẩn rack 19 inch",
+      "en": "1U 19-inch rackmount receiver"
+    },
+    {
+      "vi": "4 ăng-ten thu phân tập thật",
+      "en": "Four-antenna true diversity"
+    },
+    {
+      "vi": "Tầm thu khoảng 300 m với ăng-ten định hướng",
+      "en": "About 300 m range with directional antennas"
+    },
+    {
+      "vi": "Màn hình kênh, tần số, cường độ sóng",
+      "en": "Display for channel, frequency and RF strength"
+    },
+    {
+      "vi": "UHF 640-690 MHz, S/N trên 100 dB",
+      "en": "UHF 640-690 MHz, over 100 dB S/N"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Micro không dây UHF, bộ thu 1U",
+        "en": "UHF wireless microphone, 1U receiver"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải tần",
+        "en": "Frequency range"
+      },
+      "value": {
+        "vi": "UHF 640-690 MHz",
+        "en": "UHF 640-690 MHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Băng thông mỗi dải",
+        "en": "Bandwidth per band"
+      },
+      "value": {
+        "vi": "50 MHz",
+        "en": "50 MHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ ổn định tần số",
+        "en": "Frequency stability"
+      },
+      "value": {
+        "vi": "±0,005%",
+        "en": "±0.005%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều chế",
+        "en": "Modulation"
+      },
+      "value": {
+        "vi": "FM, độ lệch tối đa ±30 kHz",
+        "en": "FM, ±30 kHz max deviation"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến âm thanh",
+        "en": "Audio response"
+      },
+      "value": {
+        "vi": "80 Hz-18 kHz (±3 dB)",
+        "en": "80 Hz-18 kHz (±3 dB)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu",
+        "en": "Signal-to-noise ratio"
+      },
+      "value": {
+        "vi": "> 100 dB",
+        "en": "> 100 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ méo hệ thống",
+        "en": "System distortion"
+      },
+      "value": {
+        "vi": "≤ 0,5%",
+        "en": "≤ 0.5%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tầm hoạt động",
+        "en": "Operating range"
+      },
+      "value": {
+        "vi": "200 m; khoảng 300 m với ăng-ten định hướng (điều kiện lý tưởng)",
+        "en": "200 m; about 300 m with directional antennas (ideal conditions)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "DC 12-15 V (adapter 12 V/1 A)",
+        "en": "DC 12-15 V (12 V/1 A adapter)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhiệt độ hoạt động",
+        "en": "Operating temperature"
+      },
+      "value": {
+        "vi": "-10 °C đến 50 °C",
+        "en": "-10 °C to 50 °C"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Micro không dây Agasound M-300A-M2 chính hãng | Agasound",
+      "metaDescription": "Micro không dây Agasound M-300A-M2 chính hãng: bộ thu 1U chuẩn rack 19 inch, 4 ăng-ten thu phân tập thật. Xem thông số và nhận báo giá.",
+      "focusKeyword": "micro không dây agasound m-300a-m2",
+      "canonicalPath": "/san-pham/micro/micro-khong-day-agasound-m-300a-m2",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/09%20Micro%20khong%20day/Micro%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-300A-M2/micro-khong-day-agasound-m-300a-m2.webp"
+    },
+    "en": {
+      "title": "Agasound M-300A-M2 Wireless Microphone | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound M-300A-M2 Wireless Microphone: 1U 19-inch rack receiver with four-antenna true diversity. View specifications and request a quote.",
+      "focusKeyword": "agasound m-300a-m2 wireless microphone",
+      "canonicalPath": "/en/products/microphones/agasound-m-300a-m2-wireless-microphone",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/09%20Micro%20khong%20day/Micro%20kh%C3%B4ng%20d%C3%A2y%20Agasound%20M-300A-M2/micro-khong-day-agasound-m-300a-m2.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "M-300A-M2 thuộc dòng micro không dây UHF M-300A, bộ thu vỏ kim loại 1U rộng 19 inch theo chuẩn EIA, lắp được vào tủ rack.",
+        "en": "M-300A-M2 belongs to the M-300A UHF wireless microphone series, with a metal 1U, 19-inch EIA-standard receiver for rack mounting."
+      }
+    }
+  },
+  "contentCategory": "micro",
+  "hasContentEntry": true,
+  "contentModel": "M-300A-M2",
+  "contentSource": "https://en.agasound.com/products-detail/m-300a-m2.html",
+  "source": "https://en.agasound.com/products-detail/m-300a-m2.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Bộ thu 1U chuẩn rack 19 inch, 4 ăng-ten thu phân tập thật",
+      "Tầm thu lý tưởng khoảng 300m theo hãng khi dùng ăng-ten định hướng",
+      "Màn hình hiển thị kênh, tần số, cường độ sóng, quét tần số"
+    ],
+    "en": [
+      "1U 19-inch rack receiver with four-antenna true diversity",
+      "Ideal range about 300m with directional antennas (manufacturer data)",
+      "Display of channel, frequency, RF strength and frequency scan"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Dải tần",
+        "value": "uhf640-690mhz"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "＞ 100dB"
+      },
+      {
+        "label": "Điện áp hoạt động",
+        "value": "dc12-15v"
+      }
+    ],
+    "en": [
+      {
+        "label": "Frequency range",
+        "value": "uhf640-690mhz"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "＞ 100dB"
+      },
+      {
+        "label": "Operating voltage",
+        "value": "dc12-15v"
+      }
+    ]
+  }
+}

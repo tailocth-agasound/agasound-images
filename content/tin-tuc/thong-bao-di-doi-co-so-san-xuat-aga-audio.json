@@ -1,0 +1,162 @@
+{
+  "slug": "thong-bao-di-doi-co-so-san-xuat-aga-audio",
+  "enSlug": "notice-of-relocation-of-aga-audio-s-production-facility",
+  "published": true,
+  "order": 33,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2023-08-23",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Thông báo di dời cơ sở sản xuất của Aga Audio",
+    "en": "Notice of Relocation of Aga Audio's Production Facility"
+  },
+  "h1": {
+    "vi": "Thông báo di dời cơ sở sản xuất của Aga Audio",
+    "en": "Notice of Relocation of Aga Audio's Production Facility"
+  },
+  "summary": {
+    "vi": "Aga Audio thông báo di dời cơ sở sản xuất. Chi tiết thông báo được đăng kèm dưới đây.",
+    "en": "Aga Audio announces the relocation of its production facility. The full notice is shown below."
+  },
+  "tags": {
+    "vi": [
+      "Aga Audio",
+      "thông báo"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio/thong-bao-di-doi-co-so-san-xuat-aga-audio-anh-dai-dien.webp",
+      "alt": "Thông báo di dời cơ sở sản xuất của Aga Audio",
+      "width": 1200,
+      "height": 675,
+      "title": "Thông báo di dời cơ sở sản xuất của Aga Audio",
+      "caption": "Thông báo di dời cơ sở sản xuất của Aga Audio (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio/thong-bao-di-doi-co-so-san-xuat-aga-audio-anh-dai-dien.webp",
+      "alt": "Notice of Relocation of Aga Audio's Production Facility",
+      "width": 1200,
+      "height": 675,
+      "title": "Notice of Relocation of Aga Audio's Production Facility",
+      "caption": "Notice of Relocation of Aga Audio's Production Facility (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "noi-dung-thong-bao-di-doi-co-so-san-xuat",
+        "text": "Nội dung thông báo di dời cơ sở sản xuất"
+      }
+    ],
+    "en": [
+      {
+        "id": "the-relocation-notice",
+        "text": "The Relocation Notice"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Aga Audio thông báo về việc di dời cơ sở sản xuất. Nội dung chi tiết thông báo được đăng kèm dưới đây."
+      },
+      {
+        "type": "h2",
+        "text": "Nội dung thông báo di dời cơ sở sản xuất",
+        "id": "noi-dung-thong-bao-di-doi-co-so-san-xuat"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio/thong-bao-di-doi-co-so-san-xuat-aga-audio-01.webp",
+        "alt": "Nội dung thông báo di dời cơ sở sản xuất - ảnh 1",
+        "width": 1280,
+        "height": 1810,
+        "title": "Nội dung thông báo di dời cơ sở sản xuất",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Aga Audio announces the relocation of its production facility. The full notice is shown below."
+      },
+      {
+        "type": "h2",
+        "text": "The Relocation Notice",
+        "id": "the-relocation-notice"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio/thong-bao-di-doi-co-so-san-xuat-aga-audio-01.webp",
+        "alt": "The Relocation Notice - image 1",
+        "width": 1280,
+        "height": 1810,
+        "title": "The Relocation Notice",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 33,
+    "en": 18
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Thông báo di dời cơ sở sản xuất của Aga Audio",
+      "metaDescription": "Aga Audio, nhà sản xuất loa Agasound, thông báo di dời cơ sở sản xuất. Xem toàn văn thông báo chính thức được đăng kèm trong bài viết.",
+      "focusKeyword": "Aga Audio di dời cơ sở sản xuất",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio/thong-bao-di-doi-co-so-san-xuat-aga-audio-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Thông báo di dời cơ sở sản xuất của Aga Audio",
+      "keywords": [
+        "Aga Audio di dời cơ sở sản xuất",
+        "Aga Audio",
+        "thông báo"
+      ]
+    },
+    "en": {
+      "title": "Notice of Relocation of Aga Audio's Production Facility",
+      "metaDescription": "Aga Audio, the manufacturer of Agasound speakers, announces the relocation of its production facility. The full official notice is shown in this article.",
+      "focusKeyword": "notice of relocation of aga audio's production fac",
+      "canonicalPath": "/en/news/news-events/notice-of-relocation-of-aga-audio-s-production-facility",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio/thong-bao-di-doi-co-so-san-xuat-aga-audio-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Notice of Relocation of Aga Audio's Production Facility",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/thong-bao-di-doi-co-so-san-xuat-aga-audio",
+    "en": "/en/news/news-events/notice-of-relocation-of-aga-audio-s-production-facility"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/a-noticenotice-of-production-base-relocation.html"
+  }
+}

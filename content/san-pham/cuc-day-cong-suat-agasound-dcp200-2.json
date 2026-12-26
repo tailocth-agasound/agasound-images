@@ -1,0 +1,424 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-dcp200-2",
+  "enSlug": "agasound-dcp200-2-power-amplifier",
+  "published": true,
+  "order": 55,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "DCP200:2",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound DCP200:2",
+    "en": "Agasound DCP200:2 Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-dcp200-2",
+    "en": "/en/products/amplifiers/agasound-dcp200-2-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-dcp200-2",
+    "en": "/en/products/amplifiers/agasound-dcp200-2-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "dcp-series",
+    "name": "DCP Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20DCP200%3A2/cuc-day-cong-suat-agasound-dcp200-2.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20DCP200%3A2/cuc-day-cong-suat-agasound-dcp200-2-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20DCP200%3A2/cuc-day-cong-suat-agasound-dcp200-2-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20DCP200%3A2/cuc-day-cong-suat-agasound-dcp200-2.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound DCP200:2 chính hãng",
+        "en": "Genuine Agasound DCP200:2 Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound DCP200:2",
+        "en": "Agasound DCP200:2 Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for theaters, auditoriums and premium venues."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DCP200:2 thuộc dòng DCP, cục đẩy kỹ thuật số hiệu suất cao dành cho lắp cố định tại nhà hát, trung tâm biểu diễn nghệ thuật và các mô hình giải trí cao cấp. Máy dùng công nghệ khuếch đại Class D số hoàn toàn với hiệu suất chuyển đổi trên 90%; kết hợp biến áp xuyến hiệu năng cao, hiệu suất toàn máy trên 80%, tiết kiệm điện và ít tỏa nhiệt. Công suất 2000W x 2 ở 8Ω, 3500W x 2 ở 4Ω. Đường tín hiệu dùng linh kiện của Nichicon, Panasonic, Murata, TDK (Nhật Bản), ON Semiconductor và Texas Instruments (Mỹ), giữ tín hiệu sạch và động tốt. Mạch bảo vệ đầy đủ cùng thiết kế tản nhiệt hiệu quả giúp máy chạy ổn định trong dải điện áp rộng, hợp các dự án đòi hỏi cao về chất âm, tiết kiệm điện và vận hành lâu dài.",
+    "en": "DCP200:2 belongs to the DCP Series of high-efficiency digital amplifiers for fixed installation in theaters, performing arts centers and premium entertainment venues. Full-digital Class D amplification achieves over 90% conversion efficiency; with a high-performance toroidal transformer, overall efficiency exceeds 80%, saving energy with low heat. Power is 2000W x 2 at 8Ω and 3500W x 2 at 4Ω. The signal chain uses components from Nichicon, Panasonic, Murata, TDK (Japan), ON Semiconductor and Texas Instruments (USA) for signal purity and dynamics. Comprehensive protection and efficient thermal design ensure stable operation over a wide voltage range, ideal for projects demanding sound quality, efficiency and long-term reliability."
+  },
+  "features": [
+    {
+      "vi": "Công suất 2000W x 2 ở 8Ω, 3500W x 2 ở 4Ω",
+      "en": "Power: 2000W x 2 at 8Ω, 3500W x 2 at 4Ω"
+    },
+    {
+      "vi": "Class D số hoàn toàn, biến áp xuyến",
+      "en": "Full-digital Class D with toroidal transformer"
+    },
+    {
+      "vi": "Linh kiện Nichicon, Panasonic, Murata, TDK, TI",
+      "en": "Nichicon, Panasonic, Murata, TDK and TI components"
+    },
+    {
+      "vi": "Mạch bảo vệ đầy đủ, chạy ổn định điện áp rộng",
+      "en": "Full protection, stable over wide voltage"
+    },
+    {
+      "vi": "Hợp nhà hát, trung tâm biểu diễn, giải trí cao cấp",
+      "en": "For theaters, arts centers and premium venues"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "2000 W × 2",
+        "en": "2000 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "3500 W × 2",
+        "en": "3500 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất bridge @8 Ω",
+        "en": "Bridge mode @8 Ω"
+      },
+      "value": {
+        "vi": "4200 W",
+        "en": "4200 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": ">100 dBA",
+        "en": ">100 dBA"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số khuếch đại điện áp (8 Ω)",
+        "en": "Voltage gain (8 Ω)"
+      },
+      "value": {
+        "vi": "32 dB",
+        "en": "32 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mạch khuếch đại",
+        "en": "Output circuit"
+      },
+      "value": {
+        "vi": "Class D",
+        "en": "Class D"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài (dưới công suất định mức 1 dB, 20 Hz - 20 kHz)",
+        "en": "Distortion (1 dB below rated power, 20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": "Méo hài tổng 20 Hz - 20 kHz ở 1 W < 0,075%",
+        "en": "THD 20 Hz - 20 kHz at 1 W < 0.075%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20 Hz-20 kHz (+ / - 0,05 dB)",
+        "en": "20 Hz-20 kHz (+ / - 0.05 dB)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": ">4000",
+        "en": ">4000"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "20 kΩ cân bằng / 10 kΩ không cân bằng",
+        "en": "20 kΩ balanced / 10 kΩ unbalanced"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức tín hiệu vào tối đa",
+        "en": "Max input level"
+      },
+      "value": {
+        "vi": "17 dB",
+        "en": "17 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào mỗi kênh",
+        "en": "Input connectors per channel"
+      },
+      "value": {
+        "vi": "XLR 3 chân (kèm 2 × 3 cổng link ra), đầu vào cân bằng điện tử",
+        "en": "3-pin XLR (with 2 × 3 link outputs), electronically balanced input"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ra mỗi kênh",
+        "en": "Output connectors per channel"
+      },
+      "value": {
+        "vi": "Speakon Neutrik (2 × NL4)",
+        "en": "Neutrik Speakon (2 × NL4)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ ampli và tải",
+        "en": "Amplifier and load protection"
+      },
+      "value": {
+        "vi": "Bảo vệ dòng DC, ngắn mạch, giới hạn dòng và áp, giới hạn nhiệt độ",
+        "en": "DC protection, short circuit, current/voltage limiting, thermal limiting"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển và đèn báo (mặt trước)",
+        "en": "Controls and indicators (front panel)"
+      },
+      "value": {
+        "vi": "Đèn LED riêng từng kênh: 1 đèn nguồn/chờ (xanh lá), 2 đèn tín hiệu (xanh lá), 2 đèn kích hoạt (vàng), 2 đèn bảo vệ (đỏ)",
+        "en": "Independent LEDs per channel: 1 power/standby (green), 2 signal (green), 2 device active (yellow), 2 protection (red)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển (mặt sau)",
+        "en": "Controls (rear panel)"
+      },
+      "value": {
+        "vi": "Gain 29/32/35/38 dB",
+        "en": "Gain 29/32/35/38 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "88 × 483 × 400 mm",
+        "en": "88 × 483 × 400 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "170 × 545 × 500 mm",
+        "en": "170 × 545 × 500 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "21,00 kg",
+        "en": "21.00 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "22,80 kg",
+        "en": "22.80 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound DCP200:2 chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound DCP200:2 chính hãng: công suất 2000W×2 @8Ω, 3500W×2 @4Ω. Phù hợp nhà hát, hội trường, giải trí cao cấp. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound dcp200:2",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-dcp200-2",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20DCP200%3A2/cuc-day-cong-suat-agasound-dcp200-2.webp"
+    },
+    "en": {
+      "title": "Agasound DCP200:2 Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound DCP200:2 Power Amplifier: power 2000W×2 @8Ω, 3500W×2 @4Ω. View specifications and request a quote.",
+      "focusKeyword": "agasound dcp200:2 power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-dcp200-2-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20DCP200%3A2/cuc-day-cong-suat-agasound-dcp200-2.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DCP200:2 thuộc dòng DCP, cục đẩy kỹ thuật số hiệu suất cao dành cho lắp cố định tại nhà hát, trung tâm biểu diễn nghệ thuật và các mô hình giải trí cao cấp.",
+        "en": "DCP200:2 belongs to the DCP Series of high-efficiency digital amplifiers for fixed installation in theaters, performing arts centers and premium..."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "DCP200:2",
+  "contentSource": "https://en.agasound.com/products-detail/dcp2002.html",
+  "source": "https://en.agasound.com/products-detail/dcp2002.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 2000W×2 @8Ω, 3500W×2 @4Ω",
+      "Cục đẩy số Class D cho nhà hát, trung tâm biểu diễn, giải trí cao cấp",
+      "Hiệu suất chuyển đổi trên 90% theo công bố của hãng",
+      "Cổng ra Speakon Neutrik"
+    ],
+    "en": [
+      "Power 2000W×2 @8Ω, 3500W×2 @4Ω",
+      "Digital Class D amplifier for theaters, performing arts centers and premium venues",
+      "Power conversion efficiency above 90% (manufacturer data)",
+      "Neutrik Speakon outputs"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "2000W×2"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "3500W×2"
+      },
+      {
+        "label": "Công suất bridge @8Ω",
+        "value": "4200W"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": ">100dBA"
+      },
+      {
+        "label": "Độ lợi điện áp (8Ω)",
+        "value": "32dB"
+      },
+      {
+        "label": "Mạch khuếch đại",
+        "value": "Class D"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20 Hz-20kHz (+/- 0,05 dB)"
+      },
+      {
+        "label": "Hệ số damping",
+        "value": ">4000"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "88mm×483mm×400mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "21 kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "2000W×2"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "3500W×2"
+      },
+      {
+        "label": "Bridge mode @8Ω",
+        "value": "4200W"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": ">100dBA"
+      },
+      {
+        "label": "Voltage gain (8Ω)",
+        "value": "32dB"
+      },
+      {
+        "label": "Output circuit",
+        "value": "Class D"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20 Hz-20kHz (+/- 0.05 dB)"
+      },
+      {
+        "label": "Damping factor",
+        "value": ">4000"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "88mm×483mm×400mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "21 kg"
+      }
+    ]
+  }
+}

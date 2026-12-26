@@ -1,0 +1,302 @@
+{
+  "slug": "bo-xu-ly-ma-tran-agasound-dp-88s",
+  "enSlug": "agasound-dp-88s-matrix-audio-processor",
+  "published": true,
+  "order": 98,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "xu-ly-ma-tran",
+  "enSeries": "matrix-processors",
+  "seriesName": {
+    "vi": "Bộ xử lý ma trận",
+    "en": "Matrix Audio Processors"
+  },
+  "model": "DP-88S",
+  "name": {
+    "vi": "Bộ xử lý ma trận Agasound DP-88S",
+    "en": "Agasound DP-88S Matrix Audio Processor"
+  },
+  "type": {
+    "en": "Matrix Audio Processor"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-ma-tran-agasound-dp-88s",
+    "en": "/en/products/signal-processing/matrix-processors/agasound-dp-88s-matrix-audio-processor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-ma-tran-agasound-dp-88s",
+    "en": "/en/products/signal-processing/matrix-processors/agasound-dp-88s-matrix-audio-processor"
+  },
+  "productSeries": {
+    "slug": "dp-matrix-series",
+    "name": "DP Matrix Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-88S/bo-xu-ly-ma-tran-agasound-dp-88s.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-88S/bo-xu-ly-ma-tran-agasound-dp-88s-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-88S/bo-xu-ly-ma-tran-agasound-dp-88s-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-88S/bo-xu-ly-ma-tran-agasound-dp-88s.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ xử lý ma trận Agasound DP-88S chính hãng",
+        "en": "Genuine Agasound DP-88S Matrix Audio Processor"
+      },
+      "title": {
+        "vi": "Bộ xử lý ma trận Agasound DP-88S",
+        "en": "Agasound DP-88S Matrix Audio Processor"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound matrix audio processor for auditoriums, meeting rooms and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DP-88S là bộ xử lý ma trận âm thanh 8 vào 8 ra cân bằng (cổng Phoenix). Máy có card âm thanh USB tích hợp để thu âm, truyền trực tiếp và họp trực tuyến; các khối xử lý gồm chống hú (AFC) tự tìm và triệt điểm hú ở từng kênh, khử tiếng vọng (AEC), khử ồn (ANS), tự động điều chỉnh độ lợi (AGC), trộn tự động và giảm nhạc khi có tiếng nói (ducker). Ma trận 12 x 9, lưu 16 preset, 8 cổng GPIO cấu hình được, liên động báo cháy. Chip xử lý kiến trúc ADI với DSP dấu phẩy động từ 40-bit. Máy điều khiển tập trung qua UDP, RS-232, RS-485 và quản lý được qua trình duyệt web, điện thoại, máy tính bảng, bảng phím hoặc màn hình cảm ứng.",
+    "en": "DP-88S is a 8-in/8-out balanced audio matrix processor (Phoenix connectors). A built-in USB sound card supports recording, streaming and online meetings, and processing includes per-channel adaptive feedback suppression (AFC), echo cancellation (AEC), noise suppression (ANS), automatic gain (AGC), auto-mixing and ducking. It offers a 12 x 9 matrix, 16 presets, 8 configurable GPIO ports and fire alarm linkage. The processor uses an ADI architecture with a floating-point DSP of 40-bit or more. Central control is via UDP, RS-232 and RS-485, with management from a web browser, phone, tablet, keypad or touch panel."
+  },
+  "features": [
+    {
+      "vi": "8 vào 8 ra",
+      "en": "8-in/8-out"
+    },
+    {
+      "vi": "AFC, AEC, ANS, AGC, trộn tự động",
+      "en": "AFC, AEC, ANS, AGC and auto-mixing"
+    },
+    {
+      "vi": "Card âm thanh USB cho họp trực tuyến",
+      "en": "USB sound card for online meetings"
+    },
+    {
+      "vi": "Ma trận 12 x 9, 8 GPIO, liên động báo cháy",
+      "en": "12 x 9 matrix, 8 GPIO, fire alarm linkage"
+    },
+    {
+      "vi": "Hợp hội trường, phòng họp, giảng đường",
+      "en": "For halls, meeting rooms and lecture halls"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ xử lý ma trận âm thanh",
+        "en": "Audio matrix processor"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kênh vào/ra analog",
+        "en": "Analog I/O"
+      },
+      "value": {
+        "vi": "8 vào, 8 ra cân bằng; cổng Phoenix",
+        "en": "8 balanced in, 8 balanced out; Phoenix connectors"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ma trận",
+        "en": "Matrix"
+      },
+      "value": {
+        "vi": "12×9",
+        "en": "12×9"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý",
+        "en": "Processing"
+      },
+      "value": {
+        "vi": "Vào: EQ 8 băng, AFC, AEC, ANS, AGC, trộn tự động; ra: phân tần, EQ 8 băng, delay, giới hạn",
+        "en": "In: 8-band PEQ, AFC, AEC, ANS, AGC, auto-mixer; out: crossover, 8-band PEQ, delay, limiter"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lấy mẫu",
+        "en": "Sampling rate"
+      },
+      "value": {
+        "vi": "48 kHz",
+        "en": "48 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải động",
+        "en": "Dynamic range"
+      },
+      "value": {
+        "vi": "113 dB (A/D), 115 dB (D/A)",
+        "en": "113 dB (A/D), 115 dB (D/A)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20 Hz-20 kHz (±0,2 dB)",
+        "en": "20 Hz-20 kHz (±0.2 dB)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức tối đa",
+        "en": "Maximum level"
+      },
+      "value": {
+        "vi": "+24 dBu",
+        "en": "+24 dBu"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài tổng",
+        "en": "THD"
+      },
+      "value": {
+        "vi": "< 0,003% @1 kHz, +4 dBu",
+        "en": "< 0.003% @1 kHz, +4 dBu"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ lợi vào",
+        "en": "Input gain"
+      },
+      "value": {
+        "vi": "0 / 10 / 20 / 30 / 40 / 43 dB",
+        "en": "0 / 10 / 20 / 30 / 40 / 43 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phantom",
+        "en": "Phantom power"
+      },
+      "value": {
+        "vi": "48 V",
+        "en": "48 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Preset",
+        "en": "Presets"
+      },
+      "value": {
+        "vi": "16",
+        "en": "16"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng điều khiển",
+        "en": "Control ports"
+      },
+      "value": {
+        "vi": "8 GPIO, RS-232/RS-485, 1 RJ45, 1 USB",
+        "en": "8 GPIO, RS-232/RS-485, 1 RJ45, 1 USB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "AC 110-240 V, 50/60 Hz",
+        "en": "AC 110-240 V, 50/60 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước",
+        "en": "Dimensions"
+      },
+      "value": {
+        "vi": "482 × 260 × 45 mm",
+        "en": "482 × 260 × 45 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "3 kg",
+        "en": "3 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ xử lý ma trận Agasound DP-88S chính hãng | Agasound",
+      "metaDescription": "Bộ xử lý ma trận Agasound DP-88S chính hãng: 8 ngõ vào micro/line, 8 ngõ ra cân bằng, sound card USB. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ xử lý ma trận agasound dp-88s",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-ma-tran-agasound-dp-88s",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-88S/bo-xu-ly-ma-tran-agasound-dp-88s.webp"
+    },
+    "en": {
+      "title": "Agasound DP-88S Matrix Audio Processor | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound DP-88S Matrix Audio Processor: 8 mic/line inputs, 8 balanced outputs, USB sound card. View specifications and request a quote.",
+      "focusKeyword": "agasound dp-88s matrix audio processor",
+      "canonicalPath": "/en/products/signal-processing/matrix-processors/agasound-dp-88s-matrix-audio-processor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-88S/bo-xu-ly-ma-tran-agasound-dp-88s.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DP-88S là bộ xử lý ma trận âm thanh 8 vào 8 ra cân bằng (cổng Phoenix). Máy có card âm thanh USB tích hợp để thu âm, truyền trực tiếp và họp trực tuyến...",
+        "en": "DP-88S is a 8-in/8-out balanced audio matrix processor (Phoenix connectors). A built-in USB sound card supports recording, streaming and online meetings..."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DP-88S",
+  "contentSource": "https://en.agasound.com/products-detail/dp-88s.html",
+  "source": "https://en.agasound.com/products-detail/dp-88s.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "8 ngõ vào micro/line, 8 ngõ ra cân bằng, sound card USB",
+      "Bộ xử lý âm thanh ma trận cho hội trường, phòng họp, hội nghị trực tuyến",
+      "Chống hú, khử vọng (AEC), giảm nhiễu, trộn tự động",
+      "Điều khiển qua phần mềm, RS232, mạng"
+    ],
+    "en": [
+      "8 mic/line inputs, 8 balanced outputs, USB sound card",
+      "Matrix audio processor for halls, meeting rooms and video conferencing",
+      "Feedback suppression, echo cancellation (AEC), noise reduction and automixing",
+      "Control via software, RS232 and network"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [],
+    "en": []
+  }
+}
