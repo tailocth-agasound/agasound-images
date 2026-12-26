@@ -20,8 +20,8 @@
   },
   "email": "info@lqs.vn",
   "website": {
-    "vi": "https://agasound.vn",
-    "en": "https://agasound.vn/en"
+    "vi": "https://agasound.com.vn",
+    "en": "https://agasound.com.vn/en"
   },
   "logo": {
     "src": "/images/logo-agasound.webp",
@@ -142,6 +142,10 @@
       },
       "mapQuery": "255 Lý Thường Kiệt Đồng Hới",
       "mapUrl": "",
+      "lat": null,
+      "lng": null,
+      "mapPlaceName": "",
+      "mapEmbed": "",
       "isHeadquarter": false
     },
     {
@@ -160,6 +164,10 @@
       },
       "mapQuery": "277 Lý Thường Kiệt Phú Thọ Hồ Chí Minh",
       "mapUrl": "",
+      "lat": null,
+      "lng": null,
+      "mapPlaceName": "",
+      "mapEmbed": "",
       "isHeadquarter": false
     }
   ],
