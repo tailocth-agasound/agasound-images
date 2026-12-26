@@ -1,0 +1,101 @@
+{
+  "updated": "2026-12-26",
+  "slug": "lien-he",
+  "seo": {
+    "vi": {
+      "title": "Liên hệ Agasound Việt Nam – Hotline & 4 Showroom",
+      "metaDescription": "Liên hệ Agasound Việt Nam (LQS Group) qua hotline 0922 232 232 hoặc ghé 4 showroom tại Hà Nội, Thanh Hóa, Quảng Trị và TP.HCM."
+    },
+    "en": {
+      "title": "Contact Agasound Vietnam – Hotline +84 862 565 595",
+      "metaDescription": "Contact Agasound Vietnam: hotline +84 862 565 595, Zalo and email. Showrooms in Hanoi, Thanh Hoa, Quang Tri and Ho Chi Minh City."
+    }
+  },
+  "eyebrow": {
+    "vi": "Nhà phân phối chính thức thương hiệu Agasound tại Việt Nam",
+    "en": "Official distributor of Agasound in Vietnam"
+  },
+  "h1": {
+    "vi": "Liên hệ Agasound Việt Nam",
+    "en": "Contact Agasound Vietnam"
+  },
+  "intro": {
+    "vi": "Kết nối trực tiếp với đội ngũ tư vấn dự án, phân phối đại lý và hỗ trợ kỹ thuật chính hãng của Công ty TNHH LQS Group (LQS Group).",
+    "en": "Connect directly with our project consulting, dealer distribution, and official technical support team at LQS GROUP COMPANY LIMITED (LQS Group)."
+  },
+  "banner": {
+    "desktop": "",
+    "mobile": "",
+    "alt": {
+      "vi": "",
+      "en": ""
+    }
+  },
+  "contactNeeds": {
+    "vi": [
+      "Nhận báo giá sản phẩm Agasound",
+      "Tư vấn thiết kế hệ thống dự án",
+      "Đăng ký hợp tác đại lý / nhà thầu",
+      "Bảo hành & hỗ trợ kỹ thuật",
+      "Yêu cầu catalogue & hồ sơ sản phẩm",
+      "Nhu cầu khác"
+    ],
+    "en": [
+      "Request an Agasound product quotation",
+      "Project audio system design consultation",
+      "Dealer & system integrator partnership",
+      "Warranty & technical support",
+      "Catalogue & product documentation request",
+      "Other inquiries"
+    ]
+  },
+  "warranty": {
+    "eyebrow": {
+      "vi": "Cam kết sau bán hàng",
+      "en": "After-sales commitment"
+    },
+    "heading": {
+      "vi": "Chính sách bảo hành và hậu mãi",
+      "en": "Warranty & After-Sales Policy"
+    },
+    "intro": {
+      "vi": "Mọi thiết bị Agasound (A+) do Công ty TNHH LQS Group phân phối đều được áp dụng quy trình bảo hành và hỗ trợ kỹ thuật rõ ràng, minh bạch trên toàn quốc.",
+      "en": "All Agasound (A+) equipment distributed by LQS GROUP COMPANY LIMITED follows transparent nationwide warranty and technical support procedures."
+    },
+    "points": [
+      {
+        "icon": "shield",
+        "title": {
+          "vi": "Bảo hành chính hãng đồng bộ",
+          "en": "Genuine Manufacturer Warranty"
+        },
+        "description": {
+          "vi": "Tất cả sản phẩm Agasound (A+) phân phối qua nhà phân phối chính thức tại Việt Nam được hưởng chế độ bảo hành theo đúng quy định của hãng cho từng dòng thiết bị.",
+          "en": "All genuine Agasound (A+) equipment distributed through our official Vietnam network is covered by standardized factory warranty terms for each product series."
+        }
+      },
+      {
+        "icon": "wrench",
+        "title": {
+          "vi": "Tiếp nhận và xử lý tập trung",
+          "en": "Centralized Technical Service"
+        },
+        "description": {
+          "vi": "Trung tâm kỹ thuật của nhà phân phối trực tiếp kiểm tra, bảo dưỡng và thay thế linh kiện đồng bộ giúp công trình duy trì chất lượng vận hành ổn định.",
+          "en": "Our technical service center handles inspection, servicing, and genuine component replacement directly to keep installed venues operating reliably."
+        }
+      },
+      {
+        "icon": "headphones",
+        "title": {
+          "vi": "Đồng hành trọn vòng đời dự án",
+          "en": "Full Project Lifecycle Support"
+        },
+        "description": {
+          "vi": "Hỗ trợ tư vấn vận hành, cân chỉnh lại hệ thống theo nhu cầu sử dụng thực tế và bảo trì định kỳ cho đại lý, nhà thầu và chủ đầu tư.",
+          "en": "Operational guidance, system recalibration, and scheduled maintenance support for dealers, contractors, and project owners nationwide."
+        }
+      }
+    ]
+  }
+}

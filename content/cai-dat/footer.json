@@ -1,0 +1,249 @@
+{
+  "wordmark": "AGASOUND",
+  "shortIntro": {
+    "vi": "Nhà phân phối chính thức thương hiệu Agasound tại Việt Nam",
+    "en": "Official distributor of Agasound in Vietnam"
+  },
+  "columns": {
+    "hotlineTitle": {
+      "vi": "Hotline",
+      "en": "Hotline"
+    },
+    "showroomsTitle": {
+      "vi": "Hệ thống showroom",
+      "en": "Showrooms"
+    },
+    "hoursTitle": {
+      "vi": "Giờ làm việc",
+      "en": "Business hours"
+    },
+    "ctaLabel": {
+      "vi": "Xem bản đồ & liên hệ",
+      "en": "View map & contact"
+    },
+    "ctaPath": {
+      "vi": "/lien-he",
+      "en": "/en/contact"
+    }
+  },
+  "productGroupsLabel": {
+    "vi": "Sản phẩm",
+    "en": "Products"
+  },
+  "productGroups": [
+    {
+      "order": 1,
+      "enabled": true,
+      "label": {
+        "vi": "Loa",
+        "en": "Speakers"
+      },
+      "path": {
+        "vi": "/san-pham/loa",
+        "en": "/en/products/speakers"
+      }
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "label": {
+        "vi": "Cục đẩy công suất",
+        "en": "Power Amplifiers"
+      },
+      "path": {
+        "vi": "/san-pham/cong-suat",
+        "en": "/en/products/amplifiers"
+      }
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "label": {
+        "vi": "Xử lý tín hiệu",
+        "en": "Signal Processing"
+      },
+      "path": {
+        "vi": "/san-pham/xu-ly-tin-hieu",
+        "en": "/en/products/signal-processing"
+      }
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "label": {
+        "vi": "Micro",
+        "en": "Microphones"
+      },
+      "path": {
+        "vi": "/san-pham/micro",
+        "en": "/en/products/microphones"
+      }
+    },
+    {
+      "order": 5,
+      "enabled": true,
+      "label": {
+        "vi": "Mixer",
+        "en": "Mixers"
+      },
+      "path": {
+        "vi": "/san-pham/mixer",
+        "en": "/en/products/mixers"
+      }
+    },
+    {
+      "order": 6,
+      "enabled": true,
+      "label": {
+        "vi": "Phụ kiện",
+        "en": "Accessories"
+      },
+      "path": {
+        "vi": "/san-pham/phu-kien",
+        "en": "/en/products/accessories"
+      }
+    }
+  ],
+  "quickLinks": [
+    {
+      "order": 1,
+      "enabled": true,
+      "label": {
+        "vi": "Giới thiệu",
+        "en": "About Us"
+      },
+      "path": {
+        "vi": "/gioi-thieu",
+        "en": "/en/about"
+      }
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "label": {
+        "vi": "Sản phẩm",
+        "en": "Products"
+      },
+      "path": {
+        "vi": "/san-pham",
+        "en": "/en/products"
+      }
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "label": {
+        "vi": "Bảng giá 2026",
+        "en": "2026 Price List"
+      },
+      "path": {
+        "vi": "/bang-gia",
+        "en": "/en/price-list"
+      }
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "label": {
+        "vi": "Giải pháp",
+        "en": "Solutions"
+      },
+      "path": {
+        "vi": "/giai-phap",
+        "en": "/en/solutions"
+      }
+    },
+    {
+      "order": 5,
+      "enabled": true,
+      "label": {
+        "vi": "Dự án",
+        "en": "Projects"
+      },
+      "path": {
+        "vi": "/du-an",
+        "en": "/en/projects"
+      }
+    },
+    {
+      "order": 6,
+      "enabled": true,
+      "label": {
+        "vi": "Tải về",
+        "en": "Downloads"
+      },
+      "path": {
+        "vi": "/tai-ve",
+        "en": "/en/downloads"
+      }
+    },
+    {
+      "order": 7,
+      "enabled": true,
+      "label": {
+        "vi": "Tin tức",
+        "en": "News"
+      },
+      "path": {
+        "vi": "/tin-tuc",
+        "en": "/en/news"
+      }
+    },
+    {
+      "order": 8,
+      "enabled": true,
+      "label": {
+        "vi": "Tài liệu",
+        "en": "Documents"
+      },
+      "path": {
+        "vi": "/tai-lieu",
+        "en": "/en/documents"
+      }
+    },
+    {
+      "order": 9,
+      "enabled": true,
+      "label": {
+        "vi": "Đại lý",
+        "en": "Dealers"
+      },
+      "path": {
+        "vi": "/dai-ly",
+        "en": "/en/dealers"
+      }
+    },
+    {
+      "order": 10,
+      "enabled": true,
+      "label": {
+        "vi": "Liên hệ",
+        "en": "Contact"
+      },
+      "path": {
+        "vi": "/lien-he",
+        "en": "/en/contact"
+      }
+    },
+    {
+      "order": 11,
+      "enabled": true,
+      "label": {
+        "vi": "Chính sách bảo mật",
+        "en": "Privacy Policy"
+      },
+      "path": {
+        "vi": "/chinh-sach-bao-mat",
+        "en": "/en/privacy-policy"
+      }
+    }
+  ],
+  "copyright": {
+    "vi": "© {year} Agasound Việt Nam – Công ty TNHH LQS Group. Bảo lưu mọi quyền.",
+    "en": "© {year} Agasound Vietnam – LQS GROUP COMPANY LIMITED. All rights reserved."
+  },
+  "rightNote": {
+    "vi": "agasound.vn — LQS Group",
+    "en": "agasound.vn — LQS Group"
+  }
+}

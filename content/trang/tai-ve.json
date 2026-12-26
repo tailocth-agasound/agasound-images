@@ -1,0 +1,89 @@
+{
+  "slug": "tai-ve",
+  "seo": {
+    "vi": {
+      "title": "Tải phần mềm điều khiển Agasound – DSP, vang số",
+      "metaDescription": "Tải phần mềm điều khiển chính hãng Agasound cho bộ xử lý tín hiệu DSP, vang số karaoke và bộ giải mã âm thanh trên Windows."
+    },
+    "en": {
+      "title": "Agasound Software Downloads",
+      "metaDescription": "Download official Agasound control software for DP series and MD-1000 processors and ADK series devices. Free downloads for Agasound customers and dealers."
+    }
+  },
+  "eyebrow": {
+    "vi": "Tải về",
+    "en": "Downloads"
+  },
+  "h1": {
+    "vi": "Tải phần mềm điều khiển Agasound",
+    "en": "Agasound Control Software Downloads"
+  },
+  "intro": {
+    "vi": "Phần mềm cân chỉnh DSP, vang số karaoke và bộ giải mã chính hãng Agasound (A+) cho máy tính Windows.",
+    "en": "Official Agasound (A+) software for DSP processors, digital karaoke processors and decoders on Windows PCs."
+  },
+  "banner": {
+    "desktop": "tai-ve/banner-tai-ve-phan-mem-agasound-1920w.webp",
+    "mobile": "tai-ve/banner-tai-ve-phan-mem-agasound-mobile-800w.webp",
+    "alt": {
+      "vi": "Nền công nghệ bánh răng và mạch điện tử, trang tải phần mềm điều khiển Agasound",
+      "en": "Gear and circuit technology background, Agasound control software downloads"
+    }
+  },
+  "tabs": {
+    "documents": {
+      "seo": {
+        "vi": {
+          "title": "Tải tài liệu kỹ thuật Agasound | Agasound Việt Nam",
+          "metaDescription": "Kho tài liệu hướng dẫn cài đặt, sơ đồ đấu nối và tài liệu kỹ thuật thiết bị âm thanh Agasound chính hãng đang được cập nhật."
+        },
+        "en": {
+          "title": "Technical Documents | Agasound Vietnam",
+          "metaDescription": "Access official Agasound technical manuals, wiring diagrams, installation guides and acoustic system documentation for Vietnam projects."
+        }
+      },
+      "h1": {
+        "vi": "Tải tài liệu kỹ thuật Agasound",
+        "en": "Agasound Technical Documents"
+      },
+      "lead": {
+        "vi": "Kho tài liệu hướng dẫn cài đặt, sơ đồ đấu nối và tài liệu kỹ thuật thiết bị âm thanh Agasound chính hãng.",
+        "en": "Official Agasound technical manuals, wiring diagrams and acoustic system documentation for Vietnam projects."
+      },
+      "emptyText": {
+        "vi": "Danh mục tài liệu hướng dẫn kỹ thuật đang được cập nhật. Quý khách có thể tải phần mềm điều khiển ở tab Phần mềm hoặc xem Catalogue tại trang Tài liệu.",
+        "en": "Technical manuals and wiring guides are currently being updated. You can download control software under the Software tab or view catalogues on the Documents page."
+      }
+    },
+    "other": {
+      "seo": {
+        "vi": {
+          "title": "Tài nguyên tải về khác | Agasound Việt Nam",
+          "metaDescription": "Tổng hợp các tiện ích hỗ trợ, preset cấu hình mẫu và tài nguyên kỹ thuật cho thiết bị âm thanh chuyên nghiệp Agasound chính hãng."
+        },
+        "en": {
+          "title": "Other Downloads | Agasound Vietnam",
+          "metaDescription": "Download additional utilities, sample DSP presets and technical resources supporting genuine Agasound professional audio equipment."
+        }
+      },
+      "h1": {
+        "vi": "Tài nguyên tải về khác Agasound",
+        "en": "Other Agasound Downloads"
+      },
+      "lead": {
+        "vi": "Tổng hợp các tiện ích hỗ trợ, preset cấu hình mẫu và tài nguyên kỹ thuật cho thiết bị âm thanh chuyên nghiệp Agasound.",
+        "en": "Additional utilities, sample DSP presets and technical resources supporting genuine Agasound professional audio systems."
+      },
+      "emptyText": {
+        "vi": "Các tài nguyên bổ sung và tệp tiện ích đang được cập nhật. Vui lòng quay lại sau hoặc liên hệ kỹ thuật để được gửi trực tiếp.",
+        "en": "Additional utilities and technical resources are currently being updated. Please check back later or contact our technical team directly."
+      }
+    }
+  },
+  "installGuide": {
+    "heading": {
+      "vi": "Hướng dẫn tải và cài đặt phần mềm",
+      "en": "Software Download & Installation Guide"
+    }
+  }
+}

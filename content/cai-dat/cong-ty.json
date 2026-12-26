@@ -1,0 +1,210 @@
+{
+  "brandName": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "legalName": {
+    "vi": "Công ty TNHH LQS Group",
+    "en": "LQS GROUP COMPANY LIMITED"
+  },
+  "shortName": "LQS Group",
+  "role": {
+    "vi": "Nhà phân phối chính thức thương hiệu Agasound tại Việt Nam",
+    "en": "Official distributor of Agasound in Vietnam"
+  },
+  "taxCode": "0110501432",
+  "taxNote": {
+    "vi": "",
+    "en": ""
+  },
+  "email": "info@lqs.vn",
+  "website": {
+    "vi": "https://agasound.vn",
+    "en": "https://agasound.vn/en"
+  },
+  "logo": {
+    "src": "/images/logo-agasound.webp",
+    "alt": {
+      "vi": "Logo Agasound (A+)",
+      "en": "Agasound (A+) Logo"
+    }
+  },
+  "hotlines": [
+    {
+      "label": {
+        "vi": "Tư vấn dự án",
+        "en": "Project consulting"
+      },
+      "phone": "0922232232",
+      "display": {
+        "vi": "0922 232 232",
+        "en": "+84 922 232 232"
+      },
+      "primary": true
+    },
+    {
+      "label": {
+        "vi": "Tư vấn dự án",
+        "en": "Project consulting"
+      },
+      "phone": "0862565595",
+      "display": {
+        "vi": "0862 565 595",
+        "en": "+84 862 565 595"
+      },
+      "primary": false
+    },
+    {
+      "label": {
+        "vi": "Tư vấn bán buôn, đại lý",
+        "en": "Wholesale & dealers"
+      },
+      "phone": "0987840960",
+      "display": {
+        "vi": "0987 840 960",
+        "en": "+84 987 840 960"
+      },
+      "primary": false
+    },
+    {
+      "label": {
+        "vi": "Hỗ trợ kỹ thuật và bảo hành",
+        "en": "Technical support & warranty"
+      },
+      "phone": "0962669191",
+      "display": {
+        "vi": "0962 669 191",
+        "en": "+84 962 669 191"
+      },
+      "primary": false
+    }
+  ],
+  "zalo": "0922232232",
+  "showrooms": [
+    {
+      "id": "ha-noi",
+      "region": {
+        "vi": "Miền Bắc",
+        "en": "Northern Vietnam"
+      },
+      "name": {
+        "vi": "Showroom Hà Nội (trụ sở chính)",
+        "en": "Hanoi Showroom (Head Office)"
+      },
+      "address": {
+        "vi": "Lô C08-19 KĐT Geleximco, Phường Dương Nội, TP. Hà Nội",
+        "en": "C08-19 Geleximco Urban Area, Duong Noi Ward, Hanoi, Vietnam"
+      },
+      "mapQuery": "Lô C08-19 KĐT Geleximco Phường Dương Nội Hà Nội",
+      "mapUrl": "https://maps.app.goo.gl/enwVP43xqESHDYmo6",
+      "lat": 20.9874511,
+      "lng": 105.7413472,
+      "mapPlaceName": "Dàn âm thanh Karaoke - Anh Tài Audio",
+      "mapEmbed": "https://maps.google.com/maps?q=20.9874511,105.7413472&z=17&hl=vi&output=embed",
+      "isHeadquarter": true
+    },
+    {
+      "id": "thanh-hoa",
+      "region": {
+        "vi": "Miền Bắc",
+        "en": "Northern Vietnam"
+      },
+      "name": {
+        "vi": "Showroom Thanh Hóa",
+        "en": "Thanh Hoa Showroom"
+      },
+      "address": {
+        "vi": "Lô 05, LK5-1 KĐT Đông Sơn mới, Đường Cao Sơn, TP. Thanh Hóa",
+        "en": "Lot 05, LK5-1 Dong Son New Urban Area, Cao Son Street, Thanh Hoa City, Vietnam"
+      },
+      "mapQuery": "LK5-1 KĐT Đông Sơn mới Cao Sơn Thanh Hóa",
+      "mapUrl": "https://maps.app.goo.gl/F6gUvckAzrtKJ9zf8",
+      "lat": 19.8044959,
+      "lng": 105.7543561,
+      "mapPlaceName": "Anh Tài Audio Cơ Sở 2 - âm thanh nhập khẩu cao cấp",
+      "mapEmbed": "https://maps.google.com/maps?q=19.8044959,105.7543561&z=17&hl=vi&output=embed",
+      "isHeadquarter": false
+    },
+    {
+      "id": "quang-tri",
+      "region": {
+        "vi": "Miền Trung",
+        "en": "Central Vietnam"
+      },
+      "name": {
+        "vi": "Showroom miền Trung",
+        "en": "Central Vietnam Showroom"
+      },
+      "address": {
+        "vi": "255 Lý Thường Kiệt, Phường Đồng Hới, Tỉnh Quảng Trị",
+        "en": "255 Ly Thuong Kiet Street, Dong Hoi Ward, Quang Tri Province, Vietnam"
+      },
+      "mapQuery": "255 Lý Thường Kiệt Đồng Hới",
+      "mapUrl": "",
+      "isHeadquarter": false
+    },
+    {
+      "id": "ho-chi-minh",
+      "region": {
+        "vi": "Miền Nam",
+        "en": "Southern Vietnam"
+      },
+      "name": {
+        "vi": "Showroom TP. Hồ Chí Minh",
+        "en": "Ho Chi Minh City Showroom"
+      },
+      "address": {
+        "vi": "277 Lý Thường Kiệt, Phường Phú Thọ, TP. Hồ Chí Minh",
+        "en": "277 Ly Thuong Kiet Street, Phu Tho Ward, Ho Chi Minh City, Vietnam"
+      },
+      "mapQuery": "277 Lý Thường Kiệt Phú Thọ Hồ Chí Minh",
+      "mapUrl": "",
+      "isHeadquarter": false
+    }
+  ],
+  "openingHours": [
+    {
+      "days": {
+        "vi": "Thứ Hai - Thứ Bảy",
+        "en": "Monday - Saturday"
+      },
+      "open": {
+        "vi": "08:00",
+        "en": "08:00"
+      },
+      "close": "18:00",
+      "schema": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "days": {
+        "vi": "Chủ Nhật",
+        "en": "Sunday"
+      },
+      "open": {
+        "vi": "Nghỉ",
+        "en": "Closed"
+      },
+      "close": "",
+      "schema": [
+        "Sunday"
+      ]
+    }
+  ],
+  "hoursNote": {
+    "vi": "Ngoài giờ làm việc, quý khách vui lòng gọi hotline hoặc nhắn Zalo để được hỗ trợ.",
+    "en": "Outside business hours, please call our hotline or message us on Zalo."
+  },
+  "socialLinks": {
+    "facebook": "",
+    "youtube": "",
+    "tiktok": "",
+    "zaloOa": ""
+  }
+}

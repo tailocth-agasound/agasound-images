@@ -10,6 +10,8 @@ Thư mục `content/` là nguồn dữ liệu gốc duy nhất cho website **aga
 - `content/quy-trinh/<slug>.json` — Quy trình triển khai 5 bước
 - `content/phan-mem/<slug>.json` — Phần mềm điều khiển tải về
 - `content/banner/<id>.json` — Banner trang chủ & trang con
+- `content/cai-dat/*.json` — Cấu hình toàn trang: thông tin công ty (`cong-ty.json`), menu (`menu.json`), chân trang (`footer.json`), nút và nhãn giao diện (`nut-va-nhan.json`)
+- `content/trang/*.json` — Nội dung & SEO cho các trang chính: `trang-chu.json`, `gioi-thieu.json`, `lien-he.json`, `tai-ve.json`, `giai-phap.json`, `du-an.json`, `tin-tuc.json`, `san-pham.json`
 
 ## Quy tắc chỉnh sửa
 

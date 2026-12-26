@@ -1,0 +1,38 @@
+{
+  "updated": "2026-12-26",
+  "slug": "tin-tuc",
+  "seo": {
+    "vi": {
+      "title": "Tin tức Agasound – Sự kiện, triển lãm & sản phẩm",
+      "metaDescription": "Cập nhật tin tức, sự kiện, triển lãm và ấn phẩm truyền thông của thương hiệu âm thanh Agasound (A+) và các thương hiệu đối tác Outline, Kling & Freitag."
+    },
+    "en": {
+      "title": "Agasound News – Events, Exhibitions, New Products",
+      "metaDescription": "The latest news, events, exhibitions and media publications from the Agasound (A+) professional audio brand and its partners Outline and Kling & Freitag."
+    }
+  },
+  "eyebrow": {
+    "vi": "Tin tức",
+    "en": "News"
+  },
+  "h1": {
+    "vi": "Tin tức Agasound",
+    "en": "Agasound News"
+  },
+  "bannerLead": {
+    "vi": "Tin tức, sự kiện và kiến thức âm thanh mới nhất từ Agasound.",
+    "en": "The latest news, events and audio knowledge from Agasound."
+  },
+  "intro": {
+    "vi": "Cập nhật chính thức từ Agasound (A+): sự kiện triển lãm âm thanh chuyên nghiệp, giải thưởng ngành, ra mắt thiết bị mới và các ấn phẩm truyền thông chuyên ngành.",
+    "en": "Official updates from Agasound (A+): international pro-audio exhibitions, industry awards, new product launches, and trade media publications."
+  },
+  "banner": {
+    "desktop": "banner/banner-tin-tuc-su-kien-agasound-1920w.webp",
+    "mobile": "banner/banner-tin-tuc-su-kien-agasound-mobile-800w.webp",
+    "alt": {
+      "vi": "Quả địa cầu phát sáng cùng màn hình tin tức, sự kiện và hội nghị",
+      "en": "Glowing globe with news, events and conference screens"
+    }
+  }
+}

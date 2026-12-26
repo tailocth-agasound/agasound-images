@@ -1,0 +1,51 @@
+{
+  "slug": "giai-phap",
+  "seo": {
+    "vi": {
+      "title": "Giải pháp âm thanh tích hợp | Agasound Việt Nam",
+      "metaDescription": "Giải pháp âm thanh Agasound cho karaoke kinh doanh, karaoke gia đình, hội trường, nhà hàng tiệc cưới, bar & cafe và phòng họp. Khảo sát miễn phí."
+    },
+    "en": {
+      "title": "Sound Solutions for Karaoke, Halls & Venues | Agasound",
+      "metaDescription": "Agasound sound solutions for commercial and home karaoke, auditoriums, restaurants and wedding venues, bars and cafes, and meeting rooms in Vietnam."
+    }
+  },
+  "eyebrow": {
+    "vi": "6 lĩnh vực ứng dụng trọng tâm",
+    "en": "6 core application sectors"
+  },
+  "h1": {
+    "vi": "Giải pháp âm thanh Agasound theo từng loại công trình",
+    "en": "Agasound Sound Solutions"
+  },
+  "intro": {
+    "vi": "Chọn lĩnh vực công trình để xem phân tích vấn đề thực tế, cấu hình gợi ý theo quy mô nhỏ, vừa, lớn, quy trình triển khai 5 bước và đăng ký khảo sát miễn phí.",
+    "en": "Select an application sector to explore acoustic challenges, suggested small, medium and large configurations, our 5-step delivery process and free site survey booking."
+  },
+  "banner": {
+    "desktop": "",
+    "mobile": "",
+    "alt": {
+      "vi": "",
+      "en": ""
+    }
+  },
+  "sections": {
+    "cardCtaLabel": {
+      "vi": "Xem chi tiết",
+      "en": "View Suggested Configuration"
+    },
+    "processEyebrow": {
+      "vi": "Đồng hành trọn vòng đời",
+      "en": "End-to-end project delivery"
+    },
+    "faqEyebrow": {
+      "vi": "Câu hỏi thường gặp",
+      "en": "Frequently Asked Questions"
+    },
+    "faqHeading": {
+      "vi": "Giải đáp chung về tư vấn và triển khai giải pháp",
+      "en": "General FAQs on Audio Consulting & System Delivery"
+    }
+  }
+}
