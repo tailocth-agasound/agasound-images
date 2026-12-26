@@ -1,112 +1,112 @@
 {
- "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
- "updated": "2026-12-19",
- "section": {
-  "h2": "Quy trình triển khai 5 bước",
-  "id": "quy-trinh-trien-khai",
-  "intro": "Quy trình triển khai hệ thống âm thanh của Agasound Việt Nam gồm 5 bước, từ khảo sát công trình đến bảo hành, bảo trì dài hạn."
- },
- "steps": [
-  {
-   "step": 1,
-   "number": "01",
-   "slug": "khao-sat",
-   "title": "Khảo sát",
-   "description": "Đo đạc mặt bằng, đánh giá vật liệu tiêu âm, chiều cao trần và mục đích khai thác thực tế.",
-   "image": {
-    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-800w.webp",
-    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-800w.webp 800w",
-    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
-    "width": 800,
-    "height": 600,
-    "alt": "Kỹ thuật viên khảo sát, ghi nhận không gian phòng nghe trước khi lắp đặt hệ thống âm thanh",
-    "title": "Bước 1: Khảo sát - Quy trình triển khai hệ thống âm thanh Agasound",
-    "fileSizeKB": {
-     "480w": 29,
-     "800w": 65
-    }
-   }
+  "imageBase": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/",
+  "updated": "2026-12-26",
+  "section": {
+    "h2": "Quy trình triển khai 5 bước",
+    "id": "quy-trinh-trien-khai",
+    "intro": "Quy trình triển khai hệ thống âm thanh của Agasound Việt Nam gồm 5 bước, từ khảo sát công trình đến bảo hành, bảo trì dài hạn."
   },
-  {
-   "step": 2,
-   "number": "02",
-   "slug": "thiet-ke",
-   "title": "Thiết kế",
-   "description": "Lập phương án bố trí loa, tủ thiết bị đồng bộ và dự toán cấu hình tối ưu theo từng quy mô.",
-   "image": {
-    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-800w.webp",
-    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-800w.webp 800w",
-    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
-    "width": 800,
-    "height": 600,
-    "alt": "Kỹ sư âm thanh thiết kế phương án bố trí loa và cấu hình thiết bị trên máy tính",
-    "title": "Bước 2: Thiết kế - Quy trình triển khai hệ thống âm thanh Agasound",
-    "fileSizeKB": {
-     "480w": 40,
-     "800w": 87
+  "steps": [
+    {
+      "step": 1,
+      "number": "01",
+      "slug": "khao-sat",
+      "title": "Khảo sát",
+      "description": "Đo đạc mặt bằng, đánh giá vật liệu tiêu âm, chiều cao trần và mục đích khai thác thực tế.",
+      "image": {
+        "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-800w.webp",
+        "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-1-khao-sat-800w.webp 800w",
+        "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+        "width": 800,
+        "height": 600,
+        "alt": "Kỹ thuật viên khảo sát, ghi nhận không gian phòng nghe trước khi lắp đặt hệ thống âm thanh",
+        "title": "Bước 1: Khảo sát - Quy trình triển khai hệ thống âm thanh Agasound",
+        "fileSizeKB": {
+          "480w": 29,
+          "800w": 65
+        }
+      }
+    },
+    {
+      "step": 2,
+      "number": "02",
+      "slug": "thiet-ke",
+      "title": "Thiết kế",
+      "description": "Lập phương án bố trí loa, tủ thiết bị đồng bộ và dự toán cấu hình tối ưu theo từng quy mô.",
+      "image": {
+        "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-800w.webp",
+        "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-2-thiet-ke-800w.webp 800w",
+        "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+        "width": 800,
+        "height": 600,
+        "alt": "Kỹ sư âm thanh thiết kế phương án bố trí loa và cấu hình thiết bị trên máy tính",
+        "title": "Bước 2: Thiết kế - Quy trình triển khai hệ thống âm thanh Agasound",
+        "fileSizeKB": {
+          "480w": 40,
+          "800w": 87
+        }
+      }
+    },
+    {
+      "step": 3,
+      "number": "03",
+      "slug": "bao-gia",
+      "title": "Báo giá",
+      "description": "Gửi bảng báo giá thiết bị chính hãng, tiến độ cung ứng và điều khoản bảo hành minh bạch.",
+      "image": {
+        "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-800w.webp",
+        "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-800w.webp 800w",
+        "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+        "width": 800,
+        "height": 600,
+        "alt": "Tư vấn viên Agasound giới thiệu catalogue và báo giá thiết bị âm thanh chính hãng cho khách hàng",
+        "title": "Bước 3: Báo giá - Quy trình triển khai hệ thống âm thanh Agasound",
+        "fileSizeKB": {
+          "480w": 35,
+          "800w": 71
+        }
+      }
+    },
+    {
+      "step": 4,
+      "number": "04",
+      "slug": "lap-dat-can-chinh",
+      "title": "Lắp đặt & cân chỉnh",
+      "description": "Thi công chuẩn an toàn cơ khí, đấu nối gọn gàng và cân chỉnh trực tiếp tại không gian công trình.",
+      "image": {
+        "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-800w.webp",
+        "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-800w.webp 800w",
+        "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+        "width": 800,
+        "height": 600,
+        "alt": "Hệ thống loa line array được treo lắp an toàn trên khung giàn và cân chỉnh tại công trình",
+        "title": "Bước 4: Lắp đặt & cân chỉnh - Quy trình triển khai hệ thống âm thanh Agasound",
+        "fileSizeKB": {
+          "480w": 41,
+          "800w": 91
+        }
+      }
+    },
+    {
+      "step": 5,
+      "number": "05",
+      "slug": "bao-hanh-bao-tri",
+      "title": "Bảo hành, bảo trì",
+      "description": "Hướng dẫn vận hành chi tiết, hỗ trợ kỹ thuật nhanh và kiểm tra bảo dưỡng định kỳ dài hạn.",
+      "image": {
+        "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-800w.webp",
+        "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-800w.webp 800w",
+        "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+        "width": 800,
+        "height": 600,
+        "alt": "Kỹ thuật viên Agasound kiểm tra thông số loa, hỗ trợ kỹ thuật bảo hành và bảo trì hệ thống âm thanh",
+        "title": "Bước 5: Bảo hành, bảo trì - Quy trình triển khai hệ thống âm thanh Agasound",
+        "fileSizeKB": {
+          "480w": 30,
+          "800w": 62
+        }
+      }
     }
-   }
-  },
-  {
-   "step": 3,
-   "number": "03",
-   "slug": "bao-gia",
-   "title": "Báo giá",
-   "description": "Gửi bảng báo giá thiết bị chính hãng, tiến độ cung ứng và điều khoản bảo hành minh bạch.",
-   "image": {
-    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-800w.webp",
-    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-3-bao-gia-800w.webp 800w",
-    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
-    "width": 800,
-    "height": 600,
-    "alt": "Tư vấn viên Agasound giới thiệu catalogue và báo giá thiết bị âm thanh chính hãng cho khách hàng",
-    "title": "Bước 3: Báo giá - Quy trình triển khai hệ thống âm thanh Agasound",
-    "fileSizeKB": {
-     "480w": 35,
-     "800w": 71
-    }
-   }
-  },
-  {
-   "step": 4,
-   "number": "04",
-   "slug": "lap-dat-can-chinh",
-   "title": "Lắp đặt & cân chỉnh",
-   "description": "Thi công chuẩn an toàn cơ khí, đấu nối gọn gàng và cân chỉnh trực tiếp tại không gian công trình.",
-   "image": {
-    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-800w.webp",
-    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-800w.webp 800w",
-    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
-    "width": 800,
-    "height": 600,
-    "alt": "Hệ thống loa line array được treo lắp an toàn trên khung giàn và cân chỉnh tại công trình",
-    "title": "Bước 4: Lắp đặt & cân chỉnh - Quy trình triển khai hệ thống âm thanh Agasound",
-    "fileSizeKB": {
-     "480w": 41,
-     "800w": 91
-    }
-   }
-  },
-  {
-   "step": 5,
-   "number": "05",
-   "slug": "bao-hanh-bao-tri",
-   "title": "Bảo hành, bảo trì",
-   "description": "Hướng dẫn vận hành chi tiết, hỗ trợ kỹ thuật nhanh và kiểm tra bảo dưỡng định kỳ dài hạn.",
-   "image": {
-    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-800w.webp",
-    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-5-bao-hanh-bao-tri-800w.webp 800w",
-    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
-    "width": 800,
-    "height": 600,
-    "alt": "Kỹ thuật viên Agasound kiểm tra thông số loa, hỗ trợ kỹ thuật bảo hành và bảo trì hệ thống âm thanh",
-    "title": "Bước 5: Bảo hành, bảo trì - Quy trình triển khai hệ thống âm thanh Agasound",
-    "fileSizeKB": {
-     "480w": 30,
-     "800w": 62
-    }
-   }
-  }
- ],
- "note": "Ảnh minh hoạ lấy từ thư viện ảnh sự kiện và công trình của Agasound."
+  ],
+  "note": "Ảnh minh hoạ lấy từ thư viện ảnh sự kiện và công trình của Agasound."
 }

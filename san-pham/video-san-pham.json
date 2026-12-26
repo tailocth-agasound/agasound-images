@@ -1,14 +1,17 @@
 {
- "updated": "2026-12-23",
- "huongDan": "Moi san pham mot muc theo slug. youtubeId la ma video YouTube (phan sau v= hoac sau youtu.be/). Co the them nhieu video cho mot san pham.",
- "videos": {
-  "_vi-du-loa-line-array-agasound-dline-g10": [
-   {
-    "youtubeId": "MA_VIDEO_YOUTUBE",
-    "title": {"vi": "Giới thiệu loa line array Agasound Dline-G10", "en": "Agasound Dline-G10 line array speaker overview"},
-    "uploadDate": "2026-12-23",
-    "durationIso": null
-   }
-  ]
- }
+  "updated": "2026-12-26",
+  "huongDan": "Moi san pham mot muc theo slug. youtubeId la ma video YouTube (phan sau v= hoac sau youtu.be/). Co the them nhieu video cho mot san pham.",
+  "videos": {
+    "_vi-du-loa-line-array-agasound-dline-g10": [
+      {
+        "youtubeId": "MA_VIDEO_YOUTUBE",
+        "title": {
+          "vi": "Giới thiệu loa line array Agasound Dline-G10",
+          "en": "Agasound Dline-G10 line array speaker overview"
+        },
+        "uploadDate": "2026-12-23",
+        "durationIso": null
+      }
+    ]
+  }
 }

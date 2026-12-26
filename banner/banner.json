@@ -1,403 +1,403 @@
 {
- "updated": "2026-12-23",
- "homeSlider": {
-  "interval": 5000,
-  "slides": [
-   {
-    "desktop": {
-     "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1920w.webp",
-     "srcset": [
+  "updated": "2026-12-26",
+  "homeSlider": {
+    "interval": 5000,
+    "slides": [
       {
-       "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-768w.webp",
-       "width": 768
+        "desktop": {
+          "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1920w.webp",
+          "srcset": [
+            {
+              "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-768w.webp",
+              "width": 768
+            },
+            {
+              "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1280w.webp",
+              "width": 1280
+            },
+            {
+              "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1920w.webp",
+              "width": 1920
+            }
+          ],
+          "width": 1920,
+          "height": 880
+        },
+        "mobile": {
+          "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-720w.webp",
+          "srcset": [
+            {
+              "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-480w.webp",
+              "width": 480
+            },
+            {
+              "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-720w.webp",
+              "width": 720
+            }
+          ],
+          "width": 720,
+          "height": 900
+        },
+        "alt": {
+          "vi": "Loa line array Agasound kết hợp xử lý tín hiệu số DSP",
+          "en": "Agasound line array speaker with DSP digital signal processing"
+        },
+        "text": {
+          "vi": {
+            "eyebrow": "Đổi mới công nghệ",
+            "title": "Âm thanh chuyên nghiệp Agasound (A+)",
+            "lead": "Hệ thống loa line array, cục đẩy và xử lý tín hiệu số chính hãng, phân phối tại Việt Nam.",
+            "cta": {
+              "label": "Xem sản phẩm",
+              "href": "/san-pham"
+            }
+          },
+          "en": {
+            "eyebrow": "Technological innovation",
+            "title": "Agasound (A+) Professional Audio",
+            "lead": "Genuine line array speakers, power amplifiers and digital signal processors, distributed in Vietnam.",
+            "cta": {
+              "label": "View products",
+              "href": "/en/products"
+            }
+          }
+        }
       },
       {
-       "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1280w.webp",
-       "width": 1280
+        "desktop": {
+          "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1920w.webp",
+          "srcset": [
+            {
+              "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-768w.webp",
+              "width": 768
+            },
+            {
+              "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1280w.webp",
+              "width": 1280
+            },
+            {
+              "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1920w.webp",
+              "width": 1920
+            }
+          ],
+          "width": 1920,
+          "height": 880
+        },
+        "mobile": {
+          "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-720w.webp",
+          "srcset": [
+            {
+              "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-480w.webp",
+              "width": 480
+            },
+            {
+              "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-720w.webp",
+              "width": 720
+            }
+          ],
+          "width": 720,
+          "height": 900
+        },
+        "alt": {
+          "vi": "Sân khấu biểu diễn lớn với hệ thống âm thanh và ánh sáng chuyên nghiệp",
+          "en": "Large concert stage with professional sound and lighting systems"
+        },
+        "text": {
+          "vi": {
+            "eyebrow": "Giải pháp sân khấu",
+            "title": "Âm thanh mạnh mẽ cho mọi sân khấu",
+            "lead": "Giải pháp âm thanh cho sự kiện, hội trường, bar, karaoke và tiệc cưới.",
+            "cta": {
+              "label": "Xem giải pháp",
+              "href": "/giai-phap"
+            }
+          },
+          "en": {
+            "eyebrow": "Stage solutions",
+            "title": "Powerful Sound for Every Stage",
+            "lead": "Sound solutions for events, auditoriums, bars, karaoke and wedding venues.",
+            "cta": {
+              "label": "View solutions",
+              "href": "/en/solutions"
+            }
+          }
+        }
       },
       {
-       "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-1920w.webp",
-       "width": 1920
-      }
-     ],
-     "width": 1920,
-     "height": 880
-    },
-    "mobile": {
-     "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-720w.webp",
-     "srcset": [
-      {
-       "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-480w.webp",
-       "width": 480
+        "desktop": {
+          "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1920w.webp",
+          "srcset": [
+            {
+              "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-768w.webp",
+              "width": 768
+            },
+            {
+              "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1280w.webp",
+              "width": 1280
+            },
+            {
+              "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1920w.webp",
+              "width": 1920
+            }
+          ],
+          "width": 1920,
+          "height": 880
+        },
+        "mobile": {
+          "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-720w.webp",
+          "srcset": [
+            {
+              "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-480w.webp",
+              "width": 480
+            },
+            {
+              "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-720w.webp",
+              "width": 720
+            }
+          ],
+          "width": 720,
+          "height": 900
+        },
+        "alt": {
+          "vi": "Thợ lành nghề chế tác thùng loa gỗ thủ công",
+          "en": "Skilled craftsmen building wooden speaker cabinets by hand"
+        },
+        "text": {
+          "vi": {
+            "eyebrow": "Chú trọng chi tiết",
+            "title": "Chất lượng từ từng chi tiết",
+            "lead": "Mỗi thùng loa được chế tác và kiểm soát chất lượng tỉ mỉ trước khi xuất xưởng.",
+            "cta": {
+              "label": "Về Agasound",
+              "href": "/gioi-thieu"
+            }
+          },
+          "en": {
+            "eyebrow": "Thinking details",
+            "title": "Quality in Every Detail",
+            "lead": "Every speaker cabinet is carefully crafted and quality-checked before leaving the factory.",
+            "cta": {
+              "label": "About Agasound",
+              "href": "/en/about"
+            }
+          }
+        }
       },
       {
-       "src": "banner/banner-trang-chu-loa-line-array-dsp-agasound-mobile-720w.webp",
-       "width": 720
+        "desktop": {
+          "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1920w.webp",
+          "srcset": [
+            {
+              "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-768w.webp",
+              "width": 768
+            },
+            {
+              "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1280w.webp",
+              "width": 1280
+            },
+            {
+              "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1920w.webp",
+              "width": 1920
+            }
+          ],
+          "width": 1920,
+          "height": 880
+        },
+        "mobile": {
+          "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-720w.webp",
+          "srcset": [
+            {
+              "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-480w.webp",
+              "width": 480
+            },
+            {
+              "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-720w.webp",
+              "width": 720
+            }
+          ],
+          "width": 720,
+          "height": 900
+        },
+        "alt": {
+          "vi": "Nhóm leo núi tiến lên đỉnh núi tuyết lúc bình minh",
+          "en": "Climbers ascending a snowy mountain peak at sunrise"
+        },
+        "text": {
+          "vi": {
+            "eyebrow": "Định hướng chất lượng",
+            "title": "Vươn tới đỉnh cao âm thanh",
+            "lead": "Nhà phân phối Agasound tại Việt Nam, showroom Hà Nội, Thanh Hóa, Quảng Trị và TP.HCM.",
+            "cta": {
+              "label": "Liên hệ tư vấn",
+              "href": "/lien-he"
+            }
+          },
+          "en": {
+            "eyebrow": "Quality orientation",
+            "title": "Reaching New Heights in Sound",
+            "lead": "Agasound distributor in Vietnam with showrooms in Hanoi, Thanh Hoa, Quang Tri and Ho Chi Minh City.",
+            "cta": {
+              "label": "Contact us",
+              "href": "/en/contact"
+            }
+          }
+        }
       }
-     ],
-     "width": 720,
-     "height": 900
-    },
-    "alt": {
-     "vi": "Loa line array Agasound kết hợp xử lý tín hiệu số DSP",
-     "en": "Agasound line array speaker with DSP digital signal processing"
-    },
-    "text": {
-     "vi": {
-      "eyebrow": "Đổi mới công nghệ",
-      "title": "Âm thanh chuyên nghiệp Agasound (A+)",
-      "lead": "Hệ thống loa line array, cục đẩy và xử lý tín hiệu số chính hãng, phân phối tại Việt Nam.",
-      "cta": {
-       "label": "Xem sản phẩm",
-       "href": "/san-pham"
-      }
-     },
-     "en": {
-      "eyebrow": "Technological innovation",
-      "title": "Agasound (A+) Professional Audio",
-      "lead": "Genuine line array speakers, power amplifiers and digital signal processors, distributed in Vietnam.",
-      "cta": {
-       "label": "View products",
-       "href": "/en/products"
-      }
-     }
-    }
-   },
-   {
-    "desktop": {
-     "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1920w.webp",
-     "srcset": [
-      {
-       "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-768w.webp",
-       "width": 768
-      },
-      {
-       "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1280w.webp",
-       "width": 1280
-      },
-      {
-       "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1920w.webp",
-       "width": 1920
-      }
-     ],
-     "width": 1920,
-     "height": 880
-    },
-    "mobile": {
-     "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-720w.webp",
-     "srcset": [
-      {
-       "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-480w.webp",
-       "width": 480
-      },
-      {
-       "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-720w.webp",
-       "width": 720
-      }
-     ],
-     "width": 720,
-     "height": 900
-    },
-    "alt": {
-     "vi": "Sân khấu biểu diễn lớn với hệ thống âm thanh và ánh sáng chuyên nghiệp",
-     "en": "Large concert stage with professional sound and lighting systems"
-    },
-    "text": {
-     "vi": {
-      "eyebrow": "Giải pháp sân khấu",
-      "title": "Âm thanh mạnh mẽ cho mọi sân khấu",
-      "lead": "Giải pháp âm thanh cho sự kiện, hội trường, bar, karaoke và tiệc cưới.",
-      "cta": {
-       "label": "Xem giải pháp",
-       "href": "/giai-phap"
-      }
-     },
-     "en": {
-      "eyebrow": "Stage solutions",
-      "title": "Powerful Sound for Every Stage",
-      "lead": "Sound solutions for events, auditoriums, bars, karaoke and wedding venues.",
-      "cta": {
-       "label": "View solutions",
-       "href": "/en/solutions"
-      }
-     }
-    }
-   },
-   {
-    "desktop": {
-     "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1920w.webp",
-     "srcset": [
-      {
-       "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-768w.webp",
-       "width": 768
-      },
-      {
-       "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1280w.webp",
-       "width": 1280
-      },
-      {
-       "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-1920w.webp",
-       "width": 1920
-      }
-     ],
-     "width": 1920,
-     "height": 880
-    },
-    "mobile": {
-     "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-720w.webp",
-     "srcset": [
-      {
-       "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-480w.webp",
-       "width": 480
-      },
-      {
-       "src": "banner/banner-trang-chu-che-tac-thung-loa-agasound-mobile-720w.webp",
-       "width": 720
-      }
-     ],
-     "width": 720,
-     "height": 900
-    },
-    "alt": {
-     "vi": "Thợ lành nghề chế tác thùng loa gỗ thủ công",
-     "en": "Skilled craftsmen building wooden speaker cabinets by hand"
-    },
-    "text": {
-     "vi": {
-      "eyebrow": "Chú trọng chi tiết",
-      "title": "Chất lượng từ từng chi tiết",
-      "lead": "Mỗi thùng loa được chế tác và kiểm soát chất lượng tỉ mỉ trước khi xuất xưởng.",
-      "cta": {
-       "label": "Về Agasound",
-       "href": "/gioi-thieu"
-      }
-     },
-     "en": {
-      "eyebrow": "Thinking details",
-      "title": "Quality in Every Detail",
-      "lead": "Every speaker cabinet is carefully crafted and quality-checked before leaving the factory.",
-      "cta": {
-       "label": "About Agasound",
-       "href": "/en/about"
-      }
-     }
-    }
-   },
-   {
-    "desktop": {
-     "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1920w.webp",
-     "srcset": [
-      {
-       "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-768w.webp",
-       "width": 768
-      },
-      {
-       "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1280w.webp",
-       "width": 1280
-      },
-      {
-       "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-1920w.webp",
-       "width": 1920
-      }
-     ],
-     "width": 1920,
-     "height": 880
-    },
-    "mobile": {
-     "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-720w.webp",
-     "srcset": [
-      {
-       "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-480w.webp",
-       "width": 480
-      },
-      {
-       "src": "banner/banner-trang-chu-vuon-toi-dinh-cao-agasound-mobile-720w.webp",
-       "width": 720
-      }
-     ],
-     "width": 720,
-     "height": 900
-    },
-    "alt": {
-     "vi": "Nhóm leo núi tiến lên đỉnh núi tuyết lúc bình minh",
-     "en": "Climbers ascending a snowy mountain peak at sunrise"
-    },
-    "text": {
-     "vi": {
-      "eyebrow": "Định hướng chất lượng",
-      "title": "Vươn tới đỉnh cao âm thanh",
-      "lead": "Nhà phân phối Agasound tại Việt Nam, showroom Hà Nội, Thanh Hóa, Quảng Trị và TP.HCM.",
-      "cta": {
-       "label": "Liên hệ tư vấn",
-       "href": "/lien-he"
-      }
-     },
-     "en": {
-      "eyebrow": "Quality orientation",
-      "title": "Reaching New Heights in Sound",
-      "lead": "Agasound distributor in Vietnam with showrooms in Hanoi, Thanh Hoa, Quang Tri and Ho Chi Minh City.",
-      "cta": {
-       "label": "Contact us",
-       "href": "/en/contact"
-      }
-     }
-    }
-   }
-  ]
- },
- "pageBanners": {
-  "san-pham": {
-   "desktop": {
-    "src": "banner/banner-san-pham-loa-line-array-agasound-1920w.webp",
-    "srcset": [
-     {
-      "src": "banner/banner-san-pham-loa-line-array-agasound-768w.webp",
-      "width": 768
-     },
-     {
-      "src": "banner/banner-san-pham-loa-line-array-agasound-1280w.webp",
-      "width": 1280
-     },
-     {
-      "src": "banner/banner-san-pham-loa-line-array-agasound-1920w.webp",
-      "width": 1920
-     }
-    ],
-    "width": 1920,
-    "height": 500
-   },
-   "mobile": {
-    "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-800w.webp",
-    "srcset": [
-     {
-      "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-480w.webp",
-      "width": 480
-     },
-     {
-      "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-800w.webp",
-      "width": 800
-     }
-    ],
-    "width": 800,
-    "height": 600
-   },
-   "alt": {
-    "vi": "Hệ thống loa line array Agasound treo dàn nhiều tầng",
-    "en": "Agasound line array speaker system flown in multiple tiers"
-   },
-   "text": {
-    "vi": {
-     "eyebrow": "Sản phẩm",
-     "lead": "Loa chuyên nghiệp, cục đẩy công suất, xử lý tín hiệu, micro, mixer và phụ kiện Agasound chính hãng."
-    },
-    "en": {
-     "eyebrow": "Products",
-     "lead": "Genuine Agasound professional speakers, power amplifiers, signal processors, microphones, mixers and accessories."
-    }
-   }
+    ]
   },
-  "tin-tuc": {
-   "desktop": {
-    "src": "banner/banner-tin-tuc-su-kien-agasound-1920w.webp",
-    "srcset": [
-     {
-      "src": "banner/banner-tin-tuc-su-kien-agasound-768w.webp",
-      "width": 768
-     },
-     {
-      "src": "banner/banner-tin-tuc-su-kien-agasound-1280w.webp",
-      "width": 1280
-     },
-     {
-      "src": "banner/banner-tin-tuc-su-kien-agasound-1920w.webp",
-      "width": 1920
-     }
-    ],
-    "width": 1920,
-    "height": 500
-   },
-   "mobile": {
-    "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-800w.webp",
-    "srcset": [
-     {
-      "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-480w.webp",
-      "width": 480
-     },
-     {
-      "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-800w.webp",
-      "width": 800
-     }
-    ],
-    "width": 800,
-    "height": 600
-   },
-   "alt": {
-    "vi": "Quả địa cầu phát sáng cùng màn hình tin tức, sự kiện và hội nghị",
-    "en": "Glowing globe with news, events and conference screens"
-   },
-   "text": {
-    "vi": {
-     "eyebrow": "Tin tức",
-     "lead": "Tin tức, sự kiện và kiến thức âm thanh mới nhất từ Agasound."
+  "pageBanners": {
+    "san-pham": {
+      "desktop": {
+        "src": "banner/banner-san-pham-loa-line-array-agasound-1920w.webp",
+        "srcset": [
+          {
+            "src": "banner/banner-san-pham-loa-line-array-agasound-768w.webp",
+            "width": 768
+          },
+          {
+            "src": "banner/banner-san-pham-loa-line-array-agasound-1280w.webp",
+            "width": 1280
+          },
+          {
+            "src": "banner/banner-san-pham-loa-line-array-agasound-1920w.webp",
+            "width": 1920
+          }
+        ],
+        "width": 1920,
+        "height": 500
+      },
+      "mobile": {
+        "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-800w.webp",
+        "srcset": [
+          {
+            "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-480w.webp",
+            "width": 480
+          },
+          {
+            "src": "banner/banner-san-pham-loa-line-array-agasound-mobile-800w.webp",
+            "width": 800
+          }
+        ],
+        "width": 800,
+        "height": 600
+      },
+      "alt": {
+        "vi": "Hệ thống loa line array Agasound treo dàn nhiều tầng",
+        "en": "Agasound line array speaker system flown in multiple tiers"
+      },
+      "text": {
+        "vi": {
+          "eyebrow": "Sản phẩm",
+          "lead": "Loa chuyên nghiệp, cục đẩy công suất, xử lý tín hiệu, micro, mixer và phụ kiện Agasound chính hãng."
+        },
+        "en": {
+          "eyebrow": "Products",
+          "lead": "Genuine Agasound professional speakers, power amplifiers, signal processors, microphones, mixers and accessories."
+        }
+      }
     },
-    "en": {
-     "eyebrow": "News",
-     "lead": "The latest news, events and audio knowledge from Agasound."
-    }
-   }
-  },
-  "du-an": {
-   "desktop": {
-    "src": "banner/banner-du-an-am-thanh-agasound-1920w.webp",
-    "srcset": [
-     {
-      "src": "banner/banner-du-an-am-thanh-agasound-768w.webp",
-      "width": 768
-     },
-     {
-      "src": "banner/banner-du-an-am-thanh-agasound-1280w.webp",
-      "width": 1280
-     },
-     {
-      "src": "banner/banner-du-an-am-thanh-agasound-1920w.webp",
-      "width": 1920
-     }
-    ],
-    "width": 1920,
-    "height": 500
-   },
-   "mobile": {
-    "src": "banner/banner-du-an-am-thanh-agasound-mobile-800w.webp",
-    "srcset": [
-     {
-      "src": "banner/banner-du-an-am-thanh-agasound-mobile-480w.webp",
-      "width": 480
-     },
-     {
-      "src": "banner/banner-du-an-am-thanh-agasound-mobile-800w.webp",
-      "width": 800
-     }
-    ],
-    "width": 800,
-    "height": 600
-   },
-   "alt": {
-    "vi": "Lễ hội âm nhạc ngoài trời với hệ thống âm thanh và ánh sáng laser",
-    "en": "Outdoor music festival with sound system and laser lighting"
-   },
-   "text": {
-    "vi": {
-     "eyebrow": "Dự án",
-     "lead": "Các công trình âm thanh tiêu biểu sử dụng thiết bị Agasound."
+    "tin-tuc": {
+      "desktop": {
+        "src": "banner/banner-tin-tuc-su-kien-agasound-1920w.webp",
+        "srcset": [
+          {
+            "src": "banner/banner-tin-tuc-su-kien-agasound-768w.webp",
+            "width": 768
+          },
+          {
+            "src": "banner/banner-tin-tuc-su-kien-agasound-1280w.webp",
+            "width": 1280
+          },
+          {
+            "src": "banner/banner-tin-tuc-su-kien-agasound-1920w.webp",
+            "width": 1920
+          }
+        ],
+        "width": 1920,
+        "height": 500
+      },
+      "mobile": {
+        "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-800w.webp",
+        "srcset": [
+          {
+            "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-480w.webp",
+            "width": 480
+          },
+          {
+            "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-800w.webp",
+            "width": 800
+          }
+        ],
+        "width": 800,
+        "height": 600
+      },
+      "alt": {
+        "vi": "Quả địa cầu phát sáng cùng màn hình tin tức, sự kiện và hội nghị",
+        "en": "Glowing globe with news, events and conference screens"
+      },
+      "text": {
+        "vi": {
+          "eyebrow": "Tin tức",
+          "lead": "Tin tức, sự kiện và kiến thức âm thanh mới nhất từ Agasound."
+        },
+        "en": {
+          "eyebrow": "News",
+          "lead": "The latest news, events and audio knowledge from Agasound."
+        }
+      }
     },
-    "en": {
-     "eyebrow": "Projects",
-     "lead": "Featured sound installations using Agasound equipment."
+    "du-an": {
+      "desktop": {
+        "src": "banner/banner-du-an-am-thanh-agasound-1920w.webp",
+        "srcset": [
+          {
+            "src": "banner/banner-du-an-am-thanh-agasound-768w.webp",
+            "width": 768
+          },
+          {
+            "src": "banner/banner-du-an-am-thanh-agasound-1280w.webp",
+            "width": 1280
+          },
+          {
+            "src": "banner/banner-du-an-am-thanh-agasound-1920w.webp",
+            "width": 1920
+          }
+        ],
+        "width": 1920,
+        "height": 500
+      },
+      "mobile": {
+        "src": "banner/banner-du-an-am-thanh-agasound-mobile-800w.webp",
+        "srcset": [
+          {
+            "src": "banner/banner-du-an-am-thanh-agasound-mobile-480w.webp",
+            "width": 480
+          },
+          {
+            "src": "banner/banner-du-an-am-thanh-agasound-mobile-800w.webp",
+            "width": 800
+          }
+        ],
+        "width": 800,
+        "height": 600
+      },
+      "alt": {
+        "vi": "Lễ hội âm nhạc ngoài trời với hệ thống âm thanh và ánh sáng laser",
+        "en": "Outdoor music festival with sound system and laser lighting"
+      },
+      "text": {
+        "vi": {
+          "eyebrow": "Dự án",
+          "lead": "Các công trình âm thanh tiêu biểu sử dụng thiết bị Agasound."
+        },
+        "en": {
+          "eyebrow": "Projects",
+          "lead": "Featured sound installations using Agasound equipment."
+        }
+      }
+    },
+    "tai-ve": {
+      "see": "tai-ve/banner-tai-ve.json"
     }
-   }
-  },
-  "tai-ve": {
-   "see": "tai-ve/banner-tai-ve.json"
   }
- }
 }

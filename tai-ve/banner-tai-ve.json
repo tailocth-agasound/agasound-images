@@ -1,29 +1,54 @@
 {
- "updated": "2026-12-23",
- "note": "Anh nen trang Tai ve, da xoa chu tieng Anh in san. Chu tieu de dat bang HTML de chuan SEO.",
- "desktop": {
-  "src": "tai-ve/banner-tai-ve-phan-mem-agasound-1920w.webp",
-  "srcset": [
-   {"src": "tai-ve/banner-tai-ve-phan-mem-agasound-768w.webp", "width": 768},
-   {"src": "tai-ve/banner-tai-ve-phan-mem-agasound-1280w.webp", "width": 1280},
-   {"src": "tai-ve/banner-tai-ve-phan-mem-agasound-1920w.webp", "width": 1920}
-  ],
-  "width": 1920, "height": 500
- },
- "mobile": {
-  "src": "tai-ve/banner-tai-ve-phan-mem-agasound-mobile-800w.webp",
-  "srcset": [
-   {"src": "tai-ve/banner-tai-ve-phan-mem-agasound-mobile-480w.webp", "width": 480},
-   {"src": "tai-ve/banner-tai-ve-phan-mem-agasound-mobile-800w.webp", "width": 800}
-  ],
-  "width": 800, "height": 600
- },
- "alt": {
-  "vi": "Nền công nghệ bánh răng và mạch điện tử, trang tải phần mềm điều khiển Agasound",
-  "en": "Gear and circuit technology background, Agasound control software downloads"
- },
- "text": {
-  "vi": {"eyebrow": "Tải về", "h1": "Tải phần mềm điều khiển Agasound", "lead": "Phần mềm cân chỉnh DSP, vang số karaoke và bộ giải mã chính hãng Agasound (A+) cho máy tính Windows."},
-  "en": {"eyebrow": "Downloads", "h1": "Agasound Control Software Downloads", "lead": "Official Agasound (A+) software for DSP processors, digital karaoke processors and decoders on Windows PCs."}
- }
+  "updated": "2026-12-26",
+  "note": "Anh nen trang Tai ve, da xoa chu tieng Anh in san. Chu tieu de dat bang HTML de chuan SEO.",
+  "desktop": {
+    "src": "tai-ve/banner-tai-ve-phan-mem-agasound-1920w.webp",
+    "srcset": [
+      {
+        "src": "tai-ve/banner-tai-ve-phan-mem-agasound-768w.webp",
+        "width": 768
+      },
+      {
+        "src": "tai-ve/banner-tai-ve-phan-mem-agasound-1280w.webp",
+        "width": 1280
+      },
+      {
+        "src": "tai-ve/banner-tai-ve-phan-mem-agasound-1920w.webp",
+        "width": 1920
+      }
+    ],
+    "width": 1920,
+    "height": 500
+  },
+  "mobile": {
+    "src": "tai-ve/banner-tai-ve-phan-mem-agasound-mobile-800w.webp",
+    "srcset": [
+      {
+        "src": "tai-ve/banner-tai-ve-phan-mem-agasound-mobile-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "tai-ve/banner-tai-ve-phan-mem-agasound-mobile-800w.webp",
+        "width": 800
+      }
+    ],
+    "width": 800,
+    "height": 600
+  },
+  "alt": {
+    "vi": "Nền công nghệ bánh răng và mạch điện tử, trang tải phần mềm điều khiển Agasound",
+    "en": "Gear and circuit technology background, Agasound control software downloads"
+  },
+  "text": {
+    "vi": {
+      "eyebrow": "Tải về",
+      "h1": "Tải phần mềm điều khiển Agasound",
+      "lead": "Phần mềm cân chỉnh DSP, vang số karaoke và bộ giải mã chính hãng Agasound (A+) cho máy tính Windows."
+    },
+    "en": {
+      "eyebrow": "Downloads",
+      "h1": "Agasound Control Software Downloads",
+      "lead": "Official Agasound (A+) software for DSP processors, digital karaoke processors and decoders on Windows PCs."
+    }
+  }
 }
