@@ -1,6 +1,6 @@
 # Quản lý nội dung (CMS) – Agasound Việt Nam
 
-Thư mục `content/` là nguồn dữ liệu gốc duy nhất cho website **agasound.vn** (song ngữ VI + EN), mỗi mục là một tệp JSON riêng:
+Thư mục `content/` là nguồn dữ liệu gốc duy nhất cho website **agasound.com.vn** (song ngữ VI + EN), mỗi mục là một tệp JSON riêng:
 
 - `content/san-pham/<slug>.json` — Sản phẩm (kèm tổng quan, tính năng, thông số kỹ thuật, SEO, video YouTube)
 - `content/danh-muc/<key>.json` — 22 trang danh mục sản phẩm (VI + EN)
