@@ -1,0 +1,329 @@
+{
+  "updated": "2026-12-26",
+  "slug": "trang-chu",
+  "seo": {
+    "vi": {
+      "title": "Agasound Việt Nam | Loa & thiết bị âm thanh chuyên nghiệp",
+      "metaDescription": "Nhà phân phối chính thức Agasound (A+) tại Việt Nam: loa, công suất, vang số cho karaoke, hội trường, nhà hàng tiệc cưới. Tư vấn thiết kế miễn phí."
+    },
+    "en": {
+      "title": "Agasound Vietnam – Professional Audio, Line Array & Karaoke",
+      "metaDescription": "Official distributor of Agasound in Vietnam: line array, full-range speakers, subwoofers, amplifiers, processors and wireless microphones for karaoke, halls and events."
+    }
+  },
+  "sections": [
+    {
+      "id": "slider",
+      "order": 1,
+      "enabled": true,
+      "source": "content/banner"
+    },
+    {
+      "id": "stats",
+      "order": 2,
+      "enabled": true,
+      "ariaLabel": {
+        "vi": "Những con số nổi bật của Agasound",
+        "en": "Agasound key figures"
+      },
+      "stats": {
+        "foundedYear": 2012,
+        "isoCount": 3,
+        "europeanBrandsCount": 3,
+        "vietnamProjectsCount": "219+"
+      },
+      "items": [
+        {
+          "key": "2012",
+          "label": {
+            "vi": "Thành lập",
+            "en": "Established"
+          },
+          "headlineSuffix": {
+            "vi": "",
+            "en": ""
+          },
+          "description": {
+            "vi": "Thành lập 2012 bởi Quảng Châu Aga",
+            "en": "Founded in 2012 by Guangzhou Aga Audio"
+          }
+        },
+        {
+          "key": "iso",
+          "label": {
+            "vi": "Tiêu chuẩn quốc tế",
+            "en": "International Standards"
+          },
+          "headlineSuffix": {
+            "vi": "chứng nhận ISO",
+            "en": "ISO Certifications"
+          },
+          "description": {
+            "vi": "ISO 9001 · ISO 14001 · ISO 45001",
+            "en": "ISO 9001 · ISO 14001 · ISO 45001"
+          }
+        },
+        {
+          "key": "thuong-hieu-chau-au",
+          "label": {
+            "vi": "Năng lực đối tác",
+            "en": "Global Partnerships"
+          },
+          "headlineSuffix": {
+            "vi": "thương hiệu châu Âu",
+            "en": "European Brands"
+          },
+          "description": {
+            "vi": "Phân phối độc quyền 3 thương hiệu Ý, Đức, Anh",
+            "en": "Exclusive distributor of 3 Italian, German & UK brands"
+          }
+        },
+        {
+          "key": "cong-trinh",
+          "label": {
+            "vi": "Hiện diện thực tế",
+            "en": "Real-World Presence"
+          },
+          "headlineSuffix": {
+            "vi": "công trình",
+            "en": "Projects"
+          },
+          "description": {
+            "vi": "219+ công trình thực tế sử dụng Agasound",
+            "en": "219+ completed installations powered by Agasound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "order": 3,
+      "enabled": true,
+      "eyebrow": {
+        "vi": "Về chúng tôi",
+        "en": "About Us"
+      },
+      "title": {
+        "vi": "Nền tảng nghiên cứu độc lập và chuẩn mực sản xuất từ năm 2012",
+        "en": "Independent R&D and Manufacturing Standards Since 2012"
+      },
+      "text": {
+        "vi": "Agasound (A+) là thương hiệu âm thanh chuyên nghiệp cao cấp trực thuộc Công ty TNHH Công nghệ Âm thanh Quảng Châu Aga, thành lập từ năm 2012. Là một trong số ít doanh nghiệp tự nghiên cứu và sản xuất độc lập tại Trung Quốc, hãng sở hữu hệ thống chứng nhận ISO 9001, ISO 14001, ISO 45001 cùng nhiều bằng sáng chế và bản quyền phần mềm. Tại Việt Nam, nhà phân phối chính thức đồng hành trọn vòng đời dự án: chọn sản phẩm, thiết kế, lắp đặt và bảo trì.",
+        "en": "Agasound (A+) is a professional audio brand under Guangzhou Aga Audio Technology Co., Ltd., founded in 2012. As one of the few manufacturers with full independent acoustic R&D and production capabilities, the company holds ISO 9001, ISO 14001, and ISO 45001 certifications alongside multiple technical patents and software copyrights. In Vietnam, our official distributor supports the entire project lifecycle—from equipment selection and system design to installation and ongoing maintenance."
+      },
+      "ctaLabel": {
+        "vi": "Tìm hiểu thêm",
+        "en": "Learn more"
+      },
+      "ctaPath": {
+        "vi": "/gioi-thieu",
+        "en": "/en/about"
+      },
+      "image": {
+        "src": "gioi-thieu/ve-chung-toi/ky-su-agasound-va-outline-thu-nghiem-am-thanh-1080w.webp",
+        "alt": {
+          "vi": "Kỹ sư Agasound cùng chuyên gia Outline (Ý) nghe thử và cân chỉnh hệ thống âm thanh tại Aga Audio",
+          "en": "Agasound engineers and Outline (Italy) specialists listening to and tuning a sound system at Aga Audio"
+        },
+        "title": {
+          "vi": "Kỹ sư Agasound và chuyên gia Outline thử nghiệm âm thanh",
+          "en": "Agasound and Outline engineers testing sound"
+        },
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "categories",
+      "order": 4,
+      "enabled": true,
+      "eyebrow": {
+        "vi": "Danh mục thiết bị",
+        "en": "Product categories"
+      },
+      "title": {
+        "vi": "Sản phẩm Agasound",
+        "en": "Agasound Products"
+      },
+      "intro": {
+        "vi": "",
+        "en": ""
+      },
+      "ctaLabel": {
+        "vi": "Xem tất cả sản phẩm",
+        "en": "View all products"
+      },
+      "ctaPath": {
+        "vi": "/san-pham",
+        "en": "/en/products"
+      }
+    },
+    {
+      "id": "featuredProducts",
+      "order": 5,
+      "enabled": false,
+      "eyebrow": {
+        "vi": "Thiết bị nổi bật",
+        "en": "Featured Equipment"
+      },
+      "title": {
+        "vi": "Sản phẩm tiêu biểu",
+        "en": "Featured Products"
+      },
+      "intro": {
+        "vi": "",
+        "en": ""
+      },
+      "productSlugs": [],
+      "ctaLabel": {
+        "vi": "Xem tất cả sản phẩm",
+        "en": "View all products"
+      },
+      "ctaPath": {
+        "vi": "/san-pham",
+        "en": "/en/products"
+      }
+    },
+    {
+      "id": "solutions",
+      "order": 6,
+      "enabled": true,
+      "eyebrow": {
+        "vi": "Ứng dụng công trình",
+        "en": "Venue Applications"
+      },
+      "title": {
+        "vi": "Giải pháp theo lĩnh vực",
+        "en": "Solutions by Application"
+      },
+      "ctaLabel": {
+        "vi": "Xem tất cả",
+        "en": "View all"
+      },
+      "ctaPath": {
+        "vi": "/giai-phap",
+        "en": "/en/solutions"
+      }
+    },
+    {
+      "id": "whyChoose",
+      "order": 7,
+      "enabled": true,
+      "eyebrow": {
+        "vi": "Giá trị cốt lõi",
+        "en": "Core Values"
+      },
+      "title": {
+        "vi": "Vì sao chọn Agasound",
+        "en": "Why Choose Agasound"
+      },
+      "items": [
+        {
+          "icon": "cpu",
+          "title": {
+            "vi": "Tự nghiên cứu và sản xuất",
+            "en": "In-House R&D & Manufacturing"
+          },
+          "description": {
+            "vi": "Một trong số ít đơn vị tại Trung Quốc tự chủ hoàn toàn từ nghiên cứu âm học, thiết kế cơ khí đến sản xuất thiết bị âm thanh chuyên nghiệp cao cấp.",
+            "en": "Full control from acoustic engineering and mechanical design to high-grade professional audio manufacturing."
+          }
+        },
+        {
+          "icon": "shield",
+          "title": {
+            "vi": "Chất lượng chuẩn ISO",
+            "en": "ISO-Certified Quality"
+          },
+          "description": {
+            "vi": "Đạt đầy đủ chứng nhận ISO 9001, ISO 14001 và ISO 45001 cho hoạt động nghiên cứu phát triển và sản xuất, cùng nhiều bằng sáng chế và bản quyền phần mềm.",
+            "en": "Certified to ISO 9001, ISO 14001, and ISO 45001 for R&D and production, backed by multiple patents and software copyrights."
+          }
+        },
+        {
+          "icon": "globe",
+          "title": {
+            "vi": "Kinh nghiệm phân phối thương hiệu Ý, Đức, Anh",
+            "en": "European Brand Distribution Expertise"
+          },
+          "description": {
+            "vi": "Quảng Châu Aga là đối tác phân phối độc quyền của OUTLINE (Ý), KLING & FREITAG (Đức) và MOSOW (Anh), thừa hưởng chuẩn mực kỹ thuật châu Âu.",
+            "en": "Guangzhou Aga is an exclusive partner of OUTLINE (Italy), KLING & FREITAG (Germany), and MOSOW (UK), bringing European engineering standards."
+          }
+        },
+        {
+          "icon": "layers",
+          "title": {
+            "vi": "Hỗ trợ trọn vòng đời dự án",
+            "en": "Full Project Lifecycle Support"
+          },
+          "description": {
+            "vi": "Đồng hành xuyên suốt từ chọn sản phẩm, thiết kế hệ thống, lắp đặt, vận hành thử đến bảo trì và hậu mãi cho đại lý, nhà thầu và chủ đầu tư.",
+            "en": "End-to-end support covering product selection, acoustic system design, installation, commissioning, and after-sales maintenance for dealers, contractors, and venues."
+          }
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "order": 8,
+      "enabled": true,
+      "eyebrow": {
+        "vi": "Công trình thực tế",
+        "en": "Completed Installations"
+      },
+      "title": {
+        "vi": "Dự án tiêu biểu",
+        "en": "Featured Projects"
+      },
+      "count": 6,
+      "ctaLabel": {
+        "vi": "Xem tất cả dự án",
+        "en": "View all projects"
+      },
+      "ctaPath": {
+        "vi": "/du-an",
+        "en": "/en/projects"
+      }
+    },
+    {
+      "id": "news",
+      "order": 9,
+      "enabled": true,
+      "eyebrow": {
+        "vi": "Tin tức & sự kiện",
+        "en": "News & Events"
+      },
+      "title": {
+        "vi": "Tin tức Agasound",
+        "en": "Agasound News"
+      },
+      "count": 3,
+      "ctaLabel": {
+        "vi": "Xem tất cả tin tức",
+        "en": "View all news"
+      },
+      "ctaPath": {
+        "vi": "/tin-tuc",
+        "en": "/en/news"
+      }
+    },
+    {
+      "id": "cta",
+      "order": 10,
+      "enabled": true,
+      "eyebrow": {
+        "vi": "Nhà phân phối chính thức Agasound tại Việt Nam",
+        "en": "Official distributor of Agasound in Vietnam"
+      },
+      "title": {
+        "vi": "Cần tư vấn giải pháp âm thanh Agasound?",
+        "en": "Need advice on an Agasound sound solution?"
+      },
+      "quoteButtonLabel": {
+        "vi": "Nhận báo giá",
+        "en": "Request a quote"
+      }
+    }
+  ]
+}

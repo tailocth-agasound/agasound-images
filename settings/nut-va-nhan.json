@@ -1,0 +1,866 @@
+{
+  "updated": "2026-12-26",
+  "languages": [
+    "vi",
+    "en"
+  ],
+  "default": "vi",
+  "strings": {
+    "nav.documents": {
+      "vi": "Tài liệu",
+      "en": "Documents"
+    },
+    "nav.dealers": {
+      "vi": "Đại lý",
+      "en": "Dealers"
+    },
+    "nav.priceList": {
+      "vi": "Bảng giá 2026",
+      "en": "2026 Price List"
+    },
+    "nav.compare": {
+      "vi": "So sánh sản phẩm",
+      "en": "Compare products"
+    },
+    "nav.privacyPolicy": {
+      "vi": "Chính sách bảo mật",
+      "en": "Privacy Policy"
+    },
+    "nav.catalogue": {
+      "vi": "Tải catalogue",
+      "en": "Download catalogue"
+    },
+    "nav.mainAria": {
+      "vi": "Điều hướng chính",
+      "en": "Main navigation"
+    },
+    "nav.footerAria": {
+      "vi": "Liên kết chân trang",
+      "en": "Footer navigation"
+    },
+    "nav.mobileAria": {
+      "vi": "Trình đơn di động",
+      "en": "Mobile menu"
+    },
+    "nav.openMenu": {
+      "vi": "Mở trình đơn điều hướng",
+      "en": "Open navigation menu"
+    },
+    "nav.closeMenu": {
+      "vi": "Đóng trình đơn điều hướng",
+      "en": "Close navigation menu"
+    },
+    "nav.skipToContent": {
+      "vi": "Chuyển tới nội dung chính",
+      "en": "Skip to main content"
+    },
+    "nav.allProjects": {
+      "vi": "Tất cả dự án",
+      "en": "All projects"
+    },
+    "nav.allProducts": {
+      "vi": "Tất cả sản phẩm",
+      "en": "All products"
+    },
+    "nav.viewCategory": {
+      "vi": "Xem danh mục",
+      "en": "View category"
+    },
+    "nav.exploreCategory": {
+      "vi": "Khám phá danh mục",
+      "en": "Explore category"
+    },
+    "nav.viewAllProducts": {
+      "vi": "Xem toàn bộ sản phẩm",
+      "en": "View all products"
+    },
+    "nav.productCategories": {
+      "vi": "Danh mục thiết bị",
+      "en": "Product categories"
+    },
+    "nav.productGroups": {
+      "vi": "Các nhóm sản phẩm",
+      "en": "Product groups"
+    },
+    "nav.modelsUnit": {
+      "vi": "mẫu",
+      "en": "models"
+    },
+    "nav.featuredSeries": {
+      "vi": "Nổi bật · Dòng",
+      "en": "Featured · Series"
+    },
+    "nav.officialDistributorShort": {
+      "vi": "Phân phối chính hãng",
+      "en": "Official distributor"
+    },
+    "nav.openAboutSubmenu": {
+      "vi": "Mở danh mục giới thiệu",
+      "en": "Toggle About submenu"
+    },
+    "nav.openProjectsSubmenu": {
+      "vi": "Mở danh mục dự án",
+      "en": "Toggle Projects submenu"
+    },
+    "nav.openProductsSubmenu": {
+      "vi": "Mở danh mục sản phẩm",
+      "en": "Toggle Products submenu"
+    },
+    "nav.breadcrumbAria": {
+      "vi": "Đường dẫn điều hướng",
+      "en": "Breadcrumb"
+    },
+    "nav.loading": {
+      "vi": "Đang tải nội dung...",
+      "en": "Loading content..."
+    },
+    "about.tab.profile": {
+      "vi": "Hồ sơ công ty",
+      "en": "Company Profile"
+    },
+    "about.tab.history": {
+      "vi": "Lịch sử phát triển",
+      "en": "History"
+    },
+    "about.tab.culture": {
+      "vi": "Văn hóa doanh nghiệp",
+      "en": "Corporate Culture"
+    },
+    "about.tab.spirit": {
+      "vi": "Tinh thần doanh nghiệp",
+      "en": "Corporate Spirit"
+    },
+    "about.tab.certificates": {
+      "vi": "Chứng nhận và danh dự",
+      "en": "Certificates & Honors"
+    },
+    "about.tab.vis": {
+      "vi": "Hệ thống nhận diện VIS",
+      "en": "Brand Identity (VIS)"
+    },
+    "lang.switcherAria": {
+      "vi": "Chọn ngôn ngữ",
+      "en": "Language switcher"
+    },
+    "lang.label": {
+      "vi": "Ngôn ngữ",
+      "en": "Language"
+    },
+    "lang.bannerEnPrompt": {
+      "vi": "View this page in English",
+      "en": "View this page in English"
+    },
+    "lang.bannerViPrompt": {
+      "vi": "Xem trang này bằng Tiếng Việt",
+      "en": "Xem trang này bằng Tiếng Việt"
+    },
+    "lang.bannerDismiss": {
+      "vi": "Đóng gợi ý ngôn ngữ",
+      "en": "Dismiss language suggestion"
+    },
+    "floating.aria": {
+      "vi": "Nút liên hệ nhanh",
+      "en": "Quick contact buttons"
+    },
+    "floating.callAria": {
+      "vi": "Gọi Agasound Việt Nam",
+      "en": "Call Agasound Vietnam"
+    },
+    "floating.zaloAria": {
+      "vi": "Nhắn Zalo Agasound Việt Nam",
+      "en": "Chat on Zalo"
+    },
+    "footer.taxCode": {
+      "vi": "Mã số thuế",
+      "en": "Tax code"
+    },
+    "footer.viewMapContact": {
+      "vi": "Xem bản đồ & liên hệ",
+      "en": "View map & contact"
+    },
+    "search.buttonAria": {
+      "vi": "Tìm kiếm sản phẩm, dòng và bài viết",
+      "en": "Search products, series and articles"
+    },
+    "search.shortcutTitle": {
+      "vi": "Tìm kiếm (Ctrl+K)",
+      "en": "Search (Ctrl+K)"
+    },
+    "search.placeholder": {
+      "vi": "Nhập mã sản phẩm, tên dòng loa hoặc từ khóa bài viết...",
+      "en": "Search by model code, speaker series or article keyword..."
+    },
+    "search.mobilePlaceholder": {
+      "vi": "Tìm mã sản phẩm, dòng, bài viết...",
+      "en": "Search models, series, articles..."
+    },
+    "search.clear": {
+      "vi": "Xóa",
+      "en": "Clear"
+    },
+    "search.clearAria": {
+      "vi": "Xóa từ khóa tìm kiếm",
+      "en": "Clear search query"
+    },
+    "search.closeAria": {
+      "vi": "Đóng khung tìm kiếm",
+      "en": "Close search modal"
+    },
+    "search.quickSuggestions": {
+      "vi": "Gợi ý tìm kiếm nhanh",
+      "en": "Quick suggestions"
+    },
+    "search.quickCategories": {
+      "vi": "Truy cập nhanh danh mục",
+      "en": "Quick category access"
+    },
+    "search.noResultsTitle": {
+      "vi": "Không tìm thấy kết quả phù hợp cho",
+      "en": "No matching results found for"
+    },
+    "search.noResultsHint": {
+      "vi": "Thử tìm theo tên dòng sản phẩm (ví dụ: Aline, KH, HD, DCP) hoặc từ khóa ngắn hơn.",
+      "en": "Try searching by series name (e.g. Aline, KH, HD, DCP) or a shorter keyword."
+    },
+    "search.foundResultsPrefix": {
+      "vi": "Tìm thấy",
+      "en": "Found"
+    },
+    "search.foundResultsSuffix": {
+      "vi": "kết quả liên quan tới",
+      "en": "results related to"
+    },
+    "search.seriesGroup": {
+      "vi": "Dòng sản phẩm",
+      "en": "Product series"
+    },
+    "search.seriesPrefix": {
+      "vi": "Dòng",
+      "en": "Series"
+    },
+    "search.articlesGroup": {
+      "vi": "Bài viết & kiến thức",
+      "en": "Articles & guides"
+    },
+    "product.hasSoftware": {
+      "vi": "Có phần mềm điều khiển",
+      "en": "Control software available"
+    },
+    "product.compare": {
+      "vi": "So sánh",
+      "en": "Compare"
+    },
+    "product.comparing": {
+      "vi": "Đã chọn",
+      "en": "Selected"
+    },
+    "product.comparingFull": {
+      "vi": "Đã chọn so sánh",
+      "en": "Added to compare"
+    },
+    "product.addCompareTitle": {
+      "vi": "Thêm vào danh sách so sánh",
+      "en": "Add to comparison list"
+    },
+    "product.removeCompareTitle": {
+      "vi": "Bỏ khỏi danh sách so sánh",
+      "en": "Remove from comparison list"
+    },
+    "product.zaloConsult": {
+      "vi": "Tư vấn Zalo",
+      "en": "Chat on Zalo"
+    },
+    "compare.barAria": {
+      "vi": "Thanh so sánh sản phẩm",
+      "en": "Product comparison bar"
+    },
+    "compare.clear": {
+      "vi": "Xóa",
+      "en": "Clear"
+    },
+    "form.quoteModalTitle": {
+      "vi": "Nhận báo giá và tư vấn kỹ thuật",
+      "en": "Request a quote & technical consultation"
+    },
+    "form.quoteModalCloseAria": {
+      "vi": "Đóng cửa sổ yêu cầu báo giá",
+      "en": "Close quote request modal"
+    },
+    "form.quoteSubjectPrefix": {
+      "vi": "Nội dung quan tâm:",
+      "en": "Topic of interest:"
+    },
+    "form.quoteSuccessTitle": {
+      "vi": "Đã tiếp nhận yêu cầu của quý khách",
+      "en": "Your request has been received"
+    },
+    "form.quoteSuccessDesc": {
+      "vi": "Bộ phận tư vấn kỹ thuật sẽ gọi lại trong vòng 30 phút làm việc để gửi báo giá và phương án phối ghép phù hợp.",
+      "en": "Our technical consulting team will contact you within 30 business minutes with a quotation and system recommendation."
+    },
+    "form.closeWindow": {
+      "vi": "Đóng cửa sổ",
+      "en": "Close window"
+    },
+    "form.province": {
+      "vi": "Tỉnh thành",
+      "en": "City / Province"
+    },
+    "form.provincePlaceholder": {
+      "vi": "Hà Nội, TP. Hồ Chí Minh...",
+      "en": "Hanoi, Ho Chi Minh City..."
+    },
+    "form.projectType": {
+      "vi": "Loại công trình",
+      "en": "Project type"
+    },
+    "form.note": {
+      "vi": "Ghi chú",
+      "en": "Notes"
+    },
+    "form.notePlaceholder": {
+      "vi": "Diện tích không gian, số lượng phòng hoặc yêu cầu phối ghép thiết bị...",
+      "en": "Venue area, number of rooms, or sound system requirements..."
+    },
+    "form.namePlaceholder": {
+      "vi": "Nhập họ và tên",
+      "en": "Enter your full name"
+    },
+    "form.phonePlaceholder": {
+      "vi": "Nhập số điện thoại (10 chữ số)",
+      "en": "Enter phone number (10 digits)"
+    },
+    "form.emailPlaceholder": {
+      "vi": "ten@congty.vn",
+      "en": "name@company.com"
+    },
+    "form.needLabel": {
+      "vi": "Nhu cầu liên hệ",
+      "en": "Inquiry type"
+    },
+    "form.messagePlaceholder": {
+      "vi": "Mô tả quy mô công trình, mã sản phẩm quan tâm hoặc yêu cầu cần hỗ trợ...",
+      "en": "Describe your venue scale, models of interest, or support request..."
+    },
+    "form.submitQuote": {
+      "vi": "Gửi yêu cầu báo giá",
+      "en": "Submit quote request"
+    },
+    "form.submitContact": {
+      "vi": "Gửi thông tin liên hệ",
+      "en": "Send inquiry"
+    },
+    "form.submitting": {
+      "vi": "Đang gửi thông tin...",
+      "en": "Sending..."
+    },
+    "form.sendAnother": {
+      "vi": "Gửi thêm yêu cầu khác",
+      "en": "Send another inquiry"
+    },
+    "form.errorName": {
+      "vi": "Vui lòng nhập họ và tên liên hệ.",
+      "en": "Please enter your full name."
+    },
+    "form.errorPhone": {
+      "vi": "Số điện thoại không hợp lệ. Vui lòng nhập đúng 10 chữ số bắt đầu bằng số 0.",
+      "en": "Invalid phone number. Please enter a 10-digit Vietnamese phone number starting with 0 (or +84)."
+    },
+    "form.errorProvince": {
+      "vi": "Vui lòng chọn hoặc nhập tỉnh thành triển khai công trình.",
+      "en": "Please select or enter your city / province."
+    },
+    "form.errorPrivacy": {
+      "vi": "Vui lòng đồng ý với Chính sách bảo mật trước khi gửi yêu cầu.",
+      "en": "Please agree to the Privacy Policy before submitting."
+    },
+    "form.errorGeneral": {
+      "vi": "Không thể gửi thông tin lúc này, vui lòng thử lại.",
+      "en": "Unable to submit right now. Please try again or call our hotline."
+    },
+    "form.privacyPrefix": {
+      "vi": "Tôi đồng ý để",
+      "en": "I agree to let"
+    },
+    "form.privacyMiddle": {
+      "vi": "lưu trữ thông tin nhằm mục đích liên hệ tư vấn theo",
+      "en": "store my information for consultation purposes under the"
+    },
+    "contact.fastConnectEyebrow": {
+      "vi": "Kết nối nhanh qua điện thoại & Zalo",
+      "en": "Quick connection via phone & Zalo"
+    },
+    "contact.hotlinesHeading": {
+      "vi": "Tổng đài tư vấn và hỗ trợ kỹ thuật",
+      "en": "Consulting & Technical Support Hotlines"
+    },
+    "contact.showroomsEyebrow": {
+      "vi": "Trải nghiệm thiết bị trực tiếp",
+      "en": "Experience products in person"
+    },
+    "contact.showroomsIntro": {
+      "vi": "Quý khách có thể đến trực tiếp 4 showroom trên toàn quốc để nghe thử loa, kiểm tra chất âm và trao đổi phương án thiết kế hệ thống cùng đội ngũ kỹ sư.",
+      "en": "Visit our 4 showrooms nationwide to audition speakers, evaluate sound quality, and discuss system design with our audio engineers."
+    },
+    "contact.headquarterBadge": {
+      "vi": "Trụ sở chính",
+      "en": "Head Office"
+    },
+    "contact.bookDemo": {
+      "vi": "Đặt lịch nghe thử",
+      "en": "Book a demo"
+    },
+    "contact.distributorHeading": {
+      "vi": "Thông tin đơn vị phân phối",
+      "en": "Official Distributor Details"
+    },
+    "contact.officialDistributorLabel": {
+      "vi": "Đơn vị phân phối chính thức",
+      "en": "Official distributor"
+    },
+    "contact.distributionBrandLabel": {
+      "vi": "Thương hiệu phân phối:",
+      "en": "Distribution brand:"
+    },
+    "contact.emailLabel": {
+      "vi": "Email tiếp nhận",
+      "en": "Contact email"
+    },
+    "contact.onlineFormHeading": {
+      "vi": "Gửi yêu cầu liên hệ trực tuyến",
+      "en": "Send an Online Inquiry"
+    },
+    "contact.onlineFormIntro": {
+      "vi": "Vui lòng điền thông tin bên dưới, bộ phận phụ trách sẽ phản hồi trong thời gian sớm nhất.",
+      "en": "Please fill out the form below and our team will respond promptly."
+    },
+    "contact.warrantyEyebrow": {
+      "vi": "Cam kết sau bán hàng",
+      "en": "After-sales commitment"
+    },
+    "contact.warrantyHeading": {
+      "vi": "Chính sách bảo hành và hậu mãi",
+      "en": "Warranty & After-Sales Policy"
+    },
+    "notFound.codeLabel": {
+      "vi": "Lỗi 404",
+      "en": "Error 404"
+    },
+    "notFound.searchLabel": {
+      "vi": "Tìm kiếm sản phẩm, dự án hoặc tin tức",
+      "en": "Search products, projects or news"
+    },
+    "notFound.searchPlaceholder": {
+      "vi": "Tìm nhanh sản phẩm (VD: Aline, AS-12B), dự án hoặc tin tức...",
+      "en": "Quick search for products (e.g. Aline, AS-12B), projects or news..."
+    },
+    "notFound.noMatch": {
+      "vi": "Không tìm thấy kết quả phù hợp cho",
+      "en": "No matching results found for"
+    },
+    "notFound.viewProducts": {
+      "vi": "Xem danh mục sản phẩm",
+      "en": "Browse products"
+    },
+    "notFound.contactSupport": {
+      "vi": "Liên hệ hỗ trợ",
+      "en": "Contact support"
+    },
+    "download.downloading": {
+      "vi": "Đang tải...",
+      "en": "Downloading..."
+    },
+    "download.done": {
+      "vi": "Đã tải xong",
+      "en": "Downloaded"
+    },
+    "download.fromDrive": {
+      "vi": "Tải từ Google Drive",
+      "en": "Download from Google Drive"
+    },
+    "downloads.softwareName": {
+      "vi": "Tên phần mềm",
+      "en": "Software name"
+    },
+    "downloads.models": {
+      "vi": "Model áp dụng",
+      "en": "Compatible models"
+    },
+    "downloads.fileType": {
+      "vi": "Loại file",
+      "en": "File type"
+    },
+    "downloads.fileSize": {
+      "vi": "Dung lượng",
+      "en": "File size"
+    },
+    "downloads.releaseDate": {
+      "vi": "Ngày phát hành",
+      "en": "Release date"
+    },
+    "downloads.updating": {
+      "vi": "Đang cập nhật",
+      "en": "Coming soon"
+    },
+    "btn.freeConsult": {
+      "vi": "Nhận tư vấn miễn phí",
+      "en": "Get free consultation"
+    },
+    "btn.learnMore": {
+      "vi": "Tìm hiểu thêm",
+      "en": "Learn more"
+    },
+    "btn.viewProducts": {
+      "vi": "Xem sản phẩm",
+      "en": "View products"
+    },
+    "btn.viewAllProducts": {
+      "vi": "Xem tất cả sản phẩm",
+      "en": "View all products"
+    },
+    "btn.viewSolutions": {
+      "vi": "Xem cấu hình gợi ý",
+      "en": "View recommended setup"
+    },
+    "btn.viewAllProjects": {
+      "vi": "Xem tất cả dự án",
+      "en": "View all projects"
+    },
+    "btn.readMore": {
+      "vi": "Đọc chi tiết",
+      "en": "Read more"
+    },
+    "btn.resetFilters": {
+      "vi": "Đặt lại bộ lọc",
+      "en": "Reset filters"
+    },
+    "btn.loadMore": {
+      "vi": "Xem thêm",
+      "en": "Load more"
+    },
+    "btn.filter": {
+      "vi": "Lọc",
+      "en": "Filter"
+    },
+    "btn.clearSelection": {
+      "vi": "Bỏ chọn",
+      "en": "Clear"
+    },
+    "btn.zoom": {
+      "vi": "Phóng to",
+      "en": "Zoom in"
+    },
+    "btn.contactConsult": {
+      "vi": "Liên hệ tư vấn",
+      "en": "Contact us"
+    },
+    "product.tabs.downloads": {
+      "vi": "Tải tài liệu",
+      "en": "Documents"
+    },
+    "product.tabs.applications": {
+      "vi": "Ứng dụng & dự án liên quan",
+      "en": "Applications & projects"
+    },
+    "product.sameGroup": {
+      "vi": "Sản phẩm cùng nhóm",
+      "en": "Products in this series"
+    },
+    "product.addCompare": {
+      "vi": "Thêm vào so sánh sản phẩm",
+      "en": "Add to comparison"
+    },
+    "product.viewCompare": {
+      "vi": "Xem bảng so sánh",
+      "en": "View comparison"
+    },
+    "product.receivePdf": {
+      "vi": "Nhận bản PDF",
+      "en": "Request PDF"
+    },
+    "product.viewCatalog": {
+      "vi": "Tra cứu danh mục",
+      "en": "Browse catalog"
+    },
+    "nav.home": {
+      "vi": "Trang chủ",
+      "en": "Home"
+    },
+    "nav.about": {
+      "vi": "Giới thiệu",
+      "en": "About Us"
+    },
+    "nav.products": {
+      "vi": "Sản phẩm",
+      "en": "Products"
+    },
+    "nav.solutions": {
+      "vi": "Giải pháp",
+      "en": "Solutions"
+    },
+    "nav.projects": {
+      "vi": "Dự án",
+      "en": "Projects"
+    },
+    "nav.news": {
+      "vi": "Tin tức",
+      "en": "News"
+    },
+    "nav.downloads": {
+      "vi": "Tải về",
+      "en": "Downloads"
+    },
+    "nav.contact": {
+      "vi": "Liên hệ",
+      "en": "Contact"
+    },
+    "cat.speakers": {
+      "vi": "Loa",
+      "en": "Speakers"
+    },
+    "cat.lineArray": {
+      "vi": "Loa line array",
+      "en": "Line Array Speakers"
+    },
+    "cat.matrix": {
+      "vi": "Loa matrix (ma trận)",
+      "en": "Matrix Speakers"
+    },
+    "cat.fullRange": {
+      "vi": "Loa full",
+      "en": "Full-Range Speakers"
+    },
+    "cat.sub": {
+      "vi": "Loa siêu trầm (sub)",
+      "en": "Subwoofers"
+    },
+    "cat.commercial": {
+      "vi": "Loa cột - treo tường - thương mại",
+      "en": "Column, Wall-Mount & Commercial Speakers"
+    },
+    "cat.amplifiers": {
+      "vi": "Cục đẩy công suất",
+      "en": "Power Amplifiers"
+    },
+    "cat.processing": {
+      "vi": "Xử lý tín hiệu",
+      "en": "Signal Processing"
+    },
+    "cat.dsp": {
+      "vi": "Vang số - xử lý tín hiệu",
+      "en": "Karaoke Processors & DSP"
+    },
+    "cat.power": {
+      "vi": "Quản lý nguồn",
+      "en": "Power Management"
+    },
+    "cat.microphones": {
+      "vi": "Micro không dây",
+      "en": "Wireless Microphones"
+    },
+    "cat.accessories": {
+      "vi": "Phụ kiện",
+      "en": "Accessories"
+    },
+    "cat.rigging": {
+      "vi": "Phụ kiện treo loa line array",
+      "en": "Line Array Rigging Accessories"
+    },
+    "btn.callNow": {
+      "vi": "Gọi ngay",
+      "en": "Call now"
+    },
+    "btn.zalo": {
+      "vi": "Nhắn Zalo",
+      "en": "Chat on Zalo"
+    },
+    "btn.quote": {
+      "vi": "Nhận báo giá",
+      "en": "Request a quote"
+    },
+    "btn.contactPrice": {
+      "vi": "Liên hệ báo giá",
+      "en": "Contact for price"
+    },
+    "btn.viewDetails": {
+      "vi": "Xem chi tiết",
+      "en": "View details"
+    },
+    "btn.viewAll": {
+      "vi": "Xem tất cả",
+      "en": "View all"
+    },
+    "btn.viewAllNews": {
+      "vi": "Xem tất cả tin tức",
+      "en": "View all news"
+    },
+    "btn.download": {
+      "vi": "Tải về",
+      "en": "Download"
+    },
+    "btn.directions": {
+      "vi": "Chỉ đường",
+      "en": "Get directions"
+    },
+    "btn.send": {
+      "vi": "Gửi",
+      "en": "Send"
+    },
+    "btn.search": {
+      "vi": "Tìm kiếm",
+      "en": "Search"
+    },
+    "btn.backHome": {
+      "vi": "Về trang chủ",
+      "en": "Back to home"
+    },
+    "product.overview": {
+      "vi": "Tổng quan",
+      "en": "Overview"
+    },
+    "product.specs": {
+      "vi": "Thông số kỹ thuật",
+      "en": "Specifications"
+    },
+    "product.related": {
+      "vi": "Sản phẩm liên quan",
+      "en": "Related products"
+    },
+    "product.specsNote": {
+      "vi": "Thông số chi tiết xem ảnh bên dưới",
+      "en": "See the image below for detailed specifications"
+    },
+    "product.compatible": {
+      "vi": "Dùng cho loa",
+      "en": "Compatible speakers"
+    },
+    "product.rigging": {
+      "vi": "Phụ kiện treo đi kèm",
+      "en": "Matching rigging accessories"
+    },
+    "product.software": {
+      "vi": "Phần mềm điều khiển",
+      "en": "Control software"
+    },
+    "project.photos": {
+      "vi": "Hình ảnh thực tế dự án",
+      "en": "Project photos"
+    },
+    "project.location": {
+      "vi": "Địa điểm",
+      "en": "Location"
+    },
+    "project.related": {
+      "vi": "Dự án liên quan",
+      "en": "Related projects"
+    },
+    "news.toc": {
+      "vi": "Nội dung bài viết",
+      "en": "In this article"
+    },
+    "news.related": {
+      "vi": "Bài viết liên quan",
+      "en": "Related articles"
+    },
+    "news.source": {
+      "vi": "Nguồn",
+      "en": "Source"
+    },
+    "news.readingTime": {
+      "vi": "phút đọc",
+      "en": "min read"
+    },
+    "news.all": {
+      "vi": "Tất cả",
+      "en": "All"
+    },
+    "news.newsEvents": {
+      "vi": "Tin tức & sự kiện",
+      "en": "News & Events"
+    },
+    "news.publications": {
+      "vi": "Ấn phẩm truyền thông",
+      "en": "Publications"
+    },
+    "cta.title": {
+      "vi": "Cần tư vấn giải pháp âm thanh Agasound?",
+      "en": "Need advice on an Agasound sound solution?"
+    },
+    "footer.hotline": {
+      "vi": "Hotline",
+      "en": "Hotline"
+    },
+    "footer.showrooms": {
+      "vi": "Hệ thống showroom",
+      "en": "Showrooms"
+    },
+    "footer.hours": {
+      "vi": "Giờ làm việc",
+      "en": "Business hours"
+    },
+    "footer.rights": {
+      "vi": "Bảo lưu mọi quyền.",
+      "en": "All rights reserved."
+    },
+    "topbar.role": {
+      "vi": "Nhà phân phối chính thức Agasound tại Việt Nam",
+      "en": "Official distributor of Agasound in Vietnam"
+    },
+    "form.name": {
+      "vi": "Họ và tên",
+      "en": "Full name"
+    },
+    "form.phone": {
+      "vi": "Số điện thoại",
+      "en": "Phone number"
+    },
+    "form.email": {
+      "vi": "Email",
+      "en": "Email"
+    },
+    "form.message": {
+      "vi": "Nội dung",
+      "en": "Message"
+    },
+    "form.required": {
+      "vi": "Vui lòng nhập thông tin này",
+      "en": "This field is required"
+    },
+    "form.success": {
+      "vi": "Cảm ơn quý khách, chúng tôi sẽ liên hệ lại sớm.",
+      "en": "Thank you. We will contact you shortly."
+    },
+    "lang.switch": {
+      "vi": "English",
+      "en": "Tiếng Việt"
+    },
+    "lang.code": {
+      "vi": "VI",
+      "en": "EN"
+    },
+    "notFound.title": {
+      "vi": "Không tìm thấy trang",
+      "en": "Page not found"
+    },
+    "notFound.text": {
+      "vi": "Trang bạn tìm không tồn tại hoặc đã được chuyển.",
+      "en": "The page you are looking for does not exist or has moved."
+    },
+    "downloads.software": {
+      "vi": "Phần mềm",
+      "en": "Software"
+    },
+    "downloads.documents": {
+      "vi": "Tài liệu",
+      "en": "Documents"
+    },
+    "downloads.other": {
+      "vi": "Khác",
+      "en": "Other"
+    },
+    "breadcrumb.home": {
+      "vi": "Trang chủ",
+      "en": "Home"
+    }
+  }
+}

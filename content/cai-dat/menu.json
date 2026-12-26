@@ -1,0 +1,233 @@
+{
+  "mainNav": [
+    {
+      "id": "home",
+      "order": 1,
+      "enabled": true,
+      "label": {
+        "vi": "Trang chủ",
+        "en": "Home"
+      },
+      "path": {
+        "vi": "/",
+        "en": "/en"
+      },
+      "dropdown": "none",
+      "children": []
+    },
+    {
+      "id": "about",
+      "order": 2,
+      "enabled": true,
+      "label": {
+        "vi": "Giới thiệu",
+        "en": "About Us"
+      },
+      "path": {
+        "vi": "/gioi-thieu",
+        "en": "/en/about"
+      },
+      "dropdown": "about",
+      "children": [
+        {
+          "id": "ho-so",
+          "order": 1,
+          "enabled": true,
+          "label": {
+            "vi": "Hồ sơ công ty",
+            "en": "Company Profile"
+          },
+          "path": {
+            "vi": "/gioi-thieu",
+            "en": "/en/about"
+          }
+        },
+        {
+          "id": "lich-su",
+          "order": 2,
+          "enabled": true,
+          "label": {
+            "vi": "Lịch sử phát triển",
+            "en": "History"
+          },
+          "path": {
+            "vi": "/gioi-thieu/lich-su-phat-trien",
+            "en": "/en/about/history"
+          }
+        },
+        {
+          "id": "van-hoa",
+          "order": 3,
+          "enabled": true,
+          "label": {
+            "vi": "Văn hóa doanh nghiệp",
+            "en": "Corporate Culture"
+          },
+          "path": {
+            "vi": "/gioi-thieu/van-hoa-doanh-nghiep",
+            "en": "/en/about/corporate-culture"
+          }
+        },
+        {
+          "id": "tinh-than",
+          "order": 4,
+          "enabled": true,
+          "label": {
+            "vi": "Tinh thần doanh nghiệp",
+            "en": "Corporate Spirit"
+          },
+          "path": {
+            "vi": "/gioi-thieu/tinh-than-doanh-nghiep",
+            "en": "/en/about/corporate-spirit"
+          }
+        },
+        {
+          "id": "chung-nhan",
+          "order": 5,
+          "enabled": true,
+          "label": {
+            "vi": "Chứng nhận và danh dự",
+            "en": "Certificates & Honors"
+          },
+          "path": {
+            "vi": "/gioi-thieu/chung-nhan-va-danh-du",
+            "en": "/en/about/certificates-honors"
+          }
+        },
+        {
+          "id": "vis",
+          "order": 6,
+          "enabled": true,
+          "label": {
+            "vi": "Hệ thống nhận diện VIS",
+            "en": "Brand Identity (VIS)"
+          },
+          "path": {
+            "vi": "/gioi-thieu/he-thong-nhan-dien",
+            "en": "/en/about/brand-identity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "products",
+      "order": 3,
+      "enabled": true,
+      "label": {
+        "vi": "Sản phẩm",
+        "en": "Products"
+      },
+      "path": {
+        "vi": "/san-pham",
+        "en": "/en/products"
+      },
+      "dropdown": "products",
+      "children": []
+    },
+    {
+      "id": "solutions",
+      "order": 4,
+      "enabled": true,
+      "label": {
+        "vi": "Giải pháp",
+        "en": "Solutions"
+      },
+      "path": {
+        "vi": "/giai-phap",
+        "en": "/en/solutions"
+      },
+      "dropdown": "none",
+      "children": []
+    },
+    {
+      "id": "projects",
+      "order": 5,
+      "enabled": true,
+      "label": {
+        "vi": "Dự án",
+        "en": "Projects"
+      },
+      "path": {
+        "vi": "/du-an",
+        "en": "/en/projects"
+      },
+      "dropdown": "projects",
+      "children": []
+    },
+    {
+      "id": "downloads",
+      "order": 6,
+      "enabled": true,
+      "label": {
+        "vi": "Tải về",
+        "en": "Downloads"
+      },
+      "path": {
+        "vi": "/tai-ve",
+        "en": "/en/downloads"
+      },
+      "dropdown": "none",
+      "children": []
+    },
+    {
+      "id": "news",
+      "order": 7,
+      "enabled": true,
+      "label": {
+        "vi": "Tin tức",
+        "en": "News"
+      },
+      "path": {
+        "vi": "/tin-tuc",
+        "en": "/en/news"
+      },
+      "dropdown": "none",
+      "children": []
+    },
+    {
+      "id": "documents",
+      "order": 8,
+      "enabled": true,
+      "label": {
+        "vi": "Tài liệu",
+        "en": "Documents"
+      },
+      "path": {
+        "vi": "/tai-lieu",
+        "en": "/en/documents"
+      },
+      "dropdown": "none",
+      "children": []
+    },
+    {
+      "id": "dealers",
+      "order": 9,
+      "enabled": true,
+      "label": {
+        "vi": "Đại lý",
+        "en": "Dealers"
+      },
+      "path": {
+        "vi": "/dai-ly",
+        "en": "/en/dealers"
+      },
+      "dropdown": "none",
+      "children": []
+    },
+    {
+      "id": "contact",
+      "order": 10,
+      "enabled": true,
+      "label": {
+        "vi": "Liên hệ",
+        "en": "Contact"
+      },
+      "path": {
+        "vi": "/lien-he",
+        "en": "/en/contact"
+      },
+      "dropdown": "none",
+      "children": []
+    }
+  ]
+}

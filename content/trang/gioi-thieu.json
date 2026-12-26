@@ -1,0 +1,264 @@
+{
+  "slug": "gioi-thieu",
+  "seo": {
+    "vi": {
+      "title": "Giới thiệu Agasound (A+) – Âm thanh chuyên nghiệp",
+      "metaDescription": "Agasound (A+) thành lập năm 2012 tại Quảng Châu: tự nghiên cứu, sản xuất loa, công suất, xử lý tín hiệu; đạt ISO 9001, 14001, 45001."
+    },
+    "en": {
+      "title": "About Agasound (A+) – Professional Audio Brand",
+      "metaDescription": "Agasound (A+) was founded in 2012 in Guangzhou and designs and manufactures speakers, amplifiers and processors, certified to ISO 9001, 14001 and 45001."
+    }
+  },
+  "h1": {
+    "vi": "Hồ sơ công ty",
+    "en": "Company Profile"
+  },
+  "banner": {
+    "desktop": "gioi-thieu/chung/banner-gioi-thieu-agasound.webp",
+    "mobile": "gioi-thieu/chung/banner-gioi-thieu-agasound.webp",
+    "width": 1920,
+    "height": 500,
+    "alt": {
+      "vi": "Banner trang giới thiệu Agasound",
+      "en": "Agasound About Us banner"
+    }
+  },
+  "footerNote": {
+    "vi": "Nhà phân phối chính thức Agasound tại Việt Nam",
+    "en": "Agasound Vietnam (LQS Group Company Limited) is the official distributor of the Agasound (A+) brand in Vietnam."
+  },
+  "contactButtonLabel": {
+    "vi": "Liên hệ tư vấn",
+    "en": "Contact us"
+  },
+  "intro": {
+    "eyebrow": {
+      "vi": "VỀ CHÚNG TÔI",
+      "en": "ABOUT US"
+    },
+    "heading": {
+      "vi": "Công ty TNHH Công nghệ Âm thanh Quảng Châu Aga — Thương hiệu Agasound (A+)",
+      "en": "Guangzhou Aga Audio Technology Co., Ltd."
+    },
+    "paragraphs": {
+      "vi": [
+        "Công ty TNHH Công nghệ Âm thanh Quảng Châu Aga (Guangzhou Aga Audio Technology Co., Ltd.) được thành lập năm 2012 tại thành phố Quảng Châu, Trung Quốc. Đây là doanh nghiệp âm thanh chuyên nghiệp cao cấp hoạt động khép kín từ nghiên cứu phát triển (R&D), sản xuất, phân phối thương hiệu quốc tế, kinh doanh đến tư vấn kỹ thuật và dịch vụ công trình.",
+        "Là một trong số ít đơn vị tại Trung Quốc sở hữu năng lực tự chủ nghiên cứu và sản xuất thiết bị âm thanh chuyên nghiệp cao cấp, Quảng Châu Aga phát triển thành công thương hiệu độc lập Agasound (A+) với hệ sinh thái sản phẩm đồng bộ, đáp ứng yêu cầu khắt khe của thị trường biểu diễn, giải trí và lắp đặt cố định.",
+        "Song song với thương hiệu Agasound (A+), doanh nghiệp còn là nhà phân phối độc quyền nhiều thương hiệu âm thanh danh tiếng châu Âu: OUTLINE (Ý) tại Trung Quốc đại lục, Hồng Kông và Ma Cao; KLING & FREITAG (Đức) tại thị trường giải trí Trung Quốc; và MOSOW (Anh) trên toàn khu vực châu Á.",
+        "Đội ngũ kỹ sư của hãng đảm nhiệm trọn vẹn vòng đời công trình — từ khảo sát, thiết kế hình ảnh, thiết kế hệ thống âm học, cung ứng sản phẩm, lắp đặt, cân chỉnh vận hành thử đến bảo trì và hỗ trợ hậu mãi dài hạn."
+      ],
+      "en": [
+        "Founded in 2012, Guangzhou Aga Audio Technology Co., Ltd. is a high-end professional audio company combining brand representation, product R&D, manufacturing, sales and engineering services. Aga is one of the few companies in China that independently handles both R&D and manufacturing of high-end professional audio equipment.",
+        "The company is the exclusive distributor of OUTLINE (Italy) in mainland China, Hong Kong and Macau, the exclusive distributor of KLING & FREITAG (K&F, Germany) for China's entertainment market, and the exclusive distributor of MOSOW (UK) across Asia. In parallel, it has built its own high-end professional audio brand, Agasound (A+), creating a diversified business model: international brand representation, in-house R&D and manufacturing, and professional audio system solutions.",
+        "The company is certified to ISO 9001 quality management, ISO 14001 environmental management and ISO 45001 occupational health and safety management for the R&D and manufacturing of audio equipment, holds many patents and software copyrights, and is recognized as a Grade A taxpayer.",
+        "Its professional team covers the full project lifecycle: product research, manufacturing, visual design, sound system design, installation, commissioning and after-sales service. Focused on customer needs, Agasound provides integrated audio solutions and lifecycle support, from product selection and system design to installation, operation and maintenance."
+      ]
+    },
+    "image": {
+      "path": "gioi-thieu/ho-so/van-phong-agasound-quang-chau.webp",
+      "alt": {
+        "vi": "Văn phòng làm việc của Agasound tại Quảng Châu",
+        "en": "Agasound office in Guangzhou"
+      },
+      "width": 1600,
+      "height": 900
+    }
+  },
+  "sections": {
+    "productRange": {
+      "eyebrow": {
+        "vi": "DANH MỤC SẢN PHẨM",
+        "en": "PRODUCT RANGE"
+      },
+      "heading": {
+        "vi": "Hệ sinh thái thiết bị âm thanh chuyên nghiệp đồng bộ",
+        "en": "Product Range"
+      },
+      "paragraphs": {
+        "vi": [
+          "Agasound (A+) phát triển danh mục thiết bị toàn diện từ nguồn phát, xử lý tín hiệu, khuếch đại công suất cho đến hệ thống loa trình diễn — đảm bảo tính tương thích âm học và độ bền vận hành cho mọi quy mô dự án."
+        ],
+        "en": [
+          "Agasound is committed to delivering high-quality professional audio system solutions. Core components are sourced from the world's leading supply chain; Agasound works long-term with renowned driver manufacturers such as PHL (France), B&C and LAVOCE (Italy), BEYMA (Spain) and CELESTION (UK), and leading suppliers such as CANARE (Japan), SCR (France) and NEUTRIK (Switzerland). From acoustic design, material selection and production to system tuning, every step is strictly quality-controlled for excellent sound, reliable operation and long-term stability."
+        ]
+      },
+      "cards": {
+        "vi": [
+          {
+            "title": "Hệ thống loa chuyên nghiệp & sân khấu",
+            "description": "Bao gồm các dòng loa Line Array (Aline, Dline), loa toàn dải chuyên nghiệp (AX, CX, NX, KH, K, AUS, VX, AC), loa siêu trầm (AS, Aline Sub, Dline Sub), loa kiểm âm sân khấu (AM), loa cột và loa treo tường thương mại (Elegant, MK, Ti, F).",
+            "link": "/san-pham/loa",
+            "linkLabel": "Xem danh mục loa"
+          },
+          {
+            "title": "Cục đẩy công suất, xử lý DSP & micro đồng bộ",
+            "description": "Gồm các dòng cục đẩy công suất chuyên nghiệp (HD, HTA, DCP, FP, CLP, CLP-XT, CJ, A, B), bộ xử lý tín hiệu số DSP (DP, DPK, MD), bộ quản lý nguồn điện (PSC, PDU) và micro không dây UHF biểu diễn — karaoke (M-Series).",
+            "link": "/san-pham/cong-suat",
+            "linkLabel": "Xem thiết bị điện tử"
+          }
+        ],
+        "en": [
+          {
+            "title": "Professional audio equipment",
+            "description": "For commercial fixed installation and live performance, including full-range speakers, subwoofers, coaxial speakers, line array systems, power amplifiers, audio processors and other professional equipment.",
+            "link": "/en/products",
+            "linkLabel": "Explore products"
+          },
+          {
+            "title": "Consumer audio products",
+            "description": "Professional monitor headphones and personal performance audio devices, marking Agasound's expansion into the consumer market.",
+            "link": "/en/solutions",
+            "linkLabel": "Explore solutions"
+          }
+        ]
+      },
+      "closing": {
+        "vi": "Nhờ chủ động cả phần cơ khí thùng loa, củ loa lẫn thiết bị điện tử điều khiển, mỗi cấu hình Agasound đều được tính toán đồng bộ về đáp tuyến tần số, độ nhạy, góc phủ âm và dự phòng công suất theo đúng đặc thù không gian lắp đặt.",
+        "en": "Agasound products serve many applications, including live performance, commercial spaces, entertainment venues, home cinema, conferences, exhibitions and other professional audio environments, for both domestic and international markets."
+      }
+    },
+    "quality": {
+      "eyebrow": {
+        "vi": "CHẤT LƯỢNG VÀ TIÊU CHUẨN",
+        "en": "QUALITY & STANDARDS"
+      },
+      "heading": {
+        "vi": "Kiểm soát nghiêm ngặt theo hệ thống tiêu chuẩn quốc tế",
+        "en": "Quality and Standards"
+      },
+      "paragraphs": {
+        "vi": [
+          "Toàn bộ quy trình nghiên cứu phát triển và sản xuất của Quảng Châu Aga tuân thủ hệ thống quản lý chất lượng ISO 9001, quản lý môi trường ISO 14001 và an toàn sức khỏe nghề nghiệp ISO 45001. Các dòng loa thụ động, loa ngoài trời và thiết bị điện tử của hãng đạt đầy đủ chứng nhận CE (EMC, LVD), RoHS và báo cáo thử nghiệm chống nước IP55.",
+          "Doanh nghiệp đồng thời được công nhận là doanh nghiệp nộp thuế hạng A, doanh nghiệp uy tín hạng AAA cùng nhiều bằng sáng chế kỹ thuật và bản quyền phần mềm chuyên ngành."
+        ],
+        "en": [
+          "Most Agasound products meet CE and RoHS requirements, and some outdoor speaker models have passed IP55 protection testing."
+        ]
+      },
+      "button": {
+        "label": {
+          "vi": "Xem chứng nhận",
+          "en": "View certificates"
+        },
+        "path": {
+          "vi": "/gioi-thieu/chung-nhan-va-danh-du",
+          "en": "/en/about/certificates-honors"
+        }
+      },
+      "badges": [
+        {
+          "code": "ISO 9001",
+          "label": {
+            "vi": "Quản lý chất lượng",
+            "en": "Quality management"
+          }
+        },
+        {
+          "code": "ISO 14001",
+          "label": {
+            "vi": "Quản lý môi trường",
+            "en": "Environmental management"
+          }
+        },
+        {
+          "code": "ISO 45001",
+          "label": {
+            "vi": "An toàn nghề nghiệp",
+            "en": "Occupational health & safety"
+          }
+        },
+        {
+          "code": "CE · RoHS · IP55",
+          "label": {
+            "vi": "Tiêu chuẩn sản phẩm",
+            "en": "Product compliance"
+          }
+        }
+      ]
+    },
+    "office": {
+      "eyebrow": {
+        "vi": "VĂN PHÒNG VÀ PHÒNG TRƯNG BÀY",
+        "en": "HEADQUARTERS"
+      },
+      "heading": {
+        "vi": "Không gian làm việc và trưng bày tại trụ sở Quảng Châu",
+        "en": "Office and Showroom"
+      }
+    },
+    "philosophy": {
+      "eyebrow": {
+        "vi": "TRIẾT LÝ THƯƠNG HIỆU",
+        "en": "BRAND PHILOSOPHY"
+      },
+      "heading": {
+        "vi": "Kiến tạo giá trị âm thanh bền vững từ sự chuẩn mực",
+        "en": "Brand Philosophy"
+      },
+      "paragraphs": {
+        "vi": [
+          "Xuyên suốt quá trình phát triển từ năm 2012, Agasound (A+) giữ vững ba nguyên tắc cốt lõi định hình chất lượng sản phẩm và văn hóa phục vụ khách hàng:"
+        ],
+        "en": [
+          "Rooted in the professional audio industry, Agasound builds its products on technology research and modern manufacturing capability. Products are developed from the real needs of commercial applications, focusing on putting professional audio solutions into real operation and delivering high-performance sound systems for customers who demand outstanding quality."
+        ]
+      },
+      "quotes": {
+        "vi": [
+          {
+            "label": "",
+            "text": "Âm thanh xuất sắc bắt đầu từ sự tôn trọng từng chi tiết âm học nhỏ nhất."
+          },
+          {
+            "label": "",
+            "text": "Lấy đổi mới công nghệ làm nền tảng, lấy chất lượng ổn định làm lời cam kết dài lâu với khách hàng."
+          },
+          {
+            "label": "",
+            "text": "Hợp tác cùng thắng để tạo ra giá trị bền vững cho mọi đối tác, đại lý và công trình âm thanh."
+          }
+        ],
+        "en": [
+          {
+            "label": "Mission",
+            "text": "Pursue international standards and build a Chinese professional audio brand recognized worldwide."
+          },
+          {
+            "label": "Philosophy",
+            "text": "Vision determines height; details determine quality."
+          },
+          {
+            "label": "Spirit",
+            "text": "Work with purpose, deliver real results, innovate and pursue perfection."
+          }
+        ]
+      },
+      "closing": {
+        "vi": "Chính sự kiên định trong từng khâu nghiên cứu, sản xuất và hỗ trợ kỹ thuật giúp Agasound trở thành lựa chọn tin cậy của các đơn vị tư vấn thiết kế, nhà thầu âm thanh và chủ đầu tư công trình chuyên nghiệp.",
+        "en": "We believe quality is the lifeblood of a company and service is the foundation of sustainable growth. With professionalism, integrity and responsibility, Agasound is committed to repaying the trust of every customer."
+      }
+    },
+    "experienceRooms": {
+      "eyebrow": {
+        "vi": "PHÒNG TRẢI NGHIỆM ÂM THANH",
+        "en": "LISTENING FACILITIES"
+      },
+      "heading": {
+        "vi": "Hệ thống phòng nghe thử và trình diễn thực tế",
+        "en": "Sound Experience Rooms"
+      },
+      "intro": {
+        "vi": "Khách hàng và đối tác có thể đánh giá trực tiếp chất âm của các cấu hình loa sân khấu, hội trường và phòng karaoke chuẩn mực. Bấm vào từng hình ảnh để xem kích thước lớn.",
+        "en": "Clients and partners can audition stage, auditorium and karaoke loudspeaker configurations in person. Click any photo to view full size."
+      },
+      "roomTitles": {
+        "vi": [
+          "Phòng nghe thử hệ thống loa chuyên nghiệp",
+          "Phòng trải nghiệm karaoke đồng bộ Agasound",
+          "Phòng trải nghiệm karaoke cao cấp Agasound"
+        ]
+      }
+    }
+  }
+}

@@ -660,6 +660,32 @@ function buildAll() {
     outputs.set('tai-ve/banner-tai-ve.json', taiVeBanner);
   }
 
+  // 9. Site settings (content/cai-dat/*.json -> settings/*.json)
+  const settingsDir = path.join(CONTENT_DIR, 'cai-dat');
+  if (fs.existsSync(settingsDir)) {
+    for (const entry of fs.readdirSync(settingsDir, { withFileTypes: true })) {
+      if (!entry.isFile() || !entry.name.endsWith('.json')) continue;
+      const data = readJson(path.join(settingsDir, entry.name));
+      outputs.set(`settings/${entry.name}`, {
+        updated: TODAY,
+        ...data,
+      });
+    }
+  }
+
+  // 10. Static pages content (content/trang/*.json -> pages/*.json)
+  const pagesDir = path.join(CONTENT_DIR, 'trang');
+  if (fs.existsSync(pagesDir)) {
+    for (const entry of fs.readdirSync(pagesDir, { withFileTypes: true })) {
+      if (!entry.isFile() || !entry.name.endsWith('.json')) continue;
+      const data = readJson(path.join(pagesDir, entry.name));
+      outputs.set(`pages/${entry.name}`, {
+        updated: TODAY,
+        ...data,
+      });
+    }
+  }
+
   return outputs;
 }
 
@@ -679,11 +705,21 @@ function main() {
   if (verify) {
     console.log('\n=== DEEP-COMPARE VERIFICATION AGAINST main (ignoring "updated") ===');
     let failures = 0;
+    let verifiedCount = 0;
+    let newCount = 0;
     for (const [relPath, regenerated] of outputs.entries()) {
-      const originalRaw = execFileSync('git', ['-C', ROOT_DIR, 'show', `main:${relPath}`], {
-        encoding: 'utf8',
-        maxBuffer: 50 * 1024 * 1024,
-      });
+      let originalRaw = '';
+      try {
+        originalRaw = execFileSync('git', ['-C', ROOT_DIR, 'show', `main:${relPath}`], {
+          encoding: 'utf8',
+          maxBuffer: 50 * 1024 * 1024,
+          stdio: ['pipe', 'pipe', 'pipe'],
+        });
+      } catch {
+        console.log(`  [NEW]  ${relPath}`);
+        newCount += 1;
+        continue;
+      }
       const original = JSON.parse(originalRaw);
       const diff = findFirstDiff(stripUpdatedDeep(original), stripUpdatedDeep(regenerated));
       if (diff) {
@@ -691,13 +727,16 @@ function main() {
         failures += 1;
       } else {
         console.log(`  [PASS] ${relPath} (IDENTICAL)`);
+        verifiedCount += 1;
       }
     }
     if (failures > 0) {
-      console.error(`\n[build-data] VERIFICATION FAILED: ${failures}/${outputs.size} files differ.`);
+      console.error(`\n[build-data] VERIFICATION FAILED: ${failures} files differ.`);
       process.exit(1);
     }
-    console.log(`\n[build-data] VERIFICATION PASSED: ${outputs.size}/${outputs.size} files are 100% IDENTICAL.`);
+    console.log(
+      `\n[build-data] VERIFICATION PASSED: ${verifiedCount}/${verifiedCount} existing files IDENTICAL, ${newCount} new CMS files generated.`
+    );
   }
 }
 

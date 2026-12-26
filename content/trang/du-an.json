@@ -1,0 +1,59 @@
+{
+  "slug": "du-an",
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh tiêu biểu | Agasound Việt Nam",
+      "metaDescription": "Tổng hợp 219 công trình thực tế trên khắp châu Á và quốc tế sử dụng hệ thống âm thanh chuyên nghiệp Agasound (A+)."
+    },
+    "en": {
+      "title": "Agasound Projects – 219 Real Installations",
+      "metaDescription": "Explore 219 real Agasound installations in KTVs, bars and clubs, restaurants, hotels, banquet halls, cultural venues and corporate auditoriums."
+    }
+  },
+  "eyebrow": {
+    "vi": "Dự án",
+    "en": "Projects"
+  },
+  "h1": {
+    "vi": "Dự án tiêu biểu",
+    "en": "Agasound Projects"
+  },
+  "bannerLead": {
+    "vi": "Các công trình âm thanh tiêu biểu sử dụng thiết bị Agasound.",
+    "en": "Featured sound installations using Agasound equipment."
+  },
+  "intro": {
+    "vi": "Tổng hợp 219 công trình thực tế trên khắp châu Á và quốc tế sử dụng hệ thống âm thanh chuyên nghiệp Agasound (A+). Mỗi dự án được thiết kế, lắp đặt và cân chỉnh đồng bộ theo kết cấu kiến trúc và công năng riêng của từng không gian.",
+    "en": "Explore 219 real installations across Asia and international venues powered by Agasound (A+) professional audio systems. Each project is engineered, installed, and tuned for its specific acoustic structure and operational requirements."
+  },
+  "banner": {
+    "desktop": "banner/banner-du-an-am-thanh-agasound-1920w.webp",
+    "mobile": "banner/banner-du-an-am-thanh-agasound-mobile-800w.webp",
+    "alt": {
+      "vi": "Lễ hội âm nhạc ngoài trời với hệ thống âm thanh và ánh sáng laser",
+      "en": "Outdoor music festival with sound system and laser lighting"
+    }
+  },
+  "categoryIntros": {
+    "vi": {
+      "all": "Tổng hợp 219 công trình thực tế trên khắp châu Á và quốc tế sử dụng hệ thống âm thanh chuyên nghiệp Agasound (A+). Mỗi dự án được thiết kế, lắp đặt và cân chỉnh đồng bộ theo kết cấu kiến trúc và công năng riêng của từng không gian.",
+      "bar": "Các công trình bar, club và không gian giải trí về đêm sử dụng hệ thống âm thanh công suất lớn Agasound (A+). Hệ thống loa toàn dải, siêu trầm và xử lý số được cân chỉnh để mang lại áp suất âm mạnh mẽ và độ ổn định suốt nhiều giờ vận hành.",
+      "ktv": "Các công trình KTV và câu lạc bộ karaoke sử dụng hệ thống âm thanh Agasound (A+). Mỗi công trình được thiết kế và cân chỉnh theo kết cấu và công năng riêng của từng không gian.",
+      "nha-hang-quan-bar": "Các công trình nhà hàng, lounge và quán bar ứng dụng giải pháp âm thanh hài hòa giữa thẩm mỹ nội thất và chất lượng trình diễn của Agasound (A+). Thiết bị được bố trí chuẩn xác giúp âm thanh lan tỏa êm dịu, rõ nét ở mọi vị trí ngồi.",
+      "van-hoa-du-lich": "Các công trình trung tâm văn hóa, khu du lịch và sân khấu biểu diễn sử dụng hệ thống loa Line Array và thiết bị đồng bộ Agasound (A+). Giải pháp đáp ứng yêu cầu phủ âm đồng đều, giọng nói trong trẻo và hiệu suất bền bỉ ngoài trời lẫn trong nhà.",
+      "khach-san": "Các công trình khách sạn và khu nghỉ dưỡng cao cấp trang bị hệ thống âm thanh đa vùng, hội nghị và giải trí Agasound (A+). Mỗi không gian sảnh đón tiếp, phòng họp và khu ẩm thực đều được tối ưu âm học tinh tế, đồng bộ.",
+      "sanh-tiec": "Các công trình trung tâm hội nghị và sảnh tiệc cưới sử dụng hệ thống loa mảng tuyến tính cùng xử lý tín hiệu số Agasound (A+). Âm thanh đảm bảo lời dẫn chương trình rõ ràng, nhạc nền ấm áp và chuyển đổi linh hoạt theo kịch bản tách hoặc gộp sảnh.",
+      "co-quan-doanh-nghiep": "Các công trình hội trường, phòng họp và trung tâm điều hành của cơ quan, doanh nghiệp sử dụng thiết bị âm thanh chính hãng Agasound (A+). Hệ thống tối ưu độ rõ giọng nói, kiểm soát hú rít hiệu quả và dễ dàng vận hành ổn định lâu dài."
+    },
+    "en": {
+      "all": "Explore 219 real installations across Asia and international venues powered by Agasound (A+) professional audio systems. Each project is engineered, installed, and tuned for its specific acoustic structure and operational requirements.",
+      "bars": "Bars, nightclubs, and high-energy entertainment venues equipped with Agasound (A+) full-range loudspeakers, subwoofers, power amplifiers, and DSP processors tuned for high SPL and long-hour reliability.",
+      "ktv": "Commercial KTV clubs and karaoke venues using Agasound (A+) audio solutions. Every room is designed and tuned for clear vocals, tight bass, and consistent sound coverage.",
+      "restaurant-bar": "Music restaurants, lounges, and gastropubs integrating Agasound (A+) audio systems that balance interior aesthetics with balanced sound coverage across every seating zone.",
+      "culture-tourism": "Cultural centers, tourism complexes, theaters, and live performance stages powered by Agasound (A+) line array and synchronized sound reinforcement systems.",
+      "hotels": "Hotels and resorts equipped with Agasound (A+) multi-zone audio, conference, and hospitality sound systems tailored to lobbies, meeting rooms, and dining venues.",
+      "banquet-halls": "Wedding centers and multi-purpose banquet halls using Agasound (A+) line array speakers and DSP presets for clear speech, rich music, and flexible hall splitting or combining.",
+      "government-corporate": "Government auditoriums, corporate conference halls, and training centers using genuine Agasound (A+) sound equipment engineered for speech intelligibility and feedback control."
+    }
+  }
+}
