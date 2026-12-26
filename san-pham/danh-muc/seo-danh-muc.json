@@ -1,0 +1,535 @@
+{
+ "_huongDan": "SEO cho trang danh muc san pham. Moi muc: key, parent, vi/en {path, seo{title, metaDescription, canonicalPath}, h1, intro}. So luong san pham dem dong tu san-pham.json, khong ghi cung.",
+ "updated": "2026-12-26",
+ "count": 22,
+ "categories": [
+  {
+   "key": "san-pham",
+   "parent": null,
+   "vi": {
+    "path": "/san-pham",
+    "seo": {
+     "title": "Sản phẩm Agasound chính hãng: loa, ampli, micro | Agasound",
+     "metaDescription": "Danh mục thiết bị âm thanh Agasound chính hãng: loa line array, loa full, sub, cục đẩy, vang số, micro, mixer và phụ kiện cho karaoke, hội trường, sự kiện.",
+     "canonicalPath": "/san-pham"
+    },
+    "h1": "Sản phẩm âm thanh Agasound chính hãng",
+    "intro": "Toàn bộ thiết bị âm thanh chuyên nghiệp Agasound (A+) do Công ty TNHH LQS Group phân phối chính thức tại Việt Nam. Chọn theo nhóm sản phẩm bên dưới hoặc liên hệ để được tư vấn phối ghép đồng bộ cho phòng karaoke, hội trường, nhà hàng tiệc cưới và sân khấu."
+   },
+   "en": {
+    "path": "/en/products",
+    "seo": {
+     "title": "Agasound Products – Speakers, Amplifiers, Microphones",
+     "metaDescription": "Genuine Agasound pro audio in Vietnam: line array, full-range speakers, subwoofers, amplifiers, processors, microphones, mixers and accessories for any venue.",
+     "canonicalPath": "/en/products"
+    },
+    "h1": "Agasound Professional Audio Products",
+    "intro": "The full Agasound (A+) professional audio range, officially distributed in Vietnam by LQS Group Company Limited. Browse by product group below or contact us for a matched system for karaoke rooms, halls, wedding venues and stages."
+   }
+  },
+  {
+   "key": "loa",
+   "parent": null,
+   "vi": {
+    "path": "/san-pham/loa",
+    "seo": {
+     "title": "Loa Agasound chính hãng: line array, full, sub | Agasound",
+     "metaDescription": "Loa Agasound chính hãng cho karaoke, hội trường, sân khấu: loa line array, loa matrix, loa full, loa sub, loa liền công suất và loa cột thương mại. Nhận tư vấn.",
+     "canonicalPath": "/san-pham/loa"
+    },
+    "h1": "Loa Agasound chính hãng",
+    "intro": "Các dòng loa Agasound cho mọi không gian: loa line array và loa matrix cho sân khấu, hội trường lớn; loa full và loa sub cho karaoke, nhà hàng tiệc cưới; loa liền công suất cho sự kiện lưu động; loa cột, loa treo tường cho phòng họp, quán cafe. Chọn dòng loa bên dưới để xem chi tiết."
+   },
+   "en": {
+    "path": "/en/products/speakers",
+    "seo": {
+     "title": "Agasound Speakers – Line Array, Full-Range, Subwoofers",
+     "metaDescription": "Genuine Agasound speakers for karaoke, halls and stages: line array, matrix, full-range, subwoofers, active speakers and commercial column speakers.",
+     "canonicalPath": "/en/products/speakers"
+    },
+    "h1": "Agasound Speakers",
+    "intro": "Agasound speakers for every space: line array and matrix systems for stages and large halls; full-range speakers and subwoofers for karaoke and wedding venues; active speakers for mobile events; column and wall speakers for meeting rooms and cafes. Choose a range below for details."
+   }
+  },
+  {
+   "key": "line-array",
+   "parent": "loa",
+   "vi": {
+    "path": "/san-pham/loa/loa-line-array",
+    "seo": {
+     "title": "Loa line array Agasound chính hãng: Aline, Dline | Agasound",
+     "metaDescription": "Loa line array Agasound dòng Aline và Dline cho sân khấu, hội trường, sự kiện cần phủ âm xa và đều. Xem thông số, phụ kiện treo đồng bộ và nhận báo giá.",
+     "canonicalPath": "/san-pham/loa/loa-line-array"
+    },
+    "h1": "Loa line array Agasound",
+    "intro": "Loa line array ghép nhiều thùng theo cột dọc để đẩy âm thanh đi xa mà vẫn đều từ hàng ghế đầu đến cuối khán phòng. Agasound có dòng Aline cho hội trường, sân khấu cố định và dòng Dline cho sự kiện lưu động, đi kèm khung treo chuyên dụng."
+   },
+   "en": {
+    "path": "/en/products/speakers/line-array-speakers",
+    "seo": {
+     "title": "Agasound Line Array Speakers – Aline, Dline Series",
+     "metaDescription": "Agasound Aline and Dline line array speakers for stages, halls and events that need long, even coverage. View specs, matching rigging and request a quote.",
+     "canonicalPath": "/en/products/speakers/line-array-speakers"
+    },
+    "h1": "Agasound Line Array Speakers",
+    "intro": "Line arrays stack cabinets in a vertical column to throw sound far while keeping it even from the front row to the back. Agasound offers the Aline Series for fixed halls and stages and the Dline Series for touring events, each with dedicated rigging."
+   }
+  },
+  {
+   "key": "matrix",
+   "parent": "loa",
+   "vi": {
+    "path": "/san-pham/loa/loa-matrix",
+    "seo": {
+     "title": "Loa matrix Agasound Aline: ghép mảng linh hoạt | Agasound",
+     "metaDescription": "Loa matrix Agasound Aline-12N, 12W, 15N, 15W ghép mảng ngang hoặc dọc linh hoạt, phù hợp hội trường, nhà hàng tiệc cưới và sân khấu cỡ vừa. Nhận tư vấn.",
+     "canonicalPath": "/san-pham/loa/loa-matrix"
+    },
+    "h1": "Loa matrix Agasound",
+    "intro": "Loa matrix ghép được theo mảng ngang hoặc dọc tùy hình dạng phòng, cho vùng phủ rộng hoặc hẹp theo nhu cầu. Phù hợp hội trường, nhà hàng tiệc cưới và sân khấu cỡ vừa cần lắp gọn mà vẫn đủ lực."
+   },
+   "en": {
+    "path": "/en/products/speakers/matrix-speakers",
+    "seo": {
+     "title": "Agasound Matrix Speakers – Aline 12N, 12W, 15N, 15W",
+     "metaDescription": "Agasound Aline matrix speakers array horizontally or vertically to fit the room, ideal for halls, wedding venues and mid-size stages. Request expert advice.",
+     "canonicalPath": "/en/products/speakers/matrix-speakers"
+    },
+    "h1": "Agasound Matrix Speakers",
+    "intro": "Matrix speakers can be arrayed horizontally or vertically to suit the room shape, giving wide or narrow coverage as needed. Ideal for halls, wedding venues and mid-size stages that need a compact yet powerful setup."
+   }
+  },
+  {
+   "key": "loa-full",
+   "parent": "loa",
+   "vi": {
+    "path": "/san-pham/loa/loa-full",
+    "seo": {
+     "title": "Loa full Agasound chính hãng: karaoke, sân khấu | Agasound",
+     "metaDescription": "Loa full Agasound chính hãng cho karaoke gia đình, kinh doanh, nhà hàng tiệc cưới, hội trường và sân khấu. Nhiều cỡ bass, xem thông số chi tiết và nhận báo giá.",
+     "canonicalPath": "/san-pham/loa/loa-full"
+    },
+    "h1": "Loa full Agasound",
+    "intro": "Loa full là loa chính tái tạo cả dải trầm, trung và cao trong một thùng. Agasound có nhiều dòng và nhiều cỡ bass cho karaoke gia đình, phòng karaoke kinh doanh, nhà hàng tiệc cưới, hội trường và sân khấu."
+   },
+   "en": {
+    "path": "/en/products/speakers/full-range-speakers",
+    "seo": {
+     "title": "Agasound Full-Range Speakers for Karaoke and Stages",
+     "metaDescription": "Genuine Agasound full-range speakers for home and commercial karaoke, wedding venues, halls and stages. Multiple woofer sizes; view specs and get a quote.",
+     "canonicalPath": "/en/products/speakers/full-range-speakers"
+    },
+    "h1": "Agasound Full-Range Speakers",
+    "intro": "Full-range speakers reproduce lows, mids and highs from a single cabinet. Agasound offers several series and woofer sizes for home karaoke, commercial karaoke rooms, wedding venues, halls and stages."
+   }
+  },
+  {
+   "key": "sub",
+   "parent": "loa",
+   "vi": {
+    "path": "/san-pham/loa/loa-sieu-tram",
+    "seo": {
+     "title": "Loa sub Agasound chính hãng: siêu trầm đơn, đôi | Agasound",
+     "metaDescription": "Loa siêu trầm Agasound chính hãng cho karaoke, bar, nhà hàng tiệc cưới và sân khấu, bass đơn và bass đôi, phối ghép với loa full, line array. Nhận báo giá.",
+     "canonicalPath": "/san-pham/loa/loa-sieu-tram"
+    },
+    "h1": "Loa siêu trầm (sub) Agasound",
+    "intro": "Loa sub bổ sung dải trầm sâu và chắc mà loa full không tái tạo hết, giúp tiếng nhạc dày và có lực. Agasound có loa sub bass đơn, bass đôi, phối ghép đồng bộ với loa full và loa line array cùng hãng."
+   },
+   "en": {
+    "path": "/en/products/speakers/subwoofers",
+    "seo": {
+     "title": "Agasound Subwoofers – Single and Dual Woofer Models",
+     "metaDescription": "Genuine Agasound subwoofers for karaoke, bars, wedding venues and stages, in single and dual woofer models matched to full-range and line array speakers.",
+     "canonicalPath": "/en/products/speakers/subwoofers"
+    },
+    "h1": "Agasound Subwoofers",
+    "intro": "Subwoofers add the deep, solid low end that full-range speakers cannot fully reproduce, giving music weight and impact. Agasound offers single and dual woofer models matched to its full-range and line array speakers."
+   }
+  },
+  {
+   "key": "loa-lien-cong-suat",
+   "parent": "loa",
+   "vi": {
+    "path": "/san-pham/loa/loa-lien-cong-suat",
+    "seo": {
+     "title": "Loa liền công suất Agasound: loa active | Agasound",
+     "metaDescription": "Loa liền công suất Agasound tích hợp sẵn ampli và xử lý, cắm là chạy, gọn cho sự kiện lưu động, hội nghị, quán cafe và sân khấu nhỏ. Xem thông số, nhận báo giá.",
+     "canonicalPath": "/san-pham/loa/loa-lien-cong-suat"
+    },
+    "h1": "Loa liền công suất Agasound",
+    "intro": "Loa liền công suất (loa active) tích hợp sẵn ampli và bộ xử lý trong thùng loa, chỉ cần cắm nguồn và tín hiệu là chạy. Gọn, dễ lắp, phù hợp sự kiện lưu động, hội nghị, quán cafe và sân khấu nhỏ."
+   },
+   "en": {
+    "path": "/en/products/speakers/active-speakers",
+    "seo": {
+     "title": "Agasound Active Speakers – Built-in Amplification",
+     "metaDescription": "Agasound active speakers with built-in amplification and processing: plug in and play, ideal for mobile events, conferences, cafes and small stages.",
+     "canonicalPath": "/en/products/speakers/active-speakers"
+    },
+    "h1": "Agasound Active Speakers",
+    "intro": "Active speakers integrate the amplifier and processing inside the cabinet, so they only need power and a signal to run. Compact and easy to set up, they suit mobile events, conferences, cafes and small stages."
+   }
+  },
+  {
+   "key": "thuong-mai",
+   "parent": "loa",
+   "vi": {
+    "path": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai",
+    "seo": {
+     "title": "Loa cột, loa treo tường Agasound thương mại | Agasound",
+     "metaDescription": "Loa cột, loa treo tường Agasound chính hãng cho phòng họp, hội trường, quán cafe, nhà hàng và showroom: âm thanh rõ lời, kiểu dáng gọn, dễ lắp đặt. Nhận tư vấn.",
+     "canonicalPath": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai"
+    },
+    "h1": "Loa cột, loa treo tường, loa thương mại Agasound",
+    "intro": "Loa cột và loa treo tường cho âm thanh rõ lời, kiểu dáng gọn, hòa hợp với nội thất. Phù hợp phòng họp, hội trường, quán cafe, nhà hàng và showroom cần phát nhạc nền hoặc tiếng nói."
+   },
+   "en": {
+    "path": "/en/products/speakers/commercial-speakers",
+    "seo": {
+     "title": "Agasound Column and Wall Speakers for Commercial Use",
+     "metaDescription": "Genuine Agasound column and wall speakers for meeting rooms, halls, cafes, restaurants and showrooms: clear speech, slim design and easy installation.",
+     "canonicalPath": "/en/products/speakers/commercial-speakers"
+    },
+    "h1": "Agasound Column, Wall and Commercial Speakers",
+    "intro": "Column and wall speakers deliver clear speech in slim designs that blend with interiors. They suit meeting rooms, halls, cafes, restaurants and showrooms for background music or speech."
+   }
+  },
+  {
+   "key": "cong-suat",
+   "parent": null,
+   "vi": {
+    "path": "/san-pham/cong-suat",
+    "seo": {
+     "title": "Cục đẩy công suất Agasound chính hãng | Agasound",
+     "metaDescription": "Cục đẩy công suất Agasound chính hãng cho karaoke, hội trường, sân khấu và sự kiện: ampli 2 kênh, 4 kênh, ampli số tích hợp DSP. Xem thông số, nhận báo giá.",
+     "canonicalPath": "/san-pham/cong-suat"
+    },
+    "h1": "Cục đẩy công suất Agasound",
+    "intro": "Cục đẩy công suất cấp năng lượng cho loa, quyết định độ lực và độ ổn định của cả dàn. Agasound có ampli 2 kênh, 4 kênh và ampli số tích hợp xử lý, phối ghép đúng công suất với loa cùng hãng cho karaoke, hội trường, sân khấu."
+   },
+   "en": {
+    "path": "/en/products/amplifiers",
+    "seo": {
+     "title": "Agasound Power Amplifiers – 2 and 4 Channel Models",
+     "metaDescription": "Genuine Agasound power amplifiers for karaoke, halls, stages and events: 2 and 4 channel models and DSP-equipped digital amplifiers. View specs, get a quote.",
+     "canonicalPath": "/en/products/amplifiers"
+    },
+    "h1": "Agasound Power Amplifiers",
+    "intro": "Power amplifiers drive the speakers and determine the punch and stability of the whole system. Agasound offers 2 and 4 channel models and DSP-equipped digital amplifiers, matched to its speakers for karaoke, halls and stages."
+   }
+  },
+  {
+   "key": "xu-ly-tin-hieu",
+   "parent": null,
+   "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu",
+    "seo": {
+     "title": "Vang số, xử lý tín hiệu Agasound chính hãng | Agasound",
+     "metaDescription": "Thiết bị xử lý tín hiệu Agasound: vang số, DSP, bộ xử lý ma trận, chống hú và quản lý nguồn cho karaoke, hội trường, phòng họp. Xem thông số, nhận báo giá.",
+     "canonicalPath": "/san-pham/xu-ly-tin-hieu"
+    },
+    "h1": "Vang số và thiết bị xử lý tín hiệu Agasound",
+    "intro": "Thiết bị xử lý tín hiệu giúp chỉnh tiếng, chống hú, chia vùng và bảo vệ cả dàn âm thanh. Agasound có vang số và DSP cho karaoke, bộ xử lý ma trận cho hội trường và phòng họp, thiết bị chống hú và bộ quản lý nguồn bật tắt theo trình tự."
+   },
+   "en": {
+    "path": "/en/products/signal-processing",
+    "seo": {
+     "title": "Agasound Signal Processors – DSP, Matrix, Power Control",
+     "metaDescription": "Agasound signal processing: digital karaoke processors, DSP, matrix processors, feedback suppressors and power sequencers for karaoke, halls and meeting rooms.",
+     "canonicalPath": "/en/products/signal-processing"
+    },
+    "h1": "Agasound Signal Processing",
+    "intro": "Signal processing equipment tunes the sound, suppresses feedback, splits zones and protects the whole system. Agasound offers digital processors and DSP for karaoke, matrix processors for halls and meeting rooms, feedback suppressors and power sequencers."
+   }
+  },
+  {
+   "key": "vang-so-dsp",
+   "parent": "xu-ly-tin-hieu",
+   "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu/vang-so-dsp",
+    "seo": {
+     "title": "Vang số, bộ xử lý DSP Agasound chính hãng | Agasound",
+     "metaDescription": "Vang số và bộ xử lý DSP Agasound cho karaoke gia đình, kinh doanh và sân khấu: chỉnh echo, reverb, EQ, chống hú, điều khiển qua phần mềm. Nhận tư vấn.",
+     "canonicalPath": "/san-pham/xu-ly-tin-hieu/vang-so-dsp"
+    },
+    "h1": "Vang số, bộ xử lý DSP Agasound",
+    "intro": "Vang số và DSP quyết định tiếng hát hay hay dở: chỉnh echo, reverb, EQ, chia tần và chống hú. Agasound có vang số cho karaoke gia đình, phòng hát kinh doanh và bộ DSP cho sân khấu, điều khiển qua phần mềm."
+   },
+   "en": {
+    "path": "/en/products/signal-processing/signal-processors",
+    "seo": {
+     "title": "Agasound Digital Processors and DSP for Karaoke, Stage",
+     "metaDescription": "Agasound digital karaoke processors and DSP: echo, reverb, EQ, crossover and feedback control with software control for home, commercial karaoke and stages.",
+     "canonicalPath": "/en/products/signal-processing/signal-processors"
+    },
+    "h1": "Agasound Digital Processors and DSP",
+    "intro": "Digital processors and DSP shape how vocals sound, handling echo, reverb, EQ, crossover and feedback. Agasound offers processors for home and commercial karaoke and DSP units for stages, all with software control."
+   }
+  },
+  {
+   "key": "xu-ly-ma-tran",
+   "parent": "xu-ly-tin-hieu",
+   "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu/xu-ly-ma-tran",
+    "seo": {
+     "title": "Bộ xử lý ma trận Agasound cho hội trường, họp | Agasound",
+     "metaDescription": "Bộ xử lý ma trận âm thanh Agasound cho hội trường, phòng họp, hội nghị trực tuyến: định tuyến nhiều vào nhiều ra, chống hú, trộn tự động. Xem thông số chi tiết.",
+     "canonicalPath": "/san-pham/xu-ly-tin-hieu/xu-ly-ma-tran"
+    },
+    "h1": "Bộ xử lý ma trận âm thanh Agasound",
+    "intro": "Bộ xử lý ma trận định tuyến nhiều ngõ vào tới nhiều ngõ ra, kèm chống hú, trộn tự động và lưu cảnh. Phù hợp hội trường, phòng họp và hội nghị trực tuyến cần chia vùng, điều khiển tập trung."
+   },
+   "en": {
+    "path": "/en/products/signal-processing/matrix-processors",
+    "seo": {
+     "title": "Agasound Matrix Processors for Halls and Conferences",
+     "metaDescription": "Agasound audio matrix processors for halls, meeting rooms and video conferencing: multi-in, multi-out routing, feedback suppression and auto-mixing.",
+     "canonicalPath": "/en/products/signal-processing/matrix-processors"
+    },
+    "h1": "Agasound Matrix Processors",
+    "intro": "Matrix processors route many inputs to many outputs with feedback suppression, auto-mixing and scene memory. They suit halls, meeting rooms and video conferencing that need zoning and central control."
+   }
+  },
+  {
+   "key": "chong-hu",
+   "parent": "xu-ly-tin-hieu",
+   "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu/chong-hu",
+    "seo": {
+     "title": "Thiết bị chống hú Agasound chính hãng | Agasound",
+     "metaDescription": "Thiết bị chống hú Agasound tự động phát hiện và triệt tiếng hú micro cho hội trường, phòng họp, karaoke và sân khấu, tăng âm lượng micro an toàn.",
+     "canonicalPath": "/san-pham/xu-ly-tin-hieu/chong-hu"
+    },
+    "h1": "Thiết bị chống hú Agasound",
+    "intro": "Thiết bị chống hú tự động phát hiện và triệt tiếng hú khi micro thu lại âm thanh từ loa, giúp tăng âm lượng micro an toàn. Phù hợp hội trường, phòng họp, karaoke và sân khấu."
+   },
+   "en": {
+    "path": "/en/products/signal-processing/feedback-suppressors",
+    "seo": {
+     "title": "Agasound Feedback Suppressors",
+     "metaDescription": "Agasound feedback suppressors automatically detect and remove microphone howl in halls, meeting rooms, karaoke and stages, allowing safer, higher mic gain.",
+     "canonicalPath": "/en/products/signal-processing/feedback-suppressors"
+    },
+    "h1": "Agasound Feedback Suppressors",
+    "intro": "Feedback suppressors automatically detect and remove the howl that occurs when microphones pick up sound from speakers, allowing higher mic levels safely. Ideal for halls, meeting rooms, karaoke and stages."
+   }
+  },
+  {
+   "key": "quan-ly-nguon",
+   "parent": "xu-ly-tin-hieu",
+   "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu/quan-ly-nguon",
+    "seo": {
+     "title": "Bộ quản lý nguồn Agasound: bật tắt theo trình tự | Agasound",
+     "metaDescription": "Bộ quản lý nguồn Agasound bật tắt thiết bị âm thanh theo trình tự, chống sốc điện bảo vệ loa và ampli, phù hợp hội trường, sân khấu, karaoke. Nhận báo giá.",
+     "canonicalPath": "/san-pham/xu-ly-tin-hieu/quan-ly-nguon"
+    },
+    "h1": "Bộ quản lý nguồn Agasound",
+    "intro": "Bộ quản lý nguồn bật tắt các thiết bị theo đúng trình tự, tránh tiếng nổ lụp bụp và sốc điện làm hỏng loa, ampli. Phù hợp hội trường, sân khấu và phòng karaoke có nhiều thiết bị."
+   },
+   "en": {
+    "path": "/en/products/signal-processing/power-management",
+    "seo": {
+     "title": "Agasound Power Sequencers and Power Management",
+     "metaDescription": "Agasound power sequencers switch audio gear on and off in order, protecting speakers and amplifiers from surges, for halls, stages and karaoke rooms.",
+     "canonicalPath": "/en/products/signal-processing/power-management"
+    },
+    "h1": "Agasound Power Management",
+    "intro": "Power sequencers switch equipment on and off in the correct order, preventing pops and surges that damage speakers and amplifiers. Ideal for halls, stages and karaoke rooms with many devices."
+   }
+  },
+  {
+   "key": "micro",
+   "parent": null,
+   "vi": {
+    "path": "/san-pham/micro",
+    "seo": {
+     "title": "Micro Agasound chính hãng: không dây, hội thảo | Agasound",
+     "metaDescription": "Micro Agasound chính hãng: micro không dây cho karaoke, sân khấu, sự kiện và micro hội thảo cho phòng họp, hội trường. Xem thông số, nhận báo giá.",
+     "canonicalPath": "/san-pham/micro"
+    },
+    "h1": "Micro Agasound chính hãng",
+    "intro": "Micro là thiết bị khách hát và người nói chạm vào đầu tiên. Agasound có micro không dây cho karaoke, sân khấu, sự kiện và hệ thống micro hội thảo cho phòng họp, hội trường, bắt sóng ổn định, tiếng rõ."
+   },
+   "en": {
+    "path": "/en/products/microphones",
+    "seo": {
+     "title": "Agasound Microphones – Wireless and Conference Systems",
+     "metaDescription": "Genuine Agasound microphones: wireless mics for karaoke, stages and events, and conference microphone systems for meeting rooms and halls. Request a quote.",
+     "canonicalPath": "/en/products/microphones"
+    },
+    "h1": "Agasound Microphones",
+    "intro": "The microphone is the first thing singers and speakers touch. Agasound offers wireless microphones for karaoke, stages and events, and conference microphone systems for meeting rooms and halls, with stable reception and clear sound."
+   }
+  },
+  {
+   "key": "micro-khong-day",
+   "parent": "micro",
+   "vi": {
+    "path": "/san-pham/micro/micro-khong-day",
+    "seo": {
+     "title": "Micro không dây Agasound chính hãng | Agasound",
+     "metaDescription": "Micro không dây Agasound cho karaoke gia đình, kinh doanh, sân khấu và sự kiện: bắt sóng xa, chống nhiễu, tiếng hát rõ và ấm. Xem thông số, nhận báo giá.",
+     "canonicalPath": "/san-pham/micro/micro-khong-day"
+    },
+    "h1": "Micro không dây Agasound",
+    "intro": "Micro không dây Agasound bắt sóng ổn định, chống nhiễu, cho tiếng hát rõ và ấm. Phù hợp karaoke gia đình, phòng hát kinh doanh, sân khấu và sự kiện."
+   },
+   "en": {
+    "path": "/en/products/microphones/wireless-microphones",
+    "seo": {
+     "title": "Agasound Wireless Microphones",
+     "metaDescription": "Agasound wireless microphones for home and commercial karaoke, stages and events: long range, interference resistance and clear, warm vocals. Get a quote.",
+     "canonicalPath": "/en/products/microphones/wireless-microphones"
+    },
+    "h1": "Agasound Wireless Microphones",
+    "intro": "Agasound wireless microphones offer stable reception, interference resistance and clear, warm vocals. Ideal for home karaoke, commercial karaoke rooms, stages and events."
+   }
+  },
+  {
+   "key": "micro-hoi-thao",
+   "parent": "micro",
+   "vi": {
+    "path": "/san-pham/micro/micro-hoi-thao",
+    "seo": {
+     "title": "Micro hội thảo Agasound cho phòng họp, hội trường | Agasound",
+     "metaDescription": "Hệ thống micro hội thảo Agasound cho phòng họp, hội trường, hội nghị: micro chủ tọa, đại biểu, tiếng nói rõ, dễ điều khiển. Xem thông số và nhận tư vấn lắp đặt.",
+     "canonicalPath": "/san-pham/micro/micro-hoi-thao"
+    },
+    "h1": "Micro hội thảo Agasound",
+    "intro": "Hệ thống micro hội thảo gồm micro chủ tọa và micro đại biểu, cho tiếng nói rõ và dễ điều khiển lượt phát biểu. Phù hợp phòng họp, hội trường và hội nghị của cơ quan, doanh nghiệp."
+   },
+   "en": {
+    "path": "/en/products/microphones/conference-microphones",
+    "seo": {
+     "title": "Agasound Conference Microphone Systems",
+     "metaDescription": "Agasound conference microphone systems for meeting rooms, halls and conferences: chairman and delegate units, clear speech and easy control. Get advice.",
+     "canonicalPath": "/en/products/microphones/conference-microphones"
+    },
+    "h1": "Agasound Conference Microphones",
+    "intro": "Conference microphone systems include chairman and delegate units for clear speech and easy control of who speaks. Ideal for meeting rooms, halls and conferences in government and business."
+   }
+  },
+  {
+   "key": "mixer",
+   "parent": null,
+   "vi": {
+    "path": "/san-pham/mixer",
+    "seo": {
+     "title": "Mixer Agasound chính hãng: bàn trộn analog, số | Agasound",
+     "metaDescription": "Mixer Agasound chính hãng: dòng analog MT-M có sẵn vang số, Bluetooth và dòng số MT-D màn hình cảm ứng cho karaoke, hội trường, sân khấu. Nhận báo giá.",
+     "canonicalPath": "/san-pham/mixer"
+    },
+    "h1": "Mixer Agasound - bàn trộn âm thanh analog và kỹ thuật số",
+    "intro": "Mixer là trung tâm của cả dàn âm thanh: nơi gom micro, nhạc nền và nhạc cụ rồi chia ra loa chính, loa kiểm âm. Agasound có dòng MT-M analog dễ dùng, có sẵn hiệu ứng và Bluetooth, và dòng MT-D kỹ thuật số màn hình cảm ứng, lưu cảnh, điều khiển qua iPad."
+   },
+   "en": {
+    "path": "/en/products/mixers",
+    "seo": {
+     "title": "Agasound Mixers – Analog and Digital Mixing Consoles",
+     "metaDescription": "Genuine Agasound mixers: MT-M analog consoles with built-in effects and Bluetooth, and MT-D digital touchscreen consoles for karaoke, halls and stages.",
+     "canonicalPath": "/en/products/mixers"
+    },
+    "h1": "Agasound Mixers – Analog and Digital",
+    "intro": "The mixer is the heart of the sound system, combining microphones, backing tracks and instruments and sending them to main and monitor speakers. Agasound offers easy-to-use MT-M analog mixers with built-in effects and Bluetooth, and MT-D digital touchscreen consoles with scene memory and iPad control."
+   }
+  },
+  {
+   "key": "phu-kien",
+   "parent": null,
+   "vi": {
+    "path": "/san-pham/phu-kien",
+    "seo": {
+     "title": "Phụ kiện âm thanh Agasound: khung treo, giá treo | Agasound",
+     "metaDescription": "Phụ kiện Agasound chính hãng: khung treo loa line array, giá treo loa, hộp phân phối nguồn và tín hiệu, tai nghe kiểm âm. Lắp đặt an toàn, đồng bộ với loa.",
+     "canonicalPath": "/san-pham/phu-kien"
+    },
+    "h1": "Phụ kiện âm thanh Agasound",
+    "intro": "Phụ kiện chính hãng giúp lắp đặt loa an toàn, đúng góc thiết kế và đi dây gọn gàng. Agasound có khung treo loa line array, giá treo, thanh nối chân loa, hộp phân phối nguồn và tín hiệu, tai nghe kiểm âm."
+   },
+   "en": {
+    "path": "/en/products/accessories",
+    "seo": {
+     "title": "Agasound Accessories – Rigging, Brackets, In-Ear Monitors",
+     "metaDescription": "Genuine Agasound accessories: line array rigging frames, speaker brackets, power and signal distribution boxes and in-ear monitors for safe, matched installs.",
+     "canonicalPath": "/en/products/accessories"
+    },
+    "h1": "Agasound Accessories",
+    "intro": "Genuine accessories ensure speakers are installed safely at their designed angles with tidy cabling. Agasound offers line array rigging, brackets, pole adapters, power and signal distribution boxes and in-ear monitors."
+   }
+  },
+  {
+   "key": "phu-kien-treo-loa-line-array",
+   "parent": "phu-kien",
+   "vi": {
+    "path": "/san-pham/phu-kien/phu-kien-treo-loa-line-array",
+    "seo": {
+     "title": "Khung treo loa line array Agasound chính hãng | Agasound",
+     "metaDescription": "Khung treo, khung chữ T và pát nối chính hãng cho loa line array Agasound Aline, Dline: treo hoặc kê chồng an toàn, đúng góc ghép. Xem tải trọng, kích thước.",
+     "canonicalPath": "/san-pham/phu-kien/phu-kien-treo-loa-line-array"
+    },
+    "h1": "Phụ kiện treo loa line array Agasound",
+    "intro": "Khung treo, khung chữ T và pát nối được sản xuất đồng bộ với từng dòng loa line array và loa matrix Agasound, giúp treo hoặc kê chồng an toàn, đúng góc ghép thiết kế. Mỗi trang ghi rõ loa tương thích và số thùng tối đa."
+   },
+   "en": {
+    "path": "/en/products/accessories/line-array-rigging",
+    "seo": {
+     "title": "Agasound Line Array Rigging – Frames, T-Bars, Brackets",
+     "metaDescription": "Genuine flying frames, T-bars and brackets for Agasound Aline and Dline line arrays: safe flown or stacked rigging at designed angles. See load and dimensions.",
+     "canonicalPath": "/en/products/accessories/line-array-rigging"
+    },
+    "h1": "Agasound Line Array Rigging",
+    "intro": "Flying frames, T-bars and brackets are built to match each Agasound line array and matrix range for safe flown or stacked rigging at the designed angles. Each page lists compatible speakers and maximum cabinet counts."
+   }
+  },
+  {
+   "key": "phu-kien-lap-dat",
+   "parent": "phu-kien",
+   "vi": {
+    "path": "/san-pham/phu-kien/phu-kien-lap-dat",
+    "seo": {
+     "title": "Phụ kiện lắp đặt, phân phối nguồn Agasound | Agasound",
+     "metaDescription": "Phụ kiện lắp đặt Agasound: giá treo tường, giá treo xoay, thanh nối chân loa, móc treo loa và hộp phân phối nguồn, tín hiệu SP-208, SP-408. Lắp gọn, an toàn.",
+     "canonicalPath": "/san-pham/phu-kien/phu-kien-lap-dat"
+    },
+    "h1": "Phụ kiện lắp đặt và phân phối nguồn Agasound",
+    "intro": "Giá treo tường, giá xoay, thanh nối chân loa và móc treo giúp lắp loa gọn, chắc chắn. Hộp phân phối nguồn và tín hiệu SP-208, SP-408 giúp đi dây nhanh, rõ ràng cho hệ thống biểu diễn và lưu diễn."
+   },
+   "en": {
+    "path": "/en/products/accessories/installation-accessories",
+    "seo": {
+     "title": "Agasound Installation and Power Distribution Accessories",
+     "metaDescription": "Agasound installation accessories: wall and swivel brackets, pole adapters, hanging brackets and SP-208, SP-408 power and signal distribution boxes.",
+     "canonicalPath": "/en/products/accessories/installation-accessories"
+    },
+    "h1": "Agasound Installation Accessories",
+    "intro": "Wall and swivel brackets, pole adapters and hanging brackets mount speakers neatly and securely. The SP-208 and SP-408 power and signal distribution boxes speed up and simplify cabling for live and touring systems."
+   }
+  },
+  {
+   "key": "tai-nghe-kiem-am",
+   "parent": "phu-kien",
+   "vi": {
+    "path": "/san-pham/phu-kien/tai-nghe-kiem-am",
+    "seo": {
+     "title": "Tai nghe kiểm âm Agasound AGA ONE, Performer | Agasound",
+     "metaDescription": "Tai nghe kiểm âm nhét tai Agasound AGA ONE và Performer, củ dynamic 10 mm màng graphene, dành cho ca sĩ, nhạc công kiểm âm sân khấu và kỹ thuật viên âm thanh.",
+     "canonicalPath": "/san-pham/phu-kien/tai-nghe-kiem-am"
+    },
+    "h1": "Tai nghe kiểm âm Agasound",
+    "intro": "Tai nghe kiểm âm nhét tai giúp ca sĩ, nhạc công nghe rõ tiếng mình trên sân khấu mà không cần loa monitor. Agasound có AGA ONE và Performer dùng củ dynamic 10 mm màng phủ graphene."
+   },
+   "en": {
+    "path": "/en/products/accessories/in-ear-monitors",
+    "seo": {
+     "title": "Agasound In-Ear Monitors – AGA ONE, Performer",
+     "metaDescription": "Agasound AGA ONE and Performer in-ear monitors with 10 mm graphene-coated dynamic drivers for singers, musicians on stage and sound engineers.",
+     "canonicalPath": "/en/products/accessories/in-ear-monitors"
+    },
+    "h1": "Agasound In-Ear Monitors",
+    "intro": "In-ear monitors let singers and musicians hear themselves clearly on stage without wedge monitors. Agasound offers the AGA ONE and Performer with 10 mm graphene-coated dynamic drivers."
+   }
+  }
+ ]
+}
