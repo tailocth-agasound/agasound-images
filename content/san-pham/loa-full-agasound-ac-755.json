@@ -1,0 +1,345 @@
+{
+  "slug": "loa-full-agasound-ac-755",
+  "enSlug": "agasound-ac-755-full-range-speaker",
+  "published": true,
+  "order": 132,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "AC-755",
+  "name": {
+    "vi": "Loa full Agasound AC-755",
+    "en": "Agasound AC-755 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-755",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ac-755-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-ac-755",
+    "en": "/en/products/speakers/full-range-speakers/agasound-ac-755-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "ac-series",
+    "name": "AC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-755/loa-full-agasound-ac-755.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-755/loa-full-agasound-ac-755-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-755/loa-full-agasound-ac-755-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-755/loa-full-agasound-ac-755.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound AC-755 chính hãng",
+        "en": "Genuine Agasound AC-755 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-755",
+        "en": "Agasound AC-755 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-755/loa-full-agasound-ac-755-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 850W - Loa full Agasound AC-755",
+        "en": "Agasound AC-755 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-755 - tính năng nổi bật",
+        "en": "Agasound AC-755 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20AC-755/loa-full-agasound-ac-755-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound AC-755",
+        "en": "Agasound AC-755 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound AC-755 - thông số kỹ thuật",
+        "en": "Agasound AC-755 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AC-755 là loa matrix 15 inch, 2 đường tiếng, dùng công nghệ họng dẫn sóng (waveguide) cho trường âm phân bố đều và mượt. Loa gồm củ trầm 15 inch ferrite công suất lớn của Ý và củ treble đặt riêng của Ý cuộn dây 3 inch (75 mm). Chạy 2 kênh (bi-amp), công suất danh định 960W, công suất đỉnh 3840W. Kèm phụ kiện ghép mảng để dựng nhanh hệ thống line array, đạt áp lực âm cao và đánh xa; dải cao chi tiết, dải trầm mạnh. Thùng gỗ bạch dương Nga, sơn xanh đậm, IP55 theo yêu cầu. Phù hợp bar nhạc điện tử, quán bar biểu diễn, live house và hội trường.",
+    "en": "AC-755 is a 15-inch two-way matrix loudspeaker using waveguide horn technology for smooth, even dispersion. It combines a high-power Italian 15-inch ferrite woofer with a custom Italian high-frequency driver with a 3-inch (75 mm) voice coil. Bi-amp driven, it is rated at 960W with 3840W peak power. Dedicated array hardware lets it form line array systems quickly for high SPL and long throw, with detailed highs and powerful lows. Russian birch plywood, dark green finish, IP55 optional. Suited to EDM bars, live bars, live houses and multi-purpose halls."
+  },
+  "features": [
+    {
+      "vi": "Họng dẫn sóng, phân bố âm đều và mượt",
+      "en": "Waveguide horn for smooth, even dispersion"
+    },
+    {
+      "vi": "Chạy 2 kênh, 960W danh định, 3840W đỉnh",
+      "en": "Bi-amp, 960W rated, 3840W peak"
+    },
+    {
+      "vi": "Kèm phụ kiện ghép mảng line array",
+      "en": "Dedicated array hardware for line array setups"
+    },
+    {
+      "vi": "Áp lực âm cao, đánh xa",
+      "en": "High SPL and long throw"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga, sơn xanh đậm, IP55 theo yêu cầu",
+      "en": "Russian birch plywood, dark green finish, IP55 optional"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng có ampli tích hợp (loa active)",
+        "en": "Active 2-way full-range speaker"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 15″ (380 mm), cuộn dây 4″ (100 mm)\nTreble: 1 × 1,4″ (36 mm họng), cuộn dây 3″ (75 mm)",
+        "en": "LF: 1 × 15″ (380 mm), 4″ (100 mm) voice coil\nHF: 1 × 1.4″ (36 mm exit), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "48-19000 Hz",
+        "en": "48-19000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "60° ngang × 40° dọc (xoay được)",
+        "en": "60° H × 40° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "Bass: 100 dB / Treble: 108 dB",
+        "en": "LF: 100 dB / HF: 108 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "Bass: 129,3 dB / 135,3 dB đỉnh Treble: 128,4 dB / 134,4 dB đỉnh",
+        "en": "LF: 129.3 dB / 135.3 dB peak HF: 128.4 dB / 134.4 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "Bass: 8 Ω / Treble: 8 Ω",
+        "en": "LF: 8 Ω / HF: 8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "Bass: 850 W AES / 3400 W đỉnh Treble: 110 W AES / 440 W đỉnh",
+        "en": "LF: 850 W AES / 3400 W peak HF: 110 W AES / 440 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "Bass: 1300-1600 W@8 Ω Treble: 200-300 W@8 Ω",
+        "en": "LF: 1300-1600 W@8 Ω HF: 200-300 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "849 × 430 × 500 mm",
+        "en": "849 × 430 × 500 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "925 × 500 × 570 mm",
+        "en": "925 × 500 × 570 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "37,8 kg",
+        "en": "37.8 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "41 kg",
+        "en": "41 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "Hệ thống treo chuyên dụng",
+        "en": "Dedicated rigging system"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Biểu diễn lưu động và lắp đặt cố định cần áp lực âm cao: sân khấu, sự kiện, hội trường lớn, tăng cường tiếng nói và âm nhạc",
+        "en": "Touring and fixed installations demanding high SPL: stages, events, large venues, speech and music reinforcement"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound AC-755 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound AC-755 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 850W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound ac-755",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-ac-755",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AC-755/loa-full-agasound-ac-755.webp"
+    },
+    "en": {
+      "title": "Agasound AC-755 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AC-755 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 850W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound ac-755 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-ac-755-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20AC-755/loa-full-agasound-ac-755.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AC-755 là loa matrix 15 inch, 2 đường tiếng, dùng công nghệ họng dẫn sóng (waveguide) cho trường âm phân bố đều và mượt.",
+        "en": "AC-755 is a 15-inch two-way matrix loudspeaker using waveguide horn technology for smooth, even dispersion. It combines a high-power Italian 15-inch..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AC-755",
+  "contentSource": "https://en.agasound.com/products-detail/ac-755.html",
+  "source": "loa-full.json",
+  "catalogPage": "P28",
+  "highlight": {
+    "vi": "Công suất định mức 850W",
+    "en": "Rated power 850W"
+  }
+}

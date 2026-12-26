@@ -1,0 +1,276 @@
+{
+  "slug": "bo-am-thanh-lien-khoi-agasound-tc-125",
+  "enSlug": "agasound-tc-125-all-in-one-sound-system",
+  "published": true,
+  "order": 173,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-lien-cong-suat",
+  "enSeries": "active-speakers",
+  "seriesName": {
+    "vi": "Loa liền công suất",
+    "en": "Active Speakers"
+  },
+  "model": "TC-125",
+  "name": {
+    "vi": "Bộ âm thanh số liền khối Agasound TC-125",
+    "en": "Agasound TC-125 All-in-One Digital Sound System"
+  },
+  "type": {
+    "en": "All-in-One Digital Sound System"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/bo-am-thanh-lien-khoi-agasound-tc-125",
+    "en": "/en/products/speakers/active-speakers/agasound-tc-125-all-in-one-sound-system"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/bo-am-thanh-lien-khoi-agasound-tc-125",
+    "en": "/en/products/speakers/active-speakers/agasound-tc-125-all-in-one-sound-system"
+  },
+  "productSeries": {
+    "slug": "tc-series",
+    "name": "TC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "12%20Loa%20lien%20cong%20suat/B%E1%BB%99%20%C3%A2m%20thanh%20s%E1%BB%91%20li%E1%BB%81n%20kh%E1%BB%91i%20Agasound%20TC-125/bo-am-thanh-lien-khoi-agasound-tc-125.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/B%E1%BB%99%20%C3%A2m%20thanh%20s%E1%BB%91%20li%E1%BB%81n%20kh%E1%BB%91i%20Agasound%20TC-125/bo-am-thanh-lien-khoi-agasound-tc-125-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/B%E1%BB%99%20%C3%A2m%20thanh%20s%E1%BB%91%20li%E1%BB%81n%20kh%E1%BB%91i%20Agasound%20TC-125/bo-am-thanh-lien-khoi-agasound-tc-125-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/B%E1%BB%99%20%C3%A2m%20thanh%20s%E1%BB%91%20li%E1%BB%81n%20kh%E1%BB%91i%20Agasound%20TC-125/bo-am-thanh-lien-khoi-agasound-tc-125.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ âm thanh số liền khối Agasound TC-125 chính hãng",
+        "en": "Genuine Agasound TC-125 All-in-One Digital Sound System"
+      },
+      "title": {
+        "vi": "Bộ âm thanh số liền khối Agasound TC-125",
+        "en": "Agasound TC-125 All-in-One Digital Sound System"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound all-in-one digital sound system for events, performances and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "TC-125 là bộ âm thanh liền khối kỹ thuật số cỡ nhỏ do Agasound tự phát triển, tích hợp mixer số 8 kênh, xử lý loa số 2 vào 4 ra, ampli số 4 kênh, card âm thanh, phát nhạc Bluetooth và USB, ngõ vào quang và chức năng thu âm số chuyên nghiệp. Mỗi kênh vào có lọc cao thấp, EQ 6 băng, cổng chống ồn (noise gate), kênh 1 và 2 có nguồn phantom 48V riêng. Máy có 16 hiệu ứng số theo tình huống, màn hình 2,8 inch duyệt bài từ USB. Một bộ gồm TC-125A, TC-125B và TC-125C, vỏ sơn polyurea đen chống mưa, chống trầy. Phù hợp ban nhạc nhỏ, phòng họp, quán bar nhạc sống, livestream, sự kiện lưu động và cắm trại.",
+    "en": "TC-125 is a compact all-digital sound system developed by Agasound, integrating an 8-channel digital mixer, 2-in/4-out speaker processing, a 4-channel digital amplifier, a built-in sound card, Bluetooth and USB playback, optical input and professional digital recording. Each input has high and low-pass filters, 6-band EQ and a noise gate, with independent 48V phantom power on channels 1 and 2. It offers 16 scene-based digital effects and a 2.8-inch display for browsing USB files. One set includes TC-125A, TC-125B and TC-125C, finished in black rainproof, scratch-resistant polyurea. Suited to small bands, meeting rooms, music bars, live streaming, mobile events and camping."
+  },
+  "features": [
+    {
+      "vi": "Mixer số 8 kênh, xử lý loa 2 vào 4 ra, ampli 4 kênh",
+      "en": "8-channel digital mixer, 2-in/4-out processing, 4-channel amp"
+    },
+    {
+      "vi": "Bluetooth, USB, ngõ vào quang, thu âm số",
+      "en": "Bluetooth, USB, optical input, digital recording"
+    },
+    {
+      "vi": "16 hiệu ứng số, EQ 6 băng mỗi kênh",
+      "en": "16 digital effects, 6-band EQ per channel"
+    },
+    {
+      "vi": "Bộ gồm TC-125A, TC-125B, TC-125C",
+      "en": "Set includes TC-125A, TC-125B and TC-125C"
+    },
+    {
+      "vi": "Hợp ban nhạc nhỏ, livestream, sự kiện lưu động",
+      "en": "For small bands, live streaming and mobile events"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ âm thanh liền khối kỹ thuật số",
+        "en": "All-digital compact sound system"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 2 × 12″ (380 mm), cuộn dây 3″ (75 mm)\nTrung: 8 × 4″ (100 mm), cuộn dây 1″ (25 mm)\nTreble: 2 × 1″ (25 mm họng), cuộn dây 1,4″ (36 mm)",
+        "en": "LF: 2 × 12″ (380 mm), 3″ (75 mm) voice coil\nMF: 8 × 4″ (100 mm), 1″ (25 mm) voice coil\nHF: 2 × 1″ (25 mm) exit, 1.4″ (36 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli",
+        "en": "Amplifier power"
+      },
+      "value": {
+        "vi": "2 × 350W @ 8Ω; 2 × 500W @ 4Ω",
+        "en": "2 × 350W @ 8Ω; 2 × 500W @ 4Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mixer",
+        "en": "Mixer"
+      },
+      "value": {
+        "vi": "Mixer số 8 kênh; 4 ngõ vào XLR dùng chung mức micro/line, 1 nhóm stereo, 1 ngõ vào số; 2 ngõ ra AUX, 1 ngõ ra monitor cân bằng",
+        "en": "8-channel digital mixer; 4 mic/line XLR inputs, 1 stereo input group, 1 digital input; 2 AUX outputs, 1 balanced monitor output"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý kênh vào",
+        "en": "Input processing"
+      },
+      "value": {
+        "vi": "Lọc cao/thấp, EQ 6 băng, noise gate, gain, mute; phantom 48V riêng cho kênh 1 và 2",
+        "en": "High/low-pass, 6-band EQ, noise gate, gain, mute; independent 48V phantom on channels 1 and 2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hiệu ứng",
+        "en": "Effects"
+      },
+      "value": {
+        "vi": "16 hiệu ứng số theo tình huống, chỉnh riêng thời gian và số lần lặp echo",
+        "en": "16 scene-based digital effects with adjustable echo delay and repeats"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý loa",
+        "en": "Speaker processing"
+      },
+      "value": {
+        "vi": "DSP 2 vào 4 ra: lọc cao/thấp, EQ tham số 31 băng, gain, mute, pha, delay, liên kết",
+        "en": "2-in/4-out DSP: high/low cut, 31-band parametric EQ, gain, mute, phase, delay, linking"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phát nhạc và thu âm",
+        "en": "Playback and recording"
+      },
+      "value": {
+        "vi": "MP3 Bluetooth và USB, màn hình 2,8 inch, ngõ vào quang, thu âm số",
+        "en": "Bluetooth and USB MP3, 2.8-inch display, optical input, digital recording"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "110V-240V, 50-60Hz",
+        "en": "110V-240V, 50-60Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hoàn thiện",
+        "en": "Finish"
+      },
+      "value": {
+        "vi": "Sơn polyurea đen chống mưa, chống trầy",
+        "en": "Black rainproof, scratch-resistant polyurea"
+      }
+    },
+    {
+      "label": {
+        "vi": "Thành phần bộ",
+        "en": "Set includes"
+      },
+      "value": {
+        "vi": "TC-125A, TC-125B, TC-125C",
+        "en": "TC-125A, TC-125B, TC-125C"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ âm thanh số liền khối Agasound TC-125 | Agasound",
+      "metaDescription": "Bộ âm thanh số liền khối Agasound TC-125 chính hãng: gồm mixer số 8 kênh, xử lý loa 2 vào 4 ra, ampli số 4 kênh, sound card. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ âm thanh số liền khối agasound tc-125",
+      "canonicalPath": "/san-pham/loa/loa-lien-cong-suat/bo-am-thanh-lien-khoi-agasound-tc-125",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/B%E1%BB%99%20%C3%A2m%20thanh%20s%E1%BB%91%20li%E1%BB%81n%20kh%E1%BB%91i%20Agasound%20TC-125/bo-am-thanh-lien-khoi-agasound-tc-125.webp"
+    },
+    "en": {
+      "title": "Agasound TC-125 All-in-One Digital Sound System | Agasound",
+      "metaDescription": "Genuine Agasound TC-125 All-in-One Digital Sound System for events, performances and conferences. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound tc-125 all-in-one digital sound system",
+      "canonicalPath": "/en/products/speakers/active-speakers/agasound-tc-125-all-in-one-sound-system",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/B%E1%BB%99%20%C3%A2m%20thanh%20s%E1%BB%91%20li%E1%BB%81n%20kh%E1%BB%91i%20Agasound%20TC-125/bo-am-thanh-lien-khoi-agasound-tc-125.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "TC-125 là bộ âm thanh liền khối kỹ thuật số cỡ nhỏ do Agasound tự phát triển, tích hợp mixer số 8 kênh, xử lý loa số 2 vào 4 ra, ampli số 4 kênh, card âm...",
+        "en": "TC-125 is a compact all-digital sound system developed by Agasound, integrating an 8-channel digital mixer, 2-in/4-out speaker processing, a 4-channel..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "TC-125",
+  "contentSource": "https://en.agasound.com/products-detail/tc-125.html",
+  "source": "https://en.agasound.com/products-detail/tc-125.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Gồm mixer số 8 kênh, xử lý loa 2 vào 4 ra, ampli số 4 kênh, sound card",
+      "Phát Bluetooth và USB, ngõ quang, ghi âm số",
+      "Cho ban nhạc nhỏ, phòng họp, bar, livestream, âm thanh lưu động"
+    ],
+    "en": [
+      "8-channel digital mixer, 2-in/4-out speaker processing, 4-channel digital amplifier and sound card",
+      "Bluetooth and USB playback, optical input, digital recording",
+      "For small bands, meeting rooms, bars, live streaming and mobile PA"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "LF:2×12″(380mm)/3″(75mm) cuộn dây"
+      },
+      {
+        "label": "Công suất ampli",
+        "value": "2×350W@8 ohm,2×500W@4 ohm"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "110V-240V,50-60Hz"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "LF:2×12″(380mm)/3″(75mm)Voice-coil"
+      },
+      {
+        "label": "Amplifier power",
+        "value": "2×350W@8 ohm,2×500W@4 ohm"
+      },
+      {
+        "label": "Power input",
+        "value": "110V-240V,50-60Hz"
+      }
+    ]
+  }
+}

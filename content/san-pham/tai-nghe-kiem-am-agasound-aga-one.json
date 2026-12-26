@@ -1,0 +1,252 @@
+{
+  "slug": "tai-nghe-kiem-am-agasound-aga-one",
+  "enSlug": "agasound-aga-one-in-ear-monitor",
+  "published": true,
+  "order": 203,
+  "category": "phu-kien",
+  "enCategory": "accessories",
+  "series": "tai-nghe-kiem-am",
+  "enSeries": "in-ear-monitors",
+  "seriesName": {
+    "vi": "Tai nghe kiểm âm",
+    "en": "In-Ear Monitors"
+  },
+  "model": "AGA ONE",
+  "name": {
+    "vi": "Tai nghe kiểm âm Agasound AGA ONE",
+    "en": "Agasound AGA ONE In-Ear Monitor"
+  },
+  "type": {
+    "en": "In-Ear Monitor"
+  },
+  "url": {
+    "vi": "/san-pham/phu-kien/tai-nghe-kiem-am-agasound-aga-one",
+    "en": "/en/products/accessories/in-ear-monitors/agasound-aga-one-in-ear-monitor"
+  },
+  "alternate": {
+    "vi": "/san-pham/phu-kien/tai-nghe-kiem-am-agasound-aga-one",
+    "en": "/en/products/accessories/in-ear-monitors/agasound-aga-one-in-ear-monitor"
+  },
+  "productSeries": {
+    "slug": "earphone",
+    "name": "Earphone"
+  },
+  "images": {
+    "cover": {
+      "src": "14%20Phu%20kien%20khac/Tai%20nghe%20ki%E1%BB%83m%20%C3%A2m%20Agasound%20AGA%20ONE/tai-nghe-kiem-am-agasound-aga-one.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "14%20Phu%20kien%20khac/Tai%20nghe%20ki%E1%BB%83m%20%C3%A2m%20Agasound%20AGA%20ONE/tai-nghe-kiem-am-agasound-aga-one-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/Tai%20nghe%20ki%E1%BB%83m%20%C3%A2m%20Agasound%20AGA%20ONE/tai-nghe-kiem-am-agasound-aga-one-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/Tai%20nghe%20ki%E1%BB%83m%20%C3%A2m%20Agasound%20AGA%20ONE/tai-nghe-kiem-am-agasound-aga-one.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Tai nghe kiểm âm Agasound AGA ONE chính hãng",
+        "en": "Genuine Agasound AGA ONE In-Ear Monitor"
+      },
+      "title": {
+        "vi": "Tai nghe kiểm âm Agasound AGA ONE",
+        "en": "Agasound AGA ONE In-Ear Monitor"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound in-ear monitor for stage and studio."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AGA ONE là tai nghe kiểm âm dạng nhét tai, dùng củ dynamic 10 mm cấu trúc từ kép khoang đồng DMS 2.0, màng rung phủ graphene thế hệ mới. Trở kháng 19 Ω, độ nhạy 128 dB, dải tần 10 Hz-20 kHz. Dây dài 1,2 m bằng đồng không oxy (OFC) độ tinh khiết cao, giắc 3,5 mm. Phù hợp ca sĩ, nhạc công kiểm âm trên sân khấu, kỹ thuật viên âm thanh và người nghe nhạc.",
+    "en": "AGA ONE is an in-ear monitor with a 10 mm dynamic driver using a DMS 2.0 dual-magnet copper cavity structure and a new graphene-coated diaphragm. Impedance is 19 Ω, sensitivity 128 dB and frequency range 10 Hz-20 kHz. The 1.2 m cable uses high-purity oxygen-free copper (OFC) with a 3.5 mm plug. Suited to singers and musicians monitoring on stage, sound engineers and music listeners."
+  },
+  "features": [
+    {
+      "vi": "Củ dynamic 10 mm, từ kép DMS 2.0",
+      "en": "10 mm dynamic, DMS 2.0 dual magnet"
+    },
+    {
+      "vi": "Màng rung phủ graphene",
+      "en": "Graphene-coated diaphragm"
+    },
+    {
+      "vi": "Độ nhạy 128 dB, trở kháng 19 Ω",
+      "en": "128 dB sensitivity, 19 Ω"
+    },
+    {
+      "vi": "Dây đồng OFC 1,2 m, giắc 3,5 mm",
+      "en": "1.2 m OFC cable, 3.5 mm plug"
+    },
+    {
+      "vi": "Hợp kiểm âm sân khấu",
+      "en": "For stage monitoring"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Tai nghe kiểm âm nhét tai",
+        "en": "In-ear monitor"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Driver"
+      },
+      "value": {
+        "vi": "Dynamic 10 mm, từ kép khoang đồng DMS 2.0",
+        "en": "10 mm dynamic, DMS 2.0 dual-magnet copper cavity"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màng rung",
+        "en": "Diaphragm"
+      },
+      "value": {
+        "vi": "Phủ graphene",
+        "en": "Graphene-coated"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng",
+        "en": "Impedance"
+      },
+      "value": {
+        "vi": "19 Ω ±10% @1 kHz",
+        "en": "19 Ω ±10% @1 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy",
+        "en": "Sensitivity"
+      },
+      "value": {
+        "vi": "128 dB",
+        "en": "128 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải tần",
+        "en": "Frequency range"
+      },
+      "value": {
+        "vi": "10 Hz-20 kHz",
+        "en": "10 Hz-20 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dây",
+        "en": "Cable"
+      },
+      "value": {
+        "vi": "1,2 m, đồng OFC, giắc 3,5 mm",
+        "en": "1.2 m OFC copper, 3.5 mm plug"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Tai nghe kiểm âm Agasound AGA ONE chính hãng | Agasound",
+      "metaDescription": "Tai nghe kiểm âm Agasound AGA ONE chính hãng: củ loa động 10mm, màng phủ graphene. Phù hợp sân khấu, phòng thu. Xem thông số và nhận báo giá.",
+      "focusKeyword": "tai nghe kiểm âm agasound aga one",
+      "canonicalPath": "/san-pham/phu-kien/tai-nghe-kiem-am-agasound-aga-one",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/Tai%20nghe%20ki%E1%BB%83m%20%C3%A2m%20Agasound%20AGA%20ONE/tai-nghe-kiem-am-agasound-aga-one.webp"
+    },
+    "en": {
+      "title": "Agasound AGA ONE In-Ear Monitor | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AGA ONE In-Ear Monitor: 10mm dynamic driver with graphene-coated diaphragm. View specifications and request a quote.",
+      "focusKeyword": "agasound aga one in-ear monitor",
+      "canonicalPath": "/en/products/accessories/in-ear-monitors/agasound-aga-one-in-ear-monitor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/Tai%20nghe%20ki%E1%BB%83m%20%C3%A2m%20Agasound%20AGA%20ONE/tai-nghe-kiem-am-agasound-aga-one.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AGA ONE là tai nghe kiểm âm dạng nhét tai, dùng củ dynamic 10 mm cấu trúc từ kép khoang đồng DMS 2.0, màng rung phủ graphene thế hệ mới.",
+        "en": "AGA ONE is an in-ear monitor with a 10 mm dynamic driver using a DMS 2.0 dual-magnet copper cavity structure and a new graphene-coated diaphragm."
+      }
+    }
+  },
+  "contentCategory": "phu-kien",
+  "hasContentEntry": true,
+  "contentModel": "AGA ONE",
+  "contentSource": "https://en.agasound.com/products-detail/aga-one.html",
+  "source": "https://en.agasound.com/products-detail/aga-one.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Củ loa động 10mm, màng phủ graphene",
+      "Dây đồng OFC 1,2m, jack 3,5mm",
+      "Dùng cho ca sĩ, nhạc công kiểm âm trên sân khấu"
+    ],
+    "en": [
+      "10mm dynamic driver with graphene-coated diaphragm",
+      "1.2m OFC copper cable, 3.5mm plug",
+      "For on-stage monitoring by singers and musicians"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "10mm củ loa động"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "19 Ω 10% @ 1khz"
+      },
+      {
+        "label": "Độ nhạy",
+        "value": "128dB"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "10-20kHz"
+      },
+      {
+        "label": "Dây",
+        "value": "1,2m(jack 3,5mm)"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "10mm moving coil driver"
+      },
+      {
+        "label": "Impedance",
+        "value": "19 Ω 10% @ 1khz"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "128dB"
+      },
+      {
+        "label": "Frequency response",
+        "value": "10-20kHz"
+      },
+      {
+        "label": "Cable",
+        "value": "1.2m(3.5mm plug)"
+      }
+    ]
+  }
+}

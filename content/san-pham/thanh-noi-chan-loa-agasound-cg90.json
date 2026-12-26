@@ -1,0 +1,192 @@
+{
+  "slug": "thanh-noi-chan-loa-agasound-cg90",
+  "enSlug": "agasound-cg90-speaker-pole-rod",
+  "published": true,
+  "order": 201,
+  "category": "phu-kien",
+  "enCategory": "accessories",
+  "series": "phu-kien-lap-dat",
+  "enSeries": "installation-accessories",
+  "seriesName": {
+    "vi": "Phụ kiện lắp đặt, phân phối nguồn",
+    "en": "Installation & Distribution Accessories"
+  },
+  "model": "CG90",
+  "name": {
+    "vi": "Thanh nối chân loa Agasound CG90",
+    "en": "Agasound CG90 Speaker Pole Rod"
+  },
+  "type": {
+    "en": "Speaker Pole Rod"
+  },
+  "url": {
+    "vi": "/san-pham/phu-kien/thanh-noi-chan-loa-agasound-cg90",
+    "en": "/en/products/accessories/installation-accessories/agasound-cg90-speaker-pole-rod"
+  },
+  "alternate": {
+    "vi": "/san-pham/phu-kien/thanh-noi-chan-loa-agasound-cg90",
+    "en": "/en/products/accessories/installation-accessories/agasound-cg90-speaker-pole-rod"
+  },
+  "productSeries": {
+    "slug": "mounting-accessories",
+    "name": "Mounting Accessories"
+  },
+  "images": {
+    "cover": {
+      "src": "14%20Phu%20kien%20khac/Thanh%20n%E1%BB%91i%20ch%C3%A2n%20loa%20Agasound%20CG90/thanh-noi-chan-loa-agasound-cg90.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "14%20Phu%20kien%20khac/Thanh%20n%E1%BB%91i%20ch%C3%A2n%20loa%20Agasound%20CG90/thanh-noi-chan-loa-agasound-cg90-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/Thanh%20n%E1%BB%91i%20ch%C3%A2n%20loa%20Agasound%20CG90/thanh-noi-chan-loa-agasound-cg90-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/Thanh%20n%E1%BB%91i%20ch%C3%A2n%20loa%20Agasound%20CG90/thanh-noi-chan-loa-agasound-cg90.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Thanh nối chân loa Agasound CG90 chính hãng",
+        "en": "Genuine Agasound CG90 Speaker Pole Rod"
+      },
+      "title": {
+        "vi": "Thanh nối chân loa Agasound CG90",
+        "en": "Agasound CG90 Speaker Pole Rod"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound speaker pole rod for fixed installation."
+  },
+  "video": [],
+  "overview": {
+    "vi": "CG90 là thanh nối chân loa, dùng để nối loa full với loa sub hoặc chân loa qua lỗ cắm chân 35 mm, giúp nâng loa full lên cao hơn để phủ âm tốt hơn. Thanh dài 89,5 mm, đường kính 35,5 mm, vít đường kính 19,5 mm, sâu 20 mm.",
+    "en": "CG90 is a speaker pole adapter used to connect a full-range speaker to a subwoofer or stand through a 35 mm pole socket, raising the top box for better coverage. The rod is 89.5 mm long and 35.5 mm in diameter, with a 19.5 mm screw diameter and 20 mm screw depth."
+  },
+  "features": [
+    {
+      "vi": "Nối loa full với sub hoặc chân loa",
+      "en": "Connects tops to subs or stands"
+    },
+    {
+      "vi": "Dùng lỗ cắm chân 35 mm",
+      "en": "Fits 35 mm pole sockets"
+    },
+    {
+      "vi": "Dài 89,5 mm, đường kính 35,5 mm",
+      "en": "89.5 mm long, 35.5 mm diameter"
+    },
+    {
+      "vi": "Nâng loa full để phủ âm tốt hơn",
+      "en": "Raises tops for better coverage"
+    },
+    {
+      "vi": "Lắp nhanh, chắc chắn",
+      "en": "Quick, secure fitting"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Thanh nối chân loa",
+        "en": "Speaker pole adapter"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chiều dài",
+        "en": "Length"
+      },
+      "value": {
+        "vi": "89,5 mm",
+        "en": "89.5 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đường kính thanh",
+        "en": "Rod diameter"
+      },
+      "value": {
+        "vi": "35,5 mm",
+        "en": "35.5 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đường kính vít",
+        "en": "Screw diameter"
+      },
+      "value": {
+        "vi": "19,5 mm",
+        "en": "19.5 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ sâu vít",
+        "en": "Screw depth"
+      },
+      "value": {
+        "vi": "20 mm",
+        "en": "20 mm"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Thanh nối chân loa Agasound CG90 chính hãng | Agasound",
+      "metaDescription": "Thanh nối chân loa Agasound CG90 chính hãng: thanh nối dài 89,5mm, đường kính 35,5mm, ren 19,5mm. Phù hợp lắp đặt cố định. Xem thông số và nhận báo giá.",
+      "focusKeyword": "thanh nối chân loa agasound cg90",
+      "canonicalPath": "/san-pham/phu-kien/thanh-noi-chan-loa-agasound-cg90",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/Thanh%20n%E1%BB%91i%20ch%C3%A2n%20loa%20Agasound%20CG90/thanh-noi-chan-loa-agasound-cg90.webp"
+    },
+    "en": {
+      "title": "Agasound CG90 Speaker Pole Rod | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound CG90 Speaker Pole Rod: rod length 89.5mm, diameter 35.5mm, 19.5mm screw. Suited to fixed installation. View specifications and request a quote.",
+      "focusKeyword": "agasound cg90 speaker pole rod",
+      "canonicalPath": "/en/products/accessories/installation-accessories/agasound-cg90-speaker-pole-rod",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/Thanh%20n%E1%BB%91i%20ch%C3%A2n%20loa%20Agasound%20CG90/thanh-noi-chan-loa-agasound-cg90.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "CG90 là thanh nối chân loa, dùng để nối loa full với loa sub hoặc chân loa qua lỗ cắm chân 35 mm, giúp nâng loa full lên cao hơn để phủ âm tốt hơn.",
+        "en": "CG90 is a speaker pole adapter used to connect a full-range speaker to a subwoofer or stand through a 35 mm pole socket, raising the top box for better..."
+      }
+    }
+  },
+  "contentCategory": "phu-kien",
+  "hasContentEntry": true,
+  "contentModel": "CG90",
+  "contentSource": "https://en.agasound.com/products-detail/cg90.html",
+  "source": "https://en.agasound.com/products-detail/cg90.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Thanh nối dài 89,5mm, đường kính 35,5mm, ren 19,5mm",
+      "Phụ kiện lắp đặt, treo loa chính hãng Agasound",
+      "Dùng cho công trình lắp cố định",
+      "Thông số theo công bố của hãng"
+    ],
+    "en": [
+      "Rod length 89.5mm, diameter 35.5mm, 19.5mm screw",
+      "Genuine Agasound speaker mounting accessory",
+      "For fixed installations",
+      "Specifications per manufacturer data"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [],
+    "en": []
+  }
+}

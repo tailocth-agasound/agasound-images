@@ -1,0 +1,26 @@
+{
+  "key": "sub",
+  "published": true,
+  "order": 6,
+  "parent": "loa",
+  "vi": {
+    "path": "/san-pham/loa/loa-sieu-tram",
+    "seo": {
+      "title": "Loa sub Agasound chính hãng: siêu trầm đơn, đôi | Agasound",
+      "metaDescription": "Loa siêu trầm Agasound chính hãng cho karaoke, bar, nhà hàng tiệc cưới và sân khấu, bass đơn và bass đôi, phối ghép với loa full, line array. Nhận báo giá.",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram"
+    },
+    "h1": "Loa siêu trầm (sub) Agasound",
+    "intro": "Loa sub bổ sung dải trầm sâu và chắc mà loa full không tái tạo hết, giúp tiếng nhạc dày và có lực. Agasound có loa sub bass đơn, bass đôi, phối ghép đồng bộ với loa full và loa line array cùng hãng."
+  },
+  "en": {
+    "path": "/en/products/speakers/subwoofers",
+    "seo": {
+      "title": "Agasound Subwoofers – Single and Dual Woofer Models",
+      "metaDescription": "Genuine Agasound subwoofers for karaoke, bars, wedding venues and stages, in single and dual woofer models matched to full-range and line array speakers.",
+      "canonicalPath": "/en/products/speakers/subwoofers"
+    },
+    "h1": "Agasound Subwoofers",
+    "intro": "Subwoofers add the deep, solid low end that full-range speakers cannot fully reproduce, giving music weight and impact. Agasound offers single and dual woofer models matched to its full-range and line array speakers."
+  }
+}

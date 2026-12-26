@@ -1,0 +1,406 @@
+{
+  "slug": "ra-mat-he-thong-am-thanh-da-nang-tc-tf-series",
+  "enSlug": "launch-of-the-tc-tf-series-multi-purpose-sound-system",
+  "published": true,
+  "order": 35,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2023-05-24",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+    "en": "Launch of the TC/TF Series Multi-Purpose Sound System"
+  },
+  "h1": {
+    "vi": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+    "en": "Launch of the TC/TF Series Multi-Purpose Sound System"
+  },
+  "summary": {
+    "vi": "TC-125 là hệ thống âm thanh nhỏ gọn hoàn toàn kỹ thuật số do Aga Audio tự phát triển, tích hợp mixer 8 kênh, xử lý tín hiệu, cục đẩy 4 kênh, card âm thanh, Bluetooth và ghi âm.",
+    "en": "The TC-125 is a compact, fully digital sound system developed by Aga Audio, integrating an 8-channel mixer, signal processing, a 4-channel amplifier, sound card, Bluetooth and recording."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "sản phẩm mới",
+      "TC-125",
+      "loa di động"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-anh-dai-dien.webp",
+      "alt": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+      "width": 1080,
+      "height": 607,
+      "title": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+      "caption": "Ra mắt hệ thống âm thanh đa năng TC/TF Series (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-anh-dai-dien.webp",
+      "alt": "Launch of the TC/TF Series Multi-Purpose Sound System",
+      "width": 1080,
+      "height": 607,
+      "title": "Launch of the TC/TF Series Multi-Purpose Sound System",
+      "caption": "Launch of the TC/TF Series Multi-Purpose Sound System (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "ung-dung-ban-nhac-nho-phong-hop-music-bar",
+        "text": "Ứng dụng: ban nhạc nhỏ, phòng họp, music bar"
+      },
+      {
+        "id": "tinh-nang-mixer-va-xu-ly-tin-hieu",
+        "text": "Tính năng mixer và xử lý tín hiệu"
+      },
+      {
+        "id": "thung-loa-va-cu-loa",
+        "text": "Thùng loa và củ loa"
+      }
+    ],
+    "en": [
+      {
+        "id": "applications-small-bands-meeting-rooms-music-bars",
+        "text": "Applications: Small Bands, Meeting Rooms, Music Bars"
+      },
+      {
+        "id": "mixer-and-signal-processing-features",
+        "text": "Mixer and Signal Processing Features"
+      },
+      {
+        "id": "cabinet-and-drivers",
+        "text": "Cabinet and Drivers"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "TC-125 là hệ thống âm thanh nhỏ gọn hoàn toàn kỹ thuật số do Aga Audio tự phát triển, tích hợp mixer kỹ thuật số 8 kênh, bộ xử lý loa 2 vào 4 ra, cục đẩy kỹ thuật số 4 kênh, card âm thanh, phát Bluetooth và USB, ngõ vào quang và chức năng ghi âm."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-01.webp",
+        "alt": "Ra mắt hệ thống âm thanh đa năng TC/TF Series - ảnh 1",
+        "width": 1080,
+        "height": 1553,
+        "title": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-02.webp",
+        "alt": "Ra mắt hệ thống âm thanh đa năng TC/TF Series - ảnh 2",
+        "width": 1080,
+        "height": 698,
+        "title": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-03.webp",
+        "alt": "Ra mắt hệ thống âm thanh đa năng TC/TF Series - ảnh 3",
+        "width": 1080,
+        "height": 699,
+        "title": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Ứng dụng: ban nhạc nhỏ, phòng họp, music bar",
+        "id": "ung-dung-ban-nhac-nho-phong-hop-music-bar"
+      },
+      {
+        "type": "p",
+        "text": "Hệ thống phù hợp cho ban nhạc nhỏ, phòng họp, music bar, livestream, âm thanh di động và cắm trại ngoài trời."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-04.webp",
+        "alt": "Ứng dụng: ban nhạc nhỏ, phòng họp, music bar - ảnh 1",
+        "width": 1080,
+        "height": 438,
+        "title": "Ứng dụng: ban nhạc nhỏ, phòng họp, music bar",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-05.webp",
+        "alt": "Ứng dụng: ban nhạc nhỏ, phòng họp, music bar - ảnh 2",
+        "width": 1080,
+        "height": 1455,
+        "title": "Ứng dụng: ban nhạc nhỏ, phòng họp, music bar",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-06.webp",
+        "alt": "Ứng dụng: ban nhạc nhỏ, phòng họp, music bar - ảnh 3",
+        "width": 1080,
+        "height": 549,
+        "title": "Ứng dụng: ban nhạc nhỏ, phòng họp, music bar",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Tính năng mixer và xử lý tín hiệu",
+        "id": "tinh-nang-mixer-va-xu-ly-tin-hieu"
+      },
+      {
+        "type": "p",
+        "text": "Các kênh vào có lọc cao và thấp, EQ 6 băng, cổng chặn nhiễu và nguồn phantom 48V; tích hợp 16 hiệu ứng kỹ thuật số và trình phát MP3 có màn hình 2,8 inch. Bo mạch DSP có 4 kênh xử lý độc lập với EQ tham số 31 băng và chỉnh độ trễ."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-07.webp",
+        "alt": "Tính năng mixer và xử lý tín hiệu - ảnh 1",
+        "width": 1080,
+        "height": 549,
+        "title": "Tính năng mixer và xử lý tín hiệu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-08.webp",
+        "alt": "Tính năng mixer và xử lý tín hiệu - ảnh 2",
+        "width": 1080,
+        "height": 1455,
+        "title": "Tính năng mixer và xử lý tín hiệu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-09.webp",
+        "alt": "Tính năng mixer và xử lý tín hiệu - ảnh 3",
+        "width": 1080,
+        "height": 1455,
+        "title": "Tính năng mixer và xử lý tín hiệu",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Thùng loa và củ loa",
+        "id": "thung-loa-va-cu-loa"
+      },
+      {
+        "type": "p",
+        "text": "Thùng loa phủ sơn polyurea chống nước, chống trầy; củ loa gồm 2 treble 1 inch, 8 loa trung 4 inch và 2 bass 12 inch. Thông số chi tiết xem trong hình đăng kèm."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-10.webp",
+        "alt": "Thùng loa và củ loa - ảnh 1",
+        "width": 1067,
+        "height": 2400,
+        "title": "Thùng loa và củ loa",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-11.webp",
+        "alt": "Thùng loa và củ loa - ảnh 2",
+        "width": 1067,
+        "height": 2400,
+        "title": "Thùng loa và củ loa",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "The TC-125 is a compact, fully digital sound system developed by Aga Audio, integrating an 8-channel digital mixer, a 2-in 4-out speaker processor, a 4-channel digital amplifier, a sound card, Bluetooth and USB playback, optical input and recording."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-01.webp",
+        "alt": "Launch of the TC/TF Series Multi-Purpose Sound System - image 1",
+        "width": 1080,
+        "height": 1553,
+        "title": "Launch of the TC/TF Series Multi-Purpose Sound System",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-02.webp",
+        "alt": "Launch of the TC/TF Series Multi-Purpose Sound System - image 2",
+        "width": 1080,
+        "height": 698,
+        "title": "Launch of the TC/TF Series Multi-Purpose Sound System",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-03.webp",
+        "alt": "Launch of the TC/TF Series Multi-Purpose Sound System - image 3",
+        "width": 1080,
+        "height": 699,
+        "title": "Launch of the TC/TF Series Multi-Purpose Sound System",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Applications: Small Bands, Meeting Rooms, Music Bars",
+        "id": "applications-small-bands-meeting-rooms-music-bars"
+      },
+      {
+        "type": "p",
+        "text": "The system suits small bands, meeting rooms, music bars, livestreaming, portable sound and outdoor camping."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-04.webp",
+        "alt": "Applications: Small Bands, Meeting Rooms, Music Bars - image 1",
+        "width": 1080,
+        "height": 438,
+        "title": "Applications: Small Bands, Meeting Rooms, Music Bars",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-05.webp",
+        "alt": "Applications: Small Bands, Meeting Rooms, Music Bars - image 2",
+        "width": 1080,
+        "height": 1455,
+        "title": "Applications: Small Bands, Meeting Rooms, Music Bars",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-06.webp",
+        "alt": "Applications: Small Bands, Meeting Rooms, Music Bars - image 3",
+        "width": 1080,
+        "height": 549,
+        "title": "Applications: Small Bands, Meeting Rooms, Music Bars",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Mixer and Signal Processing Features",
+        "id": "mixer-and-signal-processing-features"
+      },
+      {
+        "type": "p",
+        "text": "Input channels have high- and low-cut filters, 6-band EQ, noise gates and 48V phantom power, plus 16 built-in digital effects and an MP3 player with a 2.8-inch display. The DSP board has 4 independent processing channels with 31-band parametric EQ and delay."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-07.webp",
+        "alt": "Mixer and Signal Processing Features - image 1",
+        "width": 1080,
+        "height": 549,
+        "title": "Mixer and Signal Processing Features",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-08.webp",
+        "alt": "Mixer and Signal Processing Features - image 2",
+        "width": 1080,
+        "height": 1455,
+        "title": "Mixer and Signal Processing Features",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-09.webp",
+        "alt": "Mixer and Signal Processing Features - image 3",
+        "width": 1080,
+        "height": 1455,
+        "title": "Mixer and Signal Processing Features",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Cabinet and Drivers",
+        "id": "cabinet-and-drivers"
+      },
+      {
+        "type": "p",
+        "text": "The cabinets have a waterproof, scratch-resistant polyurea coating; the drivers are two 1-inch tweeters, eight 4-inch midrange drivers and two 12-inch woofers. See the attached images for full specifications."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-10.webp",
+        "alt": "Cabinet and Drivers - image 1",
+        "width": 1067,
+        "height": 2400,
+        "title": "Cabinet and Drivers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-11.webp",
+        "alt": "Cabinet and Drivers - image 2",
+        "width": 1067,
+        "height": 2400,
+        "title": "Cabinet and Drivers",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 11,
+  "wordCount": {
+    "vi": 191,
+    "en": 139
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+      "metaDescription": "TC-125 là hệ thống âm thanh kỹ thuật số nhỏ gọn của Aga Audio, tích hợp mixer 8 kênh, xử lý tín hiệu, cục đẩy 4 kênh và Bluetooth.",
+      "focusKeyword": "hệ thống âm thanh TC-125",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Ra mắt hệ thống âm thanh đa năng TC/TF Series",
+      "keywords": [
+        "hệ thống âm thanh TC-125",
+        "Agasound",
+        "sản phẩm mới",
+        "TC-125",
+        "loa di động"
+      ]
+    },
+    "en": {
+      "title": "Launch of the TC/TF Series Multi-Purpose Sound System",
+      "metaDescription": "The TC-125 is a compact digital sound system from Aga Audio with an 8-channel mixer, speaker processing, a 4-channel amplifier and Bluetooth playback.",
+      "focusKeyword": "launch of the tc/tf series multi-purpose sound sys",
+      "canonicalPath": "/en/news/news-events/launch-of-the-tc-tf-series-multi-purpose-sound-system",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Launch of the TC/TF Series Multi-Purpose Sound System",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/ra-mat-he-thong-am-thanh-da-nang-tc-tf-series",
+    "en": "/en/news/news-events/launch-of-the-tc-tf-series-multi-purpose-sound-system"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/a-new-producttc/tf-series-multifunctional-public-address-system-independently-developed-and-globally-unique-now-available.html"
+  }
+}

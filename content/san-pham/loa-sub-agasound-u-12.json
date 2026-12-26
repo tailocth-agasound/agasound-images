@@ -1,0 +1,299 @@
+{
+  "slug": "loa-sub-agasound-u-12",
+  "enSlug": "agasound-u-12-subwoofer",
+  "published": true,
+  "order": 23,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "U-12",
+  "name": {
+    "vi": "Loa siêu trầm (sub) Agasound U-12",
+    "en": "Agasound U-12 Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-u-12",
+    "en": "/en/products/speakers/subwoofers/agasound-u-12-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-u-12",
+    "en": "/en/products/speakers/subwoofers/agasound-u-12-subwoofer"
+  },
+  "productSeries": {
+    "slug": "u-series",
+    "name": "U Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12/loa-sub-agasound-u-12.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12/loa-sub-agasound-u-12-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12/loa-sub-agasound-u-12-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12/loa-sub-agasound-u-12.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12 chính hãng",
+        "en": "Genuine Agasound U-12 Subwoofer"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12",
+        "en": "Agasound U-12 Subwoofer"
+      }
+    },
+    "feature": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12/loa-sub-agasound-u-12-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12 - tính năng nổi bật",
+        "en": "Agasound U-12 Subwoofer - key features"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12 - tính năng nổi bật",
+        "en": "Agasound U-12 Subwoofer - key features"
+      }
+    },
+    "spec": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12/loa-sub-agasound-u-12-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12 - thông số kỹ thuật",
+        "en": "Agasound U-12 Subwoofer - specifications"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12 - thông số kỹ thuật",
+        "en": "Agasound U-12 Subwoofer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for karaoke, bars and halls that need tight, deep bass."
+  },
+  "video": [],
+  "overview": {
+    "vi": "U-12 là loa sub 12 inch thụ động dạng thùng có cổng hơi, dùng để bổ sung tiếng trầm cho hệ thống âm thanh nhỏ và vừa. Loa dùng 1 củ trầm 12 inch 300W hành trình dài, nhện kép, hệ treo ít hao hụt và mạch từ mạnh, cho tiếng trầm sâu và được kiểm soát tốt, xuống tới 30 Hz. Khuyến nghị dùng ampli 300W đến 600W ở 6Ω. Vỏ sơn đen mờ gốc nước, chống trầy. Phù hợp phòng xem phim gia đình, hệ thống nghe nhạc kết hợp karaoke và phòng nghe nhạc.",
+    "en": "U-12 is a 12-inch passive ported subwoofer designed to extend the low end of small and medium systems. It uses one 12-inch 300W long-throw woofer with a dual-spider structure, low-loss suspension and powerful magnet, delivering deep, well-controlled bass down to 30 Hz. A 300W to 600W amplifier at 6Ω is recommended. The cabinet has a black, wear-resistant water-based matte finish. Ideal for home theaters, movie-and-karaoke setups and music lounges."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 12 inch 300W, nhện kép, xuống tới 30 Hz",
+      "en": "12-inch 300W woofer, dual spider, down to 30 Hz"
+    },
+    {
+      "vi": "Khuyến nghị ampli 300W đến 600W ở 6Ω",
+      "en": "Recommended amplifier: 300W to 600W at 6Ω"
+    },
+    {
+      "vi": "Thùng có cổng hơi, trầm sâu và gọn",
+      "en": "Ported cabinet for deep, tight bass"
+    },
+    {
+      "vi": "Sơn đen mờ gốc nước, chống trầy",
+      "en": "Black wear-resistant water-based matte finish"
+    },
+    {
+      "vi": "Hợp phòng xem phim và karaoke gia đình",
+      "en": "For home theater and home karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa sub thùng hở",
+        "en": "Vented subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Components"
+      },
+      "value": {
+        "vi": "1 × 12″ (300 mm), cuộn dây 3″ (75 mm)",
+        "en": "1 × 12″ (300 mm), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "30-200 Hz",
+        "en": "30-200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "88 dB",
+        "en": "88 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "112,8 dB AES / 118,8 dB đỉnh",
+        "en": "112.8 dB AES / 118.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "6 Ω",
+        "en": "6 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "300 W AES / 1200 W đỉnh",
+        "en": "300 W AES / 1200 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "300 W-600 W / 6 Ω",
+        "en": "300 W-600 W / 6 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤120 Hz",
+        "en": "≤120 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Connectors"
+      },
+      "value": {
+        "vi": "2 × cọc đồng (đầu vào)",
+        "en": "2 × copper binding posts (input)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "445 × 380 × 480 mm",
+        "en": "445 × 380 × 480 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "530 × 570 × 467 mm",
+        "en": "530 × 570 × 467 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "20,8 kg",
+        "en": "20.8 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "23,6 kg",
+        "en": "23.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước đen nhám chống trầy, thân thiện môi trường",
+        "en": "Black wear-resistant, eco-friendly water-based matte paint"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa siêu trầm (sub) Agasound U-12 chính hãng | Agasound",
+      "metaDescription": "Loa siêu trầm (sub) Agasound U-12 chính hãng, dùng cho karaoke, bar, hội trường cần tiếng trầm chắc, sâu. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa siêu trầm agasound u-12",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-u-12",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12/loa-sub-agasound-u-12.webp"
+    },
+    "en": {
+      "title": "Agasound U-12 Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound U-12 Subwoofer for karaoke, bars and halls that need tight, deep bass. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound u-12 subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-u-12-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12/loa-sub-agasound-u-12.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "U-12 là loa sub 12 inch thụ động dạng thùng có cổng hơi, dùng để bổ sung tiếng trầm cho hệ thống âm thanh nhỏ và vừa.",
+        "en": "U-12 is a 12-inch passive ported subwoofer designed to extend the low end of small and medium systems. It uses one 12-inch 300W long-throw woofer with a..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "U-12",
+  "contentSource": "https://en.agasound.com/products-detail/u-12.html",
+  "source": "lenh-11"
+}

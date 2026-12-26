@@ -1,0 +1,163 @@
+{
+  "slug": "pangke-music-bar-restaurant-nam-ninh",
+  "enSlug": "nanning-pangke-music-bar-restaurant",
+  "published": true,
+  "order": 132,
+  "category": "nha-hang-quan-bar",
+  "enCategory": "restaurant-bar",
+  "enCategoryName": "Restaurant & Bar",
+  "date": "2019-03-04",
+  "title": {
+    "vi": "Pangke Music Bar & Restaurant, Nam Ninh",
+    "en": "Nanning Pangke Music Bar & Restaurant"
+  },
+  "h1": {
+    "vi": "Pangke Music Bar & Restaurant, Nam Ninh",
+    "en": "Nanning Pangke Music Bar & Restaurant"
+  },
+  "location": {
+    "vi": "Quảng Tây, Trung Quốc",
+    "en": "Guangxi, China"
+  },
+  "summary": {
+    "vi": "Pangke Music Bar & Restaurant, Nam Ninh là dự án nhà hàng và quán bar tại Quảng Tây, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình.",
+    "en": "Nanning Pangke Music Bar & Restaurant is a restaurant and bar project in Guangxi, China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh/pangke-music-bar-restaurant-nam-ninh-01.webp",
+    "du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh/pangke-music-bar-restaurant-nam-ninh-02.webp",
+    "du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh/pangke-music-bar-restaurant-nam-ninh-03.webp",
+    "du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh/pangke-music-bar-restaurant-nam-ninh-04.webp",
+    "du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh/pangke-music-bar-restaurant-nam-ninh-05.webp"
+  ],
+  "sizes": [
+    [
+      600,
+      425
+    ],
+    [
+      505,
+      436
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      518,
+      389
+    ],
+    [
+      376,
+      224
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Pangke Music Bar & Restaurant, Nam Ninh - dự án âm thanh Agasound",
+    "en": "Nanning Pangke Music Bar & Restaurant - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Pangke Music Bar & Restaurant, Nam Ninh - hệ thống âm thanh Agasound, ảnh 1",
+      "Pangke Music Bar & Restaurant, Nam Ninh - hệ thống âm thanh Agasound, ảnh 2",
+      "Pangke Music Bar & Restaurant, Nam Ninh - hệ thống âm thanh Agasound, ảnh 3",
+      "Pangke Music Bar & Restaurant, Nam Ninh - hệ thống âm thanh Agasound, ảnh 4",
+      "Pangke Music Bar & Restaurant, Nam Ninh - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "Nanning Pangke Music Bar & Restaurant - Agasound sound system, photo 1",
+      "Nanning Pangke Music Bar & Restaurant - Agasound sound system, photo 2",
+      "Nanning Pangke Music Bar & Restaurant - Agasound sound system, photo 3",
+      "Nanning Pangke Music Bar & Restaurant - Agasound sound system, photo 4",
+      "Nanning Pangke Music Bar & Restaurant - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Pangke Music Bar & Restaurant, Nam Ninh là dự án nhà hàng và quán bar tại Quảng Tây, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình nhà hàng, quán bar",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-nha-hang-quan-bar"
+      },
+      {
+        "type": "p",
+        "text": "Nhà hàng và quán bar cần nhạc nền dễ chịu khi khách dùng bữa và đủ lực khi có biểu diễn trực tiếp. Hệ thống thường chia vùng âm thanh, dùng loa treo tường hoặc loa full kết hợp loa siêu trầm, có thể chỉnh âm lượng riêng từng khu vực."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình nhà hàng, quán bar? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Nanning Pangke Music Bar & Restaurant is a restaurant and bar project in Guangxi, China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Restaurants and bars",
+        "id": "audio-requirements-for-restaurants-and-bars"
+      },
+      {
+        "type": "p",
+        "text": "Restaurants and bars need pleasant background music while guests dine and enough power for live performances. Systems are typically zoned, using wall-mount or full-range speakers with subwoofers, and volume can be set separately for each area."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for restaurants and bars? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Pangke Music Bar & Restaurant, Nam Ninh",
+      "metaDescription": "Pangke Music Bar & Restaurant, Nam Ninh: dự án nhà hàng và quán bar sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp.",
+      "focusKeyword": "dự án âm thanh nhà hàng",
+      "canonicalPath": "/du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh/pangke-music-bar-restaurant-nam-ninh-01.webp"
+    },
+    "en": {
+      "title": "Nanning Pangke Music Bar & Restaurant | Agasound Project",
+      "metaDescription": "Nanning Pangke Music Bar & Restaurant (Guangxi, China): a restaurant and bar project using an Agasound sound system. See 5 real photos and get expert advice.",
+      "focusKeyword": "restaurants sound system",
+      "canonicalPath": "/en/projects/restaurant-bar/nanning-pangke-music-bar-restaurant",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh/pangke-music-bar-restaurant-nam-ninh-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/nha-hang-quan-bar/pangke-music-bar-restaurant-nam-ninh",
+    "en": "/en/projects/restaurant-bar/nanning-pangke-music-bar-restaurant"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2093157620693028864.html"
+}

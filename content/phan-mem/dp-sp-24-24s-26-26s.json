@@ -1,0 +1,35 @@
+{
+  "published": true,
+  "order": 8,
+  "slug": "dp-sp-24-24s-26-26s",
+  "name": "Phần mềm điều khiển DSP Agasound DP-SP-24 / 24S / 26 / 26S",
+  "models": "DP-SP-24, DP-SP-24S, DP-SP-26, DP-SP-26S",
+  "fileName": "agasound-dp-sp-24-24s-26-26s-phan-mem.rar",
+  "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-sp-24-24s-26-26s-phan-mem.rar",
+  "sizeBytes": 727214,
+  "sizeText": "0.7 MB",
+  "fileType": "RAR",
+  "os": "Windows",
+  "sha256": "dcb720b6f7294bacbbe637661a3f949167dffd2ce5672a2d62f3fb4e9125c25f",
+  "source": "https://en.agasound.com/download/software.html",
+  "releaseDate": "2026-04-02",
+  "productSlugs": [],
+  "note": "Chưa có sản phẩm DP-SP trên web, chỉ hiện ở trang Tải về",
+  "driveUrl": null,
+  "version": "V1.1",
+  "includes": [
+    "Phần mềm Agasound DP-24 V1.1",
+    "Driver cổng USB CH340 (cài nếu máy tính chưa nhận thiết bị)"
+  ],
+  "includesEn": [
+    "Agasound DP-24 V1.1 software",
+    "CH340 USB driver (install if the PC does not detect the device)"
+  ],
+  "nameEn": "Agasound DP-SP-24 / 24S / 26 / 26S DSP control software",
+  "description": "Phần mềm Agasound DP-24 V1.1 điều khiển bộ xử lý DP-SP-24, 24S, 26, 26S, kèm driver USB CH340 để máy tính nhận thiết bị.",
+  "descriptionEn": "Agasound DP-24 V1.1 software for the DP-SP-24, 24S, 26 and 26S processors, bundled with the CH340 USB driver.",
+  "osEn": "Windows",
+  "type": "Phần mềm",
+  "typeEn": "Software",
+  "anchorId": "phan-mem-dp-sp-24-24s-26-26s"
+}

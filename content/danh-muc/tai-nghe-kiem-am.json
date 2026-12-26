@@ -1,0 +1,26 @@
+{
+  "key": "tai-nghe-kiem-am",
+  "published": true,
+  "order": 22,
+  "parent": "phu-kien",
+  "vi": {
+    "path": "/san-pham/phu-kien/tai-nghe-kiem-am",
+    "seo": {
+      "title": "Tai nghe kiểm âm Agasound AGA ONE, Performer | Agasound",
+      "metaDescription": "Tai nghe kiểm âm nhét tai Agasound AGA ONE và Performer, củ dynamic 10 mm màng graphene, dành cho ca sĩ, nhạc công kiểm âm sân khấu và kỹ thuật viên âm thanh.",
+      "canonicalPath": "/san-pham/phu-kien/tai-nghe-kiem-am"
+    },
+    "h1": "Tai nghe kiểm âm Agasound",
+    "intro": "Tai nghe kiểm âm nhét tai giúp ca sĩ, nhạc công nghe rõ tiếng mình trên sân khấu mà không cần loa monitor. Agasound có AGA ONE và Performer dùng củ dynamic 10 mm màng phủ graphene."
+  },
+  "en": {
+    "path": "/en/products/accessories/in-ear-monitors",
+    "seo": {
+      "title": "Agasound In-Ear Monitors – AGA ONE, Performer",
+      "metaDescription": "Agasound AGA ONE and Performer in-ear monitors with 10 mm graphene-coated dynamic drivers for singers, musicians on stage and sound engineers.",
+      "canonicalPath": "/en/products/accessories/in-ear-monitors"
+    },
+    "h1": "Agasound In-Ear Monitors",
+    "intro": "In-ear monitors let singers and musicians hear themselves clearly on stage without wedge monitors. Agasound offers the AGA ONE and Performer with 10 mm graphene-coated dynamic drivers."
+  }
+}

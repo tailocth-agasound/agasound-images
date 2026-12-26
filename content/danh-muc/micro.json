@@ -1,0 +1,26 @@
+{
+  "key": "micro",
+  "published": true,
+  "order": 15,
+  "parent": null,
+  "vi": {
+    "path": "/san-pham/micro",
+    "seo": {
+      "title": "Micro Agasound chính hãng: không dây, hội thảo | Agasound",
+      "metaDescription": "Micro Agasound chính hãng: micro không dây cho karaoke, sân khấu, sự kiện và micro hội thảo cho phòng họp, hội trường. Xem thông số, nhận báo giá.",
+      "canonicalPath": "/san-pham/micro"
+    },
+    "h1": "Micro Agasound chính hãng",
+    "intro": "Micro là thiết bị khách hát và người nói chạm vào đầu tiên. Agasound có micro không dây cho karaoke, sân khấu, sự kiện và hệ thống micro hội thảo cho phòng họp, hội trường, bắt sóng ổn định, tiếng rõ."
+  },
+  "en": {
+    "path": "/en/products/microphones",
+    "seo": {
+      "title": "Agasound Microphones – Wireless and Conference Systems",
+      "metaDescription": "Genuine Agasound microphones: wireless mics for karaoke, stages and events, and conference microphone systems for meeting rooms and halls. Request a quote.",
+      "canonicalPath": "/en/products/microphones"
+    },
+    "h1": "Agasound Microphones",
+    "intro": "The microphone is the first thing singers and speakers touch. Agasound offers wireless microphones for karaoke, stages and events, and conference microphone systems for meeting rooms and halls, with stable reception and clear sound."
+  }
+}

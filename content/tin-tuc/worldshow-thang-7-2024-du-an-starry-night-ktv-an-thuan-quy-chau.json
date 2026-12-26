@@ -1,0 +1,192 @@
+{
+  "slug": "worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau",
+  "enSlug": "worldshow-july-2024-starry-night-ktv-branch-2-anshun-guizhou",
+  "published": true,
+  "order": 13,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-08-09",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Worldshow tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+    "en": "Worldshow July 2024: Starry Night KTV Branch 2, Anshun, Guizhou"
+  },
+  "h1": {
+    "vi": "Worldshow tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+    "en": "Worldshow July 2024: Starry Night KTV Branch 2, Anshun, Guizhou"
+  },
+  "summary": {
+    "vi": "Dự án Starry Night KTV chi nhánh 2 tại An Thuận, Quý Châu cũng được tạp chí Worldshow giới thiệu trong số tháng 7/2024.",
+    "en": "The Starry Night KTV Branch 2 project in Anshun, Guizhou was also featured in the July 2024 issue of Worldshow."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "KTV",
+      "Worldshow",
+      "dự án"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-anh-dai-dien.webp",
+      "alt": "Worldshow tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 7/2024: Dự án Starry Night KTV dùng loa Agasound",
+      "caption": "Worldshow tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-anh-dai-dien.webp",
+      "alt": "Worldshow July 2024: Starry Night KTV Branch 2, Anshun, Guizhou",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 07/2024: Starry Night KTV with Agasound Speakers",
+      "caption": "Worldshow July 2024: Starry Night KTV Branch 2, Anshun, Guizhou (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "loa-agasound-cho-karaoke-kinh-doanh",
+        "text": "Loa Agasound cho karaoke kinh doanh"
+      }
+    ],
+    "en": [
+      {
+        "id": "agasound-speakers-for-commercial-karaoke",
+        "text": "Agasound Speakers for Commercial Karaoke"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Song song với CA001, tạp chí Worldshow số tháng 7/2024 đăng bài giới thiệu dự án Starry Night KTV chi nhánh 2 tại An Thuận, Quý Châu."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-01.webp",
+        "alt": "Worldshow tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu - ảnh 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "Worldshow tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Loa Agasound cho karaoke kinh doanh",
+        "id": "loa-agasound-cho-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Dự án cho thấy khả năng của hệ thống loa Agasound trong môi trường karaoke kinh doanh, nơi yêu cầu âm thanh mạnh, rõ lời và bền bỉ. Trang tạp chí được đăng kèm dưới đây."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-02.webp",
+        "alt": "Loa Agasound cho karaoke kinh doanh - ảnh 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "Loa Agasound cho karaoke kinh doanh",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Alongside CA001, the July 2024 issue of Worldshow featured the Starry Night KTV Branch 2 project in Anshun, Guizhou."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-01.webp",
+        "alt": "Worldshow July 2024: Starry Night KTV Branch 2, Anshun, Guizhou - image 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "Worldshow July 2024: Starry Night KTV Branch 2, Anshun, Guizhou",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Agasound Speakers for Commercial Karaoke",
+        "id": "agasound-speakers-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "The project shows the capability of Agasound loudspeakers in commercial karaoke, where powerful, intelligible and durable sound is required. The magazine page is shown below."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-02.webp",
+        "alt": "Agasound Speakers for Commercial Karaoke - image 1",
+        "width": 1280,
+        "height": 1811,
+        "title": "Agasound Speakers for Commercial Karaoke",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 2,
+  "wordCount": {
+    "vi": 69,
+    "en": 49
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Worldshow 7/2024: Dự án Starry Night KTV dùng loa Agasound",
+      "metaDescription": "Worldshow tháng 7/2024 giới thiệu dự án karaoke kinh doanh Starry Night KTV chi nhánh 2 tại Quý Châu sử dụng hệ thống loa Agasound.",
+      "focusKeyword": "Starry Night KTV Agasound",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow tháng 7/2024: Dự án Starry Night KTV chi nhánh 2, An Thuận, Quý Châu",
+      "keywords": [
+        "Starry Night KTV Agasound",
+        "Agasound",
+        "KTV",
+        "Worldshow",
+        "dự án"
+      ]
+    },
+    "en": {
+      "title": "Worldshow 07/2024: Starry Night KTV with Agasound Speakers",
+      "metaDescription": "Worldshow July 2024 featured the Starry Night KTV Branch 2 commercial karaoke project in Guizhou, built with an Agasound loudspeaker system.",
+      "focusKeyword": "worldshow 07/2024",
+      "canonicalPath": "/en/news/publications/worldshow-july-2024-starry-night-ktv-branch-2-anshun-guizhou",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow July 2024: Starry Night KTV Branch 2, Anshun, Guizhou",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-7-2024-du-an-starry-night-ktv-an-thuan-quy-chau",
+    "en": "/en/news/publications/worldshow-july-2024-starry-night-ktv-branch-2-anshun-guizhou"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/worldshow-july-2024-issue-case-study-starry-night-ktv-branch-2-anshun-guizhou.html"
+  }
+}

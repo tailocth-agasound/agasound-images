@@ -1,0 +1,249 @@
+{
+  "slug": "bo-giai-ma-karaoke-xem-phim-agasound-md-1000",
+  "enSlug": "agasound-md-1000-karaoke-home-cinema-decoder",
+  "published": true,
+  "order": 78,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "vang-so-dsp",
+  "enSeries": "signal-processors",
+  "seriesName": {
+    "vi": "Xử lý tín hiệu, vang số",
+    "en": "Karaoke Processors & DSP"
+  },
+  "model": "MD-1000",
+  "name": {
+    "vi": "Bộ giải mã karaoke và xem phim Agasound MD-1000",
+    "en": "Agasound MD-1000 Karaoke & Home Cinema Decoder"
+  },
+  "type": {
+    "en": "Karaoke & Home Cinema Decoder"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-giai-ma-karaoke-xem-phim-agasound-md-1000",
+    "en": "/en/products/signal-processing/signal-processors/agasound-md-1000-karaoke-home-cinema-decoder"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-giai-ma-karaoke-xem-phim-agasound-md-1000",
+    "en": "/en/products/signal-processing/signal-processors/agasound-md-1000-karaoke-home-cinema-decoder"
+  },
+  "productSeries": {
+    "slug": "md-series",
+    "name": "MD Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20gi%E1%BA%A3i%20m%C3%A3%20karaoke%20v%C3%A0%20xem%20phim%20Agasound%20MD-1000/bo-giai-ma-karaoke-xem-phim-agasound-md-1000.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20gi%E1%BA%A3i%20m%C3%A3%20karaoke%20v%C3%A0%20xem%20phim%20Agasound%20MD-1000/bo-giai-ma-karaoke-xem-phim-agasound-md-1000-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20gi%E1%BA%A3i%20m%C3%A3%20karaoke%20v%C3%A0%20xem%20phim%20Agasound%20MD-1000/bo-giai-ma-karaoke-xem-phim-agasound-md-1000-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20gi%E1%BA%A3i%20m%C3%A3%20karaoke%20v%C3%A0%20xem%20phim%20Agasound%20MD-1000/bo-giai-ma-karaoke-xem-phim-agasound-md-1000.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ giải mã karaoke và xem phim Agasound MD-1000 chính hãng",
+        "en": "Genuine Agasound MD-1000 Karaoke & Home Cinema Decoder"
+      },
+      "title": {
+        "vi": "Bộ giải mã karaoke và xem phim Agasound MD-1000",
+        "en": "Agasound MD-1000 Karaoke & Home Cinema Decoder"
+      }
+    },
+    "feature": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20gi%E1%BA%A3i%20m%C3%A3%20karaoke%20v%C3%A0%20xem%20phim%20Agasound%20MD-1000/bo-giai-ma-karaoke-xem-phim-agasound-md-1000-tinh-nang.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ giải mã karaoke và xem phim Agasound MD-1000 - tính năng nổi bật",
+        "en": "Agasound MD-1000 Karaoke & Home Cinema Decoder - key features"
+      },
+      "title": {
+        "vi": "Bộ giải mã karaoke và xem phim Agasound MD-1000 - tính năng nổi bật",
+        "en": "Agasound MD-1000 Karaoke & Home Cinema Decoder - key features"
+      }
+    },
+    "spec": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20gi%E1%BA%A3i%20m%C3%A3%20karaoke%20v%C3%A0%20xem%20phim%20Agasound%20MD-1000/bo-giai-ma-karaoke-xem-phim-agasound-md-1000-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ giải mã karaoke và xem phim Agasound MD-1000 - thông số kỹ thuật",
+        "en": "Agasound MD-1000 Karaoke & Home Cinema Decoder - specifications"
+      },
+      "title": {
+        "vi": "Bộ giải mã karaoke và xem phim Agasound MD-1000 - thông số kỹ thuật",
+        "en": "Agasound MD-1000 Karaoke & Home Cinema Decoder - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound karaoke & home cinema decoder for karaoke, halls and loudspeaker system tuning."
+  },
+  "video": [],
+  "overview": {
+    "vi": "MD-1000 là bộ giải mã kết hợp vang số cho phòng karaoke và xem phim gia đình. Máy có 3 cổng HDMI vào, 1 cổng HDMI ra hỗ trợ 4K 60Hz, có ARC để chỉnh âm lượng bằng điều khiển TV. MD-1000 giải mã Dolby Digital 5.1, E-AC-3, Dolby TrueHD 7.1, DTS 5.1, DTS-HD Master Audio 7.1 và DTS High Resolution 7.1. Phần vang có echo, reverb, nén micro, chống hú dịch tần và mở rộng stereo; micro, nhạc và từng kênh ra có EQ tham số 15 băng. 8 kênh ra đều chỉnh được pha, delay và giới hạn; kênh sub có thể trộn thêm tín hiệu kênh vòm, hữu ích khi dùng loa vòm nhỏ. Biến áp xuyến tích hợp giúp nguồn ổn định, nền ồn thấp.",
+    "en": "MD-1000 is a combined cinema decoder and karaoke processor for home theater and karaoke rooms. It has three HDMI inputs and one HDMI output supporting 4K 60Hz, with ARC for volume control from the TV remote. It decodes Dolby Digital 5.1, E-AC-3, Dolby TrueHD 7.1, DTS 5.1, DTS-HD Master Audio 7.1 and DTS High Resolution 7.1. Effects include echo, reverb, mic compressor, frequency-shift feedback suppression and stereo expander, with 15-band parametric EQ on vocal, music and every output. All eight outputs have phase, delay and limiter controls, and the subwoofer output can blend in surround channels, useful with small surround speakers. A built-in toroidal transformer gives stable power and a low noise floor."
+  },
+  "features": [
+    {
+      "vi": "HDMI 3 vào 1 ra, 4K 60Hz, hỗ trợ ARC",
+      "en": "3 HDMI in, 1 out, 4K 60Hz, ARC"
+    },
+    {
+      "vi": "Giải mã Dolby TrueHD 7.1, DTS-HD Master Audio 7.1",
+      "en": "Dolby TrueHD 7.1 and DTS-HD Master Audio 7.1 decoding"
+    },
+    {
+      "vi": "Vang karaoke: echo, reverb, chống hú, EQ 15 băng",
+      "en": "Karaoke effects: echo, reverb, anti-feedback, 15-band EQ"
+    },
+    {
+      "vi": "8 kênh ra có pha, delay, giới hạn",
+      "en": "8 outputs with phase, delay and limiter"
+    },
+    {
+      "vi": "Hợp phòng phim và karaoke gia đình",
+      "en": "For home cinema and home karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ giải mã xem phim kết hợp vang số karaoke",
+        "en": "Cinema decoder and karaoke processor"
+      }
+    },
+    {
+      "label": {
+        "vi": "HDMI",
+        "en": "HDMI"
+      },
+      "value": {
+        "vi": "3 vào, 1 ra, 4K 60Hz, ARC",
+        "en": "3 in, 1 out, 4K 60Hz, ARC"
+      }
+    },
+    {
+      "label": {
+        "vi": "Định dạng giải mã",
+        "en": "Decoding formats"
+      },
+      "value": {
+        "vi": "AC-3 (Dolby 5.1), E-AC-3, Dolby TrueHD 7.1, DTS 5.1, DTS-CD 5.1, DTS-HD Master Audio 7.1, DTS High Resolution 7.1",
+        "en": "AC-3 (Dolby 5.1), E-AC-3, Dolby TrueHD 7.1, DTS 5.1, DTS-CD 5.1, DTS-HD Master Audio 7.1, DTS High Resolution 7.1"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hiệu ứng",
+        "en": "Effects"
+      },
+      "value": {
+        "vi": "Echo, reverb, nén micro, chống hú dịch tần, mở rộng stereo",
+        "en": "Echo, reverb, mic compressor, frequency-shift feedback suppression, stereo expander"
+      }
+    },
+    {
+      "label": {
+        "vi": "EQ tham số",
+        "en": "Parametric EQ"
+      },
+      "value": {
+        "vi": "Echo, reverb: 5 băng mỗi loại; micro, nhạc, từng kênh ra: 15 băng",
+        "en": "Echo, reverb: 5 bands each; vocal, music, each output: 15 bands"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kênh ra",
+        "en": "Outputs"
+      },
+      "value": {
+        "vi": "8 kênh, chỉnh pha, delay, giới hạn",
+        "en": "8 channels with phase, delay, limiter"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chế độ lưu",
+        "en": "User modes"
+      },
+      "value": {
+        "vi": "4 chế độ hiệu ứng",
+        "en": "4 effect modes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển",
+        "en": "Control"
+      },
+      "value": {
+        "vi": "RS-232, điều khiển từ xa, bật tắt mềm",
+        "en": "RS-232, remote control, soft power on/off"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ ra phụ",
+        "en": "Auxiliary output"
+      },
+      "value": {
+        "vi": "3,5 mm, chọn thu âm, tiếng micro trực tiếp hoặc tín hiệu trộn",
+        "en": "3.5 mm, configurable for recording, direct vocal or mixed output"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn",
+        "en": "Power"
+      },
+      "value": {
+        "vi": "Biến áp xuyến tích hợp",
+        "en": "Built-in toroidal transformer"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ giải mã karaoke và xem phim Agasound MD-1000 chính hãng",
+      "metaDescription": "Bộ giải mã karaoke và xem phim Agasound MD-1000 chính hãng, dùng cho karaoke, hội trường, cân chỉnh và quản lý hệ thống loa. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "xử lý tín hiệu agasound md-1000",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-giai-ma-karaoke-xem-phim-agasound-md-1000",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20gi%E1%BA%A3i%20m%C3%A3%20karaoke%20v%C3%A0%20xem%20phim%20Agasound%20MD-1000/bo-giai-ma-karaoke-xem-phim-agasound-md-1000.webp"
+    },
+    "en": {
+      "title": "Agasound MD-1000 Karaoke & Home Cinema Decoder | Agasound",
+      "metaDescription": "Genuine Agasound MD-1000 Karaoke & Home Cinema Decoder for karaoke, halls and loudspeaker system tuning. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound md-1000 karaoke & home cinema decoder",
+      "canonicalPath": "/en/products/signal-processing/signal-processors/agasound-md-1000-karaoke-home-cinema-decoder",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20gi%E1%BA%A3i%20m%C3%A3%20karaoke%20v%C3%A0%20xem%20phim%20Agasound%20MD-1000/bo-giai-ma-karaoke-xem-phim-agasound-md-1000.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "MD-1000 là bộ giải mã kết hợp vang số cho phòng karaoke và xem phim gia đình. Máy có 3 cổng HDMI vào, 1 cổng HDMI ra hỗ trợ 4K 60Hz, có ARC để chỉnh âm...",
+        "en": "MD-1000 is a combined cinema decoder and karaoke processor for home theater and karaoke rooms. It has three HDMI inputs and one HDMI output supporting 4K..."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "MD-1000",
+  "contentSource": "https://en.agasound.com/products-detail/md-1000.html",
+  "source": "lenh-11"
+}

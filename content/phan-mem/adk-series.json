@@ -1,0 +1,36 @@
+{
+  "published": true,
+  "order": 7,
+  "slug": "adk-series",
+  "name": "Phần mềm điều khiển hiệu ứng Agasound ADK Series",
+  "models": "ADK-800, ADK-500",
+  "fileName": "agasound-adk-series-phan-mem.rar",
+  "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-adk-series-phan-mem.rar",
+  "sizeBytes": 7222643,
+  "sizeText": "6.9 MB",
+  "fileType": "RAR",
+  "os": "Windows",
+  "sha256": "8df57e2d4481e977f3901ccb6726da30e4c4ebd3eb51daf4921650eaa4b5e437",
+  "source": "https://en.agasound.com/download/software.html",
+  "releaseDate": "2026-04-02",
+  "productSlugs": [
+    "cuc-day-lien-vang-agasound-adk-800",
+    "cuc-day-lien-vang-agasound-adk-500"
+  ],
+  "note": "Gắn theo tên series ADK Series",
+  "driveUrl": null,
+  "version": null,
+  "includes": [
+    "Phần mềm điều khiển hiệu ứng ADK Series"
+  ],
+  "includesEn": [
+    "ADK Series audio effect controller"
+  ],
+  "nameEn": "Agasound ADK Series audio effect controller software",
+  "description": "Phần mềm điều khiển hiệu ứng âm thanh cho cục đẩy liền vang ADK-800 và ADK-500 (ADK Series).",
+  "descriptionEn": "Audio effect controller software for the ADK-800 and ADK-500 power amplifiers with built-in effects (ADK Series).",
+  "osEn": "Windows",
+  "type": "Phần mềm",
+  "typeEn": "Software",
+  "anchorId": "phan-mem-adk-series"
+}

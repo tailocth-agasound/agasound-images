@@ -1,0 +1,414 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-fp10-0",
+  "enSlug": "agasound-fp10-0-power-amplifier",
+  "published": true,
+  "order": 57,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "FP10.0",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound FP10.0",
+    "en": "Agasound FP10.0 Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-fp10-0",
+    "en": "/en/products/amplifiers/agasound-fp10-0-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-fp10-0",
+    "en": "/en/products/amplifiers/agasound-fp10-0-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "fp-series",
+    "name": "FP Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20FP10.0/cuc-day-cong-suat-agasound-fp10-0.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20FP10.0/cuc-day-cong-suat-agasound-fp10-0-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20FP10.0/cuc-day-cong-suat-agasound-fp10-0-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20FP10.0/cuc-day-cong-suat-agasound-fp10-0.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound FP10.0 chính hãng",
+        "en": "Genuine Agasound FP10.0 Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound FP10.0",
+        "en": "Agasound FP10.0 Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for premium karaoke and auditoriums."
+  },
+  "video": [],
+  "overview": {
+    "vi": "FP10.0 thuộc dòng FP, cục đẩy analog độ trung thực cao dành cho công trình lắp cố định cao cấp. Máy dùng mạch khuếch đại Class H tiên tiến, tích hợp chức năng triệt sóng vuông và tự động điều chỉnh độ lợi (AGC) độc quyền, loại bỏ méo clip từ gốc và bảo vệ củ loa hiệu quả. Công suất 1000W x 2 ở 8Ω, 1500W x 2 ở 4Ω. Linh kiện được chọn lọc kỹ, cho tiếng đầy, chi tiết, nền yên tĩnh. Hệ tản nhiệt hiệu quả với đường gió thổi thẳng giúp máy tin cậy khi chạy liên tục với độ động lớn. Lựa chọn hàng đầu cho quán bar cao cấp, phòng trà biểu diễn, phòng tiệc và phòng nghe nhìn chuyên nghiệp.",
+    "en": "FP10.0 belongs to the FP Series of high-fidelity analog amplifiers for premium fixed installations. It uses an advanced Class H circuit with proprietary square-wave suppression and automatic gain control (AGC), eliminating clipping at the source and protecting speaker drivers. Power is 1000W x 2 at 8Ω and 1500W x 2 at 4Ω. Carefully selected components deliver a full, detailed sound with a quiet background. Efficient direct-exhaust cooling ensures reliability during continuous high-dynamic operation. A top choice for high-end bars, live lounges, party rooms and professional AV spaces."
+  },
+  "features": [
+    {
+      "vi": "Công suất 1000W x 2 ở 8Ω, 1500W x 2 ở 4Ω",
+      "en": "Power: 1000W x 2 at 8Ω, 1500W x 2 at 4Ω"
+    },
+    {
+      "vi": "Mạch Class H analog, tiếng đầy và chi tiết",
+      "en": "Analog Class H for full, detailed sound"
+    },
+    {
+      "vi": "Triệt sóng vuông và AGC chống méo clip",
+      "en": "Square-wave suppression and AGC anti-clipping"
+    },
+    {
+      "vi": "Nền yên tĩnh, bảo vệ củ loa",
+      "en": "Quiet background, speaker protection"
+    },
+    {
+      "vi": "Hợp quán bar cao cấp, phòng trà, phòng tiệc",
+      "en": "For high-end bars, lounges and party rooms"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "1000 W × 2",
+        "en": "1000 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "1500 W × 2",
+        "en": "1500 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": ">100 dBA",
+        "en": ">100 dBA"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số khuếch đại điện áp (8 Ω)",
+        "en": "Voltage gain (8 Ω)"
+      },
+      "value": {
+        "vi": "41 dB / 38 dB / 35 dB / 32 dB",
+        "en": "41 dB / 38 dB / 35 dB / 32 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mạch khuếch đại",
+        "en": "Output circuit"
+      },
+      "value": {
+        "vi": "Class H",
+        "en": "Class H"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài (dưới công suất định mức 1 dB, 20 Hz - 20 kHz)",
+        "en": "Distortion (1 dB below rated power, 20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": "@8 Ω 30 W: méo xuyên điều chế < 0,3%, méo hài tổng < 0,08%",
+        "en": "@8 Ω 30 W: IMD < 0.3%, THD < 0.08%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "+ / - 0,05 dB (8 Ω 30 W, 20 Hz-20 kHz)",
+        "en": "+ / - 0.05 dB (8 Ω 30 W, 20 Hz-20 kHz)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": ">300 (8 Ω 1 kHz)",
+        "en": ">300 (8 Ω 1 kHz)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "20 kΩ cân bằng/mono, 10 kΩ không cân bằng/2 kênh song song",
+        "en": "20 kΩ balanced/mono, 10 kΩ unbalanced/2-channel parallel"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức tín hiệu vào tối đa",
+        "en": "Max input level"
+      },
+      "value": {
+        "vi": "22 dB",
+        "en": "22 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào mỗi kênh",
+        "en": "Input connectors per channel"
+      },
+      "value": {
+        "vi": "2 cổng Neutrik XLR",
+        "en": "2 × Neutrik XLR"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ra mỗi kênh",
+        "en": "Output connectors per channel"
+      },
+      "value": {
+        "vi": "Speakon Neutrik (2 × NL4)",
+        "en": "Neutrik Speakon (2 × NL4)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ ampli và tải",
+        "en": "Amplifier and load protection"
+      },
+      "value": {
+        "vi": "1 cổng ra Speakon Neutrik + 1 cọc đấu dây",
+        "en": "1 × Neutrik Speakon output + 1 × binding post"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển và đèn báo (mặt trước)",
+        "en": "Controls and indicators (front panel)"
+      },
+      "value": {
+        "vi": "Bảo vệ bật/tắt nguồn, quá nhiệt transistor, ngắn mạch, quá dòng, limiter; đèn nguồn (xanh lá), 2 đèn bảo vệ (đỏ), 2 đèn clip (vàng), 2 đèn tín hiệu (xanh lá); công tắc nguồn, núm chỉnh mức vào từng kênh",
+        "en": "Power on/off, transistor thermal, short circuit, over-current protection, limiter; power LED (green), 2 × protect (red), 2 × clip (yellow), 2 × signal (green); AC switch, per-channel level knobs"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển (mặt sau)",
+        "en": "Controls (rear panel)"
+      },
+      "value": {
+        "vi": "Chọn stereo/song song, chọn gain đầu vào",
+        "en": "Stereo/parallel selector, input gain selector"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "88 × 483 × 425 mm",
+        "en": "88 × 483 × 425 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "155 × 588 × 538 mm",
+        "en": "155 × 588 × 538 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "18 kg",
+        "en": "18 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "19,5 kg",
+        "en": "19.5 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound FP10.0 chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound FP10.0 chính hãng: công suất 1000W×2 @8Ω, 1500W×2 @4Ω. Phù hợp karaoke cao cấp, hội trường. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound fp10.0",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-fp10-0",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20FP10.0/cuc-day-cong-suat-agasound-fp10-0.webp"
+    },
+    "en": {
+      "title": "Agasound FP10.0 Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound FP10.0 Power Amplifier: power 1000W×2 @8Ω, 1500W×2 @4Ω. Suited to premium karaoke and auditoriums. View specifications and request a quote.",
+      "focusKeyword": "agasound fp10.0 power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-fp10-0-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20FP10.0/cuc-day-cong-suat-agasound-fp10-0.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "FP10.0 thuộc dòng FP, cục đẩy analog độ trung thực cao dành cho công trình lắp cố định cao cấp. Máy dùng mạch khuếch đại Class H tiên tiến, tích hợp chức...",
+        "en": "FP10.0 belongs to the FP Series of high-fidelity analog amplifiers for premium fixed installations. It uses an advanced Class H circuit with proprietary..."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "FP10.0",
+  "contentSource": "https://en.agasound.com/products-detail/fp10.0.html",
+  "source": "https://en.agasound.com/products-detail/fp10.0.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 1000W×2 @8Ω, 1500W×2 @4Ω",
+      "Cục đẩy analog Class H cho công trình lắp cố định cao cấp",
+      "Độ lợi chọn được 41/38/35/32dB",
+      "Ngõ vào XLR Neutrik, ngõ ra Speakon Neutrik"
+    ],
+    "en": [
+      "Power 1000W×2 @8Ω, 1500W×2 @4Ω",
+      "Class H analog amplifier for high-end fixed installations",
+      "Selectable gain 41/38/35/32dB",
+      "Neutrik XLR inputs and Neutrik Speakon outputs"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "1000W×2"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "1500W×2"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": ">100dBA"
+      },
+      {
+        "label": "Độ lợi điện áp (8Ω)",
+        "value": "41dB/38dB/35dB/32dB"
+      },
+      {
+        "label": "Mạch khuếch đại",
+        "value": "Class H"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "+/- 0,05dB(8Ω 30W, 20Hz-20kHz)"
+      },
+      {
+        "label": "Hệ số damping",
+        "value": ">300(8Ω 1kHz)"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "88mm×483mm×425mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "18 kg"
+      },
+      {
+        "label": "Trọng lượng cả hộp",
+        "value": "19,5 kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "1000W×2"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "1500W×2"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": ">100dBA"
+      },
+      {
+        "label": "Voltage gain (8Ω)",
+        "value": "41dB/38dB/35dB/32dB"
+      },
+      {
+        "label": "Output circuit",
+        "value": "Class H"
+      },
+      {
+        "label": "Frequency response",
+        "value": "+/- 0.05dB(8Ω 30W, 20Hz-20kHz)"
+      },
+      {
+        "label": "Damping factor",
+        "value": ">300(8Ω 1kHz)"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "88mm×483mm×425mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "18 kg"
+      },
+      {
+        "label": "Gross weight",
+        "value": "19.5 kg"
+      }
+    ]
+  }
+}

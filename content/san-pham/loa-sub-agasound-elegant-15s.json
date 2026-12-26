@@ -1,0 +1,414 @@
+{
+  "slug": "loa-sub-agasound-elegant-15s",
+  "enSlug": "agasound-elegant-15s-subwoofer",
+  "published": true,
+  "order": 27,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "Elegant-15S",
+  "name": {
+    "vi": "Loa sub Agasound Elegant-15S",
+    "en": "Agasound Elegant-15S Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-elegant-15s",
+    "en": "/en/products/speakers/subwoofers/agasound-elegant-15s-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-elegant-15s",
+    "en": "/en/products/speakers/subwoofers/agasound-elegant-15s-subwoofer"
+  },
+  "productSeries": {
+    "slug": "elegant-series",
+    "name": "Elegant Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Elegant-15S/loa-sub-agasound-elegant-15s.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Elegant-15S/loa-sub-agasound-elegant-15s-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Elegant-15S/loa-sub-agasound-elegant-15s-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Elegant-15S/loa-sub-agasound-elegant-15s.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa sub Agasound Elegant-15S chính hãng",
+        "en": "Genuine Agasound Elegant-15S Subwoofer"
+      },
+      "title": {
+        "vi": "Loa sub Agasound Elegant-15S",
+        "en": "Agasound Elegant-15S Subwoofer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for meeting rooms, karaoke rooms and cinemas."
+  },
+  "video": [],
+  "overview": {
+    "vi": "Elegant-15S là loa sub 15 inch thụ động dạng siêu mỏng, dùng 1 củ trầm 15 inch neodymium siêu mỏng đặt riêng. Thùng gỗ bạch dương chất lượng cao, sơn đen nhiều lớp gốc nước chống nước, bên trong có lưới thép đặc biệt và mút cách âm chống nước, tối ưu cho dải trầm. Là thành phần trầm của dòng Elegant, Elegant-15S tạo nền trầm sâu và chắc cho cả hệ thống. Phù hợp các công trình lắp cố định cần tái tạo toàn dải chất lượng cao mà vẫn gọn gàng về thẩm mỹ.",
+    "en": "Elegant-15S is a 15-inch passive ultra-slim subwoofer with one custom ultra-slim 15-inch neodymium woofer. Its high-quality birch plywood cabinet has a multi-layer black water-based waterproof finish, with a special steel mesh and waterproof acoustic foam inside, optimized for low-frequency extension. As the low-end component of the Elegant Series, it gives the system a deep, solid foundation. Suited to fixed installations requiring high-quality full-range reproduction with a clean look."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 15 inch neodymium siêu mỏng",
+      "en": "Ultra-slim 15-inch neodymium woofer"
+    },
+    {
+      "vi": "Thùng mỏng, gọn, dễ bố trí",
+      "en": "Slim cabinet, easy to place"
+    },
+    {
+      "vi": "Thành phần trầm của dòng Elegant",
+      "en": "Low-end component of the Elegant Series"
+    },
+    {
+      "vi": "Sơn đen nhiều lớp chống nước, lưới thép bên trong",
+      "en": "Multi-layer black waterproof finish, inner steel mesh"
+    },
+    {
+      "vi": "Hợp công trình lắp cố định cao cấp",
+      "en": "For premium fixed installations"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Siêu trầm dải thông (bandpass), kép đảo pha",
+        "en": "Dual bandpass subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 15\"(381 mm) neodymium / 4\"(100 mm)cuộn dây",
+        "en": "LF: 1 × 15\"(381 mm)Neodymium / 4\"(100 mm)Voice-coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "50-250 Hz",
+        "en": "50-250 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "97 dB",
+        "en": "97 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "125,5 dB AES / 131,5 dB đỉnh",
+        "en": "125.5 dB AES / 131.5 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "6 Ω",
+        "en": "6 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "700 W AES / 2800 W đỉnh",
+        "en": "700 W AES / 2800 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "700 W-900 W@8 Ω",
+        "en": "700 W-900 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤200 Hz",
+        "en": "≤200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "910 × 320 × 380 mm",
+        "en": "910 × 320 × 380 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "975 × 450 × 410 mm",
+        "en": "975 × 450 × 410 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "26,55 kg",
+        "en": "26.55 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "29,3 kg",
+        "en": "29.3 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Thùng gỗ bạch dương cao cấp",
+        "en": "High-quality birch plywood cabinet"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ tròn, lót mút lọt âm",
+        "en": "Round-hole steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước đen chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Black wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Đế ren M20",
+        "en": "M20 threaded base"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Phòng họp, phòng karaoke, rạp phim, ban nhạc nhỏ",
+        "en": "Conference rooms, KTV rooms, cinemas, small band performances"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa sub Agasound Elegant-15S chính hãng | Agasound",
+      "metaDescription": "Loa sub Agasound Elegant-15S chính hãng: công suất 700W AES / 2800W PEAK. Phù hợp phòng họp, phòng karaoke, phòng chiếu phim. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa sub agasound elegant-15s",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-elegant-15s",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20sub%20Agasound%20Elegant-15S/loa-sub-agasound-elegant-15s.webp"
+    },
+    "en": {
+      "title": "Agasound Elegant-15S Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound Elegant-15S Subwoofer: power handling 700W AES / 2800W PEAK. View specifications and request a quote.",
+      "focusKeyword": "agasound elegant-15s subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-elegant-15s-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20sub%20Agasound%20Elegant-15S/loa-sub-agasound-elegant-15s.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "Elegant-15S là loa sub 15 inch thụ động dạng siêu mỏng, dùng 1 củ trầm 15 inch neodymium siêu mỏng đặt riêng. Thùng gỗ bạch dương chất lượng cao, sơn đen...",
+        "en": "Elegant-15S is a 15-inch passive ultra-slim subwoofer with one custom ultra-slim 15-inch neodymium woofer. Its high-quality birch plywood cabinet has a..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "Elegant-15S",
+  "contentSource": "https://en.agasound.com/products-detail/elegant-15s.html",
+  "source": "https://en.agasound.com/products-detail/elegant-15s.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 700W AES / 2800W PEAK",
+      "Loa sub siêu mỏng 15 inch, củ neodymium",
+      "Phần trầm cho hệ thống loa Elegant",
+      "Thùng gỗ bạch dương, sơn nước chống thấm màu đen"
+    ],
+    "en": [
+      "Power handling 700W AES / 2800W PEAK",
+      "15-inch ultra-slim subwoofer with neodymium driver",
+      "Low-frequency extension for the Elegant system",
+      "Birch plywood enclosure, black waterproof water-based paint"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "LF:1×15\"(381mm)Neodymium/4\"(100mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "50-250Hz"
+      },
+      {
+        "label": "Độ nhạy (1W/1m)",
+        "value": "97dB"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "125,5dB AES/131,5dB PEAK"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "6 Ω"
+      },
+      {
+        "label": "Công suất",
+        "value": "700W AES / 2800W PEAK"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "700W-900W@8Ω"
+      },
+      {
+        "label": "Điểm cắt tần",
+        "value": "≤200Hz"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "910mm×320mm×380mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "26,55kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "LF:1×15\"(381mm)Neodymium/4\"(100mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "50-250Hz"
+      },
+      {
+        "label": "Sensitivity (1W/1m)",
+        "value": "97dB"
+      },
+      {
+        "label": "Max SPL",
+        "value": "125.5dB AES/131.5dB PEAK"
+      },
+      {
+        "label": "Impedance",
+        "value": "6 Ω"
+      },
+      {
+        "label": "Power",
+        "value": "700W AES / 2800W PEAK"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "700W-900W@8Ω"
+      },
+      {
+        "label": "Crossover point",
+        "value": "≤200Hz"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "910mm×320mm×380mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "26.55kg"
+      }
+    ]
+  }
+}

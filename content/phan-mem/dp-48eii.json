@@ -1,0 +1,35 @@
+{
+  "published": true,
+  "order": 1,
+  "slug": "dp-48eii",
+  "name": "Phần mềm điều khiển DSP Agasound DP-48eII",
+  "models": "DP-48eII",
+  "fileName": "agasound-dp-48eii-phan-mem.rar",
+  "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-48eii-phan-mem.rar",
+  "sizeBytes": 28210874,
+  "sizeText": "26.9 MB",
+  "fileType": "RAR",
+  "os": "Windows",
+  "sha256": "3ce7666151fe645af8236c133a346fa79c1dc9d22c3c687bc04582637407c8f1",
+  "source": "https://en.agasound.com/download/software.html",
+  "releaseDate": "2026-04-02",
+  "productSlugs": [
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-48eii"
+  ],
+  "note": null,
+  "driveUrl": null,
+  "version": null,
+  "includes": [
+    "Phần mềm điều khiển chạy trực tiếp (không cần cài đặt)"
+  ],
+  "includesEn": [
+    "Portable control software (no installation needed)"
+  ],
+  "nameEn": "Agasound DP-48eII DSP control software",
+  "description": "Phần mềm điều khiển, chỉnh EQ, phân tần, delay và lưu cấu hình cho bộ xử lý tín hiệu số DP-48eII.",
+  "descriptionEn": "Control software for the DP-48eII digital signal processor: EQ, crossover, delay and preset management.",
+  "osEn": "Windows",
+  "type": "Phần mềm",
+  "typeEn": "Software",
+  "anchorId": "phan-mem-dp-48eii"
+}

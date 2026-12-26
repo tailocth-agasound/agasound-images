@@ -1,0 +1,163 @@
+{
+  "slug": "tinh-phai-ktv-thi-tran-dai-cuong-nam-sa",
+  "enSlug": "xingpai-ktv-dagang-town-nansha-district",
+  "published": true,
+  "order": 123,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2019-03-25",
+  "title": {
+    "vi": "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa",
+    "en": "Xingpai KTV, Dagang Town, Nansha District"
+  },
+  "h1": {
+    "vi": "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa",
+    "en": "Xingpai KTV, Dagang Town, Nansha District"
+  },
+  "location": {
+    "vi": "Quảng Đông, Trung Quốc",
+    "en": "Guangdong, China"
+  },
+  "summary": {
+    "vi": "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa là dự án karaoke (KTV) tại Quảng Đông, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình.",
+    "en": "Xingpai KTV, Dagang Town, Nansha District is a commercial karaoke (KTV) project in Guangdong, China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa-01.webp",
+    "du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa-02.webp",
+    "du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa-03.webp",
+    "du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa-04.webp",
+    "du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa-05.webp"
+  ],
+  "sizes": [
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      800
+    ],
+    [
+      600,
+      450
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa - dự án âm thanh Agasound",
+    "en": "Xingpai KTV, Dagang Town, Nansha District - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa - hệ thống âm thanh Agasound, ảnh 1",
+      "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa - hệ thống âm thanh Agasound, ảnh 2",
+      "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa - hệ thống âm thanh Agasound, ảnh 3",
+      "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa - hệ thống âm thanh Agasound, ảnh 4",
+      "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "Xingpai KTV, Dagang Town, Nansha District - Agasound sound system, photo 1",
+      "Xingpai KTV, Dagang Town, Nansha District - Agasound sound system, photo 2",
+      "Xingpai KTV, Dagang Town, Nansha District - Agasound sound system, photo 3",
+      "Xingpai KTV, Dagang Town, Nansha District - Agasound sound system, photo 4",
+      "Xingpai KTV, Dagang Town, Nansha District - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa là dự án karaoke (KTV) tại Quảng Đông, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Xingpai KTV, Dagang Town, Nansha District is a commercial karaoke (KTV) project in Guangdong, China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Tinh Phái KTV, thị trấn Đại Cương, Nam Sa",
+      "metaDescription": "Tinh Phái KTV, thị trấn Đại Cương, Nam Sa: dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa-01.webp"
+    },
+    "en": {
+      "title": "Xingpai KTV, Dagang Town, Nansha District | Agasound Project",
+      "metaDescription": "Xingpai KTV, Dagang Town, Nansha District (Guangdong, China): a commercial karaoke (KTV) project with Agasound audio. See 5 real photos and get expert advice.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/xingpai-ktv-dagang-town-nansha-district",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/tinh-phai-ktv-thi-tran-dai-cuong-nam-sa",
+    "en": "/en/projects/ktv/xingpai-ktv-dagang-town-nansha-district"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2089971633367986176.html"
+}

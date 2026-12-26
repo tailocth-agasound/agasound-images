@@ -1,0 +1,35 @@
+{
+  "published": true,
+  "order": 6,
+  "slug": "md-1000",
+  "name": "Phần mềm điều khiển bộ giải mã karaoke Agasound MD-1000",
+  "models": "MD-1000",
+  "fileName": "agasound-md-1000-phan-mem.rar",
+  "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-md-1000-phan-mem.rar",
+  "sizeBytes": 1087240,
+  "sizeText": "1.0 MB",
+  "fileType": "RAR",
+  "os": "Windows",
+  "sha256": "ad83381d3e21ce85be61f78921a5fc82181c60737dd95c4cc95094bc4aab7d1c",
+  "source": "https://en.agasound.com/download/software.html",
+  "releaseDate": "2026-04-02",
+  "productSlugs": [
+    "bo-giai-ma-karaoke-xem-phim-agasound-md-1000"
+  ],
+  "note": null,
+  "driveUrl": null,
+  "version": null,
+  "includes": [
+    "Phần mềm điều khiển MD-1000"
+  ],
+  "includesEn": [
+    "MD-1000 control software"
+  ],
+  "nameEn": "Agasound MD-1000 karaoke and home cinema preamp control software",
+  "description": "Phần mềm điều khiển và lưu cấu hình cho bộ giải mã karaoke, xem phim MD-1000.",
+  "descriptionEn": "Control software for the MD-1000 karaoke and home cinema preamp/decoder.",
+  "osEn": "Windows",
+  "type": "Phần mềm",
+  "typeEn": "Software",
+  "anchorId": "phan-mem-md-1000"
+}

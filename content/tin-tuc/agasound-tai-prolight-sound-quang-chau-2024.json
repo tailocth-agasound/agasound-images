@@ -1,0 +1,974 @@
+{
+  "slug": "agasound-tai-prolight-sound-quang-chau-2024",
+  "enSlug": "aga-audio-at-prolight-sound-guangzhou-2024",
+  "published": true,
+  "order": 25,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2024-05-30",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+    "en": "Aga Audio at Prolight + Sound Guangzhou 2024"
+  },
+  "h1": {
+    "vi": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+    "en": "Aga Audio at Prolight + Sound Guangzhou 2024"
+  },
+  "summary": {
+    "vi": "Ngày 26/5/2024, Triển lãm Âm thanh Ánh sáng Quốc tế Quảng Châu khép lại với quy mô kỷ lục 200.000 m2. Aga Audio giới thiệu sản phẩm của Outline, K&F và Agasound.",
+    "en": "The Guangzhou International Audio & Lighting Exhibition closed on 26 May 2024 at a record 200,000 m2. Aga Audio presented products from Outline, K&F and Agasound."
+  },
+  "tags": {
+    "vi": [
+      "Aga Audio",
+      "triển lãm",
+      "Outline",
+      "Prolight + Sound"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-anh-dai-dien.webp",
+      "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+      "width": 1079,
+      "height": 607,
+      "title": "Aga Audio tại Prolight + Sound Quảng Châu 2024",
+      "caption": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-anh-dai-dien.webp",
+      "alt": "Aga Audio at Prolight + Sound Guangzhou 2024",
+      "width": 1079,
+      "height": 607,
+      "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+      "caption": "Aga Audio at Prolight + Sound Guangzhou 2024 (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "ba-thuong-hieu-tai-gian-hang-aga-audio",
+        "text": "Ba thương hiệu tại gian hàng Aga Audio"
+      },
+      {
+        "id": "gian-hang-outline-gto-c-12-superfly-c-ki",
+        "text": "Gian hàng Outline: GTO C-12, Superfly, C-KI"
+      }
+    ],
+    "en": [
+      {
+        "id": "three-brands-at-the-aga-audio-booth",
+        "text": "Three Brands at the Aga Audio Booth"
+      },
+      {
+        "id": "the-outline-booth-gto-c-12-superfly-c-ki",
+        "text": "The Outline Booth: GTO C-12, Superfly, C-KI"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Ngày 26/5/2024, Triển lãm Âm thanh Ánh sáng Quốc tế Quảng Châu (Prolight + Sound) khép lại tại Khu triển lãm Hội chợ Canton với tổng diện tích 200.000 m2 trên 21 khu vực."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-01.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 1",
+        "width": 1080,
+        "height": 824,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-02.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-03.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-04.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-05.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 5",
+        "width": 1080,
+        "height": 1080,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-06.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 6",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-07.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-08.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 8",
+        "width": 1080,
+        "height": 1920,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-09.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 9",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-10.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 10",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-11.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 11",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-12.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 12",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-13.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 13",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-14.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 14",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-15.webp",
+        "alt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024 - ảnh 15",
+        "width": 1080,
+        "height": 1439,
+        "title": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Ba thương hiệu tại gian hàng Aga Audio",
+        "id": "ba-thuong-hieu-tai-gian-hang-aga-audio"
+      },
+      {
+        "type": "p",
+        "text": "Trong bốn ngày, Aga Audio trưng bày các sản phẩm của Outline (Ý), Kling & Freitag (Đức) và thương hiệu riêng Agasound (A+), gồm nhiều mẫu bán chạy và sản phẩm mới."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-16.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Prolight Sound Quảng Châu 2024) - ảnh 1",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-17.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Prolight Sound Quảng Châu 2024) - ảnh 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-18.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Prolight Sound Quảng Châu 2024) - ảnh 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-19.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Prolight Sound Quảng Châu 2024) - ảnh 4",
+        "width": 1080,
+        "height": 1439,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-20.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Prolight Sound Quảng Châu 2024) - ảnh 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-21.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Prolight Sound Quảng Châu 2024) - ảnh 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-22.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Prolight Sound Quảng Châu 2024) - ảnh 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-23.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Prolight Sound Quảng Châu 2024) - ảnh 8",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-24.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio - ảnh 9",
+        "width": 1080,
+        "height": 1439,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-25.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio - ảnh 10",
+        "width": 1080,
+        "height": 1439,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-26.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio - ảnh 11",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-27.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio - ảnh 12",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-28.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio - ảnh 13",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-29.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio - ảnh 14",
+        "width": 1080,
+        "height": 810,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-30.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio - ảnh 15",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "id": "gian-hang-outline-gto-c-12-superfly-c-ki"
+      },
+      {
+        "type": "p",
+        "text": "Gian Outline giới thiệu GTO C-12, Superfly, Mantas, dòng Vegas và dòng C-KI mới năm 2024. Các lãnh đạo trụ sở Outline tại Ý cùng Giám đốc kỹ thuật Paolo Calza có mặt trực tiếp, giải thích đặc điểm kỹ thuật cho khách tham quan."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-31.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 1",
+        "width": 1080,
+        "height": 1439,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-32.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 2",
+        "width": 1080,
+        "height": 1454,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-33.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-34.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-35.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-36.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-37.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-38.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 8",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-39.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 9",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-40.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 10",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-41.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 11",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-42.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 12",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-43.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 13",
+        "width": 1080,
+        "height": 810,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-44.webp",
+        "alt": "Gian hàng Outline: GTO C-12, Superfly, C-KI - ảnh 14",
+        "width": 1080,
+        "height": 608,
+        "title": "Gian hàng Outline: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "On 26 May 2024, the Guangzhou International Audio & Lighting Exhibition (Prolight + Sound) closed at the Canton Fair Complex, covering a total of 200,000 m2 across 21 zones."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-01.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 1",
+        "width": 1080,
+        "height": 824,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-02.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-03.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-04.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-05.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 5",
+        "width": 1080,
+        "height": 1080,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-06.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 6",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-07.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-08.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 8",
+        "width": 1080,
+        "height": 1920,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-09.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 9",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-10.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 10",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-11.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 11",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-12.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 12",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-13.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 13",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-14.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 14",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-15.webp",
+        "alt": "Aga Audio at Prolight + Sound Guangzhou 2024 - image 15",
+        "width": 1080,
+        "height": 1439,
+        "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Three Brands at the Aga Audio Booth",
+        "id": "three-brands-at-the-aga-audio-booth"
+      },
+      {
+        "type": "p",
+        "text": "Over four days, Aga Audio exhibited products from Outline (Italy), Kling & Freitag (Germany) and its own Agasound (A+) brand, including many best-sellers and new products."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-16.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio at Prolight + Sound Guangzhou) - image 1",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-17.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio at Prolight + Sound Guangzhou) - image 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-18.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio at Prolight + Sound Guangzhou) - image 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-19.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio at Prolight + Sound Guangzhou) - image 4",
+        "width": 1080,
+        "height": 1439,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-20.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio at Prolight + Sound Guangzhou) - image 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-21.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio at Prolight + Sound Guangzhou) - image 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-22.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio at Prolight + Sound Guangzhou) - image 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-23.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio at Prolight + Sound Guangzhou) - image 8",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-24.webp",
+        "alt": "Three Brands at the Aga Audio Booth - image 9",
+        "width": 1080,
+        "height": 1439,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-25.webp",
+        "alt": "Three Brands at the Aga Audio Booth - image 10",
+        "width": 1080,
+        "height": 1439,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-26.webp",
+        "alt": "Three Brands at the Aga Audio Booth - image 11",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-27.webp",
+        "alt": "Three Brands at the Aga Audio Booth - image 12",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-28.webp",
+        "alt": "Three Brands at the Aga Audio Booth - image 13",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-29.webp",
+        "alt": "Three Brands at the Aga Audio Booth - image 14",
+        "width": 1080,
+        "height": 810,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-30.webp",
+        "alt": "Three Brands at the Aga Audio Booth - image 15",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "id": "the-outline-booth-gto-c-12-superfly-c-ki"
+      },
+      {
+        "type": "p",
+        "text": "The Outline booth presented GTO C-12, Superfly, Mantas, the Vegas series and the new 2024 C-KI series. Leaders from Outline's Italian headquarters and Technical Director Paolo Calza were on site to explain the technical features to visitors."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-31.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 1",
+        "width": 1080,
+        "height": 1439,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-32.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 2",
+        "width": 1080,
+        "height": 1454,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-33.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 3",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-34.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 4",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-35.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 5",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-36.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 6",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-37.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 7",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-38.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 8",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-39.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 9",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-40.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 10",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-41.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 11",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-42.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 12",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-43.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 13",
+        "width": 1080,
+        "height": 810,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-44.webp",
+        "alt": "The Outline Booth: GTO C-12, Superfly, C-KI - image 14",
+        "width": 1080,
+        "height": 608,
+        "title": "The Outline Booth: GTO C-12, Superfly, C-KI",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 44,
+  "wordCount": {
+    "vi": 126,
+    "en": 106
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Aga Audio tại Prolight + Sound Quảng Châu 2024",
+      "metaDescription": "Aga Audio trưng bày Outline, Kling & Freitag và Agasound tại Prolight + Sound Quảng Châu 2024, triển lãm quy mô kỷ lục 200.000 m2.",
+      "focusKeyword": "Prolight Sound Quảng Châu 2024",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-anh-dai-dien.webp",
+      "ogImageWidth": 1079,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Aga Audio tại Triển lãm Prolight + Sound Quảng Châu 2024",
+      "keywords": [
+        "Prolight Sound Quảng Châu 2024",
+        "Aga Audio",
+        "triển lãm",
+        "Outline",
+        "Prolight + Sound"
+      ]
+    },
+    "en": {
+      "title": "Aga Audio at Prolight + Sound Guangzhou 2024",
+      "metaDescription": "Aga Audio showcased Outline, Kling & Freitag and Agasound at Prolight + Sound Guangzhou 2024, a record-size exhibition covering 200,000 m2.",
+      "focusKeyword": "aga audio at prolight + sound guangzhou 2024",
+      "canonicalPath": "/en/news/news-events/aga-audio-at-prolight-sound-guangzhou-2024",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024/agasound-tai-prolight-sound-quang-chau-2024-anh-dai-dien.webp",
+      "ogImageWidth": 1079,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Aga Audio at Prolight + Sound Guangzhou 2024",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2024",
+    "en": "/en/news/news-events/aga-audio-at-prolight-sound-guangzhou-2024"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/a-exhibition-highlights-the-2024-pro-light-sound-guangzhou-concluded-successfully-see-you-next-time.html"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "cong-suat",
+  "published": true,
+  "order": 9,
+  "parent": null,
+  "vi": {
+    "path": "/san-pham/cong-suat",
+    "seo": {
+      "title": "Cục đẩy công suất Agasound chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound chính hãng cho karaoke, hội trường, sân khấu và sự kiện: ampli 2 kênh, 4 kênh, ampli số tích hợp DSP. Xem thông số, nhận báo giá.",
+      "canonicalPath": "/san-pham/cong-suat"
+    },
+    "h1": "Cục đẩy công suất Agasound",
+    "intro": "Cục đẩy công suất cấp năng lượng cho loa, quyết định độ lực và độ ổn định của cả dàn. Agasound có ampli 2 kênh, 4 kênh và ampli số tích hợp xử lý, phối ghép đúng công suất với loa cùng hãng cho karaoke, hội trường, sân khấu."
+  },
+  "en": {
+    "path": "/en/products/amplifiers",
+    "seo": {
+      "title": "Agasound Power Amplifiers – 2 and 4 Channel Models",
+      "metaDescription": "Genuine Agasound power amplifiers for karaoke, halls, stages and events: 2 and 4 channel models and DSP-equipped digital amplifiers. View specs, get a quote.",
+      "canonicalPath": "/en/products/amplifiers"
+    },
+    "h1": "Agasound Power Amplifiers",
+    "intro": "Power amplifiers drive the speakers and determine the punch and stability of the whole system. Agasound offers 2 and 4 channel models and DSP-equipped digital amplifiers, matched to its speakers for karaoke, halls and stages."
+  }
+}

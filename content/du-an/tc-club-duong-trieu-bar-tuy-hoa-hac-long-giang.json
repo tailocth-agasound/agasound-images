@@ -1,0 +1,163 @@
+{
+  "slug": "tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang",
+  "enSlug": "tc-club-tang-dynasty-bar-suihua-heilongjiang",
+  "published": true,
+  "order": 184,
+  "category": "bar",
+  "enCategory": "bars",
+  "enCategoryName": "Bar & Club",
+  "date": "2014-11-14",
+  "title": {
+    "vi": "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang",
+    "en": "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang"
+  },
+  "h1": {
+    "vi": "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang",
+    "en": "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang"
+  },
+  "location": {
+    "vi": "Hắc Long Giang, Trung Quốc",
+    "en": "Heilongjiang, China"
+  },
+  "summary": {
+    "vi": "Một trong những địa điểm giải trí được ưa chuộng tại khu vực. Agasound thiết kế và cân chỉnh hệ thống âm thanh theo kết cấu, công năng của địa điểm, mang lại hiệu quả rất tốt cho khách hàng.",
+    "en": "One of the most popular entertainment venues in the area. Agasound designed and tuned the sound system to suit the venue's structure and function, delivering excellent results for the client."
+  },
+  "summaryAuto": false,
+  "images": [
+    "du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang-01.webp",
+    "du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang-02.webp",
+    "du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang-03.webp",
+    "du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang-04.webp",
+    "du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang-05.webp"
+  ],
+  "sizes": [
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ]
+  ],
+  "coverAlt": {
+    "vi": "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang - dự án âm thanh Agasound",
+    "en": "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang - hệ thống âm thanh Agasound, ảnh 1",
+      "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang - hệ thống âm thanh Agasound, ảnh 2",
+      "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang - hệ thống âm thanh Agasound, ảnh 3",
+      "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang - hệ thống âm thanh Agasound, ảnh 4",
+      "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang - Agasound sound system, photo 1",
+      "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang - Agasound sound system, photo 2",
+      "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang - Agasound sound system, photo 3",
+      "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang - Agasound sound system, photo 4",
+      "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Một trong những địa điểm giải trí được ưa chuộng tại khu vực. Agasound thiết kế và cân chỉnh hệ thống âm thanh theo kết cấu, công năng của địa điểm, mang lại hiệu quả rất tốt cho khách hàng."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình bar, club",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-bar-club"
+      },
+      {
+        "type": "p",
+        "text": "Bar và club cần áp suất âm lớn, tiếng trầm sâu và lực, vùng phủ đều trên sàn nhảy, đồng thời hạn chế âm thanh lọt ra ngoài. Hệ thống thường kết hợp loa line array hoặc loa full công suất lớn, loa siêu trầm, bộ xử lý tín hiệu và cục đẩy có dự phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình bar, club? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "One of the most popular entertainment venues in the area. Agasound designed and tuned the sound system to suit the venue's structure and function, delivering excellent results for the client."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Bars and clubs",
+        "id": "audio-requirements-for-bars-and-clubs"
+      },
+      {
+        "type": "p",
+        "text": "Bars and clubs need high sound pressure, deep and punchy bass, even coverage across the dance floor and limited sound leakage outside. Systems typically combine line arrays or high-power full-range speakers, subwoofers, signal processors and amplifiers with redundancy."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for bars and clubs? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang",
+      "metaDescription": "TC-CLUB Đường Triều Bar, Tuy Hóa, Hắc Long Giang: dự án bar và club sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh bar",
+      "canonicalPath": "/du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang-01.webp"
+    },
+    "en": {
+      "title": "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang",
+      "metaDescription": "TC-CLUB Tang Dynasty Bar, Suihua, Heilongjiang: a bar and club project using an Agasound sound system. See 5 real photos and get advice on a similar solution.",
+      "focusKeyword": "bars sound system",
+      "canonicalPath": "/en/projects/bars/tc-club-tang-dynasty-bar-suihua-heilongjiang",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/bar/tc-club-duong-trieu-bar-tuy-hoa-hac-long-giang",
+    "en": "/en/projects/bars/tc-club-tang-dynasty-bar-suihua-heilongjiang"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2095409805572878336.html"
+}

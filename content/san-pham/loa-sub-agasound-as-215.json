@@ -1,0 +1,329 @@
+{
+  "slug": "loa-sub-agasound-as-215",
+  "enSlug": "agasound-as-215-subwoofer",
+  "published": true,
+  "order": 17,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "AS-215",
+  "name": {
+    "vi": "Loa siêu trầm (sub) Agasound AS-215",
+    "en": "Agasound AS-215 Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-215",
+    "en": "/en/products/speakers/subwoofers/agasound-as-215-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-215",
+    "en": "/en/products/speakers/subwoofers/agasound-as-215-subwoofer"
+  },
+  "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-215/loa-sub-agasound-as-215.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-215/loa-sub-agasound-as-215-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-215/loa-sub-agasound-as-215-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-215/loa-sub-agasound-as-215.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-215 chính hãng",
+        "en": "Genuine Agasound AS-215 Subwoofer"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-215",
+        "en": "Agasound AS-215 Subwoofer"
+      }
+    },
+    "feature": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-215/loa-sub-agasound-as-215-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-215 - tính năng nổi bật",
+        "en": "Agasound AS-215 Subwoofer - key features"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-215 - tính năng nổi bật",
+        "en": "Agasound AS-215 Subwoofer - key features"
+      }
+    },
+    "spec": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-215/loa-sub-agasound-as-215-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-215 - thông số kỹ thuật",
+        "en": "Agasound AS-215 Subwoofer - specifications"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-215 - thông số kỹ thuật",
+        "en": "Agasound AS-215 Subwoofer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for karaoke, bars and halls that need tight, deep bass."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AS-215 là loa sub đôi 15 inch dành cho công trình lắp cố định đòi hỏi cao về chất và lượng tiếng trầm. Thùng bass-reflex được tinh chỉnh âm học chính xác, giữ tiếng trầm rõ, đàn hồi mà vẫn đạt hiệu suất cao. Loa dùng 2 củ trầm 15 inch hành trình dài của Ý đặt riêng, tổng công suất danh định 1600W, đáp ứng nhanh và dày ở dải trung trầm. Thùng gỗ bạch dương Nga có gia cường. Phù hợp hội trường, nhà hàng tiệc cưới, phòng trà, quán bar nhỏ, karaoke kinh doanh, karaoke gia đình và phòng xem phim riêng.",
+    "en": "AS-215 is a dual 15-inch subwoofer for fixed installations demanding high bass quality and output. Its precisely tuned bass-reflex cabinet keeps bass clear and punchy while improving efficiency. Two custom Italian 15-inch long-excursion woofers with 1600W total rated power deliver fast transients and dense low-mids. The Russian birch plywood cabinet is internally braced. Suited to multi-purpose halls, banquet halls, music restaurants, small bars, commercial and home karaoke, and private home theaters."
+  },
+  "features": [
+    {
+      "vi": "2 củ trầm 15 inch của Ý, tổng 1600W danh định",
+      "en": "Two Italian 15-inch woofers, 1600W total rated"
+    },
+    {
+      "vi": "Trầm rõ, đàn hồi, đáp ứng nhanh",
+      "en": "Clear, punchy bass with fast transients"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga có gia cường",
+      "en": "Braced Russian birch plywood"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh, gia đình, nhà hàng tiệc cưới",
+      "en": "For commercial and home karaoke, banquet halls"
+    },
+    {
+      "vi": "Thùng sơn xanh đậm thân thiện môi trường, có bản chống nước theo yêu cầu",
+      "en": "Dark green eco-friendly finish, waterproof version available"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa sub thùng hở (bass-reflex)",
+        "en": "Bass-reflex subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 2 × 15″ (380 mm), cuộn dây 4″ (100 mm)",
+        "en": "LF: 2 × 15″ (380 mm), 4″ (100 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "44-200 Hz",
+        "en": "44-200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "101 dB",
+        "en": "101 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "133 dB AES / 139 dB đỉnh",
+        "en": "133 dB AES / 139 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "4 Ω",
+        "en": "4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "1600 W AES / 6400 W đỉnh",
+        "en": "1600 W AES / 6400 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "1800 W-2400 W@4 Ω",
+        "en": "1800 W-2400 W@4 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤150 Hz",
+        "en": "≤150 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "490 × 1000 × 650 mm",
+        "en": "490 × 1000 × 650 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "605 × 1115 × 770 mm",
+        "en": "605 × 1115 × 770 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "64,4 kg",
+        "en": "64.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "69,4 kg",
+        "en": "69.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Ghép với loa full hoặc loa trung-cao, dùng cho biểu diễn lưu động và lắp đặt cố định",
+        "en": "Pairs with full-range or mid-high speakers for touring and fixed installations"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa siêu trầm (sub) Agasound AS-215 chính hãng | Agasound",
+      "metaDescription": "Loa siêu trầm (sub) Agasound AS-215 chính hãng, dùng cho karaoke, bar, hội trường cần tiếng trầm chắc, sâu. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa siêu trầm agasound as-215",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-215",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-215/loa-sub-agasound-as-215.webp"
+    },
+    "en": {
+      "title": "Agasound AS-215 Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AS-215 Subwoofer for karaoke, bars and halls that need tight, deep bass. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound as-215 subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-as-215-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-215/loa-sub-agasound-as-215.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AS-215 là loa sub đôi 15 inch dành cho công trình lắp cố định đòi hỏi cao về chất và lượng tiếng trầm. Thùng bass-reflex được tinh chỉnh âm học chính xác...",
+        "en": "AS-215 is a dual 15-inch subwoofer for fixed installations demanding high bass quality and output. Its precisely tuned bass-reflex cabinet keeps bass..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AS-215",
+  "contentSource": "https://en.agasound.com/products-detail/as-215.html",
+  "source": "lenh-11"
+}

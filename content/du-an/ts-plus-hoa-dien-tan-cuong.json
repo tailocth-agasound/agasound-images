@@ -1,0 +1,184 @@
+{
+  "slug": "ts-plus-hoa-dien-tan-cuong",
+  "enSlug": "xinjiang-hotan-ts-plus",
+  "published": true,
+  "order": 58,
+  "category": "bar",
+  "enCategory": "bars",
+  "enCategoryName": "Bar & Club",
+  "date": "2023-11-22",
+  "title": {
+    "vi": "TS PLUS, Hòa Điền, Tân Cương",
+    "en": "Xinjiang Hotan TS PLUS"
+  },
+  "h1": {
+    "vi": "TS PLUS, Hòa Điền, Tân Cương",
+    "en": "Xinjiang Hotan TS PLUS"
+  },
+  "location": {
+    "vi": "Tân Cương, Trung Quốc",
+    "en": "Xinjiang, China"
+  },
+  "summary": {
+    "vi": "TS PLUS, Hòa Điền, Tân Cương là dự án bar và club tại Tân Cương, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 8 hình ảnh thực tế của công trình.",
+    "en": "Xinjiang Hotan TS PLUS is a bar and club project in Xinjiang, China using an Agasound (A+) audio solution. This page features 8 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-01.webp",
+    "du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-02.webp",
+    "du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-03.webp",
+    "du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-04.webp",
+    "du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-05.webp",
+    "du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-06.webp",
+    "du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-07.webp",
+    "du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-08.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      720
+    ]
+  ],
+  "coverAlt": {
+    "vi": "TS PLUS, Hòa Điền, Tân Cương - dự án âm thanh Agasound",
+    "en": "Xinjiang Hotan TS PLUS - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "TS PLUS, Hòa Điền, Tân Cương - hệ thống âm thanh Agasound, ảnh 1",
+      "TS PLUS, Hòa Điền, Tân Cương - hệ thống âm thanh Agasound, ảnh 2",
+      "TS PLUS, Hòa Điền, Tân Cương - hệ thống âm thanh Agasound, ảnh 3",
+      "TS PLUS, Hòa Điền, Tân Cương - hệ thống âm thanh Agasound, ảnh 4",
+      "TS PLUS, Hòa Điền, Tân Cương - hệ thống âm thanh Agasound, ảnh 5",
+      "TS PLUS, Hòa Điền, Tân Cương - hệ thống âm thanh Agasound, ảnh 6",
+      "TS PLUS, Hòa Điền, Tân Cương - hệ thống âm thanh Agasound, ảnh 7",
+      "TS PLUS, Hòa Điền, Tân Cương - hệ thống âm thanh Agasound, ảnh 8"
+    ],
+    "en": [
+      "Xinjiang Hotan TS PLUS - Agasound sound system, photo 1",
+      "Xinjiang Hotan TS PLUS - Agasound sound system, photo 2",
+      "Xinjiang Hotan TS PLUS - Agasound sound system, photo 3",
+      "Xinjiang Hotan TS PLUS - Agasound sound system, photo 4",
+      "Xinjiang Hotan TS PLUS - Agasound sound system, photo 5",
+      "Xinjiang Hotan TS PLUS - Agasound sound system, photo 6",
+      "Xinjiang Hotan TS PLUS - Agasound sound system, photo 7",
+      "Xinjiang Hotan TS PLUS - Agasound sound system, photo 8"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "TS PLUS, Hòa Điền, Tân Cương là dự án bar và club tại Tân Cương, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 8 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình bar, club",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-bar-club"
+      },
+      {
+        "type": "p",
+        "text": "Bar và club cần áp suất âm lớn, tiếng trầm sâu và lực, vùng phủ đều trên sàn nhảy, đồng thời hạn chế âm thanh lọt ra ngoài. Hệ thống thường kết hợp loa line array hoặc loa full công suất lớn, loa siêu trầm, bộ xử lý tín hiệu và cục đẩy có dự phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình bar, club? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Xinjiang Hotan TS PLUS is a bar and club project in Xinjiang, China using an Agasound (A+) audio solution. This page features 8 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Bars and clubs",
+        "id": "audio-requirements-for-bars-and-clubs"
+      },
+      {
+        "type": "p",
+        "text": "Bars and clubs need high sound pressure, deep and punchy bass, even coverage across the dance floor and limited sound leakage outside. Systems typically combine line arrays or high-power full-range speakers, subwoofers, signal processors and amplifiers with redundancy."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for bars and clubs? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh TS PLUS, Hòa Điền, Tân Cương",
+      "metaDescription": "TS PLUS, Hòa Điền, Tân Cương: dự án bar và club sử dụng hệ thống âm thanh Agasound. Xem 8 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh bar",
+      "canonicalPath": "/du-an/bar/ts-plus-hoa-dien-tan-cuong",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-01.webp"
+    },
+    "en": {
+      "title": "Xinjiang Hotan TS PLUS | Agasound Project",
+      "metaDescription": "Xinjiang Hotan TS PLUS: a bar and club project using an Agasound sound system. See 8 real photos and get advice on a similar solution.",
+      "focusKeyword": "bars sound system",
+      "canonicalPath": "/en/projects/bars/xinjiang-hotan-ts-plus",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/ts-plus-hoa-dien-tan-cuong/ts-plus-hoa-dien-tan-cuong-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/bar/ts-plus-hoa-dien-tan-cuong",
+    "en": "/en/projects/bars/xinjiang-hotan-ts-plus"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2082392544039084032.html"
+}

@@ -1,0 +1,26 @@
+{
+  "key": "xu-ly-tin-hieu",
+  "published": true,
+  "order": 10,
+  "parent": null,
+  "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu",
+    "seo": {
+      "title": "Vang số, xử lý tín hiệu Agasound chính hãng | Agasound",
+      "metaDescription": "Thiết bị xử lý tín hiệu Agasound: vang số, DSP, bộ xử lý ma trận, chống hú và quản lý nguồn cho karaoke, hội trường, phòng họp. Xem thông số, nhận báo giá.",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu"
+    },
+    "h1": "Vang số và thiết bị xử lý tín hiệu Agasound",
+    "intro": "Thiết bị xử lý tín hiệu giúp chỉnh tiếng, chống hú, chia vùng và bảo vệ cả dàn âm thanh. Agasound có vang số và DSP cho karaoke, bộ xử lý ma trận cho hội trường và phòng họp, thiết bị chống hú và bộ quản lý nguồn bật tắt theo trình tự."
+  },
+  "en": {
+    "path": "/en/products/signal-processing",
+    "seo": {
+      "title": "Agasound Signal Processors – DSP, Matrix, Power Control",
+      "metaDescription": "Agasound signal processing: digital karaoke processors, DSP, matrix processors, feedback suppressors and power sequencers for karaoke, halls and meeting rooms.",
+      "canonicalPath": "/en/products/signal-processing"
+    },
+    "h1": "Agasound Signal Processing",
+    "intro": "Signal processing equipment tunes the sound, suppresses feedback, splits zones and protects the whole system. Agasound offers digital processors and DSP for karaoke, matrix processors for halls and meeting rooms, feedback suppressors and power sequencers."
+  }
+}

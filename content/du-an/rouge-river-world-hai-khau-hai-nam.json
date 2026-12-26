@@ -1,0 +1,156 @@
+{
+  "slug": "rouge-river-world-hai-khau-hai-nam",
+  "enSlug": "hainan-haikou-rouge-river-world",
+  "published": true,
+  "order": 41,
+  "category": "nha-hang-quan-bar",
+  "enCategory": "restaurant-bar",
+  "enCategoryName": "Restaurant & Bar",
+  "date": "2024-10-26",
+  "title": {
+    "vi": "Rouge River World, Hải Khẩu, Hải Nam",
+    "en": "Hainan Haikou Rouge River World"
+  },
+  "h1": {
+    "vi": "Rouge River World, Hải Khẩu, Hải Nam",
+    "en": "Hainan Haikou Rouge River World"
+  },
+  "location": {
+    "vi": "Hải Nam, Trung Quốc",
+    "en": "Hainan, China"
+  },
+  "summary": {
+    "vi": "Rouge River World, Hải Khẩu, Hải Nam là dự án nhà hàng và quán bar tại Hải Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 4 hình ảnh thực tế của công trình.",
+    "en": "Hainan Haikou Rouge River World is a restaurant and bar project in Hainan, China using an Agasound (A+) audio solution. This page features 4 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/nha-hang-quan-bar/rouge-river-world-hai-khau-hai-nam/rouge-river-world-hai-khau-hai-nam-01.webp",
+    "du-an/nha-hang-quan-bar/rouge-river-world-hai-khau-hai-nam/rouge-river-world-hai-khau-hai-nam-02.webp",
+    "du-an/nha-hang-quan-bar/rouge-river-world-hai-khau-hai-nam/rouge-river-world-hai-khau-hai-nam-03.webp",
+    "du-an/nha-hang-quan-bar/rouge-river-world-hai-khau-hai-nam/rouge-river-world-hai-khau-hai-nam-04.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      853
+    ],
+    [
+      1280,
+      853
+    ],
+    [
+      1280,
+      720
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Rouge River World, Hải Khẩu, Hải Nam - dự án âm thanh Agasound",
+    "en": "Hainan Haikou Rouge River World - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Rouge River World, Hải Khẩu, Hải Nam - hệ thống âm thanh Agasound, ảnh 1",
+      "Rouge River World, Hải Khẩu, Hải Nam - hệ thống âm thanh Agasound, ảnh 2",
+      "Rouge River World, Hải Khẩu, Hải Nam - hệ thống âm thanh Agasound, ảnh 3",
+      "Rouge River World, Hải Khẩu, Hải Nam - hệ thống âm thanh Agasound, ảnh 4"
+    ],
+    "en": [
+      "Hainan Haikou Rouge River World - Agasound sound system, photo 1",
+      "Hainan Haikou Rouge River World - Agasound sound system, photo 2",
+      "Hainan Haikou Rouge River World - Agasound sound system, photo 3",
+      "Hainan Haikou Rouge River World - Agasound sound system, photo 4"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Rouge River World, Hải Khẩu, Hải Nam là dự án nhà hàng và quán bar tại Hải Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 4 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình nhà hàng, quán bar",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-nha-hang-quan-bar"
+      },
+      {
+        "type": "p",
+        "text": "Nhà hàng và quán bar cần nhạc nền dễ chịu khi khách dùng bữa và đủ lực khi có biểu diễn trực tiếp. Hệ thống thường chia vùng âm thanh, dùng loa treo tường hoặc loa full kết hợp loa siêu trầm, có thể chỉnh âm lượng riêng từng khu vực."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình nhà hàng, quán bar? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Hainan Haikou Rouge River World is a restaurant and bar project in Hainan, China using an Agasound (A+) audio solution. This page features 4 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Restaurants and bars",
+        "id": "audio-requirements-for-restaurants-and-bars"
+      },
+      {
+        "type": "p",
+        "text": "Restaurants and bars need pleasant background music while guests dine and enough power for live performances. Systems are typically zoned, using wall-mount or full-range speakers with subwoofers, and volume can be set separately for each area."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for restaurants and bars? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Rouge River World, Hải Khẩu, Hải Nam",
+      "metaDescription": "Rouge River World, Hải Khẩu, Hải Nam: dự án nhà hàng và quán bar sử dụng hệ thống âm thanh Agasound. Xem 4 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh nhà hàng",
+      "canonicalPath": "/du-an/nha-hang-quan-bar/rouge-river-world-hai-khau-hai-nam",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/nha-hang-quan-bar/rouge-river-world-hai-khau-hai-nam/rouge-river-world-hai-khau-hai-nam-01.webp"
+    },
+    "en": {
+      "title": "Hainan Haikou Rouge River World | Agasound Project",
+      "metaDescription": "Hainan Haikou Rouge River World: a restaurant and bar project using an Agasound sound system. See 4 real photos and get advice on a similar solution.",
+      "focusKeyword": "restaurants sound system",
+      "canonicalPath": "/en/projects/restaurant-bar/hainan-haikou-rouge-river-world",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/nha-hang-quan-bar/rouge-river-world-hai-khau-hai-nam/rouge-river-world-hai-khau-hai-nam-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/nha-hang-quan-bar/rouge-river-world-hai-khau-hai-nam",
+    "en": "/en/projects/restaurant-bar/hainan-haikou-rouge-river-world"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2077684040281395200.html"
+}

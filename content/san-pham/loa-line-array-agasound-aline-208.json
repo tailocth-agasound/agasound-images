@@ -1,0 +1,329 @@
+{
+  "slug": "loa-line-array-agasound-aline-208",
+  "enSlug": "agasound-aline-208-line-array-speaker",
+  "published": true,
+  "order": 1,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "line-array",
+  "enSeries": "line-array-speakers",
+  "seriesName": {
+    "vi": "Loa line array",
+    "en": "Line Array Speakers"
+  },
+  "model": "Aline-208",
+  "name": {
+    "vi": "Loa line array Agasound Aline-208",
+    "en": "Agasound Aline-208 Line Array Speaker"
+  },
+  "type": {
+    "en": "Line Array Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-208",
+    "en": "/en/products/speakers/line-array-speakers/agasound-aline-208-line-array-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-208",
+    "en": "/en/products/speakers/line-array-speakers/agasound-aline-208-line-array-speaker"
+  },
+  "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
+  },
+  "images": {
+    "cover": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-208/loa-line-array-agasound-aline-208.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-208/loa-line-array-agasound-aline-208-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-208/loa-line-array-agasound-aline-208-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-208/loa-line-array-agasound-aline-208.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa line array Agasound Aline-208 chính hãng",
+        "en": "Genuine Agasound Aline-208 Line Array Speaker"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Aline-208",
+        "en": "Agasound Aline-208 Line Array Speaker"
+      }
+    },
+    "feature": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-208/loa-line-array-agasound-aline-208-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa line array Agasound Aline-208 - tính năng nổi bật",
+        "en": "Agasound Aline-208 Line Array Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Aline-208 - tính năng nổi bật",
+        "en": "Agasound Aline-208 Line Array Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-208/loa-line-array-agasound-aline-208-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa line array Agasound Aline-208 - thông số kỹ thuật",
+        "en": "Agasound Aline-208 Line Array Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa line array Agasound Aline-208 - thông số kỹ thuật",
+        "en": "Agasound Aline-208 Line Array Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound line array speaker for halls, stages and events that need long, even coverage."
+  },
+  "video": [],
+  "overview": {
+    "vi": "Aline-208 là loa line array 2 đường tiếng dùng 2 củ trầm 8 inch và 1 củ treble nén 3 inch, góc phủ ngang 110°, góc ghép dọc chỉnh được từ 0° đến 10°. Củ trầm 8 inch được đặt riêng cho model này, xuống tới 55 Hz, cho âm thanh rõ và chi tiết ở vùng khán giả gần và trung bình. Aline-208 có cùng bề rộng và cùng hệ khung treo với Aline-210, nên dễ ghép chung với Aline-210 và sub Aline-LOW để phủ đều cả xa, trung và gần. Thùng gỗ bạch dương Nga, sơn polyurea đen, chuẩn chống nước IP55; lắp được trên chân, xếp chồng hoặc treo.",
+    "en": "Aline-208 is a two-way line array element with two 8-inch low-frequency drivers and one 3-inch compression driver, offering 110° horizontal coverage and 0° to 10° adjustable vertical splay. Its custom 8-inch drivers reach down to 55 Hz and deliver clear, detailed sound to near- and mid-field listeners. Sharing the width and rigging of the Aline-210, it combines easily with the Aline-210 and Aline-LOW subwoofer for even far, mid and near coverage. The Russian birch plywood cabinet has a black polyurea finish rated IP55, and can be pole-mounted, ground-stacked or flown."
+  },
+  "features": [
+    {
+      "vi": "Góc phủ ngang 110°, phù hợp vùng khán giả gần và trung bình",
+      "en": "110° horizontal coverage for near- and mid-field audiences"
+    },
+    {
+      "vi": "2 củ trầm 8 inch neodymium đặt riêng, xuống tới 55 Hz",
+      "en": "Two custom 8-inch neodymium woofers reaching down to 55 Hz"
+    },
+    {
+      "vi": "Củ treble nén neodymium Ý, cuộn dây 3 inch (75 mm)",
+      "en": "Italian neodymium compression driver with 3-inch (75 mm) voice coil"
+    },
+    {
+      "vi": "Cùng khung treo với Aline-210, ghép được với sub Aline-LOW",
+      "en": "Shares rigging with Aline-210 and pairs with the Aline-LOW subwoofer"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga, sơn polyurea đen, chống nước IP55",
+      "en": "Russian birch plywood, black polyurea finish, IP55 rated"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa line array 2 đường tiếng thụ động, chạy bi-amp",
+        "en": "Passive bi-amp 2-way line array"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 2 × 8″ neodymium (200 mm), cuộn dây 2″ (51 mm)\nTreble: 1 × 1,4″ neodymium (36 mm họng), cuộn dây 3″ (75 mm)",
+        "en": "LF: 2 × 8″ neodymium (200 mm), 2″ (51 mm) voice coil\nHF: 1 × 1.4″ neodymium (36 mm exit), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "55-20000 Hz",
+        "en": "55-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "Ngang: 110°; góc ghép dọc 0°-10° (mỗi nấc 1°)",
+        "en": "Horizontal: 110°; vertical splay 0°-10° (1° steps)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "Bass: 100 dB / Treble: 109 dB",
+        "en": "LF: 100 dB / HF: 109 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "Bass: 126,5 dB / 132,5 dB đỉnh / Treble: 129 dB / 135 dB đỉnh",
+        "en": "LF: 126.5 dB / 132.5 dB peak / HF: 129 dB / 135 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "Bass: 8 Ohms / Treble: 8 Ohms",
+        "en": "LF: 8 Ohms / HF: 8 Ohms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "Bass: 450 W AES / 1800 W đỉnh / Treble: 110 W AES / 440 W đỉnh",
+        "en": "LF: 450 W AES / 1800 W peak / HF: 110 W AES / 440 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "250 × 700 × 400 mm",
+        "en": "250 × 700 × 400 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "322 × 775 × 470 mm",
+        "en": "322 × 775 × 470 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "24 kg",
+        "en": "24 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "26,6 kg",
+        "en": "26.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ tròn, lót vải lọt âm",
+        "en": "Round-hole steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn polyurea đen",
+        "en": "Black polyurea coating"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "Hệ thống treo chuyên dụng",
+        "en": "Dedicated rigging system"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Biểu diễn lưu động và lắp đặt cố định cần áp lực âm cao: sân khấu, sự kiện, hội trường lớn, tăng cường tiếng nói và âm nhạc",
+        "en": "Touring and fixed installations demanding high SPL: stages, events, large venues, speech and music reinforcement"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa line array Agasound Aline-208 chính hãng | Agasound",
+      "metaDescription": "Loa line array Agasound Aline-208 chính hãng, dùng cho hội trường, sân khấu và sự kiện cần phủ âm xa, đều. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa line array agasound aline-208",
+      "canonicalPath": "/san-pham/loa/loa-line-array/loa-line-array-agasound-aline-208",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-208/loa-line-array-agasound-aline-208.webp"
+    },
+    "en": {
+      "title": "Agasound Aline-208 Line Array Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound Aline-208 Line Array Speaker for halls, stages and events that need long, even coverage. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound aline-208 line array speaker",
+      "canonicalPath": "/en/products/speakers/line-array-speakers/agasound-aline-208-line-array-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/01%20Loa%20line%20array/Loa%20line%20array%20Agasound%20Aline-208/loa-line-array-agasound-aline-208.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "Aline-208 là loa line array 2 đường tiếng dùng 2 củ trầm 8 inch và 1 củ treble nén 3 inch, góc phủ ngang 110°, góc ghép dọc chỉnh được từ 0° đến 10°.",
+        "en": "Aline-208 is a two-way line array element with two 8-inch low-frequency drivers and one 3-inch compression driver, offering 110° horizontal coverage and..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "Aline-208",
+  "contentSource": "https://en.agasound.com/products-detail/aline-208.html",
+  "source": "lenh-11"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "page-tin-tuc",
+  "kind": "pageBanner",
+  "key": "tin-tuc",
+  "published": true,
+  "order": 2,
+  "desktop": {
+    "src": "banner/banner-tin-tuc-su-kien-agasound-1920w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-tin-tuc-su-kien-agasound-768w.webp",
+        "width": 768
+      },
+      {
+        "src": "banner/banner-tin-tuc-su-kien-agasound-1280w.webp",
+        "width": 1280
+      },
+      {
+        "src": "banner/banner-tin-tuc-su-kien-agasound-1920w.webp",
+        "width": 1920
+      }
+    ],
+    "width": 1920,
+    "height": 500
+  },
+  "mobile": {
+    "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-800w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "banner/banner-tin-tuc-su-kien-agasound-mobile-800w.webp",
+        "width": 800
+      }
+    ],
+    "width": 800,
+    "height": 600
+  },
+  "alt": {
+    "vi": "Quả địa cầu phát sáng cùng màn hình tin tức, sự kiện và hội nghị",
+    "en": "Glowing globe with news, events and conference screens"
+  },
+  "text": {
+    "vi": {
+      "eyebrow": "Tin tức",
+      "lead": "Tin tức, sự kiện và kiến thức âm thanh mới nhất từ Agasound."
+    },
+    "en": {
+      "eyebrow": "News",
+      "lead": "The latest news, events and audio knowledge from Agasound."
+    }
+  }
+}

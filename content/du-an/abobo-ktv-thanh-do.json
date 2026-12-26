@@ -1,0 +1,163 @@
+{
+  "slug": "abobo-ktv-thanh-do",
+  "enSlug": "chengdu-abobo-a-bo-bo-wholesale-ktv",
+  "published": true,
+  "order": 176,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2015-01-19",
+  "title": {
+    "vi": "Abobo KTV, Thành Đô",
+    "en": "Chengdu Abobo (A Bo Bo) Wholesale KTV"
+  },
+  "h1": {
+    "vi": "Abobo KTV, Thành Đô",
+    "en": "Chengdu Abobo (A Bo Bo) Wholesale KTV"
+  },
+  "location": {
+    "vi": "Tứ Xuyên, Trung Quốc",
+    "en": "Sichuan, China"
+  },
+  "summary": {
+    "vi": "Abobo KTV tại quảng trường Đặng Tiểu Bình, quận Vũ Hầu, Thành Đô, do nhà thiết kế Trương Chu thiết kế tổng thể, trang bị âm thanh Agasound cho trải nghiệm nghe nhìn cao cấp.",
+    "en": "Abobo KTV at Deng Xiaoping Square, Wuhou District, Chengdu, designed by Zhang Zhou, is equipped with Agasound audio for a premium audio-visual experience."
+  },
+  "summaryAuto": false,
+  "images": [
+    "du-an/ktv/abobo-ktv-thanh-do/abobo-ktv-thanh-do-01.webp",
+    "du-an/ktv/abobo-ktv-thanh-do/abobo-ktv-thanh-do-02.webp",
+    "du-an/ktv/abobo-ktv-thanh-do/abobo-ktv-thanh-do-03.webp",
+    "du-an/ktv/abobo-ktv-thanh-do/abobo-ktv-thanh-do-04.webp",
+    "du-an/ktv/abobo-ktv-thanh-do/abobo-ktv-thanh-do-05.webp"
+  ],
+  "sizes": [
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Abobo KTV, Thành Đô - dự án âm thanh Agasound",
+    "en": "Chengdu Abobo (A Bo Bo) Wholesale KTV - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Abobo KTV, Thành Đô - hệ thống âm thanh Agasound, ảnh 1",
+      "Abobo KTV, Thành Đô - hệ thống âm thanh Agasound, ảnh 2",
+      "Abobo KTV, Thành Đô - hệ thống âm thanh Agasound, ảnh 3",
+      "Abobo KTV, Thành Đô - hệ thống âm thanh Agasound, ảnh 4",
+      "Abobo KTV, Thành Đô - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "Chengdu Abobo (A Bo Bo) Wholesale KTV - Agasound sound system, photo 1",
+      "Chengdu Abobo (A Bo Bo) Wholesale KTV - Agasound sound system, photo 2",
+      "Chengdu Abobo (A Bo Bo) Wholesale KTV - Agasound sound system, photo 3",
+      "Chengdu Abobo (A Bo Bo) Wholesale KTV - Agasound sound system, photo 4",
+      "Chengdu Abobo (A Bo Bo) Wholesale KTV - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Abobo KTV tại quảng trường Đặng Tiểu Bình, quận Vũ Hầu, Thành Đô, do nhà thiết kế Trương Chu thiết kế tổng thể, trang bị âm thanh Agasound cho trải nghiệm nghe nhìn cao cấp."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Abobo KTV at Deng Xiaoping Square, Wuhou District, Chengdu, designed by Zhang Zhou, is equipped with Agasound audio for a premium audio-visual experience."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Abobo KTV, Thành Đô",
+      "metaDescription": "Abobo KTV, Thành Đô (Tứ Xuyên, Trung Quốc): dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/abobo-ktv-thanh-do",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/abobo-ktv-thanh-do/abobo-ktv-thanh-do-01.webp"
+    },
+    "en": {
+      "title": "Chengdu Abobo (A Bo Bo) Wholesale KTV | Agasound Project",
+      "metaDescription": "Chengdu Abobo (A Bo Bo) Wholesale KTV (Sichuan, China): a commercial karaoke (KTV) project with Agasound audio. See 5 real photos and get expert advice.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/chengdu-abobo-a-bo-bo-wholesale-ktv",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/abobo-ktv-thanh-do/abobo-ktv-thanh-do-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/abobo-ktv-thanh-do",
+    "en": "/en/projects/ktv/chengdu-abobo-a-bo-bo-wholesale-ktv"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2095404806524850176.html"
+}

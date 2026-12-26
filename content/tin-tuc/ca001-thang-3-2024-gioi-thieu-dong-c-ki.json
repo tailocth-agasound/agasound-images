@@ -1,0 +1,174 @@
+{
+  "slug": "ca001-thang-3-2024-gioi-thieu-dong-c-ki",
+  "enSlug": "ca001-march-2024-new-outline-c-ki-series",
+  "published": true,
+  "order": 28,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-03-01",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "CA001 tháng 3/2024: Giới thiệu sản phẩm mới dòng C-KI",
+    "en": "CA001 March 2024: New Outline C-KI Series"
+  },
+  "h1": {
+    "vi": "CA001 tháng 3/2024: Giới thiệu sản phẩm mới dòng C-KI",
+    "en": "CA001 March 2024: New Outline C-KI Series"
+  },
+  "summary": {
+    "vi": "Tạp chí CA001 số tháng 3/2024 giới thiệu dòng loa mới C-KI của Outline.",
+    "en": "The March 2024 issue of CA001 introduced the new Outline C-KI speaker series."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "C-KI",
+      "CA001",
+      "sản phẩm mới"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki/ca001-thang-3-2024-gioi-thieu-dong-c-ki-anh-dai-dien.webp",
+      "alt": "CA001 tháng 3/2024: Giới thiệu sản phẩm mới dòng C-KI",
+      "width": 1200,
+      "height": 674,
+      "title": "CA001 3/2024: Giới thiệu dòng loa mới Outline C-KI",
+      "caption": "CA001 tháng 3/2024: Giới thiệu sản phẩm mới dòng C-KI (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki/ca001-thang-3-2024-gioi-thieu-dong-c-ki-anh-dai-dien.webp",
+      "alt": "CA001 March 2024: New Outline C-KI Series",
+      "width": 1200,
+      "height": 674,
+      "title": "CA001 03/2024: Introducing the New Outline C-KI Series",
+      "caption": "CA001 March 2024: New Outline C-KI Series (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "trang-tap-chi-ca001-thang-3-2024",
+        "text": "Trang tạp chí CA001 tháng 3/2024"
+      }
+    ],
+    "en": [
+      {
+        "id": "ca001-march-2024-magazine-page",
+        "text": "CA001 March 2024 Magazine Page"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Số tháng 3/2024 của tạp chí CA001 dành chuyên mục giới thiệu sản phẩm mới cho dòng loa C-KI của Outline (Ý)."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki/ca001-thang-3-2024-gioi-thieu-dong-c-ki-01.webp",
+        "alt": "CA001 tháng 3/2024: Giới thiệu sản phẩm mới dòng C-KI - ảnh 1",
+        "width": 1280,
+        "height": 1795,
+        "title": "CA001 tháng 3/2024: Giới thiệu sản phẩm mới dòng C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trang tạp chí CA001 tháng 3/2024",
+        "id": "trang-tap-chi-ca001-thang-3-2024"
+      },
+      {
+        "type": "p",
+        "text": "Trang tạp chí được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "The March 2024 issue of CA001 dedicated its new products section to the C-KI speaker series from Outline (Italy)."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki/ca001-thang-3-2024-gioi-thieu-dong-c-ki-01.webp",
+        "alt": "CA001 March 2024: New Outline C-KI Series - image 1",
+        "width": 1280,
+        "height": 1795,
+        "title": "CA001 March 2024: New Outline C-KI Series",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "CA001 March 2024 Magazine Page",
+        "id": "ca001-march-2024-magazine-page"
+      },
+      {
+        "type": "p",
+        "text": "The magazine page is shown below."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 36,
+    "en": 30
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "CA001 3/2024: Giới thiệu dòng loa mới Outline C-KI",
+      "metaDescription": "Tạp chí chuyên ngành CA001 số tháng 3/2024 giới thiệu dòng loa lắp đặt mới C-KI của Outline (Ý) trong chuyên mục sản phẩm mới của năm.",
+      "focusKeyword": "Outline C-KI CA001",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki/ca001-thang-3-2024-gioi-thieu-dong-c-ki-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 674,
+      "ogImageAlt": "CA001 tháng 3/2024: Giới thiệu sản phẩm mới dòng C-KI",
+      "keywords": [
+        "Outline C-KI CA001",
+        "Outline",
+        "C-KI",
+        "CA001",
+        "sản phẩm mới"
+      ]
+    },
+    "en": {
+      "title": "CA001 03/2024: Introducing the New Outline C-KI Series",
+      "metaDescription": "The March 2024 issue of the professional audio magazine CA001 introduced the new Outline (Italy) C-KI installation speaker series in its new products section.",
+      "focusKeyword": "ca001 03/2024",
+      "canonicalPath": "/en/news/publications/ca001-march-2024-new-outline-c-ki-series",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki/ca001-thang-3-2024-gioi-thieu-dong-c-ki-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 674,
+      "ogImageAlt": "CA001 March 2024: New Outline C-KI Series",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/ca001-thang-3-2024-gioi-thieu-dong-c-ki",
+    "en": "/en/news/publications/ca001-march-2024-new-outline-c-ki-series"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/ca001-march-2024-issue-new-product-showcase-cki-series.html"
+  }
+}

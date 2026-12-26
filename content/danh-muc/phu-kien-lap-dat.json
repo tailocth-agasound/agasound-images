@@ -1,0 +1,26 @@
+{
+  "key": "phu-kien-lap-dat",
+  "published": true,
+  "order": 21,
+  "parent": "phu-kien",
+  "vi": {
+    "path": "/san-pham/phu-kien/phu-kien-lap-dat",
+    "seo": {
+      "title": "Phụ kiện lắp đặt, phân phối nguồn Agasound | Agasound",
+      "metaDescription": "Phụ kiện lắp đặt Agasound: giá treo tường, giá treo xoay, thanh nối chân loa, móc treo loa và hộp phân phối nguồn, tín hiệu SP-208, SP-408. Lắp gọn, an toàn.",
+      "canonicalPath": "/san-pham/phu-kien/phu-kien-lap-dat"
+    },
+    "h1": "Phụ kiện lắp đặt và phân phối nguồn Agasound",
+    "intro": "Giá treo tường, giá xoay, thanh nối chân loa và móc treo giúp lắp loa gọn, chắc chắn. Hộp phân phối nguồn và tín hiệu SP-208, SP-408 giúp đi dây nhanh, rõ ràng cho hệ thống biểu diễn và lưu diễn."
+  },
+  "en": {
+    "path": "/en/products/accessories/installation-accessories",
+    "seo": {
+      "title": "Agasound Installation and Power Distribution Accessories",
+      "metaDescription": "Agasound installation accessories: wall and swivel brackets, pole adapters, hanging brackets and SP-208, SP-408 power and signal distribution boxes.",
+      "canonicalPath": "/en/products/accessories/installation-accessories"
+    },
+    "h1": "Agasound Installation Accessories",
+    "intro": "Wall and swivel brackets, pole adapters and hanging brackets mount speakers neatly and securely. The SP-208 and SP-408 power and signal distribution boxes speed up and simplify cabling for live and touring systems."
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "slug": "loa-cot-agasound-elegant-9",
+  "enSlug": "agasound-elegant-9-column-speaker",
+  "published": true,
+  "order": 33,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "thuong-mai",
+  "enSeries": "commercial-speakers",
+  "seriesName": {
+    "vi": "Loa cột, treo tường, thương mại",
+    "en": "Column, Wall-Mount & Commercial Speakers"
+  },
+  "model": "Elegant-9",
+  "name": {
+    "vi": "Loa cột Agasound Elegant-9",
+    "en": "Agasound Elegant-9 Column Speaker"
+  },
+  "type": {
+    "en": "Column Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-cot-agasound-elegant-9",
+    "en": "/en/products/speakers/commercial-speakers/agasound-elegant-9-column-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-cot-agasound-elegant-9",
+    "en": "/en/products/speakers/commercial-speakers/agasound-elegant-9-column-speaker"
+  },
+  "productSeries": {
+    "slug": "elegant-series",
+    "name": "Elegant Series"
+  },
+  "images": {
+    "cover": {
+      "src": "05%20Loa%20cot%20-%20treo%20tuong%20-%20thuong%20mai/Loa%20c%E1%BB%99t%20Agasound%20Elegant-9/loa-cot-agasound-elegant-9.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "05%20Loa%20cot%20-%20treo%20tuong%20-%20thuong%20mai/Loa%20c%E1%BB%99t%20Agasound%20Elegant-9/loa-cot-agasound-elegant-9-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "05%20Loa%20cot%20-%20treo%20tuong%20-%20thuong%20mai/Loa%20c%E1%BB%99t%20Agasound%20Elegant-9/loa-cot-agasound-elegant-9-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "05%20Loa%20cot%20-%20treo%20tuong%20-%20thuong%20mai/Loa%20c%E1%BB%99t%20Agasound%20Elegant-9/loa-cot-agasound-elegant-9.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa cột Agasound Elegant-9 chính hãng",
+        "en": "Genuine Agasound Elegant-9 Column Speaker"
+      },
+      "title": {
+        "vi": "Loa cột Agasound Elegant-9",
+        "en": "Agasound Elegant-9 Column Speaker"
+      }
+    },
+    "feature": {
+      "src": "05%20Loa%20cot%20-%20treo%20tuong%20-%20thuong%20mai/Loa%20c%E1%BB%99t%20Agasound%20Elegant-9/loa-cot-agasound-elegant-9-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa cột Agasound Elegant-9 - tính năng nổi bật",
+        "en": "Agasound Elegant-9 Column Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa cột Agasound Elegant-9 - tính năng nổi bật",
+        "en": "Agasound Elegant-9 Column Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "05%20Loa%20cot%20-%20treo%20tuong%20-%20thuong%20mai/Loa%20c%E1%BB%99t%20Agasound%20Elegant-9/loa-cot-agasound-elegant-9-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa cột Agasound Elegant-9 - thông số kỹ thuật",
+        "en": "Agasound Elegant-9 Column Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa cột Agasound Elegant-9 - thông số kỹ thuật",
+        "en": "Agasound Elegant-9 Column Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound column speaker for restaurants, cafes, meeting rooms and commercial spaces."
+  },
+  "video": [],
+  "overview": {
+    "vi": "Elegant-9 là loa cột line array thụ động toàn dải gồm 9 củ loa toàn dải 3 inch công suất lớn của Ý đặt riêng. Vỏ hợp kim nhôm, lưới thép đục lỗ dập liền khối. Âm hình định vị chính xác, màu âm trung thực, lực mạnh hơn và vùng phủ rộng hơn Elegant-4. Phù hợp không gian cỡ vừa cần nghe nhạc hay và nghe lời nói rõ như phòng họp, hội trường đa năng, nhà hàng, sân khấu nhỏ và sự kiện trong nhà, ngoài trời.",
+    "en": "Elegant-9 is a passive full-range line array column with nine custom Italian 3-inch high-power full-range drivers. It has an aluminum alloy enclosure with a one-piece stamped steel perforated grille. It offers precise imaging, authentic tone, and more output and wider coverage than the Elegant-4. Suited to medium venues needing quality music and speech intelligibility, such as meeting rooms, multi-purpose halls, music restaurants, small stages and indoor or outdoor roadshows."
+  },
+  "features": [
+    {
+      "vi": "9 củ toàn dải 3 inch của Ý",
+      "en": "Nine Italian 3-inch full-range drivers"
+    },
+    {
+      "vi": "Âm hình chính xác, màu âm trung thực",
+      "en": "Precise imaging and authentic tone"
+    },
+    {
+      "vi": "Lực mạnh hơn, vùng phủ rộng hơn",
+      "en": "More output and wider coverage"
+    },
+    {
+      "vi": "Vỏ hợp kim nhôm, lưới thép dập liền khối",
+      "en": "Aluminum alloy enclosure, one-piece steel grille"
+    },
+    {
+      "vi": "Hợp hội trường, phòng họp, nhà hàng cỡ vừa",
+      "en": "For medium halls, meeting rooms and restaurants"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa toàn dải 9 củ 3 inch",
+        "en": "Full-range, 9 × 3-inch drivers"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Toàn dải: 9 × 3″ (70 mm), cuộn dây 0,75″ (20 mm)",
+        "en": "Full Range:9 × 3″ (70 mm), 0.75″ (20 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "105-20000 Hz",
+        "en": "105-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "100° ngang × 90° dọc",
+        "en": "100° H × 90° V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "96 dB",
+        "en": "96 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "120,3 dB AES / 126,3 dB đỉnh",
+        "en": "120.3 dB AES / 126.3 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "270 W AES / 1080 W đỉnh",
+        "en": "270 W AES / 1080 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "300 W-500 W@8 Ω",
+        "en": "300 W-500 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "1060 × 95 × 118 mm",
+        "en": "1060 × 95 × 118 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "1135 × 188 × 165 mm",
+        "en": "1135 × 188 × 165 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "8,6 kg",
+        "en": "8.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "9,6 kg",
+        "en": "9.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Vỏ nhôm, nắp dưới bằng nhôm",
+        "en": "Aluminum housing with aluminum bottom cover"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ tròn, lót mút lọt âm",
+        "en": "Round-hole steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Xử lý oxy hóa đen",
+        "en": "Black oxide finish"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "4 điểm treo ren M6",
+        "en": "4 M6 screw hanging holes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Không gian thương mại, hội trường đa năng, hội nghị, nhạc nền",
+        "en": "Commercial spaces, multi-function halls, conference speech, background music"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa cột Agasound Elegant-9 chính hãng | Agasound",
+      "metaDescription": "Loa cột Agasound Elegant-9 chính hãng, dùng cho nhà hàng, quán cafe, phòng họp và không gian thương mại. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa cột agasound elegant-9",
+      "canonicalPath": "/san-pham/loa/loa-cot-treo-tuong-thuong-mai/loa-cot-agasound-elegant-9",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/05%20Loa%20cot%20-%20treo%20tuong%20-%20thuong%20mai/Loa%20c%E1%BB%99t%20Agasound%20Elegant-9/loa-cot-agasound-elegant-9.webp"
+    },
+    "en": {
+      "title": "Agasound Elegant-9 Column Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound Elegant-9 Column Speaker for restaurants, cafes, meeting rooms and commercial spaces. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound elegant-9 column speaker",
+      "canonicalPath": "/en/products/speakers/commercial-speakers/agasound-elegant-9-column-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/05%20Loa%20cot%20-%20treo%20tuong%20-%20thuong%20mai/Loa%20c%E1%BB%99t%20Agasound%20Elegant-9/loa-cot-agasound-elegant-9.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "Elegant-9 là loa cột line array thụ động toàn dải gồm 9 củ loa toàn dải 3 inch công suất lớn của Ý đặt riêng. Vỏ hợp kim nhôm, lưới thép đục lỗ dập liền khối.",
+        "en": "Elegant-9 is a passive full-range line array column with nine custom Italian 3-inch high-power full-range drivers."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "Elegant-9",
+  "contentSource": "https://en.agasound.com/products-detail/elegant-9.html",
+  "source": "lenh-11"
+}

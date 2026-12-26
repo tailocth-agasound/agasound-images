@@ -1,0 +1,26 @@
+{
+  "key": "chong-hu",
+  "published": true,
+  "order": 13,
+  "parent": "xu-ly-tin-hieu",
+  "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu/chong-hu",
+    "seo": {
+      "title": "Thiết bị chống hú Agasound chính hãng | Agasound",
+      "metaDescription": "Thiết bị chống hú Agasound tự động phát hiện và triệt tiếng hú micro cho hội trường, phòng họp, karaoke và sân khấu, tăng âm lượng micro an toàn.",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/chong-hu"
+    },
+    "h1": "Thiết bị chống hú Agasound",
+    "intro": "Thiết bị chống hú tự động phát hiện và triệt tiếng hú khi micro thu lại âm thanh từ loa, giúp tăng âm lượng micro an toàn. Phù hợp hội trường, phòng họp, karaoke và sân khấu."
+  },
+  "en": {
+    "path": "/en/products/signal-processing/feedback-suppressors",
+    "seo": {
+      "title": "Agasound Feedback Suppressors",
+      "metaDescription": "Agasound feedback suppressors automatically detect and remove microphone howl in halls, meeting rooms, karaoke and stages, allowing safer, higher mic gain.",
+      "canonicalPath": "/en/products/signal-processing/feedback-suppressors"
+    },
+    "h1": "Agasound Feedback Suppressors",
+    "intro": "Feedback suppressors automatically detect and remove the howl that occurs when microphones pick up sound from speakers, allowing higher mic levels safely. Ideal for halls, meeting rooms, karaoke and stages."
+  }
+}

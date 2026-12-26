@@ -1,0 +1,323 @@
+{
+  "slug": "mixer-analog-agasound-mt-12m",
+  "enSlug": "agasound-mt-12m-analog-mixer",
+  "published": true,
+  "order": 206,
+  "category": "mixer",
+  "enCategory": "mixers",
+  "series": "mixer",
+  "enSeries": "mixers",
+  "seriesName": {
+    "vi": "Mixer (bàn trộn âm thanh)",
+    "en": "Mixers"
+  },
+  "model": "MT-12M",
+  "name": {
+    "vi": "Mixer analog Agasound MT-12M",
+    "en": "Agasound MT-12M Analog Mixer"
+  },
+  "type": {
+    "en": "Analog Mixer"
+  },
+  "url": {
+    "vi": "/san-pham/mixer/mixer-analog-agasound-mt-12m",
+    "en": "/en/products/mixers/agasound-mt-12m-analog-mixer"
+  },
+  "alternate": {
+    "vi": "/san-pham/mixer/mixer-analog-agasound-mt-12m",
+    "en": "/en/products/mixers/agasound-mt-12m-analog-mixer"
+  },
+  "productSeries": {
+    "slug": "mt-m-series",
+    "name": "MT-M Series"
+  },
+  "images": {
+    "cover": {
+      "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Mixer analog Agasound MT-12M chính hãng",
+        "en": "Genuine Agasound MT-12M Analog Mixer"
+      },
+      "title": {
+        "vi": "Mixer analog Agasound MT-12M",
+        "en": "Agasound MT-12M Analog Mixer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound analog mixer for home karaoke, commercial KTV, bars and small events."
+  },
+  "video": [],
+  "overview": {
+    "vi": "MT-12M là mixer analog 10 kênh mono và 1 kênh stereo (tape/MP3/Bluetooth), cấu trúc 2 nhóm 4 bus. Máy có 99 hiệu ứng số theo tình huống (24-bit), trình phát MP3 Bluetooth đa định dạng có thu âm, radio FM và EQ; nguồn MP3 có thể đưa vào kênh stereo để trộn. Mỗi kênh có EQ kiểu Mỹ 4 băng và nút phantom 48V riêng. 6 bus ra gồm ra chính, 2 nhóm, ra phòng kiểm âm, ra thu âm và trả về, cho phép xuất 6 nguồn tiếng khác nhau mà không cần thiết bị ngoài. Có 2 đường AUX gửi và trả, EQ đồ họa kép 7 băng cho ngõ ra tổng, fader hành trình dài 100 mm, nguồn điện áp rộng 80-240V. Phù hợp hội trường, sân khấu nhỏ, quán cafe nhạc sống, nhà hàng tiệc cưới và sự kiện.",
+    "en": "MT-12M is an analog mixer with 10 mono channels and one stereo channel (tape/MP3/Bluetooth) in a 2-group, 4-bus layout. It has 99 scene-based 24-bit digital effects and a multi-format Bluetooth MP3 player with recording, FM radio and EQ; the MP3 source can be routed to the stereo channel for mixing. Each channel has 4-band American-style EQ and its own 48V phantom switch. Six output buses (main, two groups, control room, record out and return) deliver six different sources without external gear. It offers two AUX sends and returns, dual 7-band graphic EQ on the master, 100 mm long-throw faders and an 80-240V wide-range supply. Suited to halls, small stages, live cafes, wedding venues and events."
+  },
+  "features": [
+    {
+      "vi": "10 kênh mono và 1 kênh stereo",
+      "en": "10 mono channels plus 1 stereo"
+    },
+    {
+      "vi": "99 hiệu ứng số, Bluetooth MP3 có thu âm",
+      "en": "99 digital effects, Bluetooth MP3 with recording"
+    },
+    {
+      "vi": "EQ 4 băng, phantom 48V riêng từng kênh",
+      "en": "4-band EQ, per-channel 48V phantom"
+    },
+    {
+      "vi": "6 bus ra, 2 AUX, EQ tổng kép 7 băng",
+      "en": "6 output buses, 2 AUX, dual 7-band master EQ"
+    },
+    {
+      "vi": "Hợp hội trường, sân khấu nhỏ, tiệc cưới",
+      "en": "For halls, small stages and weddings"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Mixer analog 2 nhóm 4 bus",
+        "en": "Analog mixer, 2 groups, 4 buses"
+      }
+    },
+    {
+      "label": {
+        "vi": "Số kênh",
+        "en": "Channels"
+      },
+      "value": {
+        "vi": "10 mono + 1 tape/MP3/Bluetooth",
+        "en": "10 mono + 1 tape/MP3/Bluetooth"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu",
+        "en": "Signal-to-noise ratio"
+      },
+      "value": {
+        "vi": "> 96 dB",
+        "en": "> 96 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20 Hz-20 kHz",
+        "en": "20 Hz-20 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "EQ kênh micro",
+        "en": "Mic channel EQ"
+      },
+      "value": {
+        "vi": "4 băng (cao, trung cao, trung trầm, trầm)",
+        "en": "4 bands (high, mid-high, mid-low, low)"
+      }
+    },
+    {
+      "label": {
+        "vi": "EQ kênh tape/MP3",
+        "en": "Tape/MP3 channel EQ"
+      },
+      "value": {
+        "vi": "4 băng",
+        "en": "4 bands"
+      }
+    },
+    {
+      "label": {
+        "vi": "EQ ngõ ra tổng",
+        "en": "Master EQ"
+      },
+      "value": {
+        "vi": "EQ đồ họa kép 7 băng",
+        "en": "Dual 7-band graphic EQ"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hiệu ứng",
+        "en": "Effects"
+      },
+      "value": {
+        "vi": "99 hiệu ứng số 24-bit",
+        "en": "99 24-bit digital effects"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phantom",
+        "en": "Phantom power"
+      },
+      "value": {
+        "vi": "48 V, công tắc riêng từng kênh",
+        "en": "48 V, per-channel switch"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "80-240 V",
+        "en": "80-240 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước",
+        "en": "Dimensions"
+      },
+      "value": {
+        "vi": "450 × 590 × 180 mm",
+        "en": "450 × 590 × 180 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh / cả bao bì",
+        "en": "Net / gross weight"
+      },
+      "value": {
+        "vi": "8,5 kg / 10 kg",
+        "en": "8.5 kg / 10 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Mixer analog Agasound MT-12M chính hãng | Agasound",
+      "metaDescription": "Mixer analog Agasound MT-12M chính hãng: 10 ngõ line vào và 1 ngõ stereo, bộ trộn 2 nhóm 4 bus. Xem thông số và nhận báo giá.",
+      "focusKeyword": "mixer analog agasound mt-12m",
+      "canonicalPath": "/san-pham/mixer/mixer-analog-agasound-mt-12m",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp"
+    },
+    "en": {
+      "title": "Agasound MT-12M Analog Mixer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound MT-12M Analog Mixer: 10 line inputs plus 1 stereo input, 2-group 4-bus mixer. View specifications and request a quote.",
+      "focusKeyword": "agasound mt-12m analog mixer",
+      "canonicalPath": "/en/products/mixers/agasound-mt-12m-analog-mixer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-12M/mixer-analog-agasound-mt-12m.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "MT-12M là mixer analog 10 kênh mono và 1 kênh stereo (tape/MP3/Bluetooth), cấu trúc 2 nhóm 4 bus. Máy có 99 hiệu ứng số theo tình huống (24-bit), trình...",
+        "en": "MT-12M is an analog mixer with 10 mono channels and one stereo channel (tape/MP3/Bluetooth) in a 2-group, 4-bus layout."
+      }
+    }
+  },
+  "contentCategory": "mixer",
+  "hasContentEntry": true,
+  "contentModel": "MT-12M",
+  "contentSource": "https://en.agasound.com/products-detail/mt-12m.html",
+  "source": "https://en.agasound.com/products-detail/mt-12m.html",
+  "highlights": {
+    "vi": [
+      "10 ngõ line vào và 1 ngõ stereo, bộ trộn 2 nhóm 4 bus",
+      "99 hiệu ứng vang số dựng sẵn",
+      "Máy phát MP3 Bluetooth tích hợp: ghi âm, radio FM, EQ",
+      "EQ 4 dải kiểu Mỹ trên từng kênh, nút phantom 48V riêng",
+      "6 bus: ngõ ra tổng, 2 nhóm, kiểm âm, ghi âm và trả về",
+      "Cần gạt hành trình 100mm, nguồn 80–240V"
+    ],
+    "en": [
+      "10 line inputs plus 1 stereo input, 2-group 4-bus mixer",
+      "99 built-in digital effects",
+      "Built-in Bluetooth MP3 player with recording, FM radio and EQ",
+      "4-band American-style EQ per channel with individual 48V phantom switches",
+      "6 buses: main, 2 groups, monitor, record out and return",
+      "100mm long-throw faders, 80–240V power supply"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "> 96dB"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20Hz–20kHz"
+      },
+      {
+        "label": "Số kênh",
+        "value": "10 mono + 1 Tape/MP3/Bluetooth"
+      },
+      {
+        "label": "EQ ngõ ra tổng",
+        "value": "7 băng kép / dual 7-band"
+      },
+      {
+        "label": "Hiệu ứng",
+        "value": "24-bit"
+      },
+      {
+        "label": "Kích thước",
+        "value": "450 × 590 × 180 mm"
+      },
+      {
+        "label": "Trọng lượng tịnh/cả hộp",
+        "value": "8,5 kg / 10 kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "> 96dB"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20Hz–20kHz"
+      },
+      {
+        "label": "Channels",
+        "value": "10 mono + 1 Tape/MP3/Bluetooth"
+      },
+      {
+        "label": "Master output EQ",
+        "value": "Dual 7-band"
+      },
+      {
+        "label": "Effects",
+        "value": "24-bit"
+      },
+      {
+        "label": "Dimensions",
+        "value": "450 × 590 × 180 mm"
+      },
+      {
+        "label": "Net/gross weight",
+        "value": "8.5 kg / 10 kg"
+      }
+    ]
+  }
+}

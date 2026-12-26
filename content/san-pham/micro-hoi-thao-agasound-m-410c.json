@@ -1,0 +1,238 @@
+{
+  "slug": "micro-hoi-thao-agasound-m-410c",
+  "enSlug": "agasound-m-410c-conference-microphone",
+  "published": true,
+  "order": 124,
+  "category": "micro",
+  "enCategory": "microphones",
+  "series": "micro-hoi-thao",
+  "enSeries": "conference-microphones",
+  "seriesName": {
+    "vi": "Micro hội thảo",
+    "en": "Conference Microphones"
+  },
+  "model": "M-410C",
+  "name": {
+    "vi": "Micro hội thảo Agasound M-410C",
+    "en": "Agasound M-410C Conference Microphone"
+  },
+  "type": {
+    "en": "Conference Microphone"
+  },
+  "url": {
+    "vi": "/san-pham/micro/micro-hoi-thao-agasound-m-410c",
+    "en": "/en/products/microphones/agasound-m-410c-conference-microphone"
+  },
+  "alternate": {
+    "vi": "/san-pham/micro/micro-hoi-thao-agasound-m-410c",
+    "en": "/en/products/microphones/agasound-m-410c-conference-microphone"
+  },
+  "productSeries": {
+    "slug": "conference-series",
+    "name": "Conference Series"
+  },
+  "images": {
+    "cover": {
+      "src": "13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-410C/micro-hoi-thao-agasound-m-410c.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-410C/micro-hoi-thao-agasound-m-410c-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-410C/micro-hoi-thao-agasound-m-410c-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-410C/micro-hoi-thao-agasound-m-410c.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Micro hội thảo Agasound M-410C chính hãng",
+        "en": "Genuine Agasound M-410C Conference Microphone"
+      },
+      "title": {
+        "vi": "Micro hội thảo Agasound M-410C",
+        "en": "Agasound M-410C Conference Microphone"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound conference microphone for meeting rooms, halls and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "M-410C là micro hội thảo không dây dùng băng UHF 500-950 MHz, đi cùng bộ thu trung tâm của hệ thống. Micro dùng củ micro tụ điện định hướng độ nhạy cao, chống hú, cho tiếng nói rõ. Màn hình màu TFT 2,4 inch hiển thị chế độ hội nghị. Vùng phủ sóng trong nhà bán kính 60 m, khoảng cách nói khuyến nghị 20 đến 50 cm. Micro tiêu thụ điện rất thấp: nói liên tục trên 10 giờ, chờ trên 20 giờ, dùng pin AA thường hoặc pin sạc Ni-MH của hãng với bộ sạc thông minh bảo vệ pin. Phù hợp phòng họp, hội nghị và hội trường không muốn đi dây.",
+    "en": "M-410C is a wireless conference microphone operating on UHF 500-950 MHz, used with the system's central receiver. A high-sensitivity directional condenser capsule with feedback resistance delivers clear speech. A 2.4-inch TFT color display shows the conference mode. Indoor coverage reaches a 60 m radius, with a recommended speaking distance of 20 to 50 cm. Power consumption is very low: over 10 hours of continuous speaking and over 20 hours standby on standard AA or the maker's Ni-MH batteries, with a smart charger that protects the cells. Suited to meeting rooms, conferences and halls where cabling is not wanted."
+  },
+  "features": [
+    {
+      "vi": "UHF 500-950 MHz, không cần đi dây",
+      "en": "UHF 500-950 MHz, no cabling"
+    },
+    {
+      "vi": "Micro tụ định hướng, chống hú",
+      "en": "Directional condenser capsule, feedback resistant"
+    },
+    {
+      "vi": "Phủ sóng bán kính 60 m trong nhà",
+      "en": "60 m indoor coverage radius"
+    },
+    {
+      "vi": "Nói liên tục trên 10 giờ, chờ trên 20 giờ",
+      "en": "10+ hours talk, 20+ hours standby"
+    },
+    {
+      "vi": "Màn hình TFT 2,4 inch",
+      "en": "2.4-inch TFT display"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Micro hội thảo không dây",
+        "en": "Wireless conference microphone"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kiểu truyền",
+        "en": "Transmission"
+      },
+      "value": {
+        "vi": "UHF không dây, 500-950 MHz",
+        "en": "UHF wireless, 500-950 MHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "TFT màu 2,4 inch",
+        "en": "2.4-inch color TFT"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vùng phủ sóng",
+        "en": "Coverage"
+      },
+      "value": {
+        "vi": "Bán kính 60 m trong nhà",
+        "en": "60 m indoor radius"
+      }
+    },
+    {
+      "label": {
+        "vi": "Khoảng cách nói",
+        "en": "Speaking distance"
+      },
+      "value": {
+        "vi": "20-50 cm",
+        "en": "20-50 cm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Thời gian dùng",
+        "en": "Operating time"
+      },
+      "value": {
+        "vi": "Nói liên tục > 10 giờ; chờ > 20 giờ",
+        "en": "> 10 hours talk; > 20 hours standby"
+      }
+    },
+    {
+      "label": {
+        "vi": "Pin",
+        "en": "Battery"
+      },
+      "value": {
+        "vi": "Pin AA hoặc pin sạc Ni-MH của hãng",
+        "en": "AA or the maker's Ni-MH batteries"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Micro hội thảo Agasound M-410C chính hãng | Agasound",
+      "metaDescription": "Micro hội thảo Agasound M-410C chính hãng: UHF không dây 500-950MHz, phủ sóng bán kính 60m trong nhà, màn hình TFT 2,4 inch. Xem thông số và nhận báo giá.",
+      "focusKeyword": "micro hội thảo agasound m-410c",
+      "canonicalPath": "/san-pham/micro/micro-hoi-thao-agasound-m-410c",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-410C/micro-hoi-thao-agasound-m-410c.webp"
+    },
+    "en": {
+      "title": "Agasound M-410C Conference Microphone | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound M-410C Conference Microphone: UHF wireless 500-950MHz, 60m indoor radius, 2.4-inch TFT display. View specifications and request a quote.",
+      "focusKeyword": "agasound m-410c conference microphone",
+      "canonicalPath": "/en/products/microphones/agasound-m-410c-conference-microphone",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-410C/micro-hoi-thao-agasound-m-410c.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "M-410C là micro hội thảo không dây dùng băng UHF 500-950 MHz, đi cùng bộ thu trung tâm của hệ thống. Micro dùng củ micro tụ điện định hướng độ nhạy cao...",
+        "en": "M-410C is a wireless conference microphone operating on UHF 500-950 MHz, used with the system's central receiver."
+      }
+    }
+  },
+  "contentCategory": "micro",
+  "hasContentEntry": true,
+  "contentModel": "M-410C",
+  "contentSource": "https://en.agasound.com/products-detail/m-410c.html",
+  "source": "https://en.agasound.com/products-detail/m-410c.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "UHF không dây 500-950MHz, phủ sóng bán kính 60m trong nhà, màn hình TFT 2,4 inch",
+      "Hệ thống micro hội thảo cho phòng họp, hội trường",
+      "Micro tụ định hướng, tiếng nói rõ",
+      "Hỗ trợ chế độ phát biểu của chủ toạ và đại biểu"
+    ],
+    "en": [
+      "UHF wireless 500-950MHz, 60m indoor radius, 2.4-inch TFT display",
+      "Conference microphone system for meeting rooms and halls",
+      "Directional condenser capsule for clear speech",
+      "Chairman and delegate speaking modes"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Kiểu truyền",
+        "value": "UHF không dây, 500-950MHz"
+      },
+      {
+        "label": "Vùng phủ sóng",
+        "value": "bán kính 60m trong nhà"
+      },
+      {
+        "label": "Khoảng cách nói",
+        "value": "20cm -- 50cm"
+      }
+    ],
+    "en": [
+      {
+        "label": "Transmission",
+        "value": "UHF wireless, frequency range: 500mhz-950mhz"
+      },
+      {
+        "label": "Signal coverage",
+        "value": "indoor radius: 60m"
+      },
+      {
+        "label": "Speaking distance",
+        "value": "20cm -- 50cm"
+      }
+    ]
+  }
+}

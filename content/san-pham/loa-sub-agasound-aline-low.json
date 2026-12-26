@@ -1,0 +1,424 @@
+{
+  "slug": "loa-sub-agasound-aline-low",
+  "enSlug": "agasound-aline-low-subwoofer",
+  "published": true,
+  "order": 25,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "Aline-LOW",
+  "name": {
+    "vi": "Loa sub Agasound Aline-LOW",
+    "en": "Agasound Aline-LOW Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-aline-low",
+    "en": "/en/products/speakers/subwoofers/agasound-aline-low-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-aline-low",
+    "en": "/en/products/speakers/subwoofers/agasound-aline-low-subwoofer"
+  },
+  "productSeries": {
+    "slug": "aline-series",
+    "name": "Aline Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-LOW/loa-sub-agasound-aline-low.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-LOW/loa-sub-agasound-aline-low-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-LOW/loa-sub-agasound-aline-low-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-LOW/loa-sub-agasound-aline-low.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa sub Agasound Aline-LOW chính hãng",
+        "en": "Genuine Agasound Aline-LOW Subwoofer"
+      },
+      "title": {
+        "vi": "Loa sub Agasound Aline-LOW",
+        "en": "Agasound Aline-LOW Subwoofer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for stages, touring and large halls."
+  },
+  "video": [],
+  "overview": {
+    "vi": "Aline-LOW là loa sub đơn 18 inch dạng họng nén, giúp năng lượng trung trầm truyền xa trong hệ thống. Loa được thiết kế để đi cùng Aline-210 và Aline-208, dùng 1 củ trầm 18 inch công suất lớn sản xuất tại châu Âu, cuộn dây 4 inch (100 mm). Khi kết hợp, Aline-LOW bổ sung trung trầm cho Aline-210/208 để hệ thống trọn vẹn hơn. Kết cấu phức tạp cùng quy trình sản xuất đặc biệt giúp giảm cộng hưởng khi chơi lớn, tiếng trầm sạch và rõ. Thùng gỗ bạch dương Nga, sơn polyurea đen, chống nước IP55.",
+    "en": "Aline-LOW is a single 18-inch horn-loaded subwoofer that projects low-mid energy over long distances. Designed to complement the Aline-210 and Aline-208, it uses one high-power European 18-inch woofer with a 4-inch (100 mm) voice coil. Together they form a more complete system, with Aline-LOW reinforcing the low-mids. Its complex internal structure and special construction minimize resonance at high levels for clean, clear bass. Russian birch plywood cabinet, black polyurea finish, IP55 rated."
+  },
+  "features": [
+    {
+      "vi": "Họng nén, trung trầm đánh xa",
+      "en": "Horn-loaded design for long-throw low-mids"
+    },
+    {
+      "vi": "Củ 18 inch châu Âu, cuộn dây 4 inch (100 mm)",
+      "en": "European 18-inch woofer, 4-inch (100 mm) voice coil"
+    },
+    {
+      "vi": "Đi cùng Aline-210 và Aline-208",
+      "en": "Complements Aline-210 and Aline-208"
+    },
+    {
+      "vi": "Giảm cộng hưởng, trầm sạch khi chơi lớn",
+      "en": "Low resonance, clean bass at high levels"
+    },
+    {
+      "vi": "Gỗ bạch dương Nga, polyurea đen, IP55",
+      "en": "Russian birch plywood, black polyurea, IP55"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa bass thùng hở (bass-reflex)",
+        "en": "Bass-reflex woofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 18″ (457 mm), cuộn dây 4″ (100 mm)",
+        "en": "LF: 1 × 18″ (457 mm), 4″ (100 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "40-100 Hz",
+        "en": "40-100 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "101 dB",
+        "en": "101 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "130,8 dB AES / 136,8 dB đỉnh",
+        "en": "130.8 dB AES / 136.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "1200 W AES / 4800 W đỉnh",
+        "en": "1200 W AES / 4800 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "1500 W-2000 W@8 Ω",
+        "en": "1500 W-2000 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤150 Hz",
+        "en": "≤150 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "561 × 700 × 700 mm",
+        "en": "561 × 700 × 700 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "630 × 795 × 780 mm",
+        "en": "630 × 795 × 780 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "55 kg",
+        "en": "55 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "59,4 kg",
+        "en": "59.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lỗ tròn, lót vải lọt âm",
+        "en": "Round-hole steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn polyurea đen",
+        "en": "Black polyurea coating"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "Hệ thống treo chuyên dụng",
+        "en": "Dedicated rigging system"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim φ35 mm",
+        "en": "φ35 mm alloy pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Biểu diễn lưu động và lắp đặt cố định cần áp lực âm cao: sân khấu, sự kiện, hội trường lớn, tăng cường tiếng nói và âm nhạc",
+        "en": "Touring and fixed installations demanding high SPL: stages, events, large venues, speech and music reinforcement"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa sub Agasound Aline-LOW chính hãng | Agasound",
+      "metaDescription": "Loa sub Agasound Aline-LOW chính hãng: công suất 1200W AES / 4800W PEAK. Phù hợp sân khấu, lưu diễn, hội trường lớn. Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa sub agasound aline-low",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-aline-low",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-LOW/loa-sub-agasound-aline-low.webp"
+    },
+    "en": {
+      "title": "Agasound Aline-LOW Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound Aline-LOW Subwoofer: power handling 1200W AES / 4800W PEAK. Suited to stages, touring and large halls. View specifications and request a quote.",
+      "focusKeyword": "agasound aline-low subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-aline-low-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20sub%20Agasound%20Aline-LOW/loa-sub-agasound-aline-low.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "Aline-LOW là loa sub đơn 18 inch dạng họng nén, giúp năng lượng trung trầm truyền xa trong hệ thống. Loa được thiết kế để đi cùng Aline-210 và Aline-208...",
+        "en": "Aline-LOW is a single 18-inch horn-loaded subwoofer that projects low-mid energy over long distances. Designed to complement the Aline-210 and Aline-208..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "Aline-LOW",
+  "contentSource": "https://en.agasound.com/products-detail/aline-low.html",
+  "source": "https://en.agasound.com/products-detail/aline-low.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 1200W AES / 4800W PEAK",
+      "Loa sub đi kèm hệ thống line array Aline",
+      "Thùng gỗ bạch dương Nga, sơn polyurea đen, chống nước IP55",
+      "Dùng cho lưu diễn và lắp đặt cố định"
+    ],
+    "en": [
+      "Power handling 1200W AES / 4800W PEAK",
+      "Subwoofer designed to pair with the Aline line array",
+      "Russian birch plywood, black polyurea coating, IP55",
+      "For touring and fixed installation"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "LF:1×18″(457mm)/4″(100mm) cuộn dây"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "40-100Hz"
+      },
+      {
+        "label": "Độ nhạy (1W/1m)",
+        "value": "101dB"
+      },
+      {
+        "label": "Áp suất âm tối đa",
+        "value": "130,8dB AES /136,8dB peak"
+      },
+      {
+        "label": "Trở kháng",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Công suất",
+        "value": "1200W AES / 4800W PEAK"
+      },
+      {
+        "label": "Công suất ampli khuyến nghị",
+        "value": "1500W-2000W@8Ω"
+      },
+      {
+        "label": "Điểm cắt tần",
+        "value": "≤150Hz"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "561mm×700mm×700mm"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "55kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "LF:1×18″(457mm)/4″(100mm)Voice-coil"
+      },
+      {
+        "label": "Frequency response",
+        "value": "40-100Hz"
+      },
+      {
+        "label": "Sensitivity (1W/1m)",
+        "value": "101dB"
+      },
+      {
+        "label": "Max SPL",
+        "value": "130.8dB AES /136.8dB peak"
+      },
+      {
+        "label": "Impedance",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Power",
+        "value": "1200W AES / 4800W PEAK"
+      },
+      {
+        "label": "Recommended amplifier power",
+        "value": "1500W-2000W@8Ω"
+      },
+      {
+        "label": "Crossover point",
+        "value": "≤150Hz"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "561mm×700mm×700mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "55kg"
+      }
+    ]
+  }
+}

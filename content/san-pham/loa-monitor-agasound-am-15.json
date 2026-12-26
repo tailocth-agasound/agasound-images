@@ -1,0 +1,345 @@
+{
+  "slug": "loa-monitor-agasound-am-15",
+  "enSlug": "agasound-am-15-stage-monitor-speaker",
+  "published": true,
+  "order": 134,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "AM-15",
+  "name": {
+    "vi": "Loa monitor sân khấu Agasound AM-15",
+    "en": "Agasound AM-15 Stage Monitor Speaker"
+  },
+  "type": {
+    "vi": "Loa monitor sân khấu",
+    "en": "Stage Monitor Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-monitor-agasound-am-15",
+    "en": "/en/products/speakers/full-range-speakers/agasound-am-15-stage-monitor-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-monitor-agasound-am-15",
+    "en": "/en/products/speakers/full-range-speakers/agasound-am-15-stage-monitor-speaker"
+  },
+  "productSeries": {
+    "slug": "am-series",
+    "name": "AM Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20monitor%20san%20khau%20Agasound%20AM-15/loa-monitor-agasound-am-15.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20monitor%20san%20khau%20Agasound%20AM-15/loa-monitor-agasound-am-15-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20monitor%20san%20khau%20Agasound%20AM-15/loa-monitor-agasound-am-15-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20monitor%20san%20khau%20Agasound%20AM-15/loa-monitor-agasound-am-15.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa monitor sân khấu Agasound AM-15 chính hãng",
+        "en": "Genuine Agasound AM-15 Stage Monitor Speaker"
+      },
+      "title": {
+        "vi": "Loa monitor sân khấu Agasound AM-15",
+        "en": "Agasound AM-15 Stage Monitor Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20monitor%20san%20khau%20Agasound%20AM-15/loa-monitor-agasound-am-15-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 450W - Loa monitor sân khấu Agasound AM-15",
+        "en": "Agasound AM-15 Stage Monitor Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa monitor sân khấu Agasound AM-15 - tính năng nổi bật",
+        "en": "Agasound AM-15 Stage Monitor Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20monitor%20san%20khau%20Agasound%20AM-15/loa-monitor-agasound-am-15-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa monitor sân khấu Agasound AM-15",
+        "en": "Agasound AM-15 Stage Monitor Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa monitor sân khấu Agasound AM-15 - thông số kỹ thuật",
+        "en": "Agasound AM-15 Stage Monitor Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound stage monitor speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AM-15 là loa 15 inch, 2 đường tiếng, dùng làm monitor sân khấu và lắp cố định. Củ loa đồng trục có họng dẫn sóng kết hợp củ treble đặt riêng của Ý cuộn dây 3 inch (75 mm) với củ trầm 15 inch chống ẩm. Họng định hướng không đổi 50° đối xứng trục cho âm thanh rõ, chính xác, vùng phủ được kiểm soát và đáp tuyến tần số, pha cân bằng. Thùng gọn, có hai góc nghiêng monitor 45° và 60° cho các khoảng cách nghe khác nhau. Gỗ bạch dương Nga giảm cộng hưởng khi chơi lớn, sơn xanh đậm, có bản IP55 theo yêu cầu. Phù hợp sân khấu lớn, live house, club và hội trường đa năng.",
+    "en": "AM-15 is a 15-inch two-way loudspeaker for stage monitoring and fixed installation. Its coaxial waveguide combines a custom Italian HF driver with a 3-inch (75 mm) voice coil and a moisture-resistant 15-inch woofer. A 50° axisymmetric constant-directivity horn delivers clear, accurate sound with controlled coverage and balanced frequency and phase response. The compact cabinet offers 45° and 60° monitor angles for different listening distances. Russian birch plywood reduces resonance at high levels; dark green finish with an optional IP55 version. Suited to large stages, live music venues, clubs and multi-purpose halls."
+  },
+  "features": [
+    {
+      "vi": "Đồng trục, treble Ý cuộn dây 3 inch, trầm 15 inch",
+      "en": "Coaxial: Italian 3-inch HF driver, 15-inch woofer"
+    },
+    {
+      "vi": "Họng định hướng không đổi 50° đối xứng trục",
+      "en": "50° axisymmetric constant-directivity horn"
+    },
+    {
+      "vi": "Hai góc monitor 45° và 60°",
+      "en": "45° and 60° monitor angles"
+    },
+    {
+      "vi": "Chạy thụ động hoặc chủ động (bi-amp)",
+      "en": "Passive or bi-amp operation"
+    },
+    {
+      "vi": "Hợp sân khấu lớn, live house, club",
+      "en": "For large stages, live houses and clubs"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full đồng trục 2 đường tiếng, chạy thụ động hoặc chủ động (bi-amp)",
+        "en": "Coaxial two-way full-range; passive or active drive"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 15″ (375 mm), cuộn dây 3″ (75 mm)\nTreble: 1 × 1,4″ (36 mm họng), cuộn dây 3″ (75 mm)",
+        "en": "LF: 1 × 15″ (375 mm), 3″ (75 mm) voice coil\nHF: 1 × 1.4″ (36 mm exit), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "50-18000 Hz",
+        "en": "50-18000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "50° ngang × 50° dọc (đối xứng trục)",
+        "en": "50° H × 50° V (axisymmetric)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "101 dB (toàn dải)",
+        "en": "101 dB (toàn dải)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "127,5 dB AES / 133,5 dB đỉnh (toàn dải)",
+        "en": "127.5 dB AES / 133.5 dB peak (full range)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "Bass: 450 W AES, 1800 W đỉnh; Treble: 110 W AES, 440 W đỉnh",
+        "en": "LF: 450 W AES, 1800 W peak; HF: 110 W AES, 440 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "Bass: 900 W-1000 W @8 Ω; Treble: 200 W-300 W @8 Ω",
+        "en": "Bass: 900 W-1000 W @8 Ω; Treble: 200 W-300 W @8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1200 Hz (toàn dải)",
+        "en": "1200 Hz (toàn dải)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "680 × 456 × 430 mm",
+        "en": "680 × 456 × 430 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "770 × 525 × 500 mm",
+        "en": "770 × 525 × 500 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "29,6 kg",
+        "en": "29.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "32,8 kg",
+        "en": "32.8 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương Nga",
+        "en": "Russian birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh đậm chống trầy, chống cháy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green abrasion-resistant, eco-friendly, flame-retardant water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "13 điểm treo ren M8 và 1 điểm ren M10",
+        "en": "13 × M8 and 1 × M10 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim 35 mm",
+        "en": "35 mm alloy pole socket"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa monitor sân khấu Agasound AM-15 chính hãng | Agasound",
+      "metaDescription": "Loa monitor sân khấu Agasound AM-15 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound am-15",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-monitor-agasound-am-15",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20monitor%20san%20khau%20Agasound%20AM-15/loa-monitor-agasound-am-15.webp"
+    },
+    "en": {
+      "title": "Agasound AM-15 Stage Monitor Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AM-15 Stage Monitor Speaker for karaoke, halls, wedding venues and stages. Rated power 450W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound am-15 stage monitor speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-am-15-stage-monitor-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20monitor%20san%20khau%20Agasound%20AM-15/loa-monitor-agasound-am-15.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AM-15 là loa 15 inch, 2 đường tiếng, dùng làm monitor sân khấu và lắp cố định. Củ loa đồng trục có họng dẫn sóng kết hợp củ treble đặt riêng của Ý cuộn...",
+        "en": "AM-15 is a 15-inch two-way loudspeaker for stage monitoring and fixed installation. Its coaxial waveguide combines a custom Italian HF driver with a..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AM-15",
+  "contentSource": null,
+  "source": "loa-full.json",
+  "catalogPage": "P32",
+  "highlight": {
+    "vi": "Công suất định mức 450W",
+    "en": "Rated power 450W"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "lc-feibi-bar-long-son-tuong-tay",
+  "enSlug": "lc-feibi-bar-in-longshan-xiangxi",
+  "published": true,
+  "order": 166,
+  "category": "bar",
+  "enCategory": "bars",
+  "enCategoryName": "Bar & Club",
+  "date": "2015-07-20",
+  "title": {
+    "vi": "LC-Feibi Bar, Long Sơn, Tương Tây",
+    "en": "LC-Feibi Bar in Longshan, Xiangxi"
+  },
+  "h1": {
+    "vi": "LC-Feibi Bar, Long Sơn, Tương Tây",
+    "en": "LC-Feibi Bar in Longshan, Xiangxi"
+  },
+  "location": {
+    "vi": "Hồ Nam, Trung Quốc",
+    "en": "Hunan, China"
+  },
+  "summary": {
+    "vi": "LC-Feibi Bar, Long Sơn, Tương Tây là dự án bar và club tại Hồ Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 1 hình ảnh thực tế của công trình.",
+    "en": "LC-Feibi Bar in Longshan, Xiangxi is a bar and club project in Hunan, China using an Agasound (A+) audio solution. This page features 1 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/bar/lc-feibi-bar-long-son-tuong-tay/lc-feibi-bar-long-son-tuong-tay-01.webp"
+  ],
+  "sizes": [
+    [
+      540,
+      260
+    ]
+  ],
+  "coverAlt": {
+    "vi": "LC-Feibi Bar, Long Sơn, Tương Tây - dự án âm thanh Agasound",
+    "en": "LC-Feibi Bar in Longshan, Xiangxi - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "LC-Feibi Bar, Long Sơn, Tương Tây - hệ thống âm thanh Agasound, ảnh 1"
+    ],
+    "en": [
+      "LC-Feibi Bar in Longshan, Xiangxi - Agasound sound system, photo 1"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "LC-Feibi Bar, Long Sơn, Tương Tây là dự án bar và club tại Hồ Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 1 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình bar, club",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-bar-club"
+      },
+      {
+        "type": "p",
+        "text": "Bar và club cần áp suất âm lớn, tiếng trầm sâu và lực, vùng phủ đều trên sàn nhảy, đồng thời hạn chế âm thanh lọt ra ngoài. Hệ thống thường kết hợp loa line array hoặc loa full công suất lớn, loa siêu trầm, bộ xử lý tín hiệu và cục đẩy có dự phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình bar, club? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "LC-Feibi Bar in Longshan, Xiangxi is a bar and club project in Hunan, China using an Agasound (A+) audio solution. This page features 1 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Bars and clubs",
+        "id": "audio-requirements-for-bars-and-clubs"
+      },
+      {
+        "type": "p",
+        "text": "Bars and clubs need high sound pressure, deep and punchy bass, even coverage across the dance floor and limited sound leakage outside. Systems typically combine line arrays or high-power full-range speakers, subwoofers, signal processors and amplifiers with redundancy."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for bars and clubs? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh LC-Feibi Bar, Long Sơn, Tương Tây",
+      "metaDescription": "LC-Feibi Bar, Long Sơn, Tương Tây: dự án bar và club sử dụng hệ thống âm thanh Agasound. Xem 1 ảnh thực tế và nhận tư vấn giải pháp.",
+      "focusKeyword": "dự án âm thanh bar",
+      "canonicalPath": "/du-an/bar/lc-feibi-bar-long-son-tuong-tay",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/lc-feibi-bar-long-son-tuong-tay/lc-feibi-bar-long-son-tuong-tay-01.webp"
+    },
+    "en": {
+      "title": "LC-Feibi Bar in Longshan, Xiangxi | Agasound Project",
+      "metaDescription": "LC-Feibi Bar in Longshan, Xiangxi (Hunan, China): a bar and club project using an Agasound sound system. See 1 real photo and get advice on a similar solution.",
+      "focusKeyword": "bars sound system",
+      "canonicalPath": "/en/projects/bars/lc-feibi-bar-in-longshan-xiangxi",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/lc-feibi-bar-long-son-tuong-tay/lc-feibi-bar-long-son-tuong-tay-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/bar/lc-feibi-bar-long-son-tuong-tay",
+    "en": "/en/projects/bars/lc-feibi-bar-in-longshan-xiangxi"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2095396702437158912.html"
+}

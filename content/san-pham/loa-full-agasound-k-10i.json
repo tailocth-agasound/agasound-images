@@ -1,0 +1,355 @@
+{
+  "slug": "loa-full-agasound-k-10i",
+  "enSlug": "agasound-k-10i-full-range-speaker",
+  "published": true,
+  "order": 151,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "K-10i",
+  "name": {
+    "vi": "Loa full Agasound K-10i",
+    "en": "Agasound K-10i Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-k-10i",
+    "en": "/en/products/speakers/full-range-speakers/agasound-k-10i-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-k-10i",
+    "en": "/en/products/speakers/full-range-speakers/agasound-k-10i-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "k-series",
+    "name": "K Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20K-10i/loa-full-agasound-k-10i.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20K-10i/loa-full-agasound-k-10i-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20K-10i/loa-full-agasound-k-10i-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20K-10i/loa-full-agasound-k-10i.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound K-10i chính hãng",
+        "en": "Genuine Agasound K-10i Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound K-10i",
+        "en": "Agasound K-10i Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20K-10i/loa-full-agasound-k-10i-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 300W - Loa full Agasound K-10i",
+        "en": "Agasound K-10i Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound K-10i - tính năng nổi bật",
+        "en": "Agasound K-10i Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20K-10i/loa-full-agasound-k-10i-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound K-10i",
+        "en": "Agasound K-10i Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound K-10i - thông số kỹ thuật",
+        "en": "Agasound K-10i Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "K-10i là loa full 10 inch, 2 đường tiếng, thùng đối xứng, đấu nối thuận tiện. Loa dùng củ treble cuộn dây 1,4 inch (36 mm) và củ trầm 10 inch cuộn dây 2 inch (50 mm), họng đối xứng 80° x 60° xoay được. Thùng dạng ba mặt bên giúp giảm sóng đứng bên trong. Trung cao chi tiết, rõ; trầm sạch và mượt. Phù hợp nhạc nền, phòng họp và hội trường đa năng trong nhà cỡ nhỏ và vừa; có bản chống nước dùng ngoài trời theo yêu cầu.",
+    "en": "K-10i is a 10-inch two-way full-range loudspeaker with a symmetric cabinet and convenient connections. It uses an HF driver with a 1.4-inch (36 mm) voice coil and a 10-inch woofer with a 2-inch (50 mm) voice coil, on a rotatable 80° x 60° horn. Its tri-fold side panel design reduces internal standing waves. Mid-highs are detailed and clear; lows are clean and smooth. Suited to background music, meeting rooms and small-to-medium indoor multi-purpose halls; an outdoor waterproof version is available."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 10 inch, họng 80° x 60° xoay được",
+      "en": "10-inch woofer, rotatable 80° x 60° horn"
+    },
+    {
+      "vi": "Thùng ba mặt bên, giảm sóng đứng",
+      "en": "Tri-fold side panels reduce standing waves"
+    },
+    {
+      "vi": "Giọng nói và giọng hát sạch, rõ",
+      "en": "Clean, clear speech and vocals"
+    },
+    {
+      "vi": "Hợp nhạc nền",
+      "en": "For background music"
+    },
+    {
+      "vi": "Có bản chống nước dùng ngoài trời theo yêu cầu",
+      "en": "Outdoor waterproof version available on request"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 10″ (260 mm), cuộn dây 2″ (50 mm)\nTreble: 1 × 1″ (25 mm), cuộn dây 1,4″ (34 mm)",
+        "en": "LF: 1 × 10″ (260 mm), 2″ (50 mm) voice coil\nHF: 1 × 1″ (25 mm), 1.4″ (34 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "52-18000 Hz",
+        "en": "52-18000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "80° ngang × 60° dọc",
+        "en": "80° H × 60° V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "94 dB",
+        "en": "94 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "118,8 dB AES / 124,8 dB đỉnh",
+        "en": "118.8 dB AES / 124.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "300 W AES / 1200 W đỉnh",
+        "en": "300 W AES / 1200 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "400 W-600 W@8 Ω",
+        "en": "400 W-600 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "2100 Hz",
+        "en": "2100 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "Cọc đồng 2 cực",
+        "en": "2-position copper terminal"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "500 × 315 × 340 mm",
+        "en": "500 × 315 × 340 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "555 × 410 × 410 mm",
+        "en": "555 × 410 × 410 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "14,45 kg",
+        "en": "14.45 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "15,95 kg",
+        "en": "15.95 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ MDF mật độ trung bình",
+        "en": "Medium-density fiberboard (MDF)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót vải lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước chống cháy xanh rêu chống trầy, thân thiện môi trường (có thể đặt màu khác)",
+        "en": "Dark green wear-resistant, eco-friendly flame-retardant water-based paint (custom colors available)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "10 điểm treo ren M8",
+        "en": "10 M8 screw lifting holes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Phòng karaoke kinh doanh, quán cafe, ki-ốt, rạp phim gia đình và các không gian cần âm nhạc hay ở áp lực âm vừa phải",
+        "en": "Commercial KTV rooms, cafes, kiosks, home cinemas and venues needing musical sound at moderate SPL"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound K-10i chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound K-10i chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 300W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound k-10i",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-k-10i",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20K-10i/loa-full-agasound-k-10i.webp"
+    },
+    "en": {
+      "title": "Agasound K-10i Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound K-10i Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 300W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound k-10i full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-k-10i-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20K-10i/loa-full-agasound-k-10i.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "K-10i là loa full 10 inch, 2 đường tiếng, thùng đối xứng, đấu nối thuận tiện. Loa dùng củ treble cuộn dây 1,4 inch (36 mm) và củ trầm 10 inch cuộn dây 2...",
+        "en": "K-10i is a 10-inch two-way full-range loudspeaker with a symmetric cabinet and convenient connections. It uses an HF driver with a 1.4-inch (36 mm) voice..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "K-10i",
+  "contentSource": "https://en.agasound.com/products-detail/k-10i.html",
+  "source": "loa-full.json",
+  "catalogPage": "P54",
+  "highlight": {
+    "vi": "Công suất định mức 300W",
+    "en": "Rated power 300W"
+  }
+}

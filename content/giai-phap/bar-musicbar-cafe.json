@@ -1,0 +1,56 @@
+{
+  "slug": "bar-musicbar-cafe",
+  "enSlug": "bars-music-bars-cafes",
+  "published": true,
+  "order": 5,
+  "name": {
+    "vi": "Bar, musicbar & cafe",
+    "en": "Bars, Music Bars & Cafes"
+  },
+  "title": {
+    "vi": "Giải pháp âm thanh Bar, musicbar & cafe",
+    "en": "Sound Solutions for Bars, Music Bars & Cafes"
+  },
+  "alt": {
+    "vi": "Giải pháp âm thanh bar, musicbar và cafe – không gian nhà hàng âm nhạc dùng loa Agasound",
+    "en": "Sound solution for bars, music bars and cafes - Agasound sound system"
+  },
+  "image": "giai-phap/giai-phap-am-thanh-bar-musicbar-cafe-1080w.webp",
+  "width": 1080,
+  "height": 720,
+  "srcset": [
+    {
+      "w": 480,
+      "src": "giai-phap/giai-phap-am-thanh-bar-musicbar-cafe-480w.webp"
+    },
+    {
+      "w": 800,
+      "src": "giai-phap/giai-phap-am-thanh-bar-musicbar-cafe-800w.webp"
+    },
+    {
+      "w": 1080,
+      "src": "giai-phap/giai-phap-am-thanh-bar-musicbar-cafe-1080w.webp"
+    }
+  ],
+  "kb": {
+    "480": 24,
+    "800": 56,
+    "1080": 95
+  },
+  "sourceProject": {
+    "vi": {
+      "slug": "nha-hang-am-nhac-suparnin-dai-bang-nam-sa-quang-chau",
+      "title": "Nhà hàng âm nhạc SUPARNIN Đại Bàng, Nam Sa, Quảng Châu",
+      "category": "nha-hang-quan-bar",
+      "url": "/du-an/nha-hang-quan-bar/nha-hang-am-nhac-suparnin-dai-bang-nam-sa-quang-chau"
+    },
+    "en": {
+      "slug": "suparnin-dapeng-bird-music-restaurant-nansha-guangzhou-guangdong",
+      "title": "SUPARNIN Dapeng Bird Music Restaurant, Nansha, Guangzhou, Guangdong",
+      "category": "restaurant-bar",
+      "url": "/en/projects/restaurant-bar/suparnin-dapeng-bird-music-restaurant-nansha-guangzhou-guangdong"
+    }
+  },
+  "enCaption": "Photo: project SUPARNIN Dapeng Bird Music Restaurant, Nansha, Guangzhou, Guangdong",
+  "enUrl": "/en/solutions/bars-music-bars-cafes"
+}

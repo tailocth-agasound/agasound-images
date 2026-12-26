@@ -1,0 +1,177 @@
+{
+  "slug": "madden-bar-san-dau-quang-dong",
+  "enSlug": "madden-bar-shantou-guangdong",
+  "published": true,
+  "order": 72,
+  "category": "bar",
+  "enCategory": "bars",
+  "enCategoryName": "Bar & Club",
+  "date": "2022-07-23",
+  "title": {
+    "vi": "MADDEN Bar, Sán Đầu, Quảng Đông",
+    "en": "MADDEN Bar, Shantou, Guangdong"
+  },
+  "h1": {
+    "vi": "MADDEN Bar, Sán Đầu, Quảng Đông",
+    "en": "MADDEN Bar, Shantou, Guangdong"
+  },
+  "location": {
+    "vi": "Quảng Đông, Trung Quốc",
+    "en": "Guangdong, China"
+  },
+  "summary": {
+    "vi": "MADDEN Bar, Sán Đầu, Quảng Đông là dự án bar và club tại Quảng Đông, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 7 hình ảnh thực tế của công trình.",
+    "en": "MADDEN Bar, Shantou, Guangdong is a bar and club project in Guangdong, China using an Agasound (A+) audio solution. This page features 7 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-01.webp",
+    "du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-02.webp",
+    "du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-03.webp",
+    "du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-04.webp",
+    "du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-05.webp",
+    "du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-06.webp",
+    "du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-07.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      957
+    ],
+    [
+      1280,
+      957
+    ],
+    [
+      1280,
+      957
+    ],
+    [
+      1280,
+      957
+    ],
+    [
+      1280,
+      957
+    ],
+    [
+      1280,
+      957
+    ],
+    [
+      1280,
+      957
+    ]
+  ],
+  "coverAlt": {
+    "vi": "MADDEN Bar, Sán Đầu, Quảng Đông - dự án âm thanh Agasound",
+    "en": "MADDEN Bar, Shantou, Guangdong - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "MADDEN Bar, Sán Đầu, Quảng Đông - hệ thống âm thanh Agasound, ảnh 1",
+      "MADDEN Bar, Sán Đầu, Quảng Đông - hệ thống âm thanh Agasound, ảnh 2",
+      "MADDEN Bar, Sán Đầu, Quảng Đông - hệ thống âm thanh Agasound, ảnh 3",
+      "MADDEN Bar, Sán Đầu, Quảng Đông - hệ thống âm thanh Agasound, ảnh 4",
+      "MADDEN Bar, Sán Đầu, Quảng Đông - hệ thống âm thanh Agasound, ảnh 5",
+      "MADDEN Bar, Sán Đầu, Quảng Đông - hệ thống âm thanh Agasound, ảnh 6",
+      "MADDEN Bar, Sán Đầu, Quảng Đông - hệ thống âm thanh Agasound, ảnh 7"
+    ],
+    "en": [
+      "MADDEN Bar, Shantou, Guangdong - Agasound sound system, photo 1",
+      "MADDEN Bar, Shantou, Guangdong - Agasound sound system, photo 2",
+      "MADDEN Bar, Shantou, Guangdong - Agasound sound system, photo 3",
+      "MADDEN Bar, Shantou, Guangdong - Agasound sound system, photo 4",
+      "MADDEN Bar, Shantou, Guangdong - Agasound sound system, photo 5",
+      "MADDEN Bar, Shantou, Guangdong - Agasound sound system, photo 6",
+      "MADDEN Bar, Shantou, Guangdong - Agasound sound system, photo 7"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "MADDEN Bar, Sán Đầu, Quảng Đông là dự án bar và club tại Quảng Đông, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 7 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình bar, club",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-bar-club"
+      },
+      {
+        "type": "p",
+        "text": "Bar và club cần áp suất âm lớn, tiếng trầm sâu và lực, vùng phủ đều trên sàn nhảy, đồng thời hạn chế âm thanh lọt ra ngoài. Hệ thống thường kết hợp loa line array hoặc loa full công suất lớn, loa siêu trầm, bộ xử lý tín hiệu và cục đẩy có dự phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình bar, club? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "MADDEN Bar, Shantou, Guangdong is a bar and club project in Guangdong, China using an Agasound (A+) audio solution. This page features 7 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Bars and clubs",
+        "id": "audio-requirements-for-bars-and-clubs"
+      },
+      {
+        "type": "p",
+        "text": "Bars and clubs need high sound pressure, deep and punchy bass, even coverage across the dance floor and limited sound leakage outside. Systems typically combine line arrays or high-power full-range speakers, subwoofers, signal processors and amplifiers with redundancy."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for bars and clubs? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh MADDEN Bar, Sán Đầu, Quảng Đông",
+      "metaDescription": "MADDEN Bar, Sán Đầu, Quảng Đông: dự án bar và club sử dụng hệ thống âm thanh Agasound. Xem 7 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh bar",
+      "canonicalPath": "/du-an/bar/madden-bar-san-dau-quang-dong",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-01.webp"
+    },
+    "en": {
+      "title": "MADDEN Bar, Shantou, Guangdong | Agasound Project",
+      "metaDescription": "MADDEN Bar, Shantou, Guangdong: a bar and club project using an Agasound sound system. See 7 real photos and get advice on a similar solution.",
+      "focusKeyword": "bars sound system",
+      "canonicalPath": "/en/projects/bars/madden-bar-shantou-guangdong",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/madden-bar-san-dau-quang-dong/madden-bar-san-dau-quang-dong-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/bar/madden-bar-san-dau-quang-dong",
+    "en": "/en/projects/bars/madden-bar-shantou-guangdong"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2088096072983334912.html"
+}

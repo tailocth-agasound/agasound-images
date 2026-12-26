@@ -1,0 +1,892 @@
+{
+  "slug": "agasound-tai-prolight-sound-quang-chau-2025",
+  "enSlug": "agasound-at-prolight-sound-guangzhou-2025",
+  "published": true,
+  "order": 5,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2025-06-01",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+    "en": "Agasound at Prolight + Sound Guangzhou 2025"
+  },
+  "h1": {
+    "vi": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+    "en": "Agasound at Prolight + Sound Guangzhou 2025"
+  },
+  "summary": {
+    "vi": "Ngày 30/5, Triển lãm Âm thanh Ánh sáng chuyên nghiệp Quốc tế Quảng Châu lần thứ 23 khép lại sau bốn ngày. Agasound giới thiệu loa di động GIT nhiều màu sắc và dòng tai nghe mới.",
+    "en": "The 23rd Guangzhou International Professional Audio & Lighting Exhibition closed on 30 May after four days. Agasound presented its colorful GIT portable speakers and new headphones."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "triển lãm",
+      "loa di động",
+      "GIT"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-anh-dai-dien.webp",
+      "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+      "width": 1080,
+      "height": 607,
+      "title": "Agasound tại Prolight + Sound Quảng Châu 2025: Loa GIT",
+      "caption": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-anh-dai-dien.webp",
+      "alt": "Agasound at Prolight + Sound Guangzhou 2025",
+      "width": 1080,
+      "height": 607,
+      "title": "Agasound at Prolight + Sound Guangzhou 2025: GIT Speakers",
+      "caption": "Agasound at Prolight + Sound Guangzhou 2025 (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "loa-di-dong-git-nhieu-mau-sac",
+        "text": "Loa di động GIT nhiều màu sắc"
+      },
+      {
+        "id": "tai-nghe-tai-trien-lam-nhac-cu-quang-chau",
+        "text": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu"
+      }
+    ],
+    "en": [
+      {
+        "id": "colorful-git-portable-speakers",
+        "text": "Colorful GIT Portable Speakers"
+      },
+      {
+        "id": "headphones-at-the-guangzhou-music-show",
+        "text": "Headphones at the Guangzhou Music Show"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Ngày 30/5/2025, Triển lãm Âm thanh Ánh sáng chuyên nghiệp Quốc tế Quảng Châu (Prolight + Sound Guangzhou) lần thứ 23 đã khép lại sau bốn ngày. Agasound tham gia với thương hiệu riêng tại gian hàng 5.1 H02."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-01.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 1",
+        "width": 1080,
+        "height": 1470,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-02.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 2",
+        "width": 1080,
+        "height": 607,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-03.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-04.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-05.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-06.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-07.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 7",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-08.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 8",
+        "width": 1280,
+        "height": 960,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-09.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 9",
+        "width": 1280,
+        "height": 960,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-10.webp",
+        "alt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025 - ảnh 10",
+        "width": 1280,
+        "height": 960,
+        "title": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Loa di động GIT nhiều màu sắc",
+        "id": "loa-di-dong-git-nhieu-mau-sac"
+      },
+      {
+        "type": "p",
+        "text": "Dòng loa di động GIT với tông màu pastel nổi bật được nhiều khách gọi là \"loa di động thời trang nhất triển lãm\". Loa có 2 kênh micro hoặc line, chỉnh âm cao và trầm riêng, 99 chế độ vang, Bluetooth 5.0, phát MP3, card âm thanh OTG để kết nối điện thoại và micro không dây sóng UHF, phù hợp hát karaoke và biểu diễn guitar ở mọi nơi."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-11.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 1",
+        "width": 1280,
+        "height": 960,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-12.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 2",
+        "width": 1280,
+        "height": 960,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-13.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 3",
+        "width": 1280,
+        "height": 1707,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-14.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 4",
+        "width": 1280,
+        "height": 1707,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-15.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 5",
+        "width": 1280,
+        "height": 960,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-16.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 6",
+        "width": 1280,
+        "height": 720,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-17.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 7",
+        "width": 1280,
+        "height": 1707,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-18.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 8",
+        "width": 1280,
+        "height": 1707,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-19.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 9",
+        "width": 1280,
+        "height": 960,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-20.webp",
+        "alt": "Loa di động GIT nhiều màu sắc - ảnh 10",
+        "width": 1280,
+        "height": 960,
+        "title": "Loa di động GIT nhiều màu sắc",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "id": "tai-nghe-tai-trien-lam-nhac-cu-quang-chau"
+      },
+      {
+        "type": "p",
+        "text": "Tại Triển lãm Nhạc cụ Quốc tế Quảng Châu (gian 9.1 G17), Agasound giới thiệu các mẫu tai nghe AGA ONE và Performer phiên bản gỗ màu, sử dụng màng loa phủ graphene và buồng nam châm kép, cho âm chi tiết, méo thấp và dễ kéo bằng thiết bị di động."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-21.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 1",
+        "width": 1080,
+        "height": 720,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-22.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 2",
+        "width": 1080,
+        "height": 720,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-23.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-24.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 4",
+        "width": 1080,
+        "height": 813,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-25.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-26.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-27.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 7",
+        "width": 1080,
+        "height": 813,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-28.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 8",
+        "width": 1080,
+        "height": 813,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-29.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 9",
+        "width": 1280,
+        "height": 960,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-30.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 10",
+        "width": 1280,
+        "height": 960,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "p",
+        "text": "Agasound cảm ơn khách tham quan đã ghé gian hàng và hẹn gặp lại tại triển lãm năm sau."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-31.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 11",
+        "width": 1280,
+        "height": 960,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-32.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 12",
+        "width": 1280,
+        "height": 960,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-33.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 13",
+        "width": 1280,
+        "height": 960,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-34.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 14",
+        "width": 1080,
+        "height": 810,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-35.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 15",
+        "width": 1080,
+        "height": 810,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-36.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 16",
+        "width": 1080,
+        "height": 1434,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-37.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 17",
+        "width": 1080,
+        "height": 1434,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-38.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 18",
+        "width": 1080,
+        "height": 1440,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-39.webp",
+        "alt": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu - ảnh 19",
+        "width": 1080,
+        "height": 1434,
+        "title": "Tai nghe tại Triển lãm Nhạc cụ Quảng Châu",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "On 30 May 2025, the 23rd Guangzhou International Professional Audio & Lighting Exhibition (Prolight + Sound Guangzhou) closed after four days. Agasound took part with its own brand at booth 5.1 H02."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-01.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 1",
+        "width": 1080,
+        "height": 1470,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-02.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 2",
+        "width": 1080,
+        "height": 607,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-03.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-04.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-05.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-06.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-07.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 7",
+        "width": 1080,
+        "height": 608,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-08.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 8",
+        "width": 1280,
+        "height": 960,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-09.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 9",
+        "width": 1280,
+        "height": 960,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-10.webp",
+        "alt": "Agasound at Prolight + Sound Guangzhou 2025 - image 10",
+        "width": 1280,
+        "height": 960,
+        "title": "Agasound at Prolight + Sound Guangzhou 2025",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Colorful GIT Portable Speakers",
+        "id": "colorful-git-portable-speakers"
+      },
+      {
+        "type": "p",
+        "text": "The GIT portable speaker series, with eye-catching pastel colors, was called \"the most fashionable portable speaker of the show\" by many visitors. It offers 2 mic/line channels, separate treble and bass controls, 99 reverb modes, Bluetooth 5.0, MP3 playback, an OTG sound card for phones and UHF wireless microphones, suitable for karaoke and guitar performance anywhere."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-11.webp",
+        "alt": "Colorful GIT Portable Speakers - image 1",
+        "width": 1280,
+        "height": 960,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-12.webp",
+        "alt": "Colorful GIT Portable Speakers - image 2",
+        "width": 1280,
+        "height": 960,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-13.webp",
+        "alt": "Colorful GIT Portable Speakers - image 3",
+        "width": 1280,
+        "height": 1707,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-14.webp",
+        "alt": "Colorful GIT Portable Speakers - image 4",
+        "width": 1280,
+        "height": 1707,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-15.webp",
+        "alt": "Colorful GIT Portable Speakers - image 5",
+        "width": 1280,
+        "height": 960,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-16.webp",
+        "alt": "Colorful GIT Portable Speakers - image 6",
+        "width": 1280,
+        "height": 720,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-17.webp",
+        "alt": "Colorful GIT Portable Speakers - image 7",
+        "width": 1280,
+        "height": 1707,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-18.webp",
+        "alt": "Colorful GIT Portable Speakers - image 8",
+        "width": 1280,
+        "height": 1707,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-19.webp",
+        "alt": "Colorful GIT Portable Speakers - image 9",
+        "width": 1280,
+        "height": 960,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-20.webp",
+        "alt": "Colorful GIT Portable Speakers - image 10",
+        "width": 1280,
+        "height": 960,
+        "title": "Colorful GIT Portable Speakers",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Headphones at the Guangzhou Music Show",
+        "id": "headphones-at-the-guangzhou-music-show"
+      },
+      {
+        "type": "p",
+        "text": "At the Guangzhou International Music Instrument Exhibition (booth 9.1 G17), Agasound presented the AGA ONE and Performer headphones in colored wood editions, using graphene-coated diaphragms and dual magnetic chambers for detailed, low-distortion sound that is easy to drive from mobile devices."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-21.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 1",
+        "width": 1080,
+        "height": 720,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-22.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 2",
+        "width": 1080,
+        "height": 720,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-23.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-24.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 4",
+        "width": 1080,
+        "height": 813,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-25.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-26.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-27.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 7",
+        "width": 1080,
+        "height": 813,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-28.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 8",
+        "width": 1080,
+        "height": 813,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-29.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 9",
+        "width": 1280,
+        "height": 960,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-30.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 10",
+        "width": 1280,
+        "height": 960,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "p",
+        "text": "Agasound thanks all visitors to its booth and looks forward to seeing them at next year's show."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-31.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 11",
+        "width": 1280,
+        "height": 960,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-32.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 12",
+        "width": 1280,
+        "height": 960,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-33.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 13",
+        "width": 1280,
+        "height": 960,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-34.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 14",
+        "width": 1080,
+        "height": 810,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-35.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 15",
+        "width": 1080,
+        "height": 810,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-36.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 16",
+        "width": 1080,
+        "height": 1434,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-37.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 17",
+        "width": 1080,
+        "height": 1434,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-38.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 18",
+        "width": 1080,
+        "height": 1440,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-39.webp",
+        "alt": "Headphones at the Guangzhou Music Show - image 19",
+        "width": 1080,
+        "height": 1434,
+        "title": "Headphones at the Guangzhou Music Show",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 39,
+  "wordCount": {
+    "vi": 197,
+    "en": 156
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Agasound tại Prolight + Sound Quảng Châu 2025: Loa GIT",
+      "metaDescription": "Agasound giới thiệu loa di động GIT nhiều màu pastel và tai nghe in-ear tại Triển lãm Prolight + Sound Quảng Châu 2025 lần thứ 23.",
+      "focusKeyword": "Agasound Prolight Sound 2025",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Agasound tại Triển lãm Prolight + Sound Quảng Châu 2025",
+      "keywords": [
+        "Agasound Prolight Sound 2025",
+        "Agasound",
+        "triển lãm",
+        "loa di động",
+        "GIT"
+      ]
+    },
+    "en": {
+      "title": "Agasound at Prolight + Sound Guangzhou 2025: GIT Speakers",
+      "metaDescription": "Agasound presented its pastel GIT portable speakers and in-ear headphones at the 23rd Prolight + Sound Guangzhou 2025 exhibition.",
+      "focusKeyword": "agasound at prolight + sound guangzhou 2025",
+      "canonicalPath": "/en/news/news-events/agasound-at-prolight-sound-guangzhou-2025",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025/agasound-tai-prolight-sound-quang-chau-2025-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Agasound at Prolight + Sound Guangzhou 2025",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/agasound-tai-prolight-sound-quang-chau-2025",
+    "en": "/en/news/news-events/agasound-at-prolight-sound-guangzhou-2025"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/a-exhibition-review-the-2025-guangzhou-international-professional-lighting-and-sound-exhibition-concluded-successfully-see-you-next-year.html"
+  }
+}

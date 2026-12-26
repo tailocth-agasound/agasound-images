@@ -1,0 +1,355 @@
+{
+  "slug": "loa-full-agasound-vx-2",
+  "enSlug": "agasound-vx-2-full-range-speaker",
+  "published": true,
+  "order": 163,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "VX-2",
+  "name": {
+    "vi": "Loa full Agasound VX-2",
+    "en": "Agasound VX-2 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-vx-2",
+    "en": "/en/products/speakers/full-range-speakers/agasound-vx-2-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-vx-2",
+    "en": "/en/products/speakers/full-range-speakers/agasound-vx-2-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "vx-series",
+    "name": "VX Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20VX-2/loa-full-agasound-vx-2.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20VX-2/loa-full-agasound-vx-2-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20VX-2/loa-full-agasound-vx-2-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20VX-2/loa-full-agasound-vx-2.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound VX-2 chính hãng",
+        "en": "Genuine Agasound VX-2 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound VX-2",
+        "en": "Agasound VX-2 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20VX-2/loa-full-agasound-vx-2-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 380W - Loa full Agasound VX-2",
+        "en": "Agasound VX-2 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound VX-2 - tính năng nổi bật",
+        "en": "Agasound VX-2 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20VX-2/loa-full-agasound-vx-2-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound VX-2",
+        "en": "Agasound VX-2 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound VX-2 - thông số kỹ thuật",
+        "en": "Agasound VX-2 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "VX-2 là loa full bass-reflex 12 inch, 2 đường tiếng, thùng hình thang đối xứng. Loa dùng củ treble đặt riêng cuộn dây 1,75 inch (44 mm) và củ trầm 12 inch cuộn dây 2,5 inch (65 mm), họng đối xứng 80° x 60° xoay được. Âm thanh được chỉnh theo hướng dễ nghe và thực dụng: giọng hát đầy và nổi, trầm chắc khỏe, tổng thể cân bằng. Thùng thuận tiện cho lắp cố định, có phụ kiện treo tùy chọn. Thiết kế cho karaoke gia đình, câu lạc bộ giải trí và karaoke phòng khách, nơi cần độ bền và hiệu quả chi phí.",
+    "en": "VX-2 is a 12-inch two-way bass-reflex full-range loudspeaker with a trapezoidal symmetric cabinet. It uses a custom HF driver with a 1.75-inch (44 mm) voice coil and a 12-inch woofer with a 2.5-inch (65 mm) voice coil, on a rotatable 80° x 60° horn. Tuning favors practicality and listenability: full, forward vocals, solid bass and an overall balanced tone. The cabinet is designed for fixed installation, with optional mounting accessories. Built for home karaoke, entertainment clubs and living room karaoke where durability and value matter."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 12 inch, treble cuộn dây 1,75 inch (44 mm)",
+      "en": "12-inch woofer, HF driver with 1.75-inch (44 mm) voice coil"
+    },
+    {
+      "vi": "Họng 80° x 60° xoay được",
+      "en": "Rotatable 80° x 60° horn"
+    },
+    {
+      "vi": "Thùng hình thang, có phụ kiện treo tùy chọn",
+      "en": "Trapezoidal cabinet with optional mounting kit"
+    },
+    {
+      "vi": "Bền bỉ, hiệu quả chi phí",
+      "en": "Durable and cost-effective"
+    },
+    {
+      "vi": "Hợp karaoke gia đình và karaoke kinh doanh",
+      "en": "For home and commercial karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 12″ (316 mm), cuộn dây 2,5″ (65 mm)\nTreble: 1 × 1″ (25 mm họng), cuộn dây 1,75″ (44 mm)",
+        "en": "LF: 1 × 12″ (316 mm), 2.5″ (65 mm) voice coil\nHF: 1 × 1″ (25 mm exit), 1.75″ (44 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "57-20000 Hz",
+        "en": "57-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "100° ngang × 70° dọc (xoay được)",
+        "en": "100° H × 70° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "97 dB",
+        "en": "97 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "122,8 dB AES / 128,8 dB đỉnh",
+        "en": "122.8 dB AES / 128.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "380 W AES / 1520 W đỉnh",
+        "en": "380 W AES / 1520 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "600 W-800 W@8 Ω",
+        "en": "600 W-800 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1700 Hz",
+        "en": "1700 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "592 × 357 × 385 mm",
+        "en": "592 × 357 × 385 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "657 × 445 × 500 mm",
+        "en": "657 × 445 × 500 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "19,4 kg",
+        "en": "19.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "21,2 kg",
+        "en": "21.2 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Thùng gỗ ép mật độ cao và MDF cao cấp",
+        "en": "High-density plywood and MDF cabinet"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép hình tam giác, lót vải lọt âm chuyên dụng",
+        "en": "Triangular-pattern steel grille with custom acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "21 điểm treo ren M8",
+        "en": "21* M8 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Karaoke cao cấp, karaoke kinh doanh và chuỗi, phòng tiệc, karaoke gia đình, phòng họp, hội trường đa năng, bar",
+        "en": "High-end KTV, commercial/chain KTV, party rooms, home KTV, conference rooms, multi-function halls, bars"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound VX-2 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound VX-2 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 380W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound vx-2",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-vx-2",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20VX-2/loa-full-agasound-vx-2.webp"
+    },
+    "en": {
+      "title": "Agasound VX-2 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound VX-2 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 380W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound vx-2 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-vx-2-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20VX-2/loa-full-agasound-vx-2.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "VX-2 là loa full bass-reflex 12 inch, 2 đường tiếng, thùng hình thang đối xứng. Loa dùng củ treble đặt riêng cuộn dây 1,75 inch (44 mm) và củ trầm 12 inch...",
+        "en": "VX-2 is a 12-inch two-way bass-reflex full-range loudspeaker with a trapezoidal symmetric cabinet. It uses a custom HF driver with a 1.75-inch (44 mm)..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "VX-2",
+  "contentSource": "https://en.agasound.com/products-detail/vx-2.html",
+  "source": "loa-full.json",
+  "catalogPage": "P60",
+  "highlight": {
+    "vi": "Công suất định mức 380W",
+    "en": "Rated power 380W"
+  }
+}

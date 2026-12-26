@@ -1,0 +1,269 @@
+{
+  "slug": "loa-sub-agasound-u-12sp",
+  "enSlug": "agasound-u-12sp-subwoofer",
+  "published": true,
+  "order": 24,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "U-12SP",
+  "name": {
+    "vi": "Loa siêu trầm (sub) Agasound U-12SP",
+    "en": "Agasound U-12SP Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-u-12sp",
+    "en": "/en/products/speakers/subwoofers/agasound-u-12sp-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-u-12sp",
+    "en": "/en/products/speakers/subwoofers/agasound-u-12sp-subwoofer"
+  },
+  "productSeries": {
+    "slug": "u-series",
+    "name": "U Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12SP/loa-sub-agasound-u-12sp.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12SP/loa-sub-agasound-u-12sp-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12SP/loa-sub-agasound-u-12sp-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12SP/loa-sub-agasound-u-12sp.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12SP chính hãng",
+        "en": "Genuine Agasound U-12SP Subwoofer"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12SP",
+        "en": "Agasound U-12SP Subwoofer"
+      }
+    },
+    "feature": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12SP/loa-sub-agasound-u-12sp-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12SP - tính năng nổi bật",
+        "en": "Agasound U-12SP Subwoofer - key features"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12SP - tính năng nổi bật",
+        "en": "Agasound U-12SP Subwoofer - key features"
+      }
+    },
+    "spec": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12SP/loa-sub-agasound-u-12sp-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12SP - thông số kỹ thuật",
+        "en": "Agasound U-12SP Subwoofer - specifications"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound U-12SP - thông số kỹ thuật",
+        "en": "Agasound U-12SP Subwoofer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for karaoke, bars and halls that need tight, deep bass."
+  },
+  "video": [],
+  "overview": {
+    "vi": "U-12SP là loa sub 12 inch có công suất (sub điện) dạng thùng có cổng hơi, tích hợp ampli Class D 400W hiệu suất cao nên không cần ampli rời, giúp lắp đặt đơn giản hơn nhiều. Loa dùng hệ củ 12 inch 300W hành trình dài, nhện kép, xuống tới 30 Hz. Mặt sau có 1 cổng vào XLR cân bằng, 4 cổng vào RCA và cổng nguồn Powercon. Vỏ sơn đen mờ gốc nước, chống trầy. Phù hợp phòng xem phim nhỏ, karaoke gia đình, phòng karaoke, phòng chờ và hệ thống nhạc nền cần lắp nhanh, tiết kiệm diện tích.",
+    "en": "U-12SP is a 12-inch active ported subwoofer with a built-in 400W high-efficiency Class D amplifier, so no external amp is needed and setup is much simpler. It uses a 12-inch 300W long-throw driver with dual spider, reaching down to 30 Hz. The rear panel offers one balanced XLR input, four RCA inputs and a Powercon power connector. Black wear-resistant water-based matte finish. Ideal for small home theaters, home karaoke, karaoke rooms, lounges and background music systems needing quick, space-saving installation."
+  },
+  "features": [
+    {
+      "vi": "Tích hợp ampli Class D 400W, không cần ampli rời",
+      "en": "Built-in 400W Class D amplifier, no external amp needed"
+    },
+    {
+      "vi": "Củ 12 inch nhện kép, xuống tới 30 Hz",
+      "en": "12-inch driver with dual spider, down to 30 Hz"
+    },
+    {
+      "vi": "1 cổng XLR cân bằng, 4 cổng RCA, nguồn Powercon",
+      "en": "1 balanced XLR, 4 RCA inputs, Powercon power"
+    },
+    {
+      "vi": "Lắp nhanh, tiết kiệm diện tích",
+      "en": "Quick, space-saving installation"
+    },
+    {
+      "vi": "Hợp phòng xem phim và karaoke gia đình",
+      "en": "For home theater and home karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa sub thùng hở có ampli tích hợp (loa active)",
+        "en": "Active vented subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Components"
+      },
+      "value": {
+        "vi": "1 × 12″ (300 mm), cuộn dây 3″ (75 mm)",
+        "en": "1 × 12″ (300 mm), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "30-120 Hz",
+        "en": "30-120 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "114 dB đỉnh",
+        "en": "114 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli tích hợp",
+        "en": "Built-in amplifier power"
+      },
+      "value": {
+        "vi": "400 W/4 Ω (ampli tích hợp)",
+        "en": "400 W/4 Ω (built-in)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Connectors"
+      },
+      "value": {
+        "vi": "1 × XLR (tín hiệu cân bằng) + 4 × RCA (tín hiệu không cân bằng)",
+        "en": "1 × XLR (balanced input) + 4 × RCA (unbalanced input)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "1 × cổng nguồn PowerCon",
+        "en": "1 × PowerCon power input"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "445 × 380 × 474 mm",
+        "en": "445 × 380 × 474 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "530 × 570 × 467 mm",
+        "en": "530 × 570 × 467 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "25,6 kg",
+        "en": "25.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "28,4 kg",
+        "en": "28.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước đen nhám chống trầy, thân thiện môi trường",
+        "en": "Black wear-resistant, eco-friendly water-based matte paint"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa siêu trầm (sub) Agasound U-12SP chính hãng | Agasound",
+      "metaDescription": "Loa siêu trầm (sub) Agasound U-12SP chính hãng, dùng cho karaoke, bar, hội trường cần tiếng trầm chắc, sâu. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa siêu trầm agasound u-12sp",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-u-12sp",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12SP/loa-sub-agasound-u-12sp.webp"
+    },
+    "en": {
+      "title": "Agasound U-12SP Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound U-12SP Subwoofer for karaoke, bars and halls that need tight, deep bass. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound u-12sp subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-u-12sp-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20U-12SP/loa-sub-agasound-u-12sp.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "U-12SP là loa sub 12 inch có công suất (sub điện) dạng thùng có cổng hơi, tích hợp ampli Class D 400W hiệu suất cao nên không cần ampli rời, giúp lắp đặt...",
+        "en": "U-12SP is a 12-inch active ported subwoofer with a built-in 400W high-efficiency Class D amplifier, so no external amp is needed and setup is much simpler."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "U-12SP",
+  "contentSource": "https://en.agasound.com/products-detail/u-12sp.html",
+  "source": "lenh-11"
+}

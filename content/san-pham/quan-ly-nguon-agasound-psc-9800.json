@@ -1,0 +1,274 @@
+{
+  "slug": "quan-ly-nguon-agasound-psc-9800",
+  "enSlug": "agasound-psc-9800-power-sequencer",
+  "published": true,
+  "order": 89,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "quan-ly-nguon",
+  "enSeries": "power-management",
+  "seriesName": {
+    "vi": "Quản lý nguồn",
+    "en": "Power Management"
+  },
+  "model": "PSC-9800",
+  "name": {
+    "vi": "Quản lý nguồn Agasound PSC-9800",
+    "en": "Agasound PSC-9800 Power Sequencer"
+  },
+  "type": {
+    "en": "Power Sequencer"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/quan-ly-nguon-agasound-psc-9800",
+    "en": "/en/products/signal-processing/power-management/agasound-psc-9800-power-sequencer"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/quan-ly-nguon-agasound-psc-9800",
+    "en": "/en/products/signal-processing/power-management/agasound-psc-9800-power-sequencer"
+  },
+  "productSeries": {
+    "slug": "psc-series",
+    "name": "PSC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "08%20Quan%20ly%20nguon/Qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9800/quan-ly-nguon-agasound-psc-9800.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "08%20Quan%20ly%20nguon/Qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9800/quan-ly-nguon-agasound-psc-9800-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/Qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9800/quan-ly-nguon-agasound-psc-9800-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/Qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9800/quan-ly-nguon-agasound-psc-9800.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Quản lý nguồn Agasound PSC-9800 chính hãng",
+        "en": "Genuine Agasound PSC-9800 Power Sequencer"
+      },
+      "title": {
+        "vi": "Quản lý nguồn Agasound PSC-9800",
+        "en": "Agasound PSC-9800 Power Sequencer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power sequencer for auditoriums, stages and karaoke."
+  },
+  "video": [],
+  "overview": {
+    "vi": "PSC-9800 là bộ quản lý nguồn theo trình tự 8 kênh, dùng ổ cắm đa năng 16A tương thích hầu hết phích cắm thiết bị. Dòng vào tối đa 30A, mỗi kênh tối đa 16A, điện áp hoạt động 100V đến 240V. Khoảng trễ giữa các kênh chỉnh được từ 1 đến 999 giây. Màn hình LCD màu 2,2 inch hiển thị nguồn điện, thời gian và trạng thái kênh theo thời gian thực, chỉnh được trên mặt máy. Máy hỗ trợ giao thức RS-232 để kết nối điều khiển trung tâm hoặc máy tính; có công tắc chọn máy chính/máy phụ, khi đấu liên hoàn có thể bật tắt cả hệ thống từ bất kỳ máy nào. Vỏ 1U gọn, nặng 3 kg.",
+    "en": "PSC-9800 is an 8-channel power sequencer with 16A universal sockets compatible with most equipment plugs. Maximum input current is 30A, with up to 16A per channel and an operating voltage of 100V to 240V. The interval between channels is adjustable from 1 to 999 seconds. A 2.2-inch color LCD shows supply, time and channel status in real time, with settings on the front panel. RS-232 allows connection to central controllers or PCs; a master/slave switch lets the whole linked system be switched from any unit. Compact 1U chassis weighing 3 kg."
+  },
+  "features": [
+    {
+      "vi": "8 ổ cắm đa năng 16A",
+      "en": "Eight 16A universal sockets"
+    },
+    {
+      "vi": "Trễ giữa các kênh 1-999 giây",
+      "en": "Channel interval 1-999 seconds"
+    },
+    {
+      "vi": "Màn hình LCD màu 2,2 inch",
+      "en": "2.2-inch color LCD"
+    },
+    {
+      "vi": "RS-232, chọn máy chính/phụ khi liên hoàn",
+      "en": "RS-232, master/slave linking"
+    },
+    {
+      "vi": "Vỏ 1U gọn, nặng 3 kg",
+      "en": "Compact 1U, 3 kg"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ quản lý nguồn theo trình tự",
+        "en": "Power sequencer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điện áp hoạt động",
+        "en": "Operating voltage"
+      },
+      "value": {
+        "vi": "100 V-240 V",
+        "en": "100 V-240 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dòng vào tối đa",
+        "en": "Max input current"
+      },
+      "value": {
+        "vi": "30 A",
+        "en": "30 A"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dòng ra tối đa mỗi kênh",
+        "en": "Max output current per channel"
+      },
+      "value": {
+        "vi": "16 A",
+        "en": "16 A"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ ra",
+        "en": "Outputs"
+      },
+      "value": {
+        "vi": "8 ổ cắm đa năng 16 A có điều khiển (mặt sau)",
+        "en": "8 controlled 16 A universal sockets (rear)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chuẩn ổ cắm",
+        "en": "Socket standard"
+      },
+      "value": {
+        "vi": "Tương thích phích 6 A, 10 A, 16 A, chuẩn Anh 13 A, Mỹ 15 A, châu Âu",
+        "en": "Compatible with 6 A, 10 A, 16 A, UK 13 A, US 15 A and European plugs"
+      }
+    },
+    {
+      "label": {
+        "vi": "Khoảng trễ",
+        "en": "Switching interval"
+      },
+      "value": {
+        "vi": "1-999 giây",
+        "en": "1-999 seconds"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển",
+        "en": "Control"
+      },
+      "value": {
+        "vi": "RS-232",
+        "en": "RS-232"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chiều cao vỏ",
+        "en": "Chassis height"
+      },
+      "value": {
+        "vi": "1U (44 mm)",
+        "en": "1U (44 mm)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "3 kg",
+        "en": "3 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Quản lý nguồn Agasound PSC-9800 chính hãng | Agasound",
+      "metaDescription": "Quản lý nguồn Agasound PSC-9800 chính hãng: 8 ổ cắm 16A có điều khiển, dòng vào tối đa 30A. Phù hợp hội trường, sân khấu, karaoke. Xem thông số và nhận báo giá.",
+      "focusKeyword": "quản lý nguồn agasound psc-9800",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/quan-ly-nguon-agasound-psc-9800",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/Qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9800/quan-ly-nguon-agasound-psc-9800.webp"
+    },
+    "en": {
+      "title": "Agasound PSC-9800 Power Sequencer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound PSC-9800 Power Sequencer: 8 controlled 16A outlets, 30A maximum input. View specifications and request a quote.",
+      "focusKeyword": "agasound psc-9800 power sequencer",
+      "canonicalPath": "/en/products/signal-processing/power-management/agasound-psc-9800-power-sequencer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/Qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9800/quan-ly-nguon-agasound-psc-9800.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "PSC-9800 là bộ quản lý nguồn theo trình tự 8 kênh, dùng ổ cắm đa năng 16A tương thích hầu hết phích cắm thiết bị.",
+        "en": "PSC-9800 is an 8-channel power sequencer with 16A universal sockets compatible with most equipment plugs. Maximum input current is 30A, with up to 16A per..."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "PSC-9800",
+  "contentSource": "https://en.agasound.com/products-detail/psc-9800.html",
+  "source": "https://en.agasound.com/products-detail/psc-9800.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "8 ổ cắm 16A có điều khiển, dòng vào tối đa 30A",
+      "Màn hình LCD màu 2,2 inch hiển thị điện áp, giờ, trạng thái kênh",
+      "Điều khiển RS-232, nối nhiều máy chủ/phụ"
+    ],
+    "en": [
+      "8 controlled 16A outlets, 30A maximum input",
+      "2.2-inch color LCD showing voltage, time and channel status",
+      "RS-232 control, master/slave linking"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Dòng vào tối đa",
+        "value": "30A"
+      },
+      {
+        "label": "Dòng ra tối đa mỗi kênh",
+        "value": "16A"
+      },
+      {
+        "label": "Điện áp hoạt động",
+        "value": "100V ~ 240V"
+      },
+      {
+        "label": "Trọng lượng",
+        "value": "3kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Max input current",
+        "value": "30A"
+      },
+      {
+        "label": "Max output current per channel",
+        "value": "16A"
+      },
+      {
+        "label": "Operating voltage",
+        "value": "100V ~ 240V"
+      },
+      {
+        "label": "Weight",
+        "value": "3kg"
+      }
+    ]
+  }
+}

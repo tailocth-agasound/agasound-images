@@ -1,0 +1,163 @@
+{
+  "slug": "khach-san-prince-campuchia",
+  "enSlug": "prince-hotel-yue-rong-zhuang-cambodia",
+  "published": true,
+  "order": 60,
+  "category": "khach-san",
+  "enCategory": "hotels",
+  "enCategoryName": "Hotel",
+  "date": "2023-09-30",
+  "title": {
+    "vi": "Khách sạn Prince, Campuchia",
+    "en": "Prince Hotel, Yue Rong Zhuang, Cambodia"
+  },
+  "h1": {
+    "vi": "Khách sạn Prince, Campuchia",
+    "en": "Prince Hotel, Yue Rong Zhuang, Cambodia"
+  },
+  "location": {
+    "vi": "Campuchia",
+    "en": "Cambodia"
+  },
+  "summary": {
+    "vi": "Khách sạn Prince, Campuchia là dự án khách sạn tại Campuchia, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình.",
+    "en": "Prince Hotel, Yue Rong Zhuang, Cambodia is a hotel project in Cambodia using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/khach-san/khach-san-prince-campuchia/khach-san-prince-campuchia-01.webp",
+    "du-an/khach-san/khach-san-prince-campuchia/khach-san-prince-campuchia-02.webp",
+    "du-an/khach-san/khach-san-prince-campuchia/khach-san-prince-campuchia-03.webp",
+    "du-an/khach-san/khach-san-prince-campuchia/khach-san-prince-campuchia-04.webp",
+    "du-an/khach-san/khach-san-prince-campuchia/khach-san-prince-campuchia-05.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      1280
+    ],
+    [
+      1280,
+      1280
+    ],
+    [
+      1280,
+      960
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Khách sạn Prince, Campuchia - dự án âm thanh Agasound",
+    "en": "Prince Hotel, Yue Rong Zhuang, Cambodia - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Khách sạn Prince, Campuchia - hệ thống âm thanh Agasound, ảnh 1",
+      "Khách sạn Prince, Campuchia - hệ thống âm thanh Agasound, ảnh 2",
+      "Khách sạn Prince, Campuchia - hệ thống âm thanh Agasound, ảnh 3",
+      "Khách sạn Prince, Campuchia - hệ thống âm thanh Agasound, ảnh 4",
+      "Khách sạn Prince, Campuchia - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "Prince Hotel, Yue Rong Zhuang, Cambodia - Agasound sound system, photo 1",
+      "Prince Hotel, Yue Rong Zhuang, Cambodia - Agasound sound system, photo 2",
+      "Prince Hotel, Yue Rong Zhuang, Cambodia - Agasound sound system, photo 3",
+      "Prince Hotel, Yue Rong Zhuang, Cambodia - Agasound sound system, photo 4",
+      "Prince Hotel, Yue Rong Zhuang, Cambodia - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Khách sạn Prince, Campuchia là dự án khách sạn tại Campuchia, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình khách sạn",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-khach-san"
+      },
+      {
+        "type": "p",
+        "text": "Khách sạn cần âm thanh cho nhiều khu vực cùng lúc như sảnh, nhà hàng, phòng hội nghị, phòng tiệc và khu giải trí. Hệ thống thường chia vùng, kết hợp loa âm trần, loa treo tường và loa full cho khu tiệc, điều khiển tập trung."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình khách sạn? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Prince Hotel, Yue Rong Zhuang, Cambodia is a hotel project in Cambodia using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Hotels",
+        "id": "audio-requirements-for-hotels"
+      },
+      {
+        "type": "p",
+        "text": "Hotels need sound for many areas at once, such as the lobby, restaurants, conference rooms, ballrooms and entertainment areas. Systems are typically zoned, combining ceiling speakers, wall-mount speakers and full-range speakers for ballrooms, with centralized control."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for hotels? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Khách sạn Prince, Campuchia",
+      "metaDescription": "Khách sạn Prince, Campuchia: dự án khách sạn sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh khách sạn",
+      "canonicalPath": "/du-an/khach-san/khach-san-prince-campuchia",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/khach-san/khach-san-prince-campuchia/khach-san-prince-campuchia-01.webp"
+    },
+    "en": {
+      "title": "Prince Hotel, Yue Rong Zhuang, Cambodia | Agasound Project",
+      "metaDescription": "Prince Hotel, Yue Rong Zhuang, Cambodia: a hotel project using an Agasound sound system. See 5 real photos and get advice on a similar solution.",
+      "focusKeyword": "hotels sound system",
+      "canonicalPath": "/en/projects/hotels/prince-hotel-yue-rong-zhuang-cambodia",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/khach-san/khach-san-prince-campuchia/khach-san-prince-campuchia-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/khach-san/khach-san-prince-campuchia",
+    "en": "/en/projects/hotels/prince-hotel-yue-rong-zhuang-cambodia"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2083104353111986176.html"
+}

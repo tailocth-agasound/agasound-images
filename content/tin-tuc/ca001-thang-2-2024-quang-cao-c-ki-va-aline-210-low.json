@@ -1,0 +1,192 @@
+{
+  "slug": "ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low",
+  "enSlug": "ca001-february-2024-outline-c-ki-and-aline-210-low-advertisement",
+  "published": true,
+  "order": 30,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-02-01",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "CA001 tháng 2/2024: Quảng cáo dòng C-KI và Aline-210 & LOW",
+    "en": "CA001 February 2024: Outline C-KI and Aline-210 & LOW Advertisement"
+  },
+  "h1": {
+    "vi": "CA001 tháng 2/2024: Quảng cáo dòng C-KI và Aline-210 & LOW",
+    "en": "CA001 February 2024: Outline C-KI and Aline-210 & LOW Advertisement"
+  },
+  "summary": {
+    "vi": "Trang quảng cáo dòng loa C-KI của Outline và hệ thống line array Aline-210 & LOW của Agasound trên tạp chí CA001 số tháng 2/2024.",
+    "en": "Advertisement for Outline's C-KI series and Agasound's Aline-210 & LOW line array system in the February 2024 issue of CA001."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "Aline-210",
+      "Outline",
+      "CA001"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low-anh-dai-dien.webp",
+      "alt": "CA001 tháng 2/2024: Quảng cáo dòng C-KI và Aline-210 & LOW",
+      "width": 1200,
+      "height": 675,
+      "title": "CA001 2/2024: Quảng cáo loa C-KI và Aline-210 & LOW",
+      "caption": "CA001 tháng 2/2024: Quảng cáo dòng C-KI và Aline-210 & LOW (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low-anh-dai-dien.webp",
+      "alt": "CA001 February 2024: Outline C-KI and Aline-210 & LOW Advertisement",
+      "width": 1200,
+      "height": 675,
+      "title": "CA001 02/2024: C-KI and Aline-210 & LOW Advertisement",
+      "caption": "CA001 February 2024: Outline C-KI and Aline-210 & LOW Advertisement (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "cac-trang-quang-cao-thang-2-2024",
+        "text": "Các trang quảng cáo tháng 2/2024"
+      }
+    ],
+    "en": [
+      {
+        "id": "february-2024-advertisement-pages",
+        "text": "February 2024 Advertisement Pages"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Tạp chí CA001 số tháng 2/2024 đăng trang quảng cáo kết hợp hai nhóm sản phẩm: dòng C-KI của Outline và hệ thống Aline-210 & LOW của Agasound."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low-01.webp",
+        "alt": "CA001 tháng 2/2024: Quảng cáo dòng C-KI và Aline-210 & LOW - ảnh 1",
+        "width": 1280,
+        "height": 1831,
+        "title": "CA001 tháng 2/2024: Quảng cáo dòng C-KI và Aline-210 & LOW",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Các trang quảng cáo tháng 2/2024",
+        "id": "cac-trang-quang-cao-thang-2-2024"
+      },
+      {
+        "type": "p",
+        "text": "Các trang quảng cáo được đăng kèm dưới đây."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low-02.webp",
+        "alt": "Các trang quảng cáo tháng 2/2024 - ảnh 1",
+        "width": 1280,
+        "height": 1831,
+        "title": "Các trang quảng cáo tháng 2/2024",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "The February 2024 issue of CA001 carried a combined advertisement for two product groups: Outline's C-KI series and Agasound's Aline-210 & LOW system."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low-01.webp",
+        "alt": "CA001 February 2024: Outline C-KI and Aline-210 & LOW Advertisement - image 1",
+        "width": 1280,
+        "height": 1831,
+        "title": "CA001 February 2024: Outline C-KI and Aline-210 & LOW Advertisement",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "February 2024 Advertisement Pages",
+        "id": "february-2024-advertisement-pages"
+      },
+      {
+        "type": "p",
+        "text": "The advertisement pages are shown below."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low-02.webp",
+        "alt": "February 2024 Advertisement Pages - image 1",
+        "width": 1280,
+        "height": 1831,
+        "title": "February 2024 Advertisement Pages",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 2,
+  "wordCount": {
+    "vi": 43,
+    "en": 33
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "CA001 2/2024: Quảng cáo loa C-KI và Aline-210 & LOW",
+      "metaDescription": "Trang quảng cáo kết hợp dòng loa C-KI của Outline và hệ thống line array Aline-210 & LOW của Agasound trên tạp chí CA001 tháng 2/2024.",
+      "focusKeyword": "CA001 Aline-210 & LOW",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "CA001 tháng 2/2024: Quảng cáo dòng C-KI và Aline-210 & LOW",
+      "keywords": [
+        "CA001 Aline-210 & LOW",
+        "Agasound",
+        "Aline-210",
+        "Outline",
+        "CA001"
+      ]
+    },
+    "en": {
+      "title": "CA001 02/2024: C-KI and Aline-210 & LOW Advertisement",
+      "metaDescription": "Combined advertisement for the Outline C-KI speaker series and the Agasound Aline-210 & LOW line array system in the February 2024 issue of CA001.",
+      "focusKeyword": "ca001 02/2024",
+      "canonicalPath": "/en/news/publications/ca001-february-2024-outline-c-ki-and-aline-210-low-advertisement",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "CA001 February 2024: Outline C-KI and Aline-210 & LOW Advertisement",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/ca001-thang-2-2024-quang-cao-c-ki-va-aline-210-low",
+    "en": "/en/news/publications/ca001-february-2024-outline-c-ki-and-aline-210-low-advertisement"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/ca001-february-2024-product-advertisement-ckiseries-aline210-low.html"
+  }
+}

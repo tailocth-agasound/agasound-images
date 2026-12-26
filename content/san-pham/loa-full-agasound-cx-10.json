@@ -1,0 +1,365 @@
+{
+  "slug": "loa-full-agasound-cx-10",
+  "enSlug": "agasound-cx-10-full-range-speaker",
+  "published": true,
+  "order": 145,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "CX-10",
+  "name": {
+    "vi": "Loa full Agasound CX-10",
+    "en": "Agasound CX-10 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-10",
+    "en": "/en/products/speakers/full-range-speakers/agasound-cx-10-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-10",
+    "en": "/en/products/speakers/full-range-speakers/agasound-cx-10-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-10/loa-full-agasound-cx-10.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-10/loa-full-agasound-cx-10-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-10/loa-full-agasound-cx-10-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-10/loa-full-agasound-cx-10.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound CX-10 chính hãng",
+        "en": "Genuine Agasound CX-10 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-10",
+        "en": "Agasound CX-10 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-10/loa-full-agasound-cx-10-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 350W - Loa full Agasound CX-10",
+        "en": "Agasound CX-10 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-10 - tính năng nổi bật",
+        "en": "Agasound CX-10 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-10/loa-full-agasound-cx-10-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound CX-10",
+        "en": "Agasound CX-10 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-10 - thông số kỹ thuật",
+        "en": "Agasound CX-10 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "CX-10 là loa full đồng trục 10 inch, 2 đường tiếng. Thùng bất đối xứng, củ đồng trục đặt riêng với củ treble và củ trầm đều dùng cuộn dây 2,5 inch (65 mm), họng đối xứng trục 70°. Màu âm trong, trung cao rõ, trầm mượt và đầy. Phù hợp phòng tiệc, karaoke, quán bar, hội trường đa năng và monitor sân khấu nhỏ, vừa; có bản chống nước dùng ngoài trời theo yêu cầu.",
+    "en": "CX-10 is a 10-inch two-way coaxial full-range loudspeaker. It has an asymmetric cabinet and a custom coaxial driver whose HF and LF sections both use 2.5-inch (65 mm) voice coils, on a 70° axisymmetric horn. Tone is transparent with clear mid-highs and smooth, full lows. Suited to party rooms, karaoke, bars, multi-purpose halls and small-to-medium stage monitoring; an outdoor waterproof version is available."
+  },
+  "features": [
+    {
+      "vi": "Cuộn dây 2,5 inch cho cả treble và trầm, họng 70°",
+      "en": "2.5-inch voice coils on HF and LF, 70° horn"
+    },
+    {
+      "vi": "Củ đồng trục đặt riêng, âm phát ra từ một điểm",
+      "en": "Custom coaxial driver for point-source sound"
+    },
+    {
+      "vi": "Thùng thiết kế giảm méo màu tiếng",
+      "en": "Cabinet designed to minimize coloration"
+    },
+    {
+      "vi": "Hợp phòng tiệc",
+      "en": "For party rooms"
+    },
+    {
+      "vi": "Có bản chống nước dùng ngoài trời theo yêu cầu",
+      "en": "Outdoor waterproof version available on request"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full đồng trục 2 đường tiếng thụ động",
+        "en": "Coaxial passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 10″ (260 mm), cuộn dây 2,5″ (65 mm)",
+        "en": "LF: 1 × 10″ (260 mm), 2.5″ (65 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "50-20000 Hz",
+        "en": "50-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "70° ngang × 70° dọc (đối xứng trục)",
+        "en": "70° H × 70° V (axisymmetric)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "95 dB",
+        "en": "95 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "120 dB AES / 126 dB đỉnh",
+        "en": "120 dB AES / 126 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "350 W AES / 1400 W đỉnh",
+        "en": "350 W AES / 1400 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "500 W-900 W@8 Ω",
+        "en": "500 W-900 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1200 Hz",
+        "en": "1200 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "501 × 317 × 342 mm",
+        "en": "501 × 317 × 342 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "570 × 406 × 387 mm",
+        "en": "570 × 406 × 387 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "14 kg",
+        "en": "14 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "15,75 kg",
+        "en": "15.75 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót vải lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "15 điểm treo ren M8",
+        "en": "15*M8 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim φ35 mm",
+        "en": "φ35 mm alloy pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Party bar, LiveHouse, karaoke party, club, nhà hát, khán phòng, phòng họp, hội trường đa năng, loa monitor sân khấu lớn, vừa và nhỏ",
+        "en": "Party bars, LiveHouse, party KTV, clubs, theaters, auditoriums, conference rooms, multi-function halls, stage monitoring"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound CX-10 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound CX-10 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 350W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound cx-10",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-cx-10",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20CX-10/loa-full-agasound-cx-10.webp"
+    },
+    "en": {
+      "title": "Agasound CX-10 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound CX-10 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 350W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound cx-10 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-cx-10-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20CX-10/loa-full-agasound-cx-10.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "CX-10 là loa full đồng trục 10 inch, 2 đường tiếng. Thùng bất đối xứng, củ đồng trục đặt riêng với củ treble và củ trầm đều dùng cuộn dây 2,5 inch (65...",
+        "en": "CX-10 is a 10-inch two-way coaxial full-range loudspeaker. It has an asymmetric cabinet and a custom coaxial driver whose HF and LF sections both use..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "CX-10",
+  "contentSource": "https://en.agasound.com/products-detail/cx-10.html",
+  "source": "loa-full.json",
+  "catalogPage": "P46",
+  "highlight": {
+    "vi": "Công suất định mức 350W",
+    "en": "Rated power 350W"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "worldshow-thang-9-2024-quang-cao-san-pham-gto",
+  "enSlug": "worldshow-september-2024-outline-gto-advertisement",
+  "published": true,
+  "order": 11,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-09-11",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Worldshow tháng 9/2024: Quảng cáo hệ thống loa GTO",
+    "en": "Worldshow September 2024: Outline GTO Advertisement"
+  },
+  "h1": {
+    "vi": "Worldshow tháng 9/2024: Quảng cáo hệ thống loa GTO",
+    "en": "Worldshow September 2024: Outline GTO Advertisement"
+  },
+  "summary": {
+    "vi": "Trang quảng cáo hệ thống loa line array GTO của Outline trên tạp chí Worldshow số tháng 9/2024.",
+    "en": "Advertisement for the Outline GTO line array system in the September 2024 issue of Worldshow."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "GTO",
+      "Worldshow",
+      "ấn phẩm"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto/worldshow-thang-9-2024-quang-cao-san-pham-gto-anh-dai-dien.webp",
+      "alt": "Worldshow tháng 9/2024: Quảng cáo hệ thống loa GTO",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 9/2024: Quảng cáo loa line array Outline GTO",
+      "caption": "Worldshow tháng 9/2024: Quảng cáo hệ thống loa GTO (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto/worldshow-thang-9-2024-quang-cao-san-pham-gto-anh-dai-dien.webp",
+      "alt": "Worldshow September 2024: Outline GTO Advertisement",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 09/2024: Outline GTO Line Array Advertisement",
+      "caption": "Worldshow September 2024: Outline GTO Advertisement (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "trang-quang-cao-gto-tren-worldshow",
+        "text": "Trang quảng cáo GTO trên Worldshow"
+      }
+    ],
+    "en": [
+      {
+        "id": "the-gto-advertisement-in-worldshow",
+        "text": "The GTO Advertisement in Worldshow"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "GTO là dòng loa line array chủ lực của Outline (Ý), được sử dụng cho các tour diễn và lễ hội âm nhạc quy mô lớn trên thế giới."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto/worldshow-thang-9-2024-quang-cao-san-pham-gto-01.webp",
+        "alt": "Worldshow tháng 9/2024: Quảng cáo hệ thống loa GTO - ảnh 1",
+        "width": 1280,
+        "height": 1798,
+        "title": "Worldshow tháng 9/2024: Quảng cáo hệ thống loa GTO",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trang quảng cáo GTO trên Worldshow",
+        "id": "trang-quang-cao-gto-tren-worldshow"
+      },
+      {
+        "type": "p",
+        "text": "Trang quảng cáo GTO đăng trên Worldshow số tháng 9/2024 được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "GTO is the flagship line array series of Outline (Italy), used on major tours and music festivals around the world."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto/worldshow-thang-9-2024-quang-cao-san-pham-gto-01.webp",
+        "alt": "Worldshow September 2024: Outline GTO Advertisement - image 1",
+        "width": 1280,
+        "height": 1798,
+        "title": "Worldshow September 2024: Outline GTO Advertisement",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "The GTO Advertisement in Worldshow",
+        "id": "the-gto-advertisement-in-worldshow"
+      },
+      {
+        "type": "p",
+        "text": "The GTO advertisement published in the September 2024 issue of Worldshow is shown below."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 50,
+    "en": 39
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Worldshow 9/2024: Quảng cáo loa line array Outline GTO",
+      "metaDescription": "Trang quảng cáo hệ thống loa line array GTO của Outline (Ý) trên tạp chí Worldshow tháng 9/2024, dòng loa cho tour diễn và lễ hội lớn.",
+      "focusKeyword": "loa line array Outline GTO",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto/worldshow-thang-9-2024-quang-cao-san-pham-gto-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow tháng 9/2024: Quảng cáo hệ thống loa GTO",
+      "keywords": [
+        "loa line array Outline GTO",
+        "Outline",
+        "GTO",
+        "Worldshow",
+        "ấn phẩm"
+      ]
+    },
+    "en": {
+      "title": "Worldshow 09/2024: Outline GTO Line Array Advertisement",
+      "metaDescription": "Advertisement page for the Outline (Italy) GTO line array system in Worldshow September 2024, the flagship series for major tours and music festivals.",
+      "focusKeyword": "worldshow 09/2024",
+      "canonicalPath": "/en/news/publications/worldshow-september-2024-outline-gto-advertisement",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto/worldshow-thang-9-2024-quang-cao-san-pham-gto-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow September 2024: Outline GTO Advertisement",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-quang-cao-san-pham-gto",
+    "en": "/en/news/publications/worldshow-september-2024-outline-gto-advertisement"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/worldshow-september-2024-product-advertisement-gto.html"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "slug": "bo-quan-ly-nguon-agasound-psc-8000",
+  "enSlug": "agasound-psc-8000-power-sequencer",
+  "published": true,
+  "order": 86,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "quan-ly-nguon",
+  "enSeries": "power-management",
+  "seriesName": {
+    "vi": "Quản lý nguồn",
+    "en": "Power Management"
+  },
+  "model": "PSC-8000",
+  "name": {
+    "vi": "Bộ quản lý nguồn Agasound PSC-8000",
+    "en": "Agasound PSC-8000 Power Sequencer"
+  },
+  "type": {
+    "en": "Power Sequencer"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-8000",
+    "en": "/en/products/signal-processing/power-management/agasound-psc-8000-power-sequencer"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-8000",
+    "en": "/en/products/signal-processing/power-management/agasound-psc-8000-power-sequencer"
+  },
+  "productSeries": {
+    "slug": "psc-series",
+    "name": "PSC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8000/bo-quan-ly-nguon-agasound-psc-8000.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8000/bo-quan-ly-nguon-agasound-psc-8000-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8000/bo-quan-ly-nguon-agasound-psc-8000-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8000/bo-quan-ly-nguon-agasound-psc-8000.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8000 chính hãng",
+        "en": "Genuine Agasound PSC-8000 Power Sequencer"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8000",
+        "en": "Agasound PSC-8000 Power Sequencer"
+      }
+    },
+    "feature": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8000/bo-quan-ly-nguon-agasound-psc-8000-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8000 - tính năng nổi bật",
+        "en": "Agasound PSC-8000 Power Sequencer - key features"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8000 - tính năng nổi bật",
+        "en": "Agasound PSC-8000 Power Sequencer - key features"
+      }
+    },
+    "spec": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8000/bo-quan-ly-nguon-agasound-psc-8000-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8000 - thông số kỹ thuật",
+        "en": "Agasound PSC-8000 Power Sequencer - specifications"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-8000 - thông số kỹ thuật",
+        "en": "Agasound PSC-8000 Power Sequencer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power sequencer for sound systems that need safe, sequenced power-up."
+  },
+  "video": [],
+  "overview": {
+    "vi": "PSC-8000 là bộ quản lý nguồn (bật tắt theo trình tự) điều khiển bằng vi xử lý, có 8 kênh ra bật tắt lần lượt cách nhau 1 giây để bảo vệ thiết bị khi khởi động và tắt hệ thống. Máy có ngõ điều khiển bằng mức điện áp ngoài, cổng RS-232 chuẩn và giao thức mở, dễ kết nối với bộ điều khiển trung tâm hoặc máy tính. Có thể bật tắt bằng tay hoặc tự động, điều khiển tập trung từ xa, và có thể làm bộ điều khiển trung tâm cho các bộ cùng loại khi đấu liên hoàn. Phù hợp hội trường, phòng họp, karaoke kinh doanh, sân khấu và hệ thống âm thanh lắp cố định.",
+    "en": "PSC-8000 is a microcontroller-based power sequencer with eight outputs that switch on and off in order at one-second intervals, protecting equipment at system start-up and shutdown. It offers external voltage-level control, a standard RS-232 port and an open protocol for easy integration with central controllers or PCs. Power can be switched manually or automatically, controlled remotely, and the unit can act as master controller for daisy-chained sequencers of the same type. Suited to halls, meeting rooms, commercial karaoke, stages and fixed AV systems."
+  },
+  "features": [
+    {
+      "vi": "8 kênh bật tắt lần lượt cách 1 giây",
+      "en": "8 channels sequenced at 1-second intervals"
+    },
+    {
+      "vi": "Cổng RS-232, điều khiển trung tâm",
+      "en": "RS-232 port for central control"
+    },
+    {
+      "vi": "Điều khiển bằng mức điện áp ngoài 5-12V",
+      "en": "External 5-12V level control"
+    },
+    {
+      "vi": "Đấu liên hoàn nhiều máy",
+      "en": "Multi-unit daisy-chain control"
+    },
+    {
+      "vi": "Hợp hội trường, phòng họp, karaoke",
+      "en": "For halls, meeting rooms and karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ quản lý nguồn theo trình tự",
+        "en": "Power sequencer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn vào",
+        "en": "Power input"
+      },
+      "value": {
+        "vi": "AC 220 V, 50 Hz",
+        "en": "AC 220 V, 50 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ ra",
+        "en": "Outputs"
+      },
+      "value": {
+        "vi": "8 kênh + 1 ổ nguồn trực tiếp; ổ cắm đa năng",
+        "en": "8 channels + 1 direct socket; universal sockets"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tải tối đa mỗi kênh",
+        "en": "Max load per channel"
+      },
+      "value": {
+        "vi": "2200 W (ổ 10 A)",
+        "en": "2200 W (10 A socket)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tổng tải tối đa",
+        "en": "Max total load"
+      },
+      "value": {
+        "vi": "8000 W",
+        "en": "8000 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Khoảng trễ giữa các kênh",
+        "en": "Channel interval"
+      },
+      "value": {
+        "vi": "1 giây",
+        "en": "1 second"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển ngoài",
+        "en": "External control"
+      },
+      "value": {
+        "vi": "REM IN mức 5-12 V DC; ngõ ra trạng thái",
+        "en": "REM IN 5-12 V DC; status output"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng nối tiếp",
+        "en": "Serial control"
+      },
+      "value": {
+        "vi": "RS-232, DB9, 9600 bps",
+        "en": "RS-232, DB9, 9600 bps"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đấu liên hoàn",
+        "en": "Daisy-chain"
+      },
+      "value": {
+        "vi": "Có",
+        "en": "Supported"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (R × S × C)",
+        "en": "Dimensions (W × D × H)"
+      },
+      "value": {
+        "vi": "483 × 250 × 50 mm",
+        "en": "483 × 250 × 50 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "3,8 kg",
+        "en": "3.8 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ quản lý nguồn Agasound PSC-8000 chính hãng | Agasound",
+      "metaDescription": "Bộ quản lý nguồn Agasound PSC-8000 chính hãng, dùng cho hệ thống âm thanh cần bật tắt thiết bị tuần tự, an toàn. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "quản lý nguồn agasound psc-8000",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-8000",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8000/bo-quan-ly-nguon-agasound-psc-8000.webp"
+    },
+    "en": {
+      "title": "Agasound PSC-8000 Power Sequencer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound PSC-8000 Power Sequencer for sound systems that need safe, sequenced power-up. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound psc-8000 power sequencer",
+      "canonicalPath": "/en/products/signal-processing/power-management/agasound-psc-8000-power-sequencer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-8000/bo-quan-ly-nguon-agasound-psc-8000.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "PSC-8000 là bộ quản lý nguồn (bật tắt theo trình tự) điều khiển bằng vi xử lý, có 8 kênh ra bật tắt lần lượt cách nhau 1 giây để bảo vệ thiết bị khi khởi...",
+        "en": "PSC-8000 is a microcontroller-based power sequencer with eight outputs that switch on and off in order at one-second intervals, protecting equipment at..."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "PSC-8000",
+  "contentSource": "https://en.agasound.com/products-detail/psc-8000.html",
+  "source": "lenh-11"
+}

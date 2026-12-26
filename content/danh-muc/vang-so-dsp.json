@@ -1,0 +1,26 @@
+{
+  "key": "vang-so-dsp",
+  "published": true,
+  "order": 11,
+  "parent": "xu-ly-tin-hieu",
+  "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu/vang-so-dsp",
+    "seo": {
+      "title": "Vang số, bộ xử lý DSP Agasound chính hãng | Agasound",
+      "metaDescription": "Vang số và bộ xử lý DSP Agasound cho karaoke gia đình, kinh doanh và sân khấu: chỉnh echo, reverb, EQ, chống hú, điều khiển qua phần mềm. Nhận tư vấn.",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/vang-so-dsp"
+    },
+    "h1": "Vang số, bộ xử lý DSP Agasound",
+    "intro": "Vang số và DSP quyết định tiếng hát hay hay dở: chỉnh echo, reverb, EQ, chia tần và chống hú. Agasound có vang số cho karaoke gia đình, phòng hát kinh doanh và bộ DSP cho sân khấu, điều khiển qua phần mềm."
+  },
+  "en": {
+    "path": "/en/products/signal-processing/signal-processors",
+    "seo": {
+      "title": "Agasound Digital Processors and DSP for Karaoke, Stage",
+      "metaDescription": "Agasound digital karaoke processors and DSP: echo, reverb, EQ, crossover and feedback control with software control for home, commercial karaoke and stages.",
+      "canonicalPath": "/en/products/signal-processing/signal-processors"
+    },
+    "h1": "Agasound Digital Processors and DSP",
+    "intro": "Digital processors and DSP shape how vocals sound, handling echo, reverb, EQ, crossover and feedback. Agasound offers processors for home and commercial karaoke and DSP units for stages, all with software control."
+  }
+}

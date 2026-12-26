@@ -1,0 +1,35 @@
+{
+  "slug": "lap-dat-can-chinh",
+  "enSlug": "installation-tuning",
+  "published": true,
+  "order": 4,
+  "step": 4,
+  "number": "04",
+  "title": {
+    "vi": "Lắp đặt & cân chỉnh",
+    "en": "Installation & Tuning"
+  },
+  "description": {
+    "vi": "Thi công chuẩn an toàn cơ khí, đấu nối gọn gàng và cân chỉnh trực tiếp tại không gian công trình.",
+    "en": "Mechanically safe installation, tidy wiring and on-site tuning in the actual space."
+  },
+  "image": {
+    "src": "quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-800w.webp",
+    "srcset": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-480w.webp 480w, https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/quy-trinh/quy-trinh-trien-khai-am-thanh-buoc-4-lap-dat-can-chinh-800w.webp 800w",
+    "sizes": "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw",
+    "width": 800,
+    "height": 600,
+    "alt": {
+      "vi": "Hệ thống loa line array được treo lắp an toàn trên khung giàn và cân chỉnh tại công trình",
+      "en": "Line array speakers safely flown on a truss and tuned on site"
+    },
+    "title": {
+      "vi": "Bước 4: Lắp đặt & cân chỉnh - Quy trình triển khai hệ thống âm thanh Agasound",
+      "en": "Step 4: Installation & Tuning - Agasound sound system delivery process"
+    },
+    "fileSizeKB": {
+      "480w": 41,
+      "800w": 91
+    }
+  }
+}

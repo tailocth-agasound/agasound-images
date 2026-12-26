@@ -1,0 +1,279 @@
+{
+  "slug": "vang-so-karaoke-agasound-dp-3000",
+  "enSlug": "agasound-dp-3000-digital-karaoke-processor",
+  "published": true,
+  "order": 82,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "vang-so-dsp",
+  "enSeries": "signal-processors",
+  "seriesName": {
+    "vi": "Xử lý tín hiệu, vang số",
+    "en": "Karaoke Processors & DSP"
+  },
+  "model": "DP-3000",
+  "name": {
+    "vi": "Vang số karaoke Agasound DP-3000",
+    "en": "Agasound DP-3000 Digital Karaoke Processor"
+  },
+  "type": {
+    "en": "Digital Karaoke Processor"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/vang-so-karaoke-agasound-dp-3000",
+    "en": "/en/products/signal-processing/signal-processors/agasound-dp-3000-digital-karaoke-processor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/vang-so-karaoke-agasound-dp-3000",
+    "en": "/en/products/signal-processing/signal-processors/agasound-dp-3000-digital-karaoke-processor"
+  },
+  "productSeries": {
+    "slug": "dp-series",
+    "name": "DP Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DP-3000/vang-so-karaoke-agasound-dp-3000.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DP-3000/vang-so-karaoke-agasound-dp-3000-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DP-3000/vang-so-karaoke-agasound-dp-3000-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DP-3000/vang-so-karaoke-agasound-dp-3000.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Vang số karaoke Agasound DP-3000 chính hãng",
+        "en": "Genuine Agasound DP-3000 Digital Karaoke Processor"
+      },
+      "title": {
+        "vi": "Vang số karaoke Agasound DP-3000",
+        "en": "Agasound DP-3000 Digital Karaoke Processor"
+      }
+    },
+    "feature": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DP-3000/vang-so-karaoke-agasound-dp-3000-tinh-nang.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Vang số karaoke Agasound DP-3000 - tính năng nổi bật",
+        "en": "Agasound DP-3000 Digital Karaoke Processor - key features"
+      },
+      "title": {
+        "vi": "Vang số karaoke Agasound DP-3000 - tính năng nổi bật",
+        "en": "Agasound DP-3000 Digital Karaoke Processor - key features"
+      }
+    },
+    "spec": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DP-3000/vang-so-karaoke-agasound-dp-3000-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Vang số karaoke Agasound DP-3000 - thông số kỹ thuật",
+        "en": "Agasound DP-3000 Digital Karaoke Processor - specifications"
+      },
+      "title": {
+        "vi": "Vang số karaoke Agasound DP-3000 - thông số kỹ thuật",
+        "en": "Agasound DP-3000 Digital Karaoke Processor - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound digital karaoke processor for karaoke, halls and loudspeaker system tuning."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DP-3000 là vang số karaoke kiêm chức năng xử lý loa, từng phần chỉnh được độc lập. Máy dùng bus dữ liệu 24-bit và DSP 32-bit. Kênh nhạc có EQ tham số 7 băng, kênh micro 15 băng, kênh ra chính 5 băng, các kênh center, sau và sub mỗi kênh 3 băng. Micro có chống hú 3 mức, bật tắt được. Các kênh ra micro, chính, center, sub và sau đều có giới hạn và delay. Máy lưu được 16 chế độ, có chế độ quản trị và chế độ người dùng (chỉnh ở chế độ người dùng không lưu lại), chỉnh trên menu máy hoặc qua phần mềm máy tính. Phù hợp phòng karaoke kinh doanh và karaoke gia đình.",
+    "en": "DP-3000 is a karaoke effects processor with loudspeaker processing, each section adjustable independently. It uses a 24-bit data bus and 32-bit DSP. The music input has 7-band PEQ, the mic input 15-band PEQ, the main output 5-band PEQ, and the center, rear and subwoofer outputs 3-band PEQ each. Microphones get three levels of switchable feedback suppression. The mic, main, center, sub and rear outputs all have limiting and delay. It stores 16 presets and offers administrator and user modes (user-mode changes are not saved), with control from the front-panel menu or PC software. Suited to commercial and home karaoke."
+  },
+  "features": [
+    {
+      "vi": "DSP 32-bit, EQ micro 15 băng, nhạc 7 băng",
+      "en": "32-bit DSP, 15-band mic EQ, 7-band music EQ"
+    },
+    {
+      "vi": "Chống hú 3 mức",
+      "en": "Three-level feedback suppression"
+    },
+    {
+      "vi": "Kênh ra chính, center, sau, sub có giới hạn và delay",
+      "en": "Main, center, rear and sub outputs with limiter and delay"
+    },
+    {
+      "vi": "Lưu 16 chế độ, khóa chế độ quản trị",
+      "en": "16 presets with administrator lock"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh và gia đình",
+      "en": "For commercial and home karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Vang số karaoke kiêm xử lý loa",
+        "en": "Karaoke effects processor with speaker processing"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý số",
+        "en": "Digital processing"
+      },
+      "value": {
+        "vi": "Bus dữ liệu 24-bit, DSP 32-bit",
+        "en": "24-bit data bus, 32-bit DSP"
+      }
+    },
+    {
+      "label": {
+        "vi": "EQ tham số",
+        "en": "Parametric EQ"
+      },
+      "value": {
+        "vi": "Nhạc 7 băng; micro 15 băng; ra chính 5 băng; center, sau, sub 3 băng",
+        "en": "Music 7 bands; mic 15 bands; main out 5 bands; center, rear, sub 3 bands"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chống hú",
+        "en": "Feedback suppression"
+      },
+      "value": {
+        "vi": "3 mức, bật/tắt",
+        "en": "3 levels, on/off"
+      }
+    },
+    {
+      "label": {
+        "vi": "Preset",
+        "en": "Presets"
+      },
+      "value": {
+        "vi": "16 chế độ",
+        "en": "16 presets"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức vào/ra tối đa",
+        "en": "Max input/output level"
+      },
+      "value": {
+        "vi": "4 V (RMS)",
+        "en": "4 V (RMS)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ lợi kênh nhạc",
+        "en": "Music channel gain"
+      },
+      "value": {
+        "vi": "Tối đa 12 dB",
+        "en": "Max 12 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy micro",
+        "en": "Mic sensitivity"
+      },
+      "value": {
+        "vi": "64 mV (ra 4 V)",
+        "en": "64 mV (out 4 V)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải động",
+        "en": "Dynamic range"
+      },
+      "value": {
+        "vi": "110 dB",
+        "en": "110 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "LCD 20 × 2 ký tự",
+        "en": "20 × 2 character LCD"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "AC 95-250 V, 10 W",
+        "en": "AC 95-250 V, 10 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "47,5 × 483 × 218,5 mm",
+        "en": "47.5 × 483 × 218.5 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "3,3 kg",
+        "en": "3.3 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Vang số karaoke Agasound DP-3000 chính hãng | Agasound",
+      "metaDescription": "Vang số karaoke Agasound DP-3000 chính hãng, dùng cho karaoke, hội trường, cân chỉnh và quản lý hệ thống loa. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "xử lý tín hiệu agasound dp-3000",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/vang-so-karaoke-agasound-dp-3000",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DP-3000/vang-so-karaoke-agasound-dp-3000.webp"
+    },
+    "en": {
+      "title": "Agasound DP-3000 Digital Karaoke Processor | Agasound",
+      "metaDescription": "Genuine Agasound DP-3000 Digital Karaoke Processor for karaoke, halls and loudspeaker system tuning. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound dp-3000 digital karaoke processor",
+      "canonicalPath": "/en/products/signal-processing/signal-processors/agasound-dp-3000-digital-karaoke-processor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DP-3000/vang-so-karaoke-agasound-dp-3000.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DP-3000 là vang số karaoke kiêm chức năng xử lý loa, từng phần chỉnh được độc lập. Máy dùng bus dữ liệu 24-bit và DSP 32-bit.",
+        "en": "DP-3000 is a karaoke effects processor with loudspeaker processing, each section adjustable independently. It uses a 24-bit data bus and 32-bit DSP."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DP-3000",
+  "contentSource": "https://en.agasound.com/products-detail/dp-3000.html",
+  "source": "lenh-11"
+}

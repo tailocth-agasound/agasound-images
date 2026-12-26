@@ -1,0 +1,288 @@
+{
+  "slug": "bo-xu-ly-ma-tran-agasound-dp-1616sc",
+  "enSlug": "agasound-dp-1616sc-matrix-audio-processor",
+  "published": true,
+  "order": 91,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "xu-ly-ma-tran",
+  "enSeries": "matrix-processors",
+  "seriesName": {
+    "vi": "Bộ xử lý ma trận",
+    "en": "Matrix Audio Processors"
+  },
+  "model": "DP-1616SC",
+  "name": {
+    "vi": "Bộ xử lý ma trận Agasound DP-1616SC",
+    "en": "Agasound DP-1616SC Matrix Audio Processor"
+  },
+  "type": {
+    "en": "Matrix Audio Processor"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-ma-tran-agasound-dp-1616sc",
+    "en": "/en/products/signal-processing/matrix-processors/agasound-dp-1616sc-matrix-audio-processor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-ma-tran-agasound-dp-1616sc",
+    "en": "/en/products/signal-processing/matrix-processors/agasound-dp-1616sc-matrix-audio-processor"
+  },
+  "productSeries": {
+    "slug": "dp-matrix-series",
+    "name": "DP Matrix Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-1616SC/bo-xu-ly-ma-tran-agasound-dp-1616sc.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-1616SC/bo-xu-ly-ma-tran-agasound-dp-1616sc-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-1616SC/bo-xu-ly-ma-tran-agasound-dp-1616sc-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-1616SC/bo-xu-ly-ma-tran-agasound-dp-1616sc.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ xử lý ma trận Agasound DP-1616SC chính hãng",
+        "en": "Genuine Agasound DP-1616SC Matrix Audio Processor"
+      },
+      "title": {
+        "vi": "Bộ xử lý ma trận Agasound DP-1616SC",
+        "en": "Agasound DP-1616SC Matrix Audio Processor"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound matrix audio processor for auditoriums, meeting rooms and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DP-1616SC là bộ xử lý ma trận âm thanh hội nghị 16 vào 16 ra, mỗi ngõ vào chuyển tự do giữa micro và line. Máy có khử tiếng vọng (AEC) và khử ồn (ANC), rất hợp cho phòng họp trực tuyến và ghi hình, truyền trực tiếp. Mỗi ngõ vào micro có 9 nấc độ nhạy, công tắc phantom 48V và chống hú 2 cấp. Máy có trộn tự động (Automix) và trộn ma trận; EQ tham số 16 băng ở ngõ vào và 10 băng ở ngõ ra. Chức năng bám camera hỗ trợ hầu hết giao thức camera phổ biến. Kết nối USB không cần driver, điều khiển trung tâm RS-232, điều khiển qua ứng dụng TCON trên điện thoại hoặc màn hình cảm ứng.",
+    "en": "DP-1616SC is a 16-in/16-out conference audio matrix processor, with each input freely switchable between mic and line. Acoustic echo cancellation (AEC) and noise cancellation (ANC) make it ideal for online meetings, recording and live streaming. Each mic input has 9 sensitivity steps, a 48V phantom switch and two-stage feedback suppression. It provides Automix and matrix mixing, with 16-band PEQ on inputs and 10-band PEQ on outputs. Camera tracking supports most common camera protocols. Driver-free USB, RS-232 central control, the TCON mobile app and touchscreen remote control are supported."
+  },
+  "features": [
+    {
+      "vi": "16 vào 16 ra, chuyển micro/line tự do",
+      "en": "16-in/16-out, mic/line switchable"
+    },
+    {
+      "vi": "Khử tiếng vọng AEC và khử ồn ANC",
+      "en": "AEC echo and ANC noise cancellation"
+    },
+    {
+      "vi": "Trộn tự động Automix, bám camera",
+      "en": "Automix and camera tracking"
+    },
+    {
+      "vi": "Điều khiển qua USB, RS-232, ứng dụng TCON",
+      "en": "USB, RS-232 and TCON app control"
+    },
+    {
+      "vi": "Hợp phòng họp trực tuyến, hội trường",
+      "en": "For online meeting rooms and halls"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ xử lý ma trận hội nghị",
+        "en": "Conference matrix processor"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kênh vào/ra",
+        "en": "Inputs/outputs"
+      },
+      "value": {
+        "vi": "16 vào cân bằng mức micro/line, 16 ra cân bằng mức line; cổng Phoenix 3,81 mm",
+        "en": "16 balanced mic/line inputs, 16 balanced line outputs; 3.81 mm Phoenix connectors"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý số",
+        "en": "DSP"
+      },
+      "value": {
+        "vi": "DSP 32-bit dấu phẩy tĩnh/động 300 MHz, AD/DA 24-bit, trễ < 1 ms",
+        "en": "32-bit fixed/floating-point DSP 300 MHz, 24-bit conversion, < 1 ms latency"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phantom",
+        "en": "Phantom power"
+      },
+      "value": {
+        "vi": "+48 V DC, 6,5 mA, bật riêng từng kênh",
+        "en": "+48 V DC, 6.5 mA, per channel"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức vào tối đa",
+        "en": "Max input level"
+      },
+      "value": {
+        "vi": "12 dBu (line), -7 dBu (micro)",
+        "en": "12 dBu (line), -7 dBu (mic)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào/ra",
+        "en": "Input/output impedance"
+      },
+      "value": {
+        "vi": "11,5 kΩ / 150 Ω",
+        "en": "11.5 kΩ / 150 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20 Hz-20 kHz (±0,5 dB line; ±1,5 dB micro)",
+        "en": "20 Hz-20 kHz (±0.5 dB line; ±1.5 dB mic)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu",
+        "en": "SNR"
+      },
+      "value": {
+        "vi": "105 dB (line), 95 dB (micro)",
+        "en": "105 dB (line), 95 dB (mic)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kết nối",
+        "en": "Connectivity"
+      },
+      "value": {
+        "vi": "USB Micro-B không cần driver, RS-232, RJ-45 TCP/IP",
+        "en": "Driver-free Micro-B USB, RS-232, RJ-45 TCP/IP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "AC 100-240 V, 50/60 Hz",
+        "en": "AC 100-240 V, 50/60 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước",
+        "en": "Dimensions"
+      },
+      "value": {
+        "vi": "44 × 483 × 210 mm",
+        "en": "44 × 483 × 210 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "2,8 kg",
+        "en": "2.8 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ xử lý ma trận Agasound DP-1616SC chính hãng | Agasound",
+      "metaDescription": "Bộ xử lý ma trận Agasound DP-1616SC chính hãng, phù hợp hội trường, phòng họp, hội nghị. Xem ảnh, thông số kỹ thuật và nhận báo giá.",
+      "focusKeyword": "bộ xử lý ma trận agasound dp-1616sc",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-xu-ly-ma-tran-agasound-dp-1616sc",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-1616SC/bo-xu-ly-ma-tran-agasound-dp-1616sc.webp"
+    },
+    "en": {
+      "title": "Agasound DP-1616SC Matrix Audio Processor | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound DP-1616SC Matrix Audio Processor for auditoriums, meeting rooms and conferences. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound dp-1616sc matrix audio processor",
+      "canonicalPath": "/en/products/signal-processing/matrix-processors/agasound-dp-1616sc-matrix-audio-processor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20x%E1%BB%AD%20l%C3%BD%20ma%20tr%E1%BA%ADn%20Agasound%20DP-1616SC/bo-xu-ly-ma-tran-agasound-dp-1616sc.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DP-1616SC là bộ xử lý ma trận âm thanh hội nghị 16 vào 16 ra, mỗi ngõ vào chuyển tự do giữa micro và line. Máy có khử tiếng vọng (AEC) và khử ồn (ANC)...",
+        "en": "DP-1616SC is a 16-in/16-out conference audio matrix processor, with each input freely switchable between mic and line."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DP-1616SC",
+  "contentSource": "https://en.agasound.com/products-detail/dp-1616sc.html",
+  "source": "https://en.agasound.com/products-detail/dp-1616sc.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "16 kênh vào và 16 kênh ra analog, khử vọng AEC và giảm nhiễu ANC cho hội nghị trực tuyến",
+      "Bộ xử lý âm thanh ma trận cho hội trường, phòng họp, hội nghị trực tuyến",
+      "Chống hú, khử vọng (AEC), giảm nhiễu, trộn tự động",
+      "Điều khiển qua phần mềm, RS232, mạng"
+    ],
+    "en": [
+      "16 analog inputs and 16 outputs, AEC echo cancellation and ANC noise reduction",
+      "Matrix audio processor for halls, meeting rooms and video conferencing",
+      "Feedback suppression, echo cancellation (AEC), noise reduction and automixing",
+      "Control via software, RS232 and network"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20Hz-20KHz (+ - 0,5dB)"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "105dB (@ 12dbu, 1kHz, a-wt)"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "2,8kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Frequency response",
+        "value": "20Hz-20KHz (+ - 0.5dB)"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "105dB (@ 12dbu, 1kHz, a-wt)"
+      },
+      {
+        "label": "Net weight",
+        "value": "2.8kg"
+      }
+    ]
+  }
+}

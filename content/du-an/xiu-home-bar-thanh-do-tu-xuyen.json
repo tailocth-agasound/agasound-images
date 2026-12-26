@@ -1,0 +1,163 @@
+{
+  "slug": "xiu-home-bar-thanh-do-tu-xuyen",
+  "enSlug": "xiu-home-bar-chengdu-sichuan",
+  "published": true,
+  "order": 180,
+  "category": "bar",
+  "enCategory": "bars",
+  "enCategoryName": "Bar & Club",
+  "date": "2014-11-28",
+  "title": {
+    "vi": "XIU HOME Bar, Thành Đô, Tứ Xuyên",
+    "en": "XIU HOME Bar, Chengdu, Sichuan"
+  },
+  "h1": {
+    "vi": "XIU HOME Bar, Thành Đô, Tứ Xuyên",
+    "en": "XIU HOME Bar, Chengdu, Sichuan"
+  },
+  "location": {
+    "vi": "Tứ Xuyên, Trung Quốc",
+    "en": "Sichuan, China"
+  },
+  "summary": {
+    "vi": "Một trong những địa điểm giải trí được ưa chuộng tại khu vực. Agasound thiết kế và cân chỉnh hệ thống âm thanh theo kết cấu, công năng của địa điểm, mang lại hiệu quả rất tốt cho khách hàng.",
+    "en": "One of the most popular entertainment venues in the area. Agasound designed and tuned the sound system to suit the venue's structure and function, delivering excellent results for the client."
+  },
+  "summaryAuto": false,
+  "images": [
+    "du-an/bar/xiu-home-bar-thanh-do-tu-xuyen/xiu-home-bar-thanh-do-tu-xuyen-01.webp",
+    "du-an/bar/xiu-home-bar-thanh-do-tu-xuyen/xiu-home-bar-thanh-do-tu-xuyen-02.webp",
+    "du-an/bar/xiu-home-bar-thanh-do-tu-xuyen/xiu-home-bar-thanh-do-tu-xuyen-03.webp",
+    "du-an/bar/xiu-home-bar-thanh-do-tu-xuyen/xiu-home-bar-thanh-do-tu-xuyen-04.webp",
+    "du-an/bar/xiu-home-bar-thanh-do-tu-xuyen/xiu-home-bar-thanh-do-tu-xuyen-05.webp"
+  ],
+  "sizes": [
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ],
+    [
+      500,
+      281
+    ]
+  ],
+  "coverAlt": {
+    "vi": "XIU HOME Bar, Thành Đô, Tứ Xuyên - dự án âm thanh Agasound",
+    "en": "XIU HOME Bar, Chengdu, Sichuan - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "XIU HOME Bar, Thành Đô, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 1",
+      "XIU HOME Bar, Thành Đô, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 2",
+      "XIU HOME Bar, Thành Đô, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 3",
+      "XIU HOME Bar, Thành Đô, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 4",
+      "XIU HOME Bar, Thành Đô, Tứ Xuyên - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "XIU HOME Bar, Chengdu, Sichuan - Agasound sound system, photo 1",
+      "XIU HOME Bar, Chengdu, Sichuan - Agasound sound system, photo 2",
+      "XIU HOME Bar, Chengdu, Sichuan - Agasound sound system, photo 3",
+      "XIU HOME Bar, Chengdu, Sichuan - Agasound sound system, photo 4",
+      "XIU HOME Bar, Chengdu, Sichuan - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Một trong những địa điểm giải trí được ưa chuộng tại khu vực. Agasound thiết kế và cân chỉnh hệ thống âm thanh theo kết cấu, công năng của địa điểm, mang lại hiệu quả rất tốt cho khách hàng."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình bar, club",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-bar-club"
+      },
+      {
+        "type": "p",
+        "text": "Bar và club cần áp suất âm lớn, tiếng trầm sâu và lực, vùng phủ đều trên sàn nhảy, đồng thời hạn chế âm thanh lọt ra ngoài. Hệ thống thường kết hợp loa line array hoặc loa full công suất lớn, loa siêu trầm, bộ xử lý tín hiệu và cục đẩy có dự phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình bar, club? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "One of the most popular entertainment venues in the area. Agasound designed and tuned the sound system to suit the venue's structure and function, delivering excellent results for the client."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Bars and clubs",
+        "id": "audio-requirements-for-bars-and-clubs"
+      },
+      {
+        "type": "p",
+        "text": "Bars and clubs need high sound pressure, deep and punchy bass, even coverage across the dance floor and limited sound leakage outside. Systems typically combine line arrays or high-power full-range speakers, subwoofers, signal processors and amplifiers with redundancy."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for bars and clubs? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh XIU HOME Bar, Thành Đô, Tứ Xuyên",
+      "metaDescription": "XIU HOME Bar, Thành Đô, Tứ Xuyên: dự án bar và club sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh bar",
+      "canonicalPath": "/du-an/bar/xiu-home-bar-thanh-do-tu-xuyen",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/xiu-home-bar-thanh-do-tu-xuyen/xiu-home-bar-thanh-do-tu-xuyen-01.webp"
+    },
+    "en": {
+      "title": "XIU HOME Bar, Chengdu, Sichuan | Agasound Project",
+      "metaDescription": "XIU HOME Bar, Chengdu, Sichuan: a bar and club project using an Agasound sound system. See 5 real photos and get advice on a similar solution.",
+      "focusKeyword": "bars sound system",
+      "canonicalPath": "/en/projects/bars/xiu-home-bar-chengdu-sichuan",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/bar/xiu-home-bar-thanh-do-tu-xuyen/xiu-home-bar-thanh-do-tu-xuyen-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/bar/xiu-home-bar-thanh-do-tu-xuyen",
+    "en": "/en/projects/bars/xiu-home-bar-chengdu-sichuan"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2095405907487707136.html"
+}

@@ -1,0 +1,269 @@
+{
+  "slug": "bo-quan-ly-nguon-agasound-psc-9000",
+  "enSlug": "agasound-psc-9000-power-sequencer",
+  "published": true,
+  "order": 88,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "quan-ly-nguon",
+  "enSeries": "power-management",
+  "seriesName": {
+    "vi": "Quản lý nguồn",
+    "en": "Power Management"
+  },
+  "model": "PSC-9000",
+  "name": {
+    "vi": "Bộ quản lý nguồn Agasound PSC-9000",
+    "en": "Agasound PSC-9000 Power Sequencer"
+  },
+  "type": {
+    "en": "Power Sequencer"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-9000",
+    "en": "/en/products/signal-processing/power-management/agasound-psc-9000-power-sequencer"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-9000",
+    "en": "/en/products/signal-processing/power-management/agasound-psc-9000-power-sequencer"
+  },
+  "productSeries": {
+    "slug": "psc-series",
+    "name": "PSC Series"
+  },
+  "images": {
+    "cover": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9000/bo-quan-ly-nguon-agasound-psc-9000.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9000/bo-quan-ly-nguon-agasound-psc-9000-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9000/bo-quan-ly-nguon-agasound-psc-9000-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9000/bo-quan-ly-nguon-agasound-psc-9000.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-9000 chính hãng",
+        "en": "Genuine Agasound PSC-9000 Power Sequencer"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-9000",
+        "en": "Agasound PSC-9000 Power Sequencer"
+      }
+    },
+    "feature": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9000/bo-quan-ly-nguon-agasound-psc-9000-tinh-nang.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-9000 - tính năng nổi bật",
+        "en": "Agasound PSC-9000 Power Sequencer - key features"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-9000 - tính năng nổi bật",
+        "en": "Agasound PSC-9000 Power Sequencer - key features"
+      }
+    },
+    "spec": {
+      "src": "08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9000/bo-quan-ly-nguon-agasound-psc-9000-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-9000 - thông số kỹ thuật",
+        "en": "Agasound PSC-9000 Power Sequencer - specifications"
+      },
+      "title": {
+        "vi": "Bộ quản lý nguồn Agasound PSC-9000 - thông số kỹ thuật",
+        "en": "Agasound PSC-9000 Power Sequencer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power sequencer for sound systems that need safe, sequenced power-up."
+  },
+  "video": [],
+  "overview": {
+    "vi": "PSC-9000 là bộ quản lý nguồn thông minh kết nối IoT dành cho hệ thống nghe nhìn chuyên nghiệp. Máy tự động hóa việc bật tắt theo trình tự với độ trễ kênh và nhiều chế độ hoạt động, giảm hư hỏng thiết bị do thao tác sai. Màn hình LCD 2,4 inch hiển thị điện áp, dòng điện, công suất và điện năng với độ phân giải 0,1 và độ chính xác 1%. Máy có cổng mạng LAN 100 Mbps, 2 cổng CAN, 1 cổng RS-232; cổng IoT tích hợp cho phép cài đặt và điều khiển từ xa qua ứng dụng điện thoại. Mặt máy hợp kim nhôm anode dày 6 mm, vỏ thép chống nhiễu từ, lắp rack tiêu chuẩn. Phù hợp hệ thống âm thanh chuyên nghiệp, hội nghị, giảng dạy, phát thanh, trung tâm thương mại, triển lãm và rạp phim gia đình.",
+    "en": "PSC-9000 is an IoT-connected intelligent power sequencer for professional AV systems. Channel delays and operating modes automate sequenced switching, reducing equipment damage from operator error. A 2.4-inch LCD shows voltage, current, power and energy at 0.1 resolution and 1% accuracy. It provides 100 Mbps LAN, two CAN ports and one RS-232 port, and a built-in IoT gateway enables setup and remote control from a mobile app. The 6 mm anodized aluminum front panel and magnetic-shielding steel chassis are designed for standard rack mounting. Suited to professional sound systems, conferencing, teaching, broadcasting, retail centers, exhibitions and home cinemas."
+  },
+  "features": [
+    {
+      "vi": "Kết nối IoT, điều khiển qua ứng dụng điện thoại",
+      "en": "IoT-connected, mobile app control"
+    },
+    {
+      "vi": "Màn hình 2,4 inch, đo điện chính xác 1%",
+      "en": "2.4-inch display, 1% metering accuracy"
+    },
+    {
+      "vi": "LAN, CAN, RS-232",
+      "en": "LAN, CAN and RS-232 ports"
+    },
+    {
+      "vi": "Mặt nhôm 6 mm, vỏ thép chống nhiễu từ",
+      "en": "6 mm aluminum panel, magnetic-shielding chassis"
+    },
+    {
+      "vi": "Hợp hội nghị, giảng dạy, công trình lớn",
+      "en": "For conferencing, teaching and large installs"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ quản lý nguồn thông minh IoT",
+        "en": "IoT intelligent power sequencer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điện áp hoạt động",
+        "en": "Operating voltage"
+      },
+      "value": {
+        "vi": "100-240 V, 50-60 Hz",
+        "en": "100-240 V, 50-60 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "LCD 2,4 inch, 320 × 240",
+        "en": "2.4-inch LCD, 320 × 240"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đo lường",
+        "en": "Metering"
+      },
+      "value": {
+        "vi": "Điện áp 0,1 V, dòng 0,1 A, công suất 0,1 W, điện năng 0,1 Wh; chính xác 1%",
+        "en": "Voltage 0.1 V, current 0.1 A, power 0.1 W, energy 0.1 Wh; 1% accuracy"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng điều khiển",
+        "en": "Control ports"
+      },
+      "value": {
+        "vi": "2 × CAN, 1 × RS-232, 1 × LAN 100 Mbps",
+        "en": "2 × CAN, 1 × RS-232, 1 × 100 Mbps LAN"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dòng tối đa mỗi kênh",
+        "en": "Max current per channel"
+      },
+      "value": {
+        "vi": "10 A",
+        "en": "10 A"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất tiêu thụ",
+        "en": "Power consumption"
+      },
+      "value": {
+        "vi": "7 W (đầy tải)",
+        "en": "7 W (full load)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chuẩn ổ cắm",
+        "en": "Socket standard"
+      },
+      "value": {
+        "vi": "Tương thích phích 10 A, chuẩn Mỹ và châu Âu",
+        "en": "Compatible with 10 A, US and European plugs"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu",
+        "en": "Materials"
+      },
+      "value": {
+        "vi": "Mặt nhôm anode 6 mm; vỏ thép 1 mm chống nhiễu từ",
+        "en": "6 mm anodized aluminum panel; 1 mm magnetic-shielding steel"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lắp đặt",
+        "en": "Installation"
+      },
+      "value": {
+        "vi": "Rack",
+        "en": "Rackmount"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước",
+        "en": "Dimensions"
+      },
+      "value": {
+        "vi": "480 × 53 × 280 mm",
+        "en": "480 × 53 × 280 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng vận chuyển",
+        "en": "Shipping weight"
+      },
+      "value": {
+        "vi": "6 kg",
+        "en": "6 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ quản lý nguồn Agasound PSC-9000 chính hãng | Agasound",
+      "metaDescription": "Bộ quản lý nguồn Agasound PSC-9000 chính hãng, dùng cho hệ thống âm thanh cần bật tắt thiết bị tuần tự, an toàn. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "quản lý nguồn agasound psc-9000",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-quan-ly-nguon-agasound-psc-9000",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9000/bo-quan-ly-nguon-agasound-psc-9000.webp"
+    },
+    "en": {
+      "title": "Agasound PSC-9000 Power Sequencer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound PSC-9000 Power Sequencer for sound systems that need safe, sequenced power-up. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound psc-9000 power sequencer",
+      "canonicalPath": "/en/products/signal-processing/power-management/agasound-psc-9000-power-sequencer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/08%20Quan%20ly%20nguon/B%E1%BB%99%20qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20Agasound%20PSC-9000/bo-quan-ly-nguon-agasound-psc-9000.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "PSC-9000 là bộ quản lý nguồn thông minh kết nối IoT dành cho hệ thống nghe nhìn chuyên nghiệp. Máy tự động hóa việc bật tắt theo trình tự với độ trễ kênh...",
+        "en": "PSC-9000 is an IoT-connected intelligent power sequencer for professional AV systems. Channel delays and operating modes automate sequenced switching..."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "PSC-9000",
+  "contentSource": "https://en.agasound.com/products-detail/psc-9000.html",
+  "source": "lenh-11"
+}

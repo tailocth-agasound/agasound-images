@@ -1,0 +1,262 @@
+{
+  "slug": "hop-phan-phoi-nguon-tin-hieu-agasound-sp-208",
+  "enSlug": "agasound-sp-208-power-signal-distribution",
+  "published": true,
+  "order": 196,
+  "category": "phu-kien",
+  "enCategory": "accessories",
+  "series": "phu-kien-lap-dat",
+  "enSeries": "installation-accessories",
+  "seriesName": {
+    "vi": "Phụ kiện lắp đặt, phân phối nguồn",
+    "en": "Installation & Distribution Accessories"
+  },
+  "model": "SP-208",
+  "name": {
+    "vi": "Hộp phân phối nguồn và tín hiệu Agasound SP-208",
+    "en": "Agasound SP-208 Power & Signal Distribution Box"
+  },
+  "type": {
+    "en": "Power & Signal Distribution Box"
+  },
+  "url": {
+    "vi": "/san-pham/phu-kien/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208",
+    "en": "/en/products/accessories/installation-accessories/agasound-sp-208-power-signal-distribution"
+  },
+  "alternate": {
+    "vi": "/san-pham/phu-kien/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208",
+    "en": "/en/products/accessories/installation-accessories/agasound-sp-208-power-signal-distribution"
+  },
+  "productSeries": {
+    "slug": "sp-series",
+    "name": "SP Series"
+  },
+  "images": {
+    "cover": {
+      "src": "14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-208/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-208/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-208/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-208/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Hộp phân phối nguồn và tín hiệu Agasound SP-208 chính hãng",
+        "en": "Genuine Agasound SP-208 Power & Signal Distribution Box"
+      },
+      "title": {
+        "vi": "Hộp phân phối nguồn và tín hiệu Agasound SP-208",
+        "en": "Agasound SP-208 Power & Signal Distribution Box"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power & signal distribution box for mobile performance."
+  },
+  "video": [],
+  "overview": {
+    "vi": "SP-208 là hộp quản lý tín hiệu và nguồn cho hệ thống âm thanh biểu diễn quy mô nhỏ và vừa, gộp chia tín hiệu, cổng loa và bật nguồn theo trình tự trong một vỏ chắc chắn. Phần nguồn dùng cầu dao CHINT và DELIXI, ổ cắm đa năng chất lượng cao và cáp nguồn chính 6 mm²; 4 mạch dòng lớn, mỗi mạch tối đa 30A đỉnh, có đồng hồ điện áp số và 4 đèn báo nguồn. Mặt sau có 4 cổng XLR Neutrik và 3 nhóm cọc đấu; mặt trước có 2 nhóm cổng âm thanh và 4 cổng loa kim loại 4 lõi, giúp kỹ thuật viên bố trí đấu nối linh hoạt theo từng hệ thống. Mỗi kênh có cầu dao nhỏ bảo vệ riêng, chạy liên tục 24 giờ.",
+    "en": "SP-208 is a signal and power management unit for small to medium live sound systems, combining signal patching, loudspeaker connections and sequenced power control in a robust enclosure. The power section uses CHINT and DELIXI breakers, quality universal sockets and a 6 mm² main cable; four high-current circuits each deliver up to 30A peak, with a digital voltmeter and four power indicators. The rear panel has four Neutrik XLR connectors and three terminal groups; the front offers two groups of audio connectors and four four-core metal loudspeaker outputs, letting engineers arrange connections for each system. Each channel has its own miniature breaker, rated for 24-hour continuous operation."
+  },
+  "features": [
+    {
+      "vi": "4 mạch nguồn, mỗi mạch tối đa 30A đỉnh",
+      "en": "4 power circuits, up to 30A peak each"
+    },
+    {
+      "vi": "Cầu dao CHINT, DELIXI; đồng hồ điện áp số",
+      "en": "CHINT and DELIXI breakers, digital voltmeter"
+    },
+    {
+      "vi": "Cổng XLR Neutrik và cổng loa 4 lõi",
+      "en": "Neutrik XLR and four-core speaker outputs"
+    },
+    {
+      "vi": "Chạy liên tục 24 giờ",
+      "en": "24-hour continuous operation"
+    },
+    {
+      "vi": "Hợp sự kiện, biểu diễn lưu động",
+      "en": "For events and touring"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Hộp phân phối nguồn theo trình tự và tín hiệu",
+        "en": "Sequenced power and audio distribution unit"
+      }
+    },
+    {
+      "label": {
+        "vi": "Số mạch nguồn",
+        "en": "Power channels"
+      },
+      "value": {
+        "vi": "4",
+        "en": "4"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dòng đỉnh mỗi mạch",
+        "en": "Peak output per channel"
+      },
+      "value": {
+        "vi": "Tối đa 30 A",
+        "en": "Up to 30 A"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điện áp hoạt động",
+        "en": "Operating voltage"
+      },
+      "value": {
+        "vi": "95-240 V AC, 45-65 Hz",
+        "en": "95-240 V AC, 45-65 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ bền cách điện",
+        "en": "Dielectric strength"
+      },
+      "value": {
+        "vi": "≥ 1500 V / 1 phút",
+        "en": "≥ 1500 V / 1 minute"
+      }
+    },
+    {
+      "label": {
+        "vi": "Thời gian đáp ứng",
+        "en": "Response time"
+      },
+      "value": {
+        "vi": "23 ms",
+        "en": "23 ms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Thời gian hoạt động liên tục",
+        "en": "Continuous operation"
+      },
+      "value": {
+        "vi": "24 giờ",
+        "en": "24 hours"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ",
+        "en": "Protection"
+      },
+      "value": {
+        "vi": "Cầu dao nhỏ riêng từng kênh",
+        "en": "Individual miniature breaker per channel"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hiển thị",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "Đồng hồ điện áp số",
+        "en": "Digital voltage display"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "44 × 483 × 280 mm",
+        "en": "44 × 483 × 280 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "5,05 kg",
+        "en": "5.05 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Hộp phân phối nguồn và tín hiệu Agasound SP-208 | Agasound",
+      "metaDescription": "Hộp phân phối nguồn và tín hiệu Agasound SP-208 chính hãng: 4 ngõ ra nguồn dòng cao, đỉnh 30A mỗi đường, có hiển thị điện áp. Xem thông số và nhận báo giá.",
+      "focusKeyword": "hộp phân phối nguồn và tín hiệu agasound sp-208",
+      "canonicalPath": "/san-pham/phu-kien/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-208/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208.webp"
+    },
+    "en": {
+      "title": "Agasound SP-208 Power & Signal Distribution Box | Agasound",
+      "metaDescription": "Genuine Agasound SP-208 Power & Signal Distribution Box for mobile performance. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound sp-208 power & signal distribution box",
+      "canonicalPath": "/en/products/accessories/installation-accessories/agasound-sp-208-power-signal-distribution",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/H%E1%BB%99p%20ph%C3%A2n%20ph%E1%BB%91i%20ngu%E1%BB%93n%20v%C3%A0%20t%C3%ADn%20hi%E1%BB%87u%20Agasound%20SP-208/hop-phan-phoi-nguon-tin-hieu-agasound-sp-208.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "SP-208 là hộp quản lý tín hiệu và nguồn cho hệ thống âm thanh biểu diễn quy mô nhỏ và vừa, gộp chia tín hiệu, cổng loa và bật nguồn theo trình tự trong...",
+        "en": "SP-208 is a signal and power management unit for small to medium live sound systems, combining signal patching, loudspeaker connections and sequenced..."
+      }
+    }
+  },
+  "contentCategory": "phu-kien",
+  "hasContentEntry": true,
+  "contentModel": "SP-208",
+  "contentSource": "https://en.agasound.com/products-detail/sp-208.html",
+  "source": "https://en.agasound.com/products-detail/sp-208.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "4 ngõ ra nguồn dòng cao, đỉnh 30A mỗi đường, có hiển thị điện áp",
+      "Gom nguồn, tín hiệu và cổng loa trong một hộp",
+      "Thiết kế cho hệ thống biểu diễn lưu động",
+      "Cổng XLR và Speakon"
+    ],
+    "en": [
+      "Four high-current outlets up to 30A peak each, with voltage display",
+      "Combines power, signal and speaker connections in one box",
+      "Designed for mobile performance systems",
+      "XLR and Speakon connectors"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Điện áp hoạt động",
+        "value": "95VAC~240VAC"
+      }
+    ],
+    "en": [
+      {
+        "label": "Operating voltage",
+        "value": "95VAC~240VAC"
+      }
+    ]
+  }
+}

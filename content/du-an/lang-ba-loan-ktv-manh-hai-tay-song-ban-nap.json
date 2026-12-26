@@ -1,0 +1,163 @@
+{
+  "slug": "lang-ba-loan-ktv-manh-hai-tay-song-ban-nap",
+  "enSlug": "langbowan-ktv-menghai-xishuangbanna",
+  "published": true,
+  "order": 142,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2017-05-17",
+  "title": {
+    "vi": "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp",
+    "en": "Langbowan KTV, Menghai, Xishuangbanna"
+  },
+  "h1": {
+    "vi": "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp",
+    "en": "Langbowan KTV, Menghai, Xishuangbanna"
+  },
+  "location": {
+    "vi": "Vân Nam, Trung Quốc",
+    "en": "Yunnan, China"
+  },
+  "summary": {
+    "vi": "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp là dự án karaoke (KTV) tại Vân Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình.",
+    "en": "Langbowan KTV, Menghai, Xishuangbanna is a commercial karaoke (KTV) project in Yunnan, China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap-01.webp",
+    "du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap-02.webp",
+    "du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap-03.webp",
+    "du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap-04.webp",
+    "du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap-05.webp"
+  ],
+  "sizes": [
+    [
+      600,
+      469
+    ],
+    [
+      600,
+      450
+    ],
+    [
+      600,
+      449
+    ],
+    [
+      600,
+      536
+    ],
+    [
+      600,
+      567
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp - dự án âm thanh Agasound",
+    "en": "Langbowan KTV, Menghai, Xishuangbanna - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp - hệ thống âm thanh Agasound, ảnh 1",
+      "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp - hệ thống âm thanh Agasound, ảnh 2",
+      "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp - hệ thống âm thanh Agasound, ảnh 3",
+      "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp - hệ thống âm thanh Agasound, ảnh 4",
+      "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "Langbowan KTV, Menghai, Xishuangbanna - Agasound sound system, photo 1",
+      "Langbowan KTV, Menghai, Xishuangbanna - Agasound sound system, photo 2",
+      "Langbowan KTV, Menghai, Xishuangbanna - Agasound sound system, photo 3",
+      "Langbowan KTV, Menghai, Xishuangbanna - Agasound sound system, photo 4",
+      "Langbowan KTV, Menghai, Xishuangbanna - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp là dự án karaoke (KTV) tại Vân Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Langbowan KTV, Menghai, Xishuangbanna is a commercial karaoke (KTV) project in Yunnan, China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp",
+      "metaDescription": "Lãng Bá Loan KTV, Mãnh Hải, Tây Song Bản Nạp: dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap-01.webp"
+    },
+    "en": {
+      "title": "Langbowan KTV, Menghai, Xishuangbanna | Agasound Project",
+      "metaDescription": "Langbowan KTV, Menghai, Xishuangbanna (Yunnan, China): a commercial karaoke (KTV) project with Agasound audio. See 5 real photos and get expert advice.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/langbowan-ktv-menghai-xishuangbanna",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/lang-ba-loan-ktv-manh-hai-tay-song-ban-nap",
+    "en": "/en/projects/ktv/langbowan-ktv-menghai-xishuangbanna"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2090318162117480448.html"
+}

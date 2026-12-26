@@ -1,0 +1,256 @@
+{
+  "slug": "loa-lien-cong-suat-agasound-tf-108",
+  "enSlug": "agasound-tf-108-active-speaker",
+  "published": true,
+  "order": 175,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-lien-cong-suat",
+  "enSeries": "active-speakers",
+  "seriesName": {
+    "vi": "Loa liền công suất",
+    "en": "Active Speakers"
+  },
+  "model": "TF-108",
+  "name": {
+    "vi": "Loa liền công suất Agasound TF-108",
+    "en": "Agasound TF-108 Active Speaker"
+  },
+  "type": {
+    "en": "Active Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-tf-108",
+    "en": "/en/products/speakers/active-speakers/agasound-tf-108-active-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-tf-108",
+    "en": "/en/products/speakers/active-speakers/agasound-tf-108-active-speaker"
+  },
+  "productSeries": {
+    "slug": "tf-series",
+    "name": "TF Series"
+  },
+  "images": {
+    "cover": {
+      "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TF-108/loa-lien-cong-suat-agasound-tf-108.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TF-108/loa-lien-cong-suat-agasound-tf-108-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TF-108/loa-lien-cong-suat-agasound-tf-108-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TF-108/loa-lien-cong-suat-agasound-tf-108.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa liền công suất Agasound TF-108 chính hãng",
+        "en": "Genuine Agasound TF-108 Active Speaker"
+      },
+      "title": {
+        "vi": "Loa liền công suất Agasound TF-108",
+        "en": "Agasound TF-108 Active Speaker"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound active speaker for home karaoke and small events."
+  },
+  "video": [],
+  "overview": {
+    "vi": "TF-108 là loa có công suất liền micro không dây, tích hợp 2 kênh micro và 1 kênh stereo, mỗi kênh chỉnh được âm trầm và âm cao. Máy có 99 hiệu ứng số theo tình huống, trình phát MP3 Bluetooth đa định dạng kèm chức năng thu âm, và 2 micro không dây cầm tay TF-M5 băng UHF chống nhiễu, dùng đồng thời tới 40 nhóm tần số. Loa dùng củ trầm 8 inch và củ treble neodymium họng 1 inch, ampli 2 x 300W ở 8Ω. Vỏ sơn polyurea đen chống nước, chống trầy. Phù hợp hội họp, giảng dạy, sự kiện nhỏ và karaoke di động.",
+    "en": "TF-108 is an active loudspeaker with built-in wireless microphones, offering two microphone channels and one stereo input, each with bass and treble controls. It features 99 scene-based digital effects, a multi-format Bluetooth MP3 player with recording, and two TF-M5 UHF anti-interference handheld wireless microphones supporting up to 40 simultaneous frequency groups. It uses an 8-inch woofer and a 1-inch neodymium HF driver, with 2 x 300W amplification at 8Ω. The black polyurea cabinet is waterproof and scratch-resistant. Suited to meetings, teaching, small events and portable karaoke."
+  },
+  "features": [
+    {
+      "vi": "Kèm 2 micro không dây UHF TF-M5",
+      "en": "Two TF-M5 UHF wireless microphones included"
+    },
+    {
+      "vi": "Ampli 2 x 300W ở 8Ω, củ trầm 8 inch",
+      "en": "2 x 300W at 8Ω, 8-inch woofer"
+    },
+    {
+      "vi": "99 hiệu ứng số, Bluetooth MP3, thu âm",
+      "en": "99 digital effects, Bluetooth MP3, recording"
+    },
+    {
+      "vi": "Sơn polyurea đen chống nước, chống trầy",
+      "en": "Black waterproof, scratch-resistant polyurea"
+    },
+    {
+      "vi": "Hợp hội họp, giảng dạy, karaoke di động",
+      "en": "For meetings, teaching and portable karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa có công suất kèm micro không dây",
+        "en": "Active loudspeaker with wireless microphones"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 8″ (210 mm), cuộn dây 2″ (50 mm)\nTreble: 1 × 1″ (25 mm), cuộn dây 1″ (25 mm), neodymium",
+        "en": "LF: 1 × 8″ (210 mm), 2″ (50 mm) voice coil\nHF: 1 × 1″ (25 mm), 1″ (25 mm) voice coil, neodymium"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli",
+        "en": "Amplifier power"
+      },
+      "value": {
+        "vi": "2 × 300W @ 8Ω",
+        "en": "2 × 300W @ 8Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ vào",
+        "en": "Inputs"
+      },
+      "value": {
+        "vi": "2 kênh micro, 1 kênh stereo, chỉnh trầm/cao từng kênh",
+        "en": "2 mic channels, 1 stereo input, bass/treble per channel"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hiệu ứng",
+        "en": "Effects"
+      },
+      "value": {
+        "vi": "99 hiệu ứng số theo tình huống",
+        "en": "99 scene-based digital effects"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phát nhạc",
+        "en": "Playback"
+      },
+      "value": {
+        "vi": "MP3 Bluetooth đa định dạng, có thu âm",
+        "en": "Multi-format Bluetooth MP3 with recording"
+      }
+    },
+    {
+      "label": {
+        "vi": "Micro kèm theo",
+        "en": "Microphones"
+      },
+      "value": {
+        "vi": "2 micro không dây cầm tay TF-M5, UHF, tối đa 40 nhóm tần số",
+        "en": "2 TF-M5 UHF handheld wireless mics, up to 40 frequency groups"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "110V-240V, 50-60Hz",
+        "en": "110V-240V, 50-60Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hoàn thiện",
+        "en": "Finish"
+      },
+      "value": {
+        "vi": "Sơn polyurea đen chống nước, chống trầy",
+        "en": "Black waterproof, scratch-resistant polyurea"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa liền công suất Agasound TF-108 chính hãng | Agasound",
+      "metaDescription": "Loa liền công suất Agasound TF-108 chính hãng: loa liền công suất kèm 2 micro không dây UHF (TF-M5). Xem thông số và nhận báo giá.",
+      "focusKeyword": "loa liền công suất agasound tf-108",
+      "canonicalPath": "/san-pham/loa/loa-lien-cong-suat/loa-lien-cong-suat-agasound-tf-108",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TF-108/loa-lien-cong-suat-agasound-tf-108.webp"
+    },
+    "en": {
+      "title": "Agasound TF-108 Active Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound TF-108 Active Speaker: active speaker with two UHF wireless mics (TF-M5). View specifications and request a quote.",
+      "focusKeyword": "agasound tf-108 active speaker",
+      "canonicalPath": "/en/products/speakers/active-speakers/agasound-tf-108-active-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/12%20Loa%20lien%20cong%20suat/Loa%20li%E1%BB%81n%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20TF-108/loa-lien-cong-suat-agasound-tf-108.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "TF-108 là loa có công suất liền micro không dây, tích hợp 2 kênh micro và 1 kênh stereo, mỗi kênh chỉnh được âm trầm và âm cao.",
+        "en": "TF-108 is an active loudspeaker with built-in wireless microphones, offering two microphone channels and one stereo input, each with bass and treble controls."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "TF-108",
+  "contentSource": "https://en.agasound.com/products-detail/tf-108.html",
+  "source": "https://en.agasound.com/products-detail/tf-108.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Loa liền công suất kèm 2 micro không dây UHF (TF-M5)",
+      "99 hiệu ứng vang số, máy phát MP3 Bluetooth có ghi âm",
+      "Thùng sơn polyurea đen chống nước, chống trầy"
+    ],
+    "en": [
+      "Active speaker with two UHF wireless mics (TF-M5)",
+      "99 digital effects, Bluetooth MP3 player with recording",
+      "Black waterproof, scratch-resistant polyurea cabinet"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Củ loa",
+        "value": "HF: 1×1″(25mm)/1″(25mm) cuộn dây(NdFeB)"
+      },
+      {
+        "label": "Công suất ampli",
+        "value": "2×300W@ 8 Ohm"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "110V-240V, 50-60Hz"
+      }
+    ],
+    "en": [
+      {
+        "label": "Drivers",
+        "value": "HF: 1×1″(25mm)/1″(25mm)Voice-coil(NdFeB)"
+      },
+      {
+        "label": "Amplifier power",
+        "value": "2×300W@ 8 Ohm"
+      },
+      {
+        "label": "Power input",
+        "value": "110V-240V, 50-60Hz"
+      }
+    ]
+  }
+}

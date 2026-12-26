@@ -1,0 +1,900 @@
+{
+  "slug": "agasound-tai-getshow-2026-quang-chau",
+  "enSlug": "aga-audio-successfully-concludes-getshow-2026",
+  "published": true,
+  "order": 3,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2026-04-10",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+    "en": "Aga Audio Successfully Concludes GETshow 2026"
+  },
+  "h1": {
+    "vi": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+    "en": "Aga Audio Successfully Concludes GETshow 2026"
+  },
+  "summary": {
+    "vi": "Ngày 8/4/2026, Triển lãm Thiết bị biểu diễn và Nghe nhìn thông minh GETshow Quảng Châu kết thúc sau ba ngày. Gian hàng Aga Audio thu hút đông đảo khách tham quan với ba thương hiệu Outline, K&F và Agasound.",
+    "en": "GETshow Guangzhou, the performance equipment and smart audio-visual exhibition, closed on 8 April 2026 after three days. The Aga Audio booth drew large crowds with three brands: Outline, K&F and Agasound."
+  },
+  "tags": {
+    "vi": [
+      "Agasound",
+      "triển lãm",
+      "GETshow",
+      "Aline-312"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-anh-dai-dien.webp",
+      "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+      "width": 1080,
+      "height": 607,
+      "title": "Agasound tại GETshow 2026 Quảng Châu: Line array Aline",
+      "caption": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-anh-dai-dien.webp",
+      "alt": "Aga Audio Successfully Concludes GETshow 2026",
+      "width": 1080,
+      "height": 607,
+      "title": "Agasound at GETshow 2026 Guangzhou: Aline Line Arrays",
+      "caption": "Aga Audio Successfully Concludes GETshow 2026 (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "ba-thuong-hieu-tai-gian-hang-aga-audio",
+        "text": "Ba thương hiệu tại gian hàng Aga Audio"
+      },
+      {
+        "id": "khu-trai-nghiem-ap-suat-am-outline-gto-c-12",
+        "text": "Khu trải nghiệm áp suất âm Outline GTO C-12"
+      },
+      {
+        "id": "trinh-dien-ngoai-troi-line-array-aline-312",
+        "text": "Trình diễn ngoài trời line array Aline-312"
+      },
+      {
+        "id": "san-khau-trinh-dien-truc-tiep",
+        "text": "Sân khấu trình diễn trực tiếp"
+      }
+    ],
+    "en": [
+      {
+        "id": "three-brands-at-the-aga-audio-booth",
+        "text": "Three Brands at the Aga Audio Booth"
+      },
+      {
+        "id": "outline-gto-c-12-sound-pressure-experience-zone",
+        "text": "Outline GTO C-12 Sound Pressure Experience Zone"
+      },
+      {
+        "id": "outdoor-demo-of-the-aline-312-line-array",
+        "text": "Outdoor Demo of the Aline-312 Line Array"
+      },
+      {
+        "id": "live-performance-stage",
+        "text": "Live Performance Stage"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Ngày 8/4/2026, Triển lãm Thiết bị biểu diễn và Sản phẩm nghe nhìn thông minh GETshow Quảng Châu đã khép lại sau ba ngày tại Khu triển lãm Hội chợ Canton. Gian hàng Aga Audio (4.1-C2/D2) luôn đông khách dù trùng dịp nghỉ lễ Thanh Minh."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-01.webp",
+        "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp - ảnh 1",
+        "width": 1080,
+        "height": 636,
+        "title": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-02.webp",
+        "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp - ảnh 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-03.webp",
+        "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp - ảnh 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-04.webp",
+        "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp - ảnh 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-05.webp",
+        "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp - ảnh 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-06.webp",
+        "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp - ảnh 6",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-07.webp",
+        "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp - ảnh 7",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-08.webp",
+        "alt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp - ảnh 8",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Ba thương hiệu tại gian hàng Aga Audio",
+        "id": "ba-thuong-hieu-tai-gian-hang-aga-audio"
+      },
+      {
+        "type": "p",
+        "text": "Ba thương hiệu cùng xuất hiện: Outline (Ý), Kling & Freitag (Đức) và thương hiệu riêng Agasound (A+), tạo thành khu trải nghiệm giải pháp âm thanh từ dòng nhập khẩu cao cấp đến sản phẩm nội địa hiệu năng cao."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-09.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Agasound GETshow 2026) - ảnh 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-10.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Agasound GETshow 2026) - ảnh 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-11.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Agasound GETshow 2026) - ảnh 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-12.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Agasound GETshow 2026) - ảnh 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-13.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Agasound GETshow 2026) - ảnh 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-14.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Agasound GETshow 2026) - ảnh 6",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-15.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Agasound GETshow 2026) - ảnh 7",
+        "width": 1080,
+        "height": 608,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-16.webp",
+        "alt": "Ba thương hiệu tại gian hàng Aga Audio (Agasound GETshow 2026) - ảnh 8",
+        "width": 1080,
+        "height": 1920,
+        "title": "Ba thương hiệu tại gian hàng Aga Audio",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "id": "khu-trai-nghiem-ap-suat-am-outline-gto-c-12"
+      },
+      {
+        "type": "p",
+        "text": "Ở khu trải nghiệm áp suất âm, hệ thống line array GTO C-12 và loa siêu trầm SUB 218 của Outline thể hiện lực âm mạnh mẽ, chi tiết và tầng lớp rõ ràng. Ở khu nghe tĩnh, khách tham quan có thể so sánh trực tiếp chất âm giữa các dòng sản phẩm của K&F và Agasound."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-17.webp",
+        "alt": "Khu trải nghiệm áp suất âm Outline GTO C-12 - ảnh 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-18.webp",
+        "alt": "Khu trải nghiệm áp suất âm Outline GTO C-12 - ảnh 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-19.webp",
+        "alt": "Khu trải nghiệm áp suất âm Outline GTO C-12 - ảnh 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-20.webp",
+        "alt": "Khu trải nghiệm áp suất âm Outline GTO C-12 - ảnh 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-21.webp",
+        "alt": "Khu trải nghiệm áp suất âm Outline GTO C-12 - ảnh 5",
+        "width": 1080,
+        "height": 1920,
+        "title": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-22.webp",
+        "alt": "Khu trải nghiệm áp suất âm Outline GTO C-12 - ảnh 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-23.webp",
+        "alt": "Khu trải nghiệm áp suất âm Outline GTO C-12 - ảnh 7",
+        "width": 1080,
+        "height": 1439,
+        "title": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-24.webp",
+        "alt": "Khu trải nghiệm áp suất âm Outline GTO C-12 - ảnh 8",
+        "width": 1080,
+        "height": 608,
+        "title": "Khu trải nghiệm áp suất âm Outline GTO C-12",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trình diễn ngoài trời line array Aline-312",
+        "id": "trinh-dien-ngoai-troi-line-array-aline-312"
+      },
+      {
+        "type": "p",
+        "text": "Tại khu trình diễn ngoài trời, hệ thống Aline-312 và Aline-218SX của Agasound được thử nghiệm ở nhiều mức âm lượng, từ nhỏ nhẹ đến mạnh mẽ, cho thấy khả năng phóng xa ổn định và độ rõ lời tốt, thu hút sự quan tâm của các nhà tích hợp và đơn vị tổ chức sự kiện ngoài trời."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-25.webp",
+        "alt": "Trình diễn ngoài trời line array Aline-312 - ảnh 1",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn ngoài trời line array Aline-312",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-26.webp",
+        "alt": "Trình diễn ngoài trời line array Aline-312 - ảnh 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn ngoài trời line array Aline-312",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-27.webp",
+        "alt": "Trình diễn ngoài trời line array Aline-312 - ảnh 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn ngoài trời line array Aline-312",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-28.webp",
+        "alt": "Trình diễn ngoài trời line array Aline-312 - ảnh 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn ngoài trời line array Aline-312",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-29.webp",
+        "alt": "Trình diễn ngoài trời line array Aline-312 - ảnh 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn ngoài trời line array Aline-312",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-30.webp",
+        "alt": "Trình diễn ngoài trời line array Aline-312 - ảnh 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn ngoài trời line array Aline-312",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-31.webp",
+        "alt": "Trình diễn ngoài trời line array Aline-312 - ảnh 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Trình diễn ngoài trời line array Aline-312",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-32.webp",
+        "alt": "Trình diễn ngoài trời line array Aline-312 - ảnh 8",
+        "width": 1080,
+        "height": 608,
+        "title": "Trình diễn ngoài trời line array Aline-312",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Sân khấu trình diễn trực tiếp",
+        "id": "san-khau-trinh-dien-truc-tiep"
+      },
+      {
+        "type": "p",
+        "text": "Khu trình diễn trực tiếp được biến thành một sân khấu nhỏ với DJ và ca sĩ guitar, giúp khách cảm nhận rõ độ ấm của giọng hát, độ vang của dây đàn và dải động của hệ thống trong điều kiện âm nhạc thật."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-33.webp",
+        "alt": "Sân khấu trình diễn trực tiếp - ảnh 1",
+        "width": 1080,
+        "height": 810,
+        "title": "Sân khấu trình diễn trực tiếp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-34.webp",
+        "alt": "Sân khấu trình diễn trực tiếp - ảnh 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Sân khấu trình diễn trực tiếp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-35.webp",
+        "alt": "Sân khấu trình diễn trực tiếp - ảnh 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Sân khấu trình diễn trực tiếp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-36.webp",
+        "alt": "Sân khấu trình diễn trực tiếp - ảnh 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Sân khấu trình diễn trực tiếp",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-37.webp",
+        "alt": "Sân khấu trình diễn trực tiếp - ảnh 5",
+        "width": 1080,
+        "height": 713,
+        "title": "Sân khấu trình diễn trực tiếp",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "On 8 April 2026, GETshow Guangzhou, the performance equipment and smart audio-visual exhibition, closed after three days at the Canton Fair Complex. The Aga Audio booth (4.1-C2/D2) stayed busy despite coinciding with the Qingming holiday."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-01.webp",
+        "alt": "Aga Audio Successfully Concludes GETshow 2026 - image 1",
+        "width": 1080,
+        "height": 636,
+        "title": "Aga Audio Successfully Concludes GETshow 2026",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-02.webp",
+        "alt": "Aga Audio Successfully Concludes GETshow 2026 - image 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio Successfully Concludes GETshow 2026",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-03.webp",
+        "alt": "Aga Audio Successfully Concludes GETshow 2026 - image 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio Successfully Concludes GETshow 2026",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-04.webp",
+        "alt": "Aga Audio Successfully Concludes GETshow 2026 - image 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio Successfully Concludes GETshow 2026",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-05.webp",
+        "alt": "Aga Audio Successfully Concludes GETshow 2026 - image 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio Successfully Concludes GETshow 2026",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-06.webp",
+        "alt": "Aga Audio Successfully Concludes GETshow 2026 - image 6",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio Successfully Concludes GETshow 2026",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-07.webp",
+        "alt": "Aga Audio Successfully Concludes GETshow 2026 - image 7",
+        "width": 1080,
+        "height": 608,
+        "title": "Aga Audio Successfully Concludes GETshow 2026",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-08.webp",
+        "alt": "Aga Audio Successfully Concludes GETshow 2026 - image 8",
+        "width": 1080,
+        "height": 810,
+        "title": "Aga Audio Successfully Concludes GETshow 2026",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Three Brands at the Aga Audio Booth",
+        "id": "three-brands-at-the-aga-audio-booth"
+      },
+      {
+        "type": "p",
+        "text": "Three brands appeared together: Outline (Italy), Kling & Freitag (Germany) and the company's own Agasound (A+) brand, forming an experience zone that spanned premium imported systems and high-performance domestic products."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-09.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio Successfully Concludes GETshow) - image 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-10.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio Successfully Concludes GETshow) - image 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-11.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio Successfully Concludes GETshow) - image 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-12.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio Successfully Concludes GETshow) - image 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-13.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio Successfully Concludes GETshow) - image 5",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-14.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio Successfully Concludes GETshow) - image 6",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-15.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio Successfully Concludes GETshow) - image 7",
+        "width": 1080,
+        "height": 608,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-16.webp",
+        "alt": "Three Brands at the Aga Audio Booth (Aga Audio Successfully Concludes GETshow) - image 8",
+        "width": 1080,
+        "height": 1920,
+        "title": "Three Brands at the Aga Audio Booth",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "id": "outline-gto-c-12-sound-pressure-experience-zone"
+      },
+      {
+        "type": "p",
+        "text": "In the sound pressure zone, Outline's GTO C-12 line array and SUB 218 subwoofer delivered powerful, detailed and well-layered sound. In the listening room, visitors could directly compare K&F and Agasound products."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-17.webp",
+        "alt": "Outline GTO C-12 Sound Pressure Experience Zone - image 1",
+        "width": 1080,
+        "height": 608,
+        "title": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-18.webp",
+        "alt": "Outline GTO C-12 Sound Pressure Experience Zone - image 2",
+        "width": 1080,
+        "height": 608,
+        "title": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-19.webp",
+        "alt": "Outline GTO C-12 Sound Pressure Experience Zone - image 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-20.webp",
+        "alt": "Outline GTO C-12 Sound Pressure Experience Zone - image 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-21.webp",
+        "alt": "Outline GTO C-12 Sound Pressure Experience Zone - image 5",
+        "width": 1080,
+        "height": 1920,
+        "title": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-22.webp",
+        "alt": "Outline GTO C-12 Sound Pressure Experience Zone - image 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-23.webp",
+        "alt": "Outline GTO C-12 Sound Pressure Experience Zone - image 7",
+        "width": 1080,
+        "height": 1439,
+        "title": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-24.webp",
+        "alt": "Outline GTO C-12 Sound Pressure Experience Zone - image 8",
+        "width": 1080,
+        "height": 608,
+        "title": "Outline GTO C-12 Sound Pressure Experience Zone",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Outdoor Demo of the Aline-312 Line Array",
+        "id": "outdoor-demo-of-the-aline-312-line-array"
+      },
+      {
+        "type": "p",
+        "text": "At the outdoor demo area, Agasound's Aline-312 and Aline-218SX systems were tested at many volume levels, from soft to powerful, showing stable long throw and good vocal clarity, and attracting interest from integrators and outdoor event companies."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-25.webp",
+        "alt": "Outdoor Demo of the Aline-312 Line Array - image 1",
+        "width": 1080,
+        "height": 810,
+        "title": "Outdoor Demo of the Aline-312 Line Array",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-26.webp",
+        "alt": "Outdoor Demo of the Aline-312 Line Array - image 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Outdoor Demo of the Aline-312 Line Array",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-27.webp",
+        "alt": "Outdoor Demo of the Aline-312 Line Array - image 3",
+        "width": 1080,
+        "height": 810,
+        "title": "Outdoor Demo of the Aline-312 Line Array",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-28.webp",
+        "alt": "Outdoor Demo of the Aline-312 Line Array - image 4",
+        "width": 1080,
+        "height": 810,
+        "title": "Outdoor Demo of the Aline-312 Line Array",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-29.webp",
+        "alt": "Outdoor Demo of the Aline-312 Line Array - image 5",
+        "width": 1080,
+        "height": 810,
+        "title": "Outdoor Demo of the Aline-312 Line Array",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-30.webp",
+        "alt": "Outdoor Demo of the Aline-312 Line Array - image 6",
+        "width": 1080,
+        "height": 810,
+        "title": "Outdoor Demo of the Aline-312 Line Array",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-31.webp",
+        "alt": "Outdoor Demo of the Aline-312 Line Array - image 7",
+        "width": 1080,
+        "height": 810,
+        "title": "Outdoor Demo of the Aline-312 Line Array",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-32.webp",
+        "alt": "Outdoor Demo of the Aline-312 Line Array - image 8",
+        "width": 1080,
+        "height": 608,
+        "title": "Outdoor Demo of the Aline-312 Line Array",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Live Performance Stage",
+        "id": "live-performance-stage"
+      },
+      {
+        "type": "p",
+        "text": "The live area became a small stage with a DJ and a guitar singer, letting visitors hear the warmth of the voice, the resonance of the strings and the dynamic range of the system with real music."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-33.webp",
+        "alt": "Live Performance Stage - image 1",
+        "width": 1080,
+        "height": 810,
+        "title": "Live Performance Stage",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-34.webp",
+        "alt": "Live Performance Stage - image 2",
+        "width": 1080,
+        "height": 810,
+        "title": "Live Performance Stage",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-35.webp",
+        "alt": "Live Performance Stage - image 3",
+        "width": 1080,
+        "height": 608,
+        "title": "Live Performance Stage",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-36.webp",
+        "alt": "Live Performance Stage - image 4",
+        "width": 1080,
+        "height": 608,
+        "title": "Live Performance Stage",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-37.webp",
+        "alt": "Live Performance Stage - image 5",
+        "width": 1080,
+        "height": 713,
+        "title": "Live Performance Stage",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 37,
+  "wordCount": {
+    "vi": 279,
+    "en": 195
+  },
+  "readingMinutes": {
+    "vi": 2,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Agasound tại GETshow 2026 Quảng Châu: Line array Aline",
+      "metaDescription": "Gian hàng Aga Audio tại GETshow 2026 Quảng Châu giới thiệu Outline, Kling & Freitag và hệ thống line array Aline-312, Aline-218SX của Agasound.",
+      "focusKeyword": "Agasound GETshow 2026",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Aga Audio khép lại GETshow 2026 thành công tốt đẹp",
+      "keywords": [
+        "Agasound GETshow 2026",
+        "Agasound",
+        "triển lãm",
+        "GETshow",
+        "Aline-312"
+      ]
+    },
+    "en": {
+      "title": "Agasound at GETshow 2026 Guangzhou: Aline Line Arrays",
+      "metaDescription": "The Aga Audio booth at GETshow 2026 Guangzhou featured Outline, Kling & Freitag and the Agasound Aline-312 and Aline-218SX line array systems.",
+      "focusKeyword": "agasound at getshow 2026 guangzhou",
+      "canonicalPath": "/en/news/news-events/aga-audio-successfully-concludes-getshow-2026",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau/agasound-tai-getshow-2026-quang-chau-anh-dai-dien.webp",
+      "ogImageWidth": 1080,
+      "ogImageHeight": 607,
+      "ogImageAlt": "Aga Audio Successfully Concludes GETshow 2026",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2026-quang-chau",
+    "en": "/en/news/news-events/aga-audio-successfully-concludes-getshow-2026"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/a-exhibition-recap-aga-audios-2026-getshow-has-concluded-successfully-looking-forward-to-seeing-you-again.html"
+  }
+}

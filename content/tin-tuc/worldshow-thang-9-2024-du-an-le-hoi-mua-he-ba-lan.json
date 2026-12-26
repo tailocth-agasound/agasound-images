@@ -1,0 +1,174 @@
+{
+  "slug": "worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan",
+  "enSlug": "worldshow-september-2024-summer-music-festival-project-in-poland",
+  "published": true,
+  "order": 10,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-09-11",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Worldshow tháng 9/2024: Dự án lễ hội âm nhạc mùa hè tại Ba Lan",
+    "en": "Worldshow September 2024: Summer Music Festival Project in Poland"
+  },
+  "h1": {
+    "vi": "Worldshow tháng 9/2024: Dự án lễ hội âm nhạc mùa hè tại Ba Lan",
+    "en": "Worldshow September 2024: Summer Music Festival Project in Poland"
+  },
+  "summary": {
+    "vi": "Tạp chí Worldshow số tháng 9/2024 giới thiệu dự án lễ hội âm nhạc mùa hè tại Ba Lan sử dụng hệ thống loa Outline, thương hiệu do Aga Audio làm tổng đại lý.",
+    "en": "The September 2024 issue of Worldshow featured a summer music festival project in Poland using Outline loudspeakers, a brand for which Aga Audio is the general distributor."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "Worldshow",
+      "dự án",
+      "lễ hội âm nhạc"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan-anh-dai-dien.webp",
+      "alt": "Worldshow tháng 9/2024: Dự án lễ hội âm nhạc mùa hè tại Ba Lan",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 9/2024: Lễ hội âm nhạc Ba Lan dùng loa Outline",
+      "caption": "Worldshow tháng 9/2024: Dự án lễ hội âm nhạc mùa hè tại Ba Lan (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan-anh-dai-dien.webp",
+      "alt": "Worldshow September 2024: Summer Music Festival Project in Poland",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 09/2024: Poland Music Festival with Outline Sound",
+      "caption": "Worldshow September 2024: Summer Music Festival Project in Poland (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "du-an-line-array-outline-tieu-bieu",
+        "text": "Dự án line array Outline tiêu biểu"
+      }
+    ],
+    "en": [
+      {
+        "id": "a-showcase-outline-line-array-project",
+        "text": "A Showcase Outline Line Array Project"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Số tháng 9/2024 của tạp chí Worldshow đăng bài giới thiệu dự án lễ hội âm nhạc mùa hè tại Ba Lan, nơi hệ thống loa Outline (Ý) được triển khai cho sân khấu ngoài trời quy mô lớn."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan-01.webp",
+        "alt": "Worldshow tháng 9/2024: Dự án lễ hội âm nhạc mùa hè tại Ba Lan - ảnh 1",
+        "width": 1280,
+        "height": 1815,
+        "title": "Worldshow tháng 9/2024: Dự án lễ hội âm nhạc mùa hè tại Ba Lan",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Dự án line array Outline tiêu biểu",
+        "id": "du-an-line-array-outline-tieu-bieu"
+      },
+      {
+        "type": "p",
+        "text": "Đây là một trong những dự án tiêu biểu thể hiện năng lực của các dòng loa line array cao cấp mà Aga Audio phân phối. Trang tạp chí được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "The September 2024 issue of Worldshow featured a summer music festival project in Poland, where an Outline (Italy) loudspeaker system was deployed for a large outdoor stage."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan-01.webp",
+        "alt": "Worldshow September 2024: Summer Music Festival Project in Poland - image 1",
+        "width": 1280,
+        "height": 1815,
+        "title": "Worldshow September 2024: Summer Music Festival Project in Poland",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "A Showcase Outline Line Array Project",
+        "id": "a-showcase-outline-line-array-project"
+      },
+      {
+        "type": "p",
+        "text": "It is one of the showcase projects demonstrating the capability of the premium line array systems distributed by Aga Audio. The magazine page is shown below."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 80,
+    "en": 59
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Worldshow 9/2024: Lễ hội âm nhạc Ba Lan dùng loa Outline",
+      "metaDescription": "Tạp chí Worldshow tháng 9/2024 giới thiệu dự án lễ hội âm nhạc mùa hè tại Ba Lan dùng hệ thống line array Outline do Aga Audio làm tổng đại lý.",
+      "focusKeyword": "Worldshow lễ hội Ba Lan Outline",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow tháng 9/2024: Dự án lễ hội âm nhạc mùa hè tại Ba Lan",
+      "keywords": [
+        "Worldshow lễ hội Ba Lan Outline",
+        "Outline",
+        "Worldshow",
+        "dự án",
+        "lễ hội âm nhạc"
+      ]
+    },
+    "en": {
+      "title": "Worldshow 09/2024: Poland Music Festival with Outline Sound",
+      "metaDescription": "Worldshow September 2024 featured a summer music festival in Poland using Outline line array speakers, a brand for which Aga Audio is the general distributor.",
+      "focusKeyword": "worldshow 09/2024",
+      "canonicalPath": "/en/news/publications/worldshow-september-2024-summer-music-festival-project-in-poland",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow September 2024: Summer Music Festival Project in Poland",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-9-2024-du-an-le-hoi-mua-he-ba-lan",
+    "en": "/en/news/publications/worldshow-september-2024-summer-music-festival-project-in-poland"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/worldshow-september-2024-issue-case-study-polish-summer-carnival.html"
+  }
+}

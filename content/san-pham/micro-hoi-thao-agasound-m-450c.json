@@ -1,0 +1,272 @@
+{
+  "slug": "micro-hoi-thao-agasound-m-450c",
+  "enSlug": "agasound-m-450c-conference-microphone",
+  "published": true,
+  "order": 129,
+  "category": "micro",
+  "enCategory": "microphones",
+  "series": "micro-hoi-thao",
+  "enSeries": "conference-microphones",
+  "seriesName": {
+    "vi": "Micro hội thảo",
+    "en": "Conference Microphones"
+  },
+  "model": "M-450C",
+  "name": {
+    "vi": "Micro hội thảo Agasound M-450C",
+    "en": "Agasound M-450C Conference Microphone"
+  },
+  "type": {
+    "en": "Conference Microphone"
+  },
+  "url": {
+    "vi": "/san-pham/micro/micro-hoi-thao-agasound-m-450c",
+    "en": "/en/products/microphones/agasound-m-450c-conference-microphone"
+  },
+  "alternate": {
+    "vi": "/san-pham/micro/micro-hoi-thao-agasound-m-450c",
+    "en": "/en/products/microphones/agasound-m-450c-conference-microphone"
+  },
+  "productSeries": {
+    "slug": "conference-series",
+    "name": "Conference Series"
+  },
+  "images": {
+    "cover": {
+      "src": "13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450C/micro-hoi-thao-agasound-m-450c.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450C/micro-hoi-thao-agasound-m-450c-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450C/micro-hoi-thao-agasound-m-450c-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450C/micro-hoi-thao-agasound-m-450c.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Micro hội thảo Agasound M-450C chính hãng",
+        "en": "Genuine Agasound M-450C Conference Microphone"
+      },
+      "title": {
+        "vi": "Micro hội thảo Agasound M-450C",
+        "en": "Agasound M-450C Conference Microphone"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound conference microphone for meeting rooms, halls and conferences."
+  },
+  "video": [],
+  "overview": {
+    "vi": "M-450C là micro hội thảo có dây thuộc hệ thống M-450, nối tiếp “tay nắm tay” bằng cáp mạng Cat6 với 2 cổng RJ45 có khóa chống lỏng. Củ micro tụ điện cỡ lớn, định hướng hình tim, cho tiếng nói rõ và tự nhiên; cần micro chống nhiễu sóng vô tuyến, dạng cắm rời tiện thay thế và vận chuyển. Màn hình OLED 128 x 64 góc nhìn rộng hiển thị biểu quyết, chế độ, thông số và mức tiếng. Micro không cần nguồn riêng, được bộ trung tâm cấp 24 V; mã địa chỉ đổi được bất cứ lúc nào. Mỗi micro tích hợp biểu quyết, bầu chọn, thảo luận và bám camera. Khối chủ tọa duyệt yêu cầu phát biểu, không bị giới hạn số người nói và có quyền ưu tiên điều khiển trật tự cuộc họp.",
+    "en": "M-450C is a wired conference unit in the M-450 system, daisy-chained over Cat6 cable through two RJ45 ports with anti-loosening jackets. A large condenser capsule with cardioid pickup gives clear, natural speech, and the RF-shielded gooseneck plugs in for easy replacement and transport. A wide-angle 128 x 64 OLED shows voting, mode, settings and voice level. The unit needs no separate power, drawing 24 V from the central unit, and its address can be changed at any time. Each unit integrates voting, election, discussion and camera tracking. The chairperson unit approves speech requests, is not counted in speaker limits and has priority control over the meeting."
+  },
+  "features": [
+    {
+      "vi": "Nối tiếp bằng cáp mạng Cat6, 2 cổng RJ45",
+      "en": "Cat6 daisy-chain, two RJ45 ports"
+    },
+    {
+      "vi": "Micro tụ cỡ lớn, định hướng hình tim",
+      "en": "Large condenser capsule, cardioid"
+    },
+    {
+      "vi": "Màn hình OLED 128 x 64",
+      "en": "128 x 64 OLED display"
+    },
+    {
+      "vi": "Biểu quyết, bầu chọn, bám camera",
+      "en": "Voting, election, camera tracking"
+    },
+    {
+      "vi": "Cấp nguồn 24 V từ bộ trung tâm",
+      "en": "24 V powered from central unit"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Micro hội thảo có dây",
+        "en": "Wired conference unit"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "DC 24 V (từ bộ trung tâm)",
+        "en": "DC 24 V (from central unit)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất tiêu thụ",
+        "en": "Power consumption"
+      },
+      "value": {
+        "vi": "1,5 W",
+        "en": "1.5 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Loại micro",
+        "en": "Microphone type"
+      },
+      "value": {
+        "vi": "Tụ điện",
+        "en": "Condenser"
+      }
+    },
+    {
+      "label": {
+        "vi": "Định hướng",
+        "en": "Polar pattern"
+      },
+      "value": {
+        "vi": "Hình tim",
+        "en": "Cardioid"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu",
+        "en": "Signal-to-noise ratio"
+      },
+      "value": {
+        "vi": "> 80 dB",
+        "en": "> 80 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Suy giảm xuyên âm",
+        "en": "Crosstalk attenuation"
+      },
+      "value": {
+        "vi": "> 80 dB",
+        "en": "> 80 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ méo",
+        "en": "Distortion"
+      },
+      "value": {
+        "vi": "< 0,10%",
+        "en": "< 0.10%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "30 Hz-16 kHz",
+        "en": "30 Hz-16 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhiễu tương đương",
+        "en": "Equivalent noise"
+      },
+      "value": {
+        "vi": "≈ 20 dB SPL",
+        "en": "≈ 20 dB SPL"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "OLED 128 × 64",
+        "en": "128 × 64 OLED"
+      }
+    },
+    {
+      "label": {
+        "vi": "SPL tối đa",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "105 dB (ngưỡng 3%)",
+        "en": "105 dB (3% threshold)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy",
+        "en": "Sensitivity"
+      },
+      "value": {
+        "vi": "-22 dBV/Pa",
+        "en": "-22 dBV/Pa"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Micro hội thảo Agasound M-450C chính hãng | Agasound",
+      "metaDescription": "Micro hội thảo Agasound M-450C chính hãng: nối tiếp bằng cáp mạng, màn hình OLED, tích hợp biểu quyết, thảo luận, bám camera. Xem thông số và nhận báo giá.",
+      "focusKeyword": "micro hội thảo agasound m-450c",
+      "canonicalPath": "/san-pham/micro/micro-hoi-thao-agasound-m-450c",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450C/micro-hoi-thao-agasound-m-450c.webp"
+    },
+    "en": {
+      "title": "Agasound M-450C Conference Microphone | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound M-450C Conference Microphone for meeting rooms, halls and conferences. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound m-450c conference microphone",
+      "canonicalPath": "/en/products/microphones/agasound-m-450c-conference-microphone",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/13%20Micro%20hoi%20thao/Micro%20h%E1%BB%99i%20th%E1%BA%A3o%20Agasound%20M-450C/micro-hoi-thao-agasound-m-450c.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "M-450C là micro hội thảo có dây thuộc hệ thống M-450, nối tiếp “tay nắm tay” bằng cáp mạng Cat6 với 2 cổng RJ45 có khóa chống lỏng.",
+        "en": "M-450C is a wired conference unit in the M-450 system, daisy-chained over Cat6 cable through two RJ45 ports with anti-loosening jackets."
+      }
+    }
+  },
+  "contentCategory": "micro",
+  "hasContentEntry": true,
+  "contentModel": "M-450C",
+  "contentSource": "https://en.agasound.com/products-detail/m-450c.html",
+  "source": "https://en.agasound.com/products-detail/m-450c.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Nối tiếp bằng cáp mạng, màn hình OLED, tích hợp biểu quyết, thảo luận, bám camera",
+      "Hệ thống micro hội thảo cho phòng họp, hội trường",
+      "Micro tụ định hướng, tiếng nói rõ",
+      "Hỗ trợ chế độ phát biểu của chủ toạ và đại biểu"
+    ],
+    "en": [
+      "Daisy-chained over network cable, OLED screen, voting, discussion and camera tracking",
+      "Conference microphone system for meeting rooms and halls",
+      "Directional condenser capsule for clear speech",
+      "Chairman and delegate speaking modes"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [],
+    "en": []
+  }
+}

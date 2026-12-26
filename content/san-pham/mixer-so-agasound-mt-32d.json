@@ -1,0 +1,363 @@
+{
+  "slug": "mixer-so-agasound-mt-32d",
+  "enSlug": "agasound-mt-32d-digital-mixer",
+  "published": true,
+  "order": 211,
+  "category": "mixer",
+  "enCategory": "mixers",
+  "series": "mixer",
+  "enSeries": "mixers",
+  "seriesName": {
+    "vi": "Mixer (bàn trộn âm thanh)",
+    "en": "Mixers"
+  },
+  "model": "MT-32D",
+  "name": {
+    "vi": "Mixer số Agasound MT-32D",
+    "en": "Agasound MT-32D Digital Mixer"
+  },
+  "type": {
+    "en": "Digital Mixer"
+  },
+  "url": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-32d",
+    "en": "/en/products/mixers/agasound-mt-32d-digital-mixer"
+  },
+  "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-32d",
+    "en": "/en/products/mixers/agasound-mt-32d-digital-mixer"
+  },
+  "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+  },
+  "images": {
+    "cover": {
+      "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Mixer số Agasound MT-32D chính hãng",
+        "en": "Genuine Agasound MT-32D Digital Mixer"
+      },
+      "title": {
+        "vi": "Mixer số Agasound MT-32D",
+        "en": "Agasound MT-32D Digital Mixer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound digital mixer for auditoriums, stages, bars, churches and cultural centers."
+  },
+  "video": [],
+  "overview": {
+    "vi": "MT-32D là mixer số 32 ngõ vào analog (micro, line, phantom 48V), ngõ ra gồm LR, 10 BUS chọn trước/sau fader, tai nghe và ngõ thu âm. Gain micro và phantom điều khiển số, lưu trạng thái, gain chỉnh mượt từng bước 1 dB. Mỗi kênh vào có chống hú, noise gate, nén, lọc cao/thấp và EQ tham số lưu riêng; mỗi kênh ra có EQ tham số, lọc cao/thấp, nén, đảo pha và delay 1 giây, quản lý loa tích hợp với delay ra từ 1,5 giây mỗi kênh. Máy có màn hình cảm ứng từ 10 inch, 16 bộ chống hú độc lập, từ 8 nhóm DCA, bus hiệu ứng riêng, thu và phát USB (APE, WAV, MP3, FLAC), điều khiển bằng iPad qua Wi-Fi, giao thức TCP/IP và RS-232. Tùy chọn đồng bộ hai mixer thời gian thực (dưới 150 ms). Lưu từ 100 cảnh, nâng cấp firmware qua USB hoặc mạng. Phù hợp hội trường lớn, nhà hát, sân khấu biểu diễn và trung tâm hội nghị.",
+    "en": "MT-32D is a digital mixer with 32 analog inputs (mic, line, 48V phantom) and outputs for LR, 10 BUS with pre/post selection, headphones and record. Mic gain and phantom are digitally controlled and stored, with smooth 1 dB gain steps. Each input has feedback suppression, noise gate, compressor, high/low-pass and individually stored PEQ; each output has PEQ, high/low-pass, compressor, phase invert and 1-second delay, with integrated speaker management offering at least 1.5 seconds of output delay per channel. It features a touchscreen of 10 inches or more, 16 independent feedback suppressors, 8 or more DCA groups, a dedicated effects bus, USB recording and playback (APE, WAV, MP3, FLAC), iPad control over Wi-Fi, and TCP/IP and RS-232 protocols. Optional dual-console sync runs in real time (under 150 ms). It stores 100 or more scenes and updates firmware via USB or network. Suited to large halls, theaters, performance stages and conference centers."
+  },
+  "features": [
+    {
+      "vi": "32 ngõ vào analog, 10 BUS",
+      "en": "32 analog inputs, 10 BUS"
+    },
+    {
+      "vi": "16 bộ chống hú độc lập",
+      "en": "16 independent feedback suppressors"
+    },
+    {
+      "vi": "Màn hình cảm ứng từ 10 inch",
+      "en": "10-inch+ touchscreen"
+    },
+    {
+      "vi": "Điều khiển iPad, đồng bộ hai mixer",
+      "en": "iPad control, dual-console sync"
+    },
+    {
+      "vi": "Hợp hội trường lớn, nhà hát, hội nghị",
+      "en": "For large halls, theaters and conferences"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Mixer số",
+        "en": "Digital mixer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ngõ vào analog",
+        "en": "Analog inputs"
+      },
+      "value": {
+        "vi": "32 (micro, line, phantom 48 V)",
+        "en": "32 (mic, line, 48 V phantom)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bus ra",
+        "en": "Output buses"
+      },
+      "value": {
+        "vi": "LR + 10 BUS (trước/sau fader) + tai nghe + thu âm",
+        "en": "LR + 10 BUS (pre/post) + headphones + record"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "Cảm ứng từ 10 inch, từ 1280 × 800",
+        "en": "Touchscreen 10 inches or more, 1280 × 800 or higher"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chống hú",
+        "en": "Feedback suppression"
+      },
+      "value": {
+        "vi": "16 bộ độc lập",
+        "en": "16 independent suppressors"
+      }
+    },
+    {
+      "label": {
+        "vi": "DCA",
+        "en": "DCA groups"
+      },
+      "value": {
+        "vi": "Từ 8 nhóm",
+        "en": "8 or more"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp fader",
+        "en": "Fader layers"
+      },
+      "value": {
+        "vi": "Từ 4 lớp tùy chỉnh",
+        "en": "4 or more custom layers"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển iPad",
+        "en": "iPad control"
+      },
+      "value": {
+        "vi": "Từ 8 iPad qua Wi-Fi",
+        "en": "8 or more iPads over Wi-Fi"
+      }
+    },
+    {
+      "label": {
+        "vi": "USB",
+        "en": "USB"
+      },
+      "value": {
+        "vi": "Thu và phát APE, WAV, MP3, FLAC",
+        "en": "Record and play APE, WAV, MP3, FLAC"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cảnh lưu",
+        "en": "Scenes"
+      },
+      "value": {
+        "vi": "Từ 100 cảnh; 32 chế độ PEQ",
+        "en": "100 or more scenes; 32 PEQ modes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển ngoài",
+        "en": "Third-party control"
+      },
+      "value": {
+        "vi": "TCP/IP, RS-232; Ethernet 100M",
+        "en": "TCP/IP, RS-232; 100M Ethernet"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nền ồn",
+        "en": "Noise floor"
+      },
+      "value": {
+        "vi": "≤ -89 dBu (không trọng số)",
+        "en": "≤ -89 dBu (unweighted)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20 Hz-20 kHz, ≤ ±0,3 dB @0 dBu",
+        "en": "20 Hz-20 kHz, ≤ ±0.3 dB @0 dBu"
+      }
+    },
+    {
+      "label": {
+        "vi": "THD+N",
+        "en": "THD+N"
+      },
+      "value": {
+        "vi": "≤ 0,003% @0 dBu",
+        "en": "≤ 0.003% @0 dBu"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức vào/ra tối đa",
+        "en": "Max input/output level"
+      },
+      "value": {
+        "vi": "≥ 20 dBu",
+        "en": "≥ 20 dBu"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đồng bộ hai mixer",
+        "en": "Dual-console sync"
+      },
+      "value": {
+        "vi": "Tùy chọn, dưới 150 ms",
+        "en": "Optional, under 150 ms"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Mixer số Agasound MT-32D chính hãng | Agasound",
+      "metaDescription": "Mixer số Agasound MT-32D chính hãng: từ 32 ngõ analog vào (MIC, LINE, phantom 48V). Xem thông số và nhận báo giá.",
+      "focusKeyword": "mixer số agasound mt-32d",
+      "canonicalPath": "/san-pham/mixer/mixer-so-agasound-mt-32d",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp"
+    },
+    "en": {
+      "title": "Agasound MT-32D Digital Mixer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound MT-32D Digital Mixer: 32 or more analog inputs (MIC, LINE, 48V phantom). View specifications and request a quote.",
+      "focusKeyword": "agasound mt-32d digital mixer",
+      "canonicalPath": "/en/products/mixers/agasound-mt-32d-digital-mixer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-32D/mixer-so-agasound-mt-32d.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "MT-32D là mixer số 32 ngõ vào analog (micro, line, phantom 48V), ngõ ra gồm LR, 10 BUS chọn trước/sau fader, tai nghe và ngõ thu âm.",
+        "en": "MT-32D is a digital mixer with 32 analog inputs (mic, line, 48V phantom) and outputs for LR, 10 BUS with pre/post selection, headphones and record."
+      }
+    }
+  },
+  "contentCategory": "mixer",
+  "hasContentEntry": true,
+  "contentModel": "MT-32D",
+  "contentSource": "https://en.agasound.com/products-detail/mt-32d.html",
+  "source": "https://en.agasound.com/products-detail/mt-32d.html",
+  "highlights": {
+    "vi": [
+      "Từ 32 ngõ analog vào (MIC, LINE, phantom 48V)",
+      "Ngõ ra LR, 10 BUS, tai nghe, REC; chọn trước/sau cần gạt",
+      "Màn hình cảm ứng từ 10 inch, độ phân giải từ 1280×800",
+      "16 bộ chống hú độc lập, cổng nhiễu, nén, PEQ trên từng kênh vào",
+      "Điều khiển bằng iPad qua Wi-Fi (từ 8 thiết bị), 8 nhóm DCA",
+      "Tuỳ chọn đồng bộ 2 bàn, ghi/phát USB, TCP/IP và RS-232"
+    ],
+    "en": [
+      "32 or more analog inputs (MIC, LINE, 48V phantom)",
+      "Outputs LR, 10 BUS, headphones, REC; pre/post fader selectable",
+      "Touchscreen of 10 inches or larger, 1280x800 or higher",
+      "16 independent feedback suppressors, gate, compressor and PEQ per input",
+      "iPad Wi-Fi control (8 or more devices), 8 DCA groups",
+      "Optional dual-console sync, USB record/playback, TCP/IP and RS-232"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Ngõ vào analog",
+        "value": "≥ 32"
+      },
+      {
+        "label": "Ngõ ra",
+        "value": "LR + 10 BUS + tai nghe + REC"
+      },
+      {
+        "label": "Màn hình",
+        "value": "Cảm ứng ≥ 10 inch, ≥ 1280×800"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "≥ 108dB (không trọng số)"
+      },
+      {
+        "label": "Méo THD+N",
+        "value": "≤ 0,003% @ 0dBu"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20Hz–20kHz, ≤ ±0,3dB"
+      },
+      {
+        "label": "Bộ nhớ cảnh",
+        "value": "≥ 100 cảnh"
+      }
+    ],
+    "en": [
+      {
+        "label": "Analog inputs",
+        "value": "≥ 32"
+      },
+      {
+        "label": "Outputs",
+        "value": "LR + 10 BUS + headphones + REC"
+      },
+      {
+        "label": "Display",
+        "value": "≥ 10-inch touchscreen, ≥ 1280×800"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "≥ 108dB (unweighted)"
+      },
+      {
+        "label": "THD+N",
+        "value": "≤ 0.003% @ 0dBu"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20Hz–20kHz, ≤ ±0.3dB"
+      },
+      {
+        "label": "Scene memory",
+        "value": "≥ 100 scenes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "slug": "bo-chuyen-doi-dante-agasound-dp-44d",
+  "enSlug": "agasound-dp-44d-dante-interface",
+  "published": true,
+  "order": 90,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "xu-ly-ma-tran",
+  "enSeries": "matrix-processors",
+  "seriesName": {
+    "vi": "Bộ xử lý ma trận",
+    "en": "Matrix Audio Processors"
+  },
+  "model": "DP-44D",
+  "name": {
+    "vi": "Bộ chuyển đổi Dante Agasound DP-44D",
+    "en": "Agasound DP-44D Dante Interface"
+  },
+  "type": {
+    "en": "Dante Interface"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-chuyen-doi-dante-agasound-dp-44d",
+    "en": "/en/products/signal-processing/matrix-processors/agasound-dp-44d-dante-interface"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-chuyen-doi-dante-agasound-dp-44d",
+    "en": "/en/products/signal-processing/matrix-processors/agasound-dp-44d-dante-interface"
+  },
+  "productSeries": {
+    "slug": "dp-matrix-series",
+    "name": "DP Matrix Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20Dante%20Agasound%20DP-44D/bo-chuyen-doi-dante-agasound-dp-44d.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20Dante%20Agasound%20DP-44D/bo-chuyen-doi-dante-agasound-dp-44d-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20Dante%20Agasound%20DP-44D/bo-chuyen-doi-dante-agasound-dp-44d-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20Dante%20Agasound%20DP-44D/bo-chuyen-doi-dante-agasound-dp-44d.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ chuyển đổi Dante Agasound DP-44D chính hãng",
+        "en": "Genuine Agasound DP-44D Dante Interface"
+      },
+      "title": {
+        "vi": "Bộ chuyển đổi Dante Agasound DP-44D",
+        "en": "Agasound DP-44D Dante Interface"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound dante interface for Dante networked audio systems."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DP-44D là bộ chuyển đổi âm thanh Dante 4 kênh vào/ra, dùng để đưa tín hiệu analog vào mạng Dante và ngược lại. Máy hỗ trợ quản lý nhiều máy qua mạng bằng phần mềm MConsole và giao tiếp UDP, chuyển đổi tự do giữa tần số lấy mẫu 44,1k, 48k và 96k ở 24-bit. Ngõ vào nhận cả mức line và mức micro, độ nhạy 6 nấc chọn bằng phần mềm. Hai cổng mạng có switch tích hợp, cho phép nối tiếp tín hiệu giữa các máy và tăng độ ổn định. Máy hỗ trợ điều khiển trung tâm RS-232, độ trễ hệ thống dưới 1 ms, nguồn DC 12V, kích thước nhỏ gọn.",
+    "en": "DP-44D is a 4-channel Dante input/output converter that brings analog signals onto a Dante network and back. It supports multi-unit network management with MConsole software and UDP communication, and switches freely between 44.1k, 48k and 96k sampling at 24-bit. Inputs accept line or mic level with six software-selectable sensitivity steps. Dual network ports with a built-in switch allow daisy-chained audio transmission and greater stability. RS-232 central control is supported, system latency is under 1 ms, and it runs on 12V DC in a compact chassis."
+  },
+  "features": [
+    {
+      "vi": "4 kênh vào/ra Dante",
+      "en": "4-channel Dante I/O"
+    },
+    {
+      "vi": "Lấy mẫu 44,1k/48k/96k, 24-bit",
+      "en": "44.1k/48k/96k, 24-bit sampling"
+    },
+    {
+      "vi": "Ngõ vào line/micro, 6 nấc độ nhạy",
+      "en": "Line/mic inputs, 6 sensitivity steps"
+    },
+    {
+      "vi": "2 cổng mạng có switch, trễ dưới 1 ms",
+      "en": "Dual network ports with switch, under 1 ms latency"
+    },
+    {
+      "vi": "Phần mềm MConsole, RS-232",
+      "en": "MConsole software, RS-232"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ chuyển đổi Dante 4 vào/ra",
+        "en": "4-channel Dante I/O converter"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lấy mẫu",
+        "en": "Sampling"
+      },
+      "value": {
+        "vi": "24-bit; 44,1/48/96 kHz",
+        "en": "24-bit; 44.1/48/96 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20 Hz-20 kHz ±0,2 dB",
+        "en": "20 Hz-20 kHz ±0.2 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải động",
+        "en": "Dynamic range"
+      },
+      "value": {
+        "vi": "106 dB",
+        "en": "106 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ méo",
+        "en": "Distortion"
+      },
+      "value": {
+        "vi": "0,003%",
+        "en": "0.003%"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu",
+        "en": "Signal-to-noise ratio"
+      },
+      "value": {
+        "vi": "106 dB",
+        "en": "106 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ trễ hệ thống",
+        "en": "System latency"
+      },
+      "value": {
+        "vi": "< 1 ms",
+        "en": "< 1 ms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cách ly kênh",
+        "en": "Channel isolation"
+      },
+      "value": {
+        "vi": "< -110 dB @0 dBu, 1 kHz",
+        "en": "< -110 dB @0 dBu, 1 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức vào/ra toàn biên độ",
+        "en": "Full-scale input/output"
+      },
+      "value": {
+        "vi": "12 dBu",
+        "en": "12 dBu"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "11,5 kΩ",
+        "en": "11.5 kΩ"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển",
+        "en": "Control"
+      },
+      "value": {
+        "vi": "MConsole, UDP, RS-232",
+        "en": "MConsole, UDP, RS-232"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "DC 12 V, 800 mA (đỉnh)",
+        "en": "DC 12 V, 800 mA (peak)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước",
+        "en": "Dimensions"
+      },
+      "value": {
+        "vi": "215 × 145 × 45 mm",
+        "en": "215 × 145 × 45 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "1,38 kg",
+        "en": "1.38 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ chuyển đổi Dante Agasound DP-44D chính hãng | Agasound",
+      "metaDescription": "Bộ chuyển đổi Dante Agasound DP-44D chính hãng: 4 kênh vào/ra Dante. Phù hợp hệ thống âm thanh mạng Dante. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ chuyển đổi dante agasound dp-44d",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-chuyen-doi-dante-agasound-dp-44d",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20Dante%20Agasound%20DP-44D/bo-chuyen-doi-dante-agasound-dp-44d.webp"
+    },
+    "en": {
+      "title": "Agasound DP-44D Dante Interface | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound DP-44D Dante Interface: 4-channel Dante input/output. Suited to Dante networked audio systems. View specifications and request a quote.",
+      "focusKeyword": "agasound dp-44d dante interface",
+      "canonicalPath": "/en/products/signal-processing/matrix-processors/agasound-dp-44d-dante-interface",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20Dante%20Agasound%20DP-44D/bo-chuyen-doi-dante-agasound-dp-44d.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DP-44D là bộ chuyển đổi âm thanh Dante 4 kênh vào/ra, dùng để đưa tín hiệu analog vào mạng Dante và ngược lại.",
+        "en": "DP-44D is a 4-channel Dante input/output converter that brings analog signals onto a Dante network and back. It supports multi-unit network management..."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DP-44D",
+  "contentSource": "https://en.agasound.com/products-detail/dp-44d.html",
+  "source": "https://en.agasound.com/products-detail/dp-44d.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "4 kênh vào/ra Dante",
+      "Chuyển mạch tần số lấy mẫu 44,1k/48k/96k, 24bit",
+      "2 cổng mạng nối tiếp, điều khiển RS232"
+    ],
+    "en": [
+      "4-channel Dante input/output",
+      "Switchable 44.1k/48k/96k sampling, 24-bit",
+      "Dual network ports for daisy-chaining, RS232 control"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Điện áp hoạt động",
+        "value": "DC12V"
+      },
+      {
+        "label": "Tần số lấy mẫu",
+        "value": "48Khz"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20Hz-20KHz @ ± 0,2db"
+      },
+      {
+        "label": "Dải động",
+        "value": "106db"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "106db"
+      },
+      {
+        "label": "Độ trễ hệ thống",
+        "value": "< 1ms"
+      }
+    ],
+    "en": [
+      {
+        "label": "Operating voltage",
+        "value": "DC12V"
+      },
+      {
+        "label": "Sampling rate",
+        "value": "48Khz"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20Hz-20KHz @ ± 0.2db"
+      },
+      {
+        "label": "Dynamic range",
+        "value": "106db"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "106db"
+      },
+      {
+        "label": "System latency",
+        "value": "< 1ms"
+      }
+    ]
+  }
+}

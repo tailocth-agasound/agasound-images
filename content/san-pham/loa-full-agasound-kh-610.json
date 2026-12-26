@@ -1,0 +1,345 @@
+{
+  "slug": "loa-full-agasound-kh-610",
+  "enSlug": "agasound-kh-610-full-range-speaker",
+  "published": true,
+  "order": 154,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "KH-610",
+  "name": {
+    "vi": "Loa full Agasound KH-610",
+    "en": "Agasound KH-610 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-kh-610",
+    "en": "/en/products/speakers/full-range-speakers/agasound-kh-610-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-kh-610",
+    "en": "/en/products/speakers/full-range-speakers/agasound-kh-610-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "kh-series",
+    "name": "KH Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-610/loa-full-agasound-kh-610.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-610/loa-full-agasound-kh-610-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-610/loa-full-agasound-kh-610-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-610/loa-full-agasound-kh-610.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound KH-610 chính hãng",
+        "en": "Genuine Agasound KH-610 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound KH-610",
+        "en": "Agasound KH-610 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-610/loa-full-agasound-kh-610-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 300W - Loa full Agasound KH-610",
+        "en": "Agasound KH-610 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound KH-610 - tính năng nổi bật",
+        "en": "Agasound KH-610 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-610/loa-full-agasound-kh-610-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound KH-610",
+        "en": "Agasound KH-610 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound KH-610 - thông số kỹ thuật",
+        "en": "Agasound KH-610 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "KH-610 là loa full bass-reflex 10 inch, 2 đường tiếng, dùng củ treble đặt riêng cuộn dây 1,4 inch (35 mm) và củ trầm 10 inch cuộn dây 2,5 inch (65 mm), họng đối xứng 100° x 70° xoay được nên bố trí linh hoạt. Thùng đối xứng bằng gỗ ép cường độ cao, cổng hơi nằm ngang phía sau giúp cải thiện tiếng trầm và độ cân bằng tổng thể. Âm thanh rõ, mượt, lắp đặt đơn giản. Phù hợp phòng karaoke kinh doanh, câu lạc bộ, hệ thống giải trí phòng khách và nhạc nền ở không gian nhỏ.",
+    "en": "KH-610 is a 10-inch two-way bass-reflex full-range loudspeaker with a custom HF driver (1.4-inch, 35 mm voice coil) and a 10-inch woofer (2.5-inch, 65 mm voice coil) on a rotatable 100° x 70° symmetric horn for flexible placement. Its symmetric high-strength composite plywood cabinet has a rear horizontal port that improves bass response and overall balance. Sound is clear and smooth, and installation is straightforward. Suited to commercial karaoke rooms, business clubs, living room entertainment and background music in smaller spaces."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 10 inch, treble cuộn dây 1,4 inch",
+      "en": "10-inch woofer, HF driver with 1.4-inch voice coil"
+    },
+    {
+      "vi": "Họng 100° x 70° xoay được",
+      "en": "Rotatable 100° x 70° horn"
+    },
+    {
+      "vi": "Công suất 300W AES / 1200W đỉnh",
+      "en": "300W AES / 1200W peak power"
+    },
+    {
+      "vi": "Cổng hơi ngang phía sau, trầm cân bằng",
+      "en": "Rear horizontal port for balanced bass"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh và phòng khách",
+      "en": "For commercial karaoke and living rooms"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 10″ (260 mm), cuộn dây 2,5″ (65 mm)\nTreble: 1 × 1″ (25 mm họng), cuộn dây 1,4″ (35 mm)",
+        "en": "LF: 1 × 10″ (260 mm), 2.5″ (65 mm) voice coil\nHF: 1 × 1″ (25 mm exit), 1.4″ (35 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "58-20000 Hz",
+        "en": "58-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "100° ngang × 70° dọc (xoay được)",
+        "en": "100° H × 70° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "95 dB",
+        "en": "95 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "119,8 dB AES / 125,8 dB đỉnh",
+        "en": "119.8 dB AES / 125.8 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "300 W AES / 1200 W đỉnh",
+        "en": "300 W AES / 1200 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "500 W-700 W @8 Ω",
+        "en": "500 W-700 W @8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1600 Hz",
+        "en": "1600 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "527 × 306 × 353 mm",
+        "en": "527 × 306 × 353 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "600 × 380 × 420 mm",
+        "en": "600 × 380 × 420 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "15,6 kg",
+        "en": "15.6 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "17,4 kg",
+        "en": "17.4 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh đậm chống trầy, chống cháy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green abrasion-resistant, eco-friendly, flame-retardant water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "15 điểm treo ren M8",
+        "en": "15 × M8 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim 35 mm",
+        "en": "35 mm alloy pole socket"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound KH-610 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound KH-610 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 300W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound kh-610",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-kh-610",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20KH-610/loa-full-agasound-kh-610.webp"
+    },
+    "en": {
+      "title": "Agasound KH-610 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound KH-610 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 300W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound kh-610 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-kh-610-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20KH-610/loa-full-agasound-kh-610.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "KH-610 là loa full bass-reflex 10 inch, 2 đường tiếng, dùng củ treble đặt riêng cuộn dây 1,4 inch (35 mm) và củ trầm 10 inch cuộn dây 2,5 inch (65 mm)...",
+        "en": "KH-610 is a 10-inch two-way bass-reflex full-range loudspeaker with a custom HF driver (1.4-inch, 35 mm voice coil) and a 10-inch woofer (2.5-inch, 65 mm..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "KH-610",
+  "contentSource": "https://en.agasound.com/products-detail/kh-610.html",
+  "source": "loa-full.json",
+  "catalogPage": "P60",
+  "highlight": {
+    "vi": "Công suất định mức 300W",
+    "en": "Rated power 300W"
+  }
+}

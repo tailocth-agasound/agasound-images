@@ -1,0 +1,37 @@
+{
+  "published": true,
+  "order": 4,
+  "slug": "dp-36",
+  "name": "Phần mềm điều khiển DSP Agasound DP-36",
+  "models": "DP-36",
+  "fileName": "agasound-dp-36-phan-mem.rar",
+  "url": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/phan-mem/agasound-dp-36-phan-mem.rar",
+  "sizeBytes": 10039751,
+  "sizeText": "9.6 MB",
+  "fileType": "RAR",
+  "os": "Windows",
+  "sha256": "e0071c2c2a9ba4280efc1357a6baf44ee634bb25c5caf41fc2d6c7b96341d709",
+  "source": "https://en.agasound.com/download/software.html",
+  "releaseDate": "2026-04-02",
+  "productSlugs": [
+    "bo-xu-ly-tin-hieu-dsp-agasound-dp-36"
+  ],
+  "note": null,
+  "driveUrl": null,
+  "version": "V1.0",
+  "includes": [
+    "Bộ cài đặt DP-36 DSP Processor Editor V1.0",
+    "Hướng dẫn sử dụng DP-36 & DP-48 (PDF, tiếng Anh và tiếng Trung)"
+  ],
+  "includesEn": [
+    "DP-36 DSP Processor Editor V1.0 installer",
+    "DP-36 & DP-48 user manual (PDF, English and Chinese)"
+  ],
+  "nameEn": "Agasound DP-36 DSP control software",
+  "description": "Bộ cài đặt phần mềm DP-36 DSP Processor Editor, kèm hướng dẫn sử dụng DP-36 và DP-48 dạng PDF.",
+  "descriptionEn": "DP-36 DSP Processor Editor installer, bundled with the DP-36 and DP-48 user manual in PDF.",
+  "osEn": "Windows",
+  "type": "Phần mềm",
+  "typeEn": "Software",
+  "anchorId": "phan-mem-dp-36"
+}

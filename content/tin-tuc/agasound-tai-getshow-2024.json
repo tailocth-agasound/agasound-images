@@ -1,0 +1,226 @@
+{
+  "slug": "agasound-tai-getshow-2024",
+  "enSlug": "aga-audio-at-getshow-2024",
+  "published": true,
+  "order": 27,
+  "category": "tin-tuc-su-kien",
+  "enCategory": "news-events",
+  "categoryName": {
+    "vi": "Tin tức & sự kiện",
+    "en": "News & Events"
+  },
+  "date": "2024-03-12",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Aga Audio tại GETshow 2024",
+    "en": "Aga Audio at GETshow 2024"
+  },
+  "h1": {
+    "vi": "Aga Audio tại GETshow 2024",
+    "en": "Aga Audio at GETshow 2024"
+  },
+  "summary": {
+    "vi": "Từ 3 đến 6/3/2024, Triển lãm GETshow Quảng Châu diễn ra trong bốn ngày. Aga Audio trưng bày cùng Outline (Ý), Kling & Freitag (Đức) và Agasound (A+).",
+    "en": "From 3 to 6 March 2024, GETshow Guangzhou ran for four days. Aga Audio exhibited with Outline (Italy), Kling & Freitag (Germany) and Agasound (A+)."
+  },
+  "tags": {
+    "vi": [
+      "Aga Audio",
+      "triển lãm",
+      "GETshow"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-anh-dai-dien.webp",
+      "alt": "Aga Audio tại GETshow 2024",
+      "width": 654,
+      "height": 368,
+      "title": "Aga Audio tại GETshow 2024 Quảng Châu",
+      "caption": "Aga Audio tại GETshow 2024 (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-anh-dai-dien.webp",
+      "alt": "Aga Audio at GETshow 2024",
+      "width": 654,
+      "height": 368,
+      "title": "Aga Audio at GETshow 2024 Guangzhou",
+      "caption": "Aga Audio at GETshow 2024 (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "ba-thuong-hieu-tai-getshow-2024",
+        "text": "Ba thương hiệu tại GETshow 2024"
+      }
+    ],
+    "en": [
+      {
+        "id": "three-brands-at-getshow-2024",
+        "text": "Three Brands at GETshow 2024"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Từ ngày 3 đến 6/3/2024, Triển lãm Thiết bị biểu diễn và Sản phẩm nghe nhìn thông minh GETshow Quảng Châu đã diễn ra thành công."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-01.webp",
+        "alt": "Aga Audio tại GETshow 2024 - ảnh 1",
+        "width": 675,
+        "height": 368,
+        "title": "Aga Audio tại GETshow 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-02.webp",
+        "alt": "Aga Audio tại GETshow 2024 - ảnh 2",
+        "width": 1280,
+        "height": 720,
+        "title": "Aga Audio tại GETshow 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Ba thương hiệu tại GETshow 2024",
+        "id": "ba-thuong-hieu-tai-getshow-2024"
+      },
+      {
+        "type": "p",
+        "text": "Aga Audio tham gia cùng ba thương hiệu Outline (Ý), Kling & Freitag (Đức) và Agasound (A+). Một số hình ảnh tại gian hàng được đăng kèm dưới đây. Aga Audio cảm ơn các đối tác trong và ngoài nước đã ghé thăm."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-03.webp",
+        "alt": "Ba thương hiệu tại GETshow 2024 - ảnh 1",
+        "width": 1280,
+        "height": 656,
+        "title": "Ba thương hiệu tại GETshow 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-04.webp",
+        "alt": "Ba thương hiệu tại GETshow 2024 - ảnh 2",
+        "width": 1280,
+        "height": 720,
+        "title": "Ba thương hiệu tại GETshow 2024",
+        "loading": "lazy"
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "From 3 to 6 March 2024, GETshow Guangzhou, the performance equipment and smart audio-visual exhibition, was held successfully."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-01.webp",
+        "alt": "Aga Audio at GETshow 2024 - image 1",
+        "width": 675,
+        "height": 368,
+        "title": "Aga Audio at GETshow 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-02.webp",
+        "alt": "Aga Audio at GETshow 2024 - image 2",
+        "width": 1280,
+        "height": 720,
+        "title": "Aga Audio at GETshow 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Three Brands at GETshow 2024",
+        "id": "three-brands-at-getshow-2024"
+      },
+      {
+        "type": "p",
+        "text": "Aga Audio took part with three brands: Outline (Italy), Kling & Freitag (Germany) and Agasound (A+). Photos from the booth are shown below. Aga Audio thanks all domestic and international partners who visited."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-03.webp",
+        "alt": "Three Brands at GETshow 2024 - image 1",
+        "width": 1280,
+        "height": 656,
+        "title": "Three Brands at GETshow 2024",
+        "loading": "lazy"
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-04.webp",
+        "alt": "Three Brands at GETshow 2024 - image 2",
+        "width": 1280,
+        "height": 720,
+        "title": "Three Brands at GETshow 2024",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "imageCount": 4,
+  "wordCount": {
+    "vi": 75,
+    "en": 56
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Aga Audio tại GETshow 2024 Quảng Châu",
+      "metaDescription": "Aga Audio trưng bày cùng Outline (Ý), Kling & Freitag (Đức) và Agasound (A+) tại triển lãm GETshow Quảng Châu từ 3 đến 6/3/2024.",
+      "focusKeyword": "Aga Audio GETshow 2024",
+      "canonicalPath": "/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-anh-dai-dien.webp",
+      "ogImageWidth": 654,
+      "ogImageHeight": 368,
+      "ogImageAlt": "Aga Audio tại GETshow 2024",
+      "keywords": [
+        "Aga Audio GETshow 2024",
+        "Aga Audio",
+        "triển lãm",
+        "GETshow"
+      ]
+    },
+    "en": {
+      "title": "Aga Audio at GETshow 2024 Guangzhou",
+      "metaDescription": "Aga Audio exhibited with Outline (Italy), Kling & Freitag (Germany) and Agasound (A+) at GETshow Guangzhou from 3 to 6 March 2024.",
+      "focusKeyword": "aga audio at getshow 2024 guangzhou",
+      "canonicalPath": "/en/news/news-events/aga-audio-at-getshow-2024",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024/agasound-tai-getshow-2024-anh-dai-dien.webp",
+      "ogImageWidth": 654,
+      "ogImageHeight": 368,
+      "ogImageAlt": "Aga Audio at GETshow 2024",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/tin-tuc-su-kien/agasound-tai-getshow-2024",
+    "en": "/en/news/news-events/aga-audio-at-getshow-2024"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/a-exhibition-aga-audios2024getshow-hasbeen-a-greatsuccess.see-youagain-next-year.html"
+  }
+}

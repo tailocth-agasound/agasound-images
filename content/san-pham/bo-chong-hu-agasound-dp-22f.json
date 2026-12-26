@@ -1,0 +1,182 @@
+{
+  "slug": "bo-chong-hu-agasound-dp-22f",
+  "enSlug": "agasound-dp-22f-feedback-suppressor",
+  "published": true,
+  "order": 99,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "chong-hu",
+  "enSeries": "feedback-suppressors",
+  "seriesName": {
+    "vi": "Chống hú",
+    "en": "Feedback Suppressors"
+  },
+  "model": "DP-22F",
+  "name": {
+    "vi": "Bộ chống hú Agasound DP-22F",
+    "en": "Agasound DP-22F Feedback Suppressor"
+  },
+  "type": {
+    "en": "Feedback Suppressor"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-chong-hu-agasound-dp-22f",
+    "en": "/en/products/signal-processing/feedback-suppressors/agasound-dp-22f-feedback-suppressor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/bo-chong-hu-agasound-dp-22f",
+    "en": "/en/products/signal-processing/feedback-suppressors/agasound-dp-22f-feedback-suppressor"
+  },
+  "productSeries": {
+    "slug": "dp-f-series",
+    "name": "DP-F Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-22F/bo-chong-hu-agasound-dp-22f.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-22F/bo-chong-hu-agasound-dp-22f-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-22F/bo-chong-hu-agasound-dp-22f-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-22F/bo-chong-hu-agasound-dp-22f.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ chống hú Agasound DP-22F chính hãng",
+        "en": "Genuine Agasound DP-22F Feedback Suppressor"
+      },
+      "title": {
+        "vi": "Bộ chống hú Agasound DP-22F",
+        "en": "Agasound DP-22F Feedback Suppressor"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound feedback suppressor for auditoriums and meeting rooms."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DP-22F là bộ chống hú (chống phản hồi âm) có bộ lọc thích ứng với hai chế độ. Chế độ nhanh hợp các hệ thống hội nghị nhiều micro, vị trí micro thay đổi thường xuyên; chế độ chính xác hợp nơi micro đặt cố định như diễn đàn, khi đó bộ lọc hội tụ chậm hơn để triệt được nhiều thành phần phản xạ hơn. Tùy môi trường âm học và chế độ, máy giúp tăng thêm tới 12 dB độ lợi trước khi xảy ra hú. Máy còn tích hợp bộ trộn tự động cho 2 micro: tự giảm micro tín hiệu yếu và tăng micro tín hiệu mạnh để bám theo người nói di chuyển, trong khi tổng độ lợi giữ không đổi. Bộ trộn tự động vẫn hoạt động khi tắt chống hú. Phù hợp bục phát biểu, bàn hội nghị và hội trường.",
+    "en": "DP-22F is a feedback suppressor with an adaptive filter offering two modes. Fast mode suits conference systems with many microphones whose positions change often; precise mode suits fixed microphones such as forums, converging more slowly to suppress more reflections. Depending on the room and mode, it adds up to 12 dB of gain before feedback. It also includes a two-microphone automatic mixer that lowers the weaker mic and raises the stronger one to follow a moving speaker while keeping total gain constant. The auto-mixer works even when feedback suppression is disabled. Suited to podiums, conference tables and halls."
+  },
+  "features": [
+    {
+      "vi": "Tăng thêm tới 12 dB độ lợi trước khi hú",
+      "en": "Up to 12 dB more gain before feedback"
+    },
+    {
+      "vi": "Chế độ nhanh và chế độ chính xác",
+      "en": "Fast and precise adaptive modes"
+    },
+    {
+      "vi": "Trộn tự động 2 micro, bám người nói",
+      "en": "Two-mic automatic mixer follows the speaker"
+    },
+    {
+      "vi": "Bộ trộn chạy cả khi tắt chống hú",
+      "en": "Auto-mixer works with suppression off"
+    },
+    {
+      "vi": "Hợp bục phát biểu, bàn hội nghị",
+      "en": "For podiums and conference tables"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ chống hú kèm trộn tự động 2 micro",
+        "en": "Feedback suppressor with 2-mic auto-mixer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chế độ lọc",
+        "en": "Filter modes"
+      },
+      "value": {
+        "vi": "Nhanh / chính xác",
+        "en": "Fast / precise"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ lợi thêm trước khi hú",
+        "en": "Added gain before feedback"
+      },
+      "value": {
+        "vi": "Tới 12 dB (tùy môi trường)",
+        "en": "Up to 12 dB (room dependent)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trộn tự động",
+        "en": "Auto-mixer"
+      },
+      "value": {
+        "vi": "2 ngõ vào micro, tổng độ lợi không đổi",
+        "en": "2 mic inputs, constant total gain"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ chống hú Agasound DP-22F chính hãng | Agasound",
+      "metaDescription": "Bộ chống hú Agasound DP-22F chính hãng: bộ lọc thích ứng chế độ nhanh và chính xác, thêm tới 12dB trước khi hú. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ chống hú agasound dp-22f",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/bo-chong-hu-agasound-dp-22f",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-22F/bo-chong-hu-agasound-dp-22f.webp"
+    },
+    "en": {
+      "title": "Agasound DP-22F Feedback Suppressor | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound DP-22F Feedback Suppressor for auditoriums and meeting rooms. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound dp-22f feedback suppressor",
+      "canonicalPath": "/en/products/signal-processing/feedback-suppressors/agasound-dp-22f-feedback-suppressor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/B%E1%BB%99%20ch%E1%BB%91ng%20h%C3%BA%20Agasound%20DP-22F/bo-chong-hu-agasound-dp-22f.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DP-22F là bộ chống hú (chống phản hồi âm) có bộ lọc thích ứng với hai chế độ. Chế độ nhanh hợp các hệ thống hội nghị nhiều micro, vị trí micro thay đổi...",
+        "en": "DP-22F is a feedback suppressor with an adaptive filter offering two modes. Fast mode suits conference systems with many microphones whose positions..."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DP-22F",
+  "contentSource": "https://en.agasound.com/products-detail/dp-22f.html",
+  "source": "https://en.agasound.com/products-detail/dp-22f.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Bộ lọc thích ứng chế độ nhanh và chính xác, thêm tới 12dB trước khi hú",
+      "Bộ chống hú số cho hội trường, phòng họp",
+      "Giúp tăng độ lợi micro trước khi xảy ra hú",
+      "Dùng cho hệ thống nhiều micro"
+    ],
+    "en": [
+      "Adaptive filter in fast or precise mode, up to 12dB extra gain before feedback",
+      "Digital feedback suppressor for halls and meeting rooms",
+      "Increases microphone gain before feedback",
+      "For multi-microphone systems"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [],
+    "en": []
+  }
+}

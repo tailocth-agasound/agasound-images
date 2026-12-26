@@ -1,0 +1,365 @@
+{
+  "slug": "loa-full-agasound-kh-612-plus",
+  "enSlug": "agasound-kh-612-plus-full-range-speaker",
+  "published": true,
+  "order": 157,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "KH-612+",
+  "name": {
+    "vi": "Loa full Agasound KH-612+",
+    "en": "Agasound KH-612+ Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-kh-612-plus",
+    "en": "/en/products/speakers/full-range-speakers/agasound-kh-612-plus-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-kh-612-plus",
+    "en": "/en/products/speakers/full-range-speakers/agasound-kh-612-plus-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "kh-series",
+    "name": "KH Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-612%20Plus/loa-full-agasound-kh-612-plus.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-612%20Plus/loa-full-agasound-kh-612-plus-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-612%20Plus/loa-full-agasound-kh-612-plus-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-612%20Plus/loa-full-agasound-kh-612-plus.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound KH-612+ chính hãng",
+        "en": "Genuine Agasound KH-612+ Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound KH-612+",
+        "en": "Agasound KH-612+ Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-612%20Plus/loa-full-agasound-kh-612-plus-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 440W - Loa full Agasound KH-612+",
+        "en": "Agasound KH-612+ Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound KH-612+ - tính năng nổi bật",
+        "en": "Agasound KH-612+ Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20KH-612%20Plus/loa-full-agasound-kh-612-plus-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound KH-612+",
+        "en": "Agasound KH-612+ Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound KH-612+ - thông số kỹ thuật",
+        "en": "Agasound KH-612+ Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "KH-612+ là loa full bass-reflex 12 inch, 2 đường tiếng, dùng củ treble châu Âu đặt riêng cuộn dây 1,75 inch (44 mm) và củ trầm 12 inch cuộn dây 3 inch (75 mm), họng 100° x 70° xoay được. Thùng đối xứng bằng gỗ ép cường độ cao; cổng hơi phía sau bên hông giúp tối ưu tiếng trầm và cân bằng màu âm. Trung cao chi tiết và trong, trầm đầy và được kiểm soát tốt, đáp ứng áp lực âm cao và độ động lớn ở không gian vừa và lớn. Lựa chọn lý tưởng cho karaoke kinh doanh cao cấp, phòng tiệc sang trọng và phòng xem phim riêng.",
+    "en": "KH-612+ is a 12-inch two-way bass-reflex full-range loudspeaker with a custom European HF driver (1.75-inch, 44 mm voice coil) and a 12-inch woofer (3-inch, 75 mm voice coil) on a rotatable 100° x 70° horn. The symmetric high-strength composite plywood cabinet and rear side port optimize bass response and tonal balance. Mid-highs are detailed and transparent, lows are full and well controlled, handling high SPL and wide dynamics in medium to large spaces. An ideal choice for premium commercial karaoke, luxury party rooms and private home theaters."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 12 inch cuộn dây 3 inch, treble châu Âu 1,75 inch",
+      "en": "12-inch woofer with 3-inch coil, European 1.75-inch HF"
+    },
+    {
+      "vi": "Họng 100° x 70° xoay được",
+      "en": "Rotatable 100° x 70° horn"
+    },
+    {
+      "vi": "Trung cao trong, trầm đầy và kiểm soát tốt",
+      "en": "Transparent mid-highs, full and controlled lows"
+    },
+    {
+      "vi": "Đáp ứng áp lực âm cao ở phòng vừa và lớn",
+      "en": "High SPL for medium to large rooms"
+    },
+    {
+      "vi": "Hợp karaoke cao cấp, phòng tiệc, phòng phim",
+      "en": "For premium karaoke, party rooms and home theaters"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full 2 đường tiếng thụ động",
+        "en": "Passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 12″ (300 mm), cuộn dây 3″ (75 mm)\nTreble: 1 × 1″ (25 mm họng), cuộn dây 1,75″ (44 mm)",
+        "en": "LF: 1 × 12″ (300 mm), 3″ (75 mm) voice coil\nHF: 1 × 1″ (25 mm exit), 1.75″ (44 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "55-20000 Hz",
+        "en": "55-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "100° ngang × 70° dọc (xoay được)",
+        "en": "100° H × 70° V (rotatable)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "98 dB",
+        "en": "98 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "124,4 dB AES / 130,4 dB đỉnh",
+        "en": "124.4 dB AES / 130.4 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "440 W AES / 1760 W đỉnh",
+        "en": "440 W AES / 1760 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "650 W-800 W@8 Ω",
+        "en": "650 W-800 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "2000 Hz",
+        "en": "2000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "592 × 353 × 385 mm",
+        "en": "592 × 353 × 385 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "657 × 445 × 500 mm",
+        "en": "657 × 445 × 500 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "21 kg",
+        "en": "21 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "22,9 kg",
+        "en": "22.9 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "15 điểm treo ren M8",
+        "en": "15* M8 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Lỗ cắm chân loa hợp kim φ35 mm",
+        "en": "φ35 mm alloy pole socket"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Karaoke cao cấp, karaoke kinh doanh, phòng tiệc karaoke, phòng họp, hội trường đa năng, bar",
+        "en": "High-end KTV, commercial KTV, KTV party rooms, conference rooms, multi-function halls, bars"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound KH-612+ chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound KH-612+ chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 440W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound kh-612+",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-kh-612-plus",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20KH-612%20Plus/loa-full-agasound-kh-612-plus.webp"
+    },
+    "en": {
+      "title": "Agasound KH-612+ Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound KH-612+ Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 440W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound kh-612+ full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-kh-612-plus-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20KH-612%20Plus/loa-full-agasound-kh-612-plus.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "KH-612+ là loa full bass-reflex 12 inch, 2 đường tiếng, dùng củ treble châu Âu đặt riêng cuộn dây 1,75 inch (44 mm) và củ trầm 12 inch cuộn dây 3 inch (75...",
+        "en": "KH-612+ is a 12-inch two-way bass-reflex full-range loudspeaker with a custom European HF driver (1.75-inch, 44 mm voice coil) and a 12-inch woofer..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "KH-612+",
+  "contentSource": "https://en.agasound.com/products-detail/kh-612.html",
+  "source": "loa-full.json",
+  "catalogPage": "P56",
+  "highlight": {
+    "vi": "Công suất định mức 440W",
+    "en": "Rated power 440W"
+  }
+}

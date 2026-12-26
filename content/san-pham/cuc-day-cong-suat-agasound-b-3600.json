@@ -1,0 +1,416 @@
+{
+  "slug": "cuc-day-cong-suat-agasound-b-3600",
+  "enSlug": "agasound-b-3600-power-amplifier",
+  "published": true,
+  "order": 65,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "B-3600",
+  "name": {
+    "vi": "Cục đẩy công suất Agasound B-3600",
+    "en": "Agasound B-3600 Power Amplifier"
+  },
+  "type": {
+    "en": "Power Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-b-3600",
+    "en": "/en/products/amplifiers/agasound-b-3600-power-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-b-3600",
+    "en": "/en/products/amplifiers/agasound-b-3600-power-amplifier"
+  },
+  "productSeries": {
+    "slug": "b-series",
+    "name": "B Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20B-3600/cuc-day-cong-suat-agasound-b-3600.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20B-3600/cuc-day-cong-suat-agasound-b-3600-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20B-3600/cuc-day-cong-suat-agasound-b-3600-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20B-3600/cuc-day-cong-suat-agasound-b-3600.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy công suất Agasound B-3600 chính hãng",
+        "en": "Genuine Agasound B-3600 Power Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy công suất Agasound B-3600",
+        "en": "Agasound B-3600 Power Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound power amplifier for subwoofer systems, stages and karaoke."
+  },
+  "video": [],
+  "overview": {
+    "vi": "B-3600 là cục đẩy chuyên nghiệp dùng mạch Class H kinh điển, được tối ưu để đẩy loa sub. Công suất 1800W x 2 ở 8Ω, 2900W x 2 ở 4Ω. Thiết kế hiệu suất cao giúp giảm rõ nhiệt lượng và giữ méo rất thấp ngay cả khi chạy công suất lớn. Máy kiểm soát củ loa chính xác, cho tiếng trầm vừa chắc vừa đàn hồi, khai thác tối đa khả năng của loa sub. Máy có đủ bảo vệ chống dòng DC, ngắn mạch, quá tải, quá nhiệt và khởi động mềm; dự trữ công suất lớn, chịu tải tốt. Phù hợp phòng tiệc, karaoke, quán bar nhỏ và nhà hàng tiệc cưới cần tiếng trầm chất lượng.",
+    "en": "B-3600 is a professional amplifier using a classic Class H circuit, optimized for driving subwoofers. Power is 1800W x 2 at 8Ω and 2900W x 2 at 4Ω. Its efficient design greatly reduces heat and keeps distortion very low even at high output. Precise driver control delivers bass that is both firm and elastic, unlocking the full potential of subwoofers. It includes DC, short-circuit, overload and over-temperature protection with soft start, plus ample power reserves and strong load handling. Suited to party rooms, karaoke, small bars and banquet halls that demand quality bass."
+  },
+  "features": [
+    {
+      "vi": "Công suất 1800W x 2 ở 8Ω, 2900W x 2 ở 4Ω",
+      "en": "Power: 1800W x 2 at 8Ω, 2900W x 2 at 4Ω"
+    },
+    {
+      "vi": "Class H tối ưu cho loa sub",
+      "en": "Class H optimized for subwoofers"
+    },
+    {
+      "vi": "Trầm chắc và đàn hồi, méo rất thấp",
+      "en": "Firm, elastic bass with very low distortion"
+    },
+    {
+      "vi": "Bảo vệ DC, ngắn mạch, quá tải, quá nhiệt, khởi động mềm",
+      "en": "DC, short, overload, thermal protection, soft start"
+    },
+    {
+      "vi": "Hợp phòng tiệc, karaoke, nhà hàng tiệc cưới",
+      "en": "For party rooms, karaoke and banquet halls"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "1800 W × 2",
+        "en": "1800 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "2900 W × 2",
+        "en": "2900 W×2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất bridge @8 Ω",
+        "en": "Bridge mode @8 Ω"
+      },
+      "value": {
+        "vi": "5800 W",
+        "en": "5800 W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tỷ số tín hiệu/nhiễu (20 Hz - 20 kHz)",
+        "en": "S/N ratio (20 Hz - 20 kHz)"
+      },
+      "value": {
+        "vi": "106 dB",
+        "en": "106 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy đầu vào",
+        "en": "Input sensitivity"
+      },
+      "value": {
+        "vi": "0,775 V, 1,0 V, 1,44 V",
+        "en": "0.775 V, 1.0 V, 1.44 V"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số khuếch đại điện áp (8 Ω)",
+        "en": "Voltage gain (8 Ω)"
+      },
+      "value": {
+        "vi": "≤ -75 dB",
+        "en": "≤ -75 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mạch khuếch đại",
+        "en": "Output circuit"
+      },
+      "value": {
+        "vi": "Class H",
+        "en": "Class H"
+      }
+    },
+    {
+      "label": {
+        "vi": "Méo hài (dưới công suất định mức 1 dB)",
+        "en": "Distortion (1 dB below rated power)"
+      },
+      "value": {
+        "vi": "≤ 0,01% công suất định mức @8 Ω, 1 kHz",
+        "en": "≤ 0.01% at rated power @8 Ω, 1 kHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số",
+        "en": "Frequency response"
+      },
+      "value": {
+        "vi": "20-20 kHz, +0, -1 dB",
+        "en": "20-20 kHz, +0, -1 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Hệ số damping",
+        "en": "Damping factor"
+      },
+      "value": {
+        "vi": "550:1",
+        "en": "550:1"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào",
+        "en": "Input impedance"
+      },
+      "value": {
+        "vi": "Trên 20 kΩ (cân bằng/không cân bằng)",
+        "en": "Over 20 kΩ (balanced/unbalanced)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào mỗi kênh",
+        "en": "Input connectors per channel"
+      },
+      "value": {
+        "vi": "XLR 3 chân và jack 6,35 mm TRS, cân bằng/không cân bằng, đấu song song",
+        "en": "3-pin XLR and 1/4\" TRS, balanced/unbalanced, parallel link"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ra mỗi kênh",
+        "en": "Output connectors per channel"
+      },
+      "value": {
+        "vi": "XLR, jack 6,35 mm, cọc đấu dây",
+        "en": "XLR, 1/4\", binding post"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bảo vệ ampli và tải",
+        "en": "Amplifier and load protection"
+      },
+      "value": {
+        "vi": "Bảo vệ tải khỏi lỗi DC: ngắn mạch, hở mạch, quá nhiệt, nhiễu RF",
+        "en": "Load protection against DC faults; short circuit, open circuit, thermal and RF protection"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển và đèn báo (mặt trước)",
+        "en": "Controls and indicators (front panel)"
+      },
+      "value": {
+        "vi": "Đèn tín hiệu, nguồn, clip, song song, bảo vệ",
+        "en": "Signal, power, clip, parallel and protection indicators"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển (mặt sau)",
+        "en": "Controls (rear panel)"
+      },
+      "value": {
+        "vi": "Stereo, song song, bridge",
+        "en": "Stereo, parallel, bridge"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "132 × 482 × 550 mm",
+        "en": "132 × 482 × 550 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "185 × 572 × 672 mm",
+        "en": "185 × 572 × 672 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "37,90 kg",
+        "en": "37.90 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "43,00 kg",
+        "en": "43.00 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy công suất Agasound B-3600 chính hãng | Agasound",
+      "metaDescription": "Cục đẩy công suất Agasound B-3600 chính hãng: công suất 1800W×2 @8Ω, 2900W×2 @4Ω. Phù hợp hệ thống loa sub, sân khấu, karaoke. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy công suất agasound b-3600",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-cong-suat-agasound-b-3600",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20B-3600/cuc-day-cong-suat-agasound-b-3600.webp"
+    },
+    "en": {
+      "title": "Agasound B-3600 Power Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound B-3600 Power Amplifier: power 1800W×2 @8Ω, 2900W×2 @4Ω. View specifications and request a quote.",
+      "focusKeyword": "agasound b-3600 power amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-b-3600-power-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20c%C3%B4ng%20su%E1%BA%A5t%20Agasound%20B-3600/cuc-day-cong-suat-agasound-b-3600.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "B-3600 là cục đẩy chuyên nghiệp dùng mạch Class H kinh điển, được tối ưu để đẩy loa sub. Công suất 1800W x 2 ở 8Ω, 2900W x 2 ở 4Ω.",
+        "en": "B-3600 is a professional amplifier using a classic Class H circuit, optimized for driving subwoofers. Power is 1800W x 2 at 8Ω and 2900W x 2 at 4Ω."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "B-3600",
+  "contentSource": "https://en.agasound.com/products-detail/b-3600.html",
+  "source": "https://en.agasound.com/products-detail/b-3600.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 1800W×2 @8Ω, 2900W×2 @4Ω",
+      "Cục đẩy Class H tối ưu để kéo loa siêu trầm",
+      "Thiết kế hiệu suất cao, giảm toả nhiệt",
+      "Bảo vệ tải khi lỗi DC, ngắn mạch, hở mạch, quá nhiệt, nhiễu RF"
+    ],
+    "en": [
+      "Power 1800W×2 @8Ω, 2900W×2 @4Ω",
+      "Class H amplifier optimized for driving subwoofers",
+      "High-efficiency design with reduced heat",
+      "Load protection against DC faults, short and open circuit, thermal and RF"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Công suất @8Ω",
+        "value": "1800W×2"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "2900W×2"
+      },
+      {
+        "label": "Công suất bridge @8Ω",
+        "value": "5800W"
+      },
+      {
+        "label": "Tỷ số tín hiệu/nhiễu",
+        "value": "106dB"
+      },
+      {
+        "label": "Độ nhạy ngõ vào",
+        "value": "0,775V/1,0V/1,44V"
+      },
+      {
+        "label": "Mạch khuếch đại",
+        "value": "Class H"
+      },
+      {
+        "label": "Đáp tuyến tần số",
+        "value": "20-20kHz, +0, -1dB"
+      },
+      {
+        "label": "Hệ số damping",
+        "value": "550:1"
+      },
+      {
+        "label": "Kích thước (C×R×S)",
+        "value": "132mm×482mm×550mm"
+      }
+    ],
+    "en": [
+      {
+        "label": "Power @8Ω",
+        "value": "1800W×2"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "2900W×2"
+      },
+      {
+        "label": "Bridge mode @8Ω",
+        "value": "5800W"
+      },
+      {
+        "label": "Signal-to-noise ratio",
+        "value": "106dB"
+      },
+      {
+        "label": "Input sensitivity",
+        "value": "0.775V/1.0V/1.44V"
+      },
+      {
+        "label": "Output circuit",
+        "value": "Class H"
+      },
+      {
+        "label": "Frequency response",
+        "value": "20-20kHz, +0, -1dB"
+      },
+      {
+        "label": "Damping factor",
+        "value": "550:1"
+      },
+      {
+        "label": "Dimensions (H×W×D)",
+        "value": "132mm×482mm×550mm"
+      }
+    ]
+  }
+}

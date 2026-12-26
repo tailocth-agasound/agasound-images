@@ -1,0 +1,349 @@
+{
+  "slug": "loa-sub-agasound-as-12b",
+  "enSlug": "agasound-as-12b-subwoofer",
+  "published": true,
+  "order": 13,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "sub",
+  "enSeries": "subwoofers",
+  "seriesName": {
+    "vi": "Loa siêu trầm (sub)",
+    "en": "Subwoofers"
+  },
+  "model": "AS-12B",
+  "name": {
+    "vi": "Loa siêu trầm (sub) Agasound AS-12B",
+    "en": "Agasound AS-12B Subwoofer"
+  },
+  "type": {
+    "en": "Subwoofer"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-12b",
+    "en": "/en/products/speakers/subwoofers/agasound-as-12b-subwoofer"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-12b",
+    "en": "/en/products/speakers/subwoofers/agasound-as-12b-subwoofer"
+  },
+  "productSeries": {
+    "slug": "as-series",
+    "name": "AS Series"
+  },
+  "images": {
+    "cover": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-12B/loa-sub-agasound-as-12b.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-12B/loa-sub-agasound-as-12b-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-12B/loa-sub-agasound-as-12b-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-12B/loa-sub-agasound-as-12b.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-12B chính hãng",
+        "en": "Genuine Agasound AS-12B Subwoofer"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-12B",
+        "en": "Agasound AS-12B Subwoofer"
+      }
+    },
+    "feature": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-12B/loa-sub-agasound-as-12b-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-12B - tính năng nổi bật",
+        "en": "Agasound AS-12B Subwoofer - key features"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-12B - tính năng nổi bật",
+        "en": "Agasound AS-12B Subwoofer - key features"
+      }
+    },
+    "spec": {
+      "src": "04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-12B/loa-sub-agasound-as-12b-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-12B - thông số kỹ thuật",
+        "en": "Agasound AS-12B Subwoofer - specifications"
+      },
+      "title": {
+        "vi": "Loa siêu trầm (sub) Agasound AS-12B - thông số kỹ thuật",
+        "en": "Agasound AS-12B Subwoofer - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound subwoofer for karaoke, bars and halls that need tight, deep bass."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AS-12B là loa sub 12 inch rất gọn, dòng phổ thông, dành cho không gian kinh doanh chật nhưng vẫn cần bổ sung tiếng trầm, và có thể treo lên trần. Thùng kiểu bass-reflex được tối ưu âm học giúp tiếng trầm rõ và nhanh dù kích thước nhỏ. Bên trong là 1 củ trầm 12 inch hành trình dài đặt riêng, công suất danh định 400W, chạy ổn định và dễ phối ampli. Thùng gỗ bạch dương có gia cường bên trong để hạn chế cộng hưởng. Phù hợp phòng karaoke, quán cafe nhạc nhẹ, hệ thống nhạc nền, phòng họp và lớp học đa phương tiện.",
+    "en": "AS-12B is an ultra-compact entry-level 12-inch subwoofer for commercial spaces with tight room constraints that still need extra low end, and it can be flown. Its acoustically optimized bass-reflex cabinet delivers clear, fast bass from a small footprint. Inside is one custom 12-inch long-excursion woofer rated at 400W, stable and easy to drive. The birch plywood cabinet is internally braced to suppress resonance. Ideal for karaoke rooms, quiet bars, background music systems, meeting rooms and multimedia classrooms."
+  },
+  "features": [
+    {
+      "vi": "Củ trầm 12 inch hành trình dài, công suất danh định 400W",
+      "en": "12-inch long-excursion woofer rated at 400W"
+    },
+    {
+      "vi": "Thùng rất gọn, treo được, hợp không gian chật",
+      "en": "Very compact and flyable for tight spaces"
+    },
+    {
+      "vi": "Bass-reflex tối ưu cho tiếng trầm rõ và nhanh",
+      "en": "Optimized bass-reflex design for clear, fast bass"
+    },
+    {
+      "vi": "Gỗ bạch dương gia cường bên trong, giảm cộng hưởng",
+      "en": "Internally braced birch plywood to reduce resonance"
+    },
+    {
+      "vi": "Thùng sơn xanh đậm thân thiện môi trường, có bản chống nước theo yêu cầu",
+      "en": "Dark green eco-friendly finish, waterproof version available"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Siêu trầm đảo pha",
+        "en": "Phase-inverted subwoofer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 12″ (300 mm), cuộn dây 3″ (75 mm)",
+        "en": "LF: 1 × 12″ (300 mm), 3″ (75 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "40-250 Hz",
+        "en": "40-250 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "96 dB",
+        "en": "96 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "122 dB AES / 128 dB đỉnh",
+        "en": "122 dB AES / 128 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "400 W AES / 1600 W đỉnh",
+        "en": "400 W AES / 1600 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "700 W-900 W@8 Ω",
+        "en": "700 W-900 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "≤180 Hz",
+        "en": "≤180 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Neutrik NL4MP",
+        "en": "2 × Neutrik NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "383 × 469 × 421 mm",
+        "en": "383 × 469 × 421 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "540 × 515 × 475 mm",
+        "en": "540 × 515 × 475 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "20,3 kg",
+        "en": "20.3 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "21,8 kg",
+        "en": "21.8 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót mút lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent foam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "8 điểm treo ren M8",
+        "en": "8* M8 screw lifting holes for lifting"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lỗ cắm chân loa",
+        "en": "Pole mount"
+      },
+      "value": {
+        "vi": "Không",
+        "en": "No"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Phòng hòa nhạc, club, phòng tiệc, karaoke, bar, hội trường đa năng, khán phòng, phòng họp, rạp phim gia đình",
+        "en": "Concert halls, clubs, party rooms, KTV, bars, multi-function halls, auditoriums, meeting rooms, home cinemas"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa siêu trầm (sub) Agasound AS-12B chính hãng | Agasound",
+      "metaDescription": "Loa siêu trầm (sub) Agasound AS-12B chính hãng, dùng cho karaoke, bar, hội trường cần tiếng trầm chắc, sâu. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa siêu trầm agasound as-12b",
+      "canonicalPath": "/san-pham/loa/loa-sieu-tram/loa-sub-agasound-as-12b",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-12B/loa-sub-agasound-as-12b.webp"
+    },
+    "en": {
+      "title": "Agasound AS-12B Subwoofer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AS-12B Subwoofer for karaoke, bars and halls that need tight, deep bass. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound as-12b subwoofer",
+      "canonicalPath": "/en/products/speakers/subwoofers/agasound-as-12b-subwoofer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/04%20Loa%20sub/Loa%20si%C3%AAu%20tr%E1%BA%A7m%20%28sub%29%20Agasound%20AS-12B/loa-sub-agasound-as-12b.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AS-12B là loa sub 12 inch rất gọn, dòng phổ thông, dành cho không gian kinh doanh chật nhưng vẫn cần bổ sung tiếng trầm, và có thể treo lên trần.",
+        "en": "AS-12B is an ultra-compact entry-level 12-inch subwoofer for commercial spaces with tight room constraints that still need extra low end, and it can be flown."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "AS-12B",
+  "contentSource": "https://en.agasound.com/products-detail/as-12b.html",
+  "source": "lenh-11"
+}

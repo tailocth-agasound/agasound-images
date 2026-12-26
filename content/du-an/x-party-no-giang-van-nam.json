@@ -1,0 +1,184 @@
+{
+  "slug": "x-party-no-giang-van-nam",
+  "enSlug": "yunnan-nujiang-x-party",
+  "published": true,
+  "order": 59,
+  "category": "ktv",
+  "enCategory": "ktv",
+  "enCategoryName": "KTV",
+  "date": "2023-10-19",
+  "title": {
+    "vi": "X-Party, Nộ Giang, Vân Nam",
+    "en": "Yunnan Nujiang X-Party"
+  },
+  "h1": {
+    "vi": "X-Party, Nộ Giang, Vân Nam",
+    "en": "Yunnan Nujiang X-Party"
+  },
+  "location": {
+    "vi": "Vân Nam, Trung Quốc",
+    "en": "Yunnan, China"
+  },
+  "summary": {
+    "vi": "X-Party, Nộ Giang, Vân Nam là dự án karaoke (KTV) tại Vân Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 8 hình ảnh thực tế của công trình.",
+    "en": "Yunnan Nujiang X-Party is a commercial karaoke (KTV) project in Yunnan, China using an Agasound (A+) audio solution. This page features 8 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-01.webp",
+    "du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-02.webp",
+    "du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-03.webp",
+    "du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-04.webp",
+    "du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-05.webp",
+    "du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-06.webp",
+    "du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-07.webp",
+    "du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-08.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ]
+  ],
+  "coverAlt": {
+    "vi": "X-Party, Nộ Giang, Vân Nam - dự án âm thanh Agasound",
+    "en": "Yunnan Nujiang X-Party - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "X-Party, Nộ Giang, Vân Nam - hệ thống âm thanh Agasound, ảnh 1",
+      "X-Party, Nộ Giang, Vân Nam - hệ thống âm thanh Agasound, ảnh 2",
+      "X-Party, Nộ Giang, Vân Nam - hệ thống âm thanh Agasound, ảnh 3",
+      "X-Party, Nộ Giang, Vân Nam - hệ thống âm thanh Agasound, ảnh 4",
+      "X-Party, Nộ Giang, Vân Nam - hệ thống âm thanh Agasound, ảnh 5",
+      "X-Party, Nộ Giang, Vân Nam - hệ thống âm thanh Agasound, ảnh 6",
+      "X-Party, Nộ Giang, Vân Nam - hệ thống âm thanh Agasound, ảnh 7",
+      "X-Party, Nộ Giang, Vân Nam - hệ thống âm thanh Agasound, ảnh 8"
+    ],
+    "en": [
+      "Yunnan Nujiang X-Party - Agasound sound system, photo 1",
+      "Yunnan Nujiang X-Party - Agasound sound system, photo 2",
+      "Yunnan Nujiang X-Party - Agasound sound system, photo 3",
+      "Yunnan Nujiang X-Party - Agasound sound system, photo 4",
+      "Yunnan Nujiang X-Party - Agasound sound system, photo 5",
+      "Yunnan Nujiang X-Party - Agasound sound system, photo 6",
+      "Yunnan Nujiang X-Party - Agasound sound system, photo 7",
+      "Yunnan Nujiang X-Party - Agasound sound system, photo 8"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "X-Party, Nộ Giang, Vân Nam là dự án karaoke (KTV) tại Vân Nam, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 8 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình karaoke kinh doanh",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-karaoke-kinh-doanh"
+      },
+      {
+        "type": "p",
+        "text": "Phòng karaoke kinh doanh cần giọng hát rõ, tiếng trầm chắc nhưng không ù, âm lượng đều ở mọi vị trí ngồi và thiết bị chạy bền nhiều giờ mỗi ngày. Hệ thống thường gồm loa full, loa siêu trầm, cục đẩy công suất, vang số và micro không dây, được cân chỉnh theo kích thước và vật liệu của từng phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình karaoke kinh doanh? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Yunnan Nujiang X-Party is a commercial karaoke (KTV) project in Yunnan, China using an Agasound (A+) audio solution. This page features 8 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Commercial karaoke",
+        "id": "audio-requirements-for-commercial-karaoke"
+      },
+      {
+        "type": "p",
+        "text": "Commercial karaoke rooms need clear vocals, solid bass without boominess, even volume at every seat and equipment that runs reliably for many hours a day. Systems typically include full-range speakers, subwoofers, power amplifiers, a karaoke processor and wireless microphones, tuned to the size and materials of each room."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for commercial karaoke? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh X-Party, Nộ Giang, Vân Nam",
+      "metaDescription": "X-Party, Nộ Giang, Vân Nam: dự án karaoke (KTV) sử dụng hệ thống âm thanh Agasound. Xem 8 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh karaoke kinh doanh",
+      "canonicalPath": "/du-an/ktv/x-party-no-giang-van-nam",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-01.webp"
+    },
+    "en": {
+      "title": "Yunnan Nujiang X-Party | Agasound Project",
+      "metaDescription": "Yunnan Nujiang X-Party: a commercial karaoke (KTV) project using an Agasound sound system. See 8 real photos and get advice on a similar solution.",
+      "focusKeyword": "commercial karaoke sound system",
+      "canonicalPath": "/en/projects/ktv/yunnan-nujiang-x-party",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/ktv/x-party-no-giang-van-nam/x-party-no-giang-van-nam-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/ktv/x-party-no-giang-van-nam",
+    "en": "/en/projects/ktv/yunnan-nujiang-x-party"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2082652247520387072.html"
+}

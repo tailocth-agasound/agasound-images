@@ -1,0 +1,26 @@
+{
+  "key": "line-array",
+  "published": true,
+  "order": 3,
+  "parent": "loa",
+  "vi": {
+    "path": "/san-pham/loa/loa-line-array",
+    "seo": {
+      "title": "Loa line array Agasound chính hãng: Aline, Dline | Agasound",
+      "metaDescription": "Loa line array Agasound dòng Aline và Dline cho sân khấu, hội trường, sự kiện cần phủ âm xa và đều. Xem thông số, phụ kiện treo đồng bộ và nhận báo giá.",
+      "canonicalPath": "/san-pham/loa/loa-line-array"
+    },
+    "h1": "Loa line array Agasound",
+    "intro": "Loa line array ghép nhiều thùng theo cột dọc để đẩy âm thanh đi xa mà vẫn đều từ hàng ghế đầu đến cuối khán phòng. Agasound có dòng Aline cho hội trường, sân khấu cố định và dòng Dline cho sự kiện lưu động, đi kèm khung treo chuyên dụng."
+  },
+  "en": {
+    "path": "/en/products/speakers/line-array-speakers",
+    "seo": {
+      "title": "Agasound Line Array Speakers – Aline, Dline Series",
+      "metaDescription": "Agasound Aline and Dline line array speakers for stages, halls and events that need long, even coverage. View specs, matching rigging and request a quote.",
+      "canonicalPath": "/en/products/speakers/line-array-speakers"
+    },
+    "h1": "Agasound Line Array Speakers",
+    "intro": "Line arrays stack cabinets in a vertical column to throw sound far while keeping it even from the front row to the back. Agasound offers the Aline Series for fixed halls and stages and the Dline Series for touring events, each with dedicated rigging."
+  }
+}

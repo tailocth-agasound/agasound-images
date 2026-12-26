@@ -1,0 +1,26 @@
+{
+  "key": "matrix",
+  "published": true,
+  "order": 4,
+  "parent": "loa",
+  "vi": {
+    "path": "/san-pham/loa/loa-matrix",
+    "seo": {
+      "title": "Loa matrix Agasound Aline: ghép mảng linh hoạt | Agasound",
+      "metaDescription": "Loa matrix Agasound Aline-12N, 12W, 15N, 15W ghép mảng ngang hoặc dọc linh hoạt, phù hợp hội trường, nhà hàng tiệc cưới và sân khấu cỡ vừa. Nhận tư vấn.",
+      "canonicalPath": "/san-pham/loa/loa-matrix"
+    },
+    "h1": "Loa matrix Agasound",
+    "intro": "Loa matrix ghép được theo mảng ngang hoặc dọc tùy hình dạng phòng, cho vùng phủ rộng hoặc hẹp theo nhu cầu. Phù hợp hội trường, nhà hàng tiệc cưới và sân khấu cỡ vừa cần lắp gọn mà vẫn đủ lực."
+  },
+  "en": {
+    "path": "/en/products/speakers/matrix-speakers",
+    "seo": {
+      "title": "Agasound Matrix Speakers – Aline 12N, 12W, 15N, 15W",
+      "metaDescription": "Agasound Aline matrix speakers array horizontally or vertically to fit the room, ideal for halls, wedding venues and mid-size stages. Request expert advice.",
+      "canonicalPath": "/en/products/speakers/matrix-speakers"
+    },
+    "h1": "Agasound Matrix Speakers",
+    "intro": "Matrix speakers can be arrayed horizontally or vertically to suit the room shape, giving wide or narrow coverage as needed. Ideal for halls, wedding venues and mid-size stages that need a compact yet powerful setup."
+  }
+}

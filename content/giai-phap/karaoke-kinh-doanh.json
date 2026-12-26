@@ -1,0 +1,56 @@
+{
+  "slug": "karaoke-kinh-doanh",
+  "enSlug": "commercial-karaoke",
+  "published": true,
+  "order": 1,
+  "name": {
+    "vi": "Karaoke kinh doanh",
+    "en": "Commercial Karaoke"
+  },
+  "title": {
+    "vi": "Giải pháp âm thanh Karaoke kinh doanh",
+    "en": "Commercial Karaoke Sound Solutions"
+  },
+  "alt": {
+    "vi": "Giải pháp âm thanh karaoke kinh doanh – phòng KTV dùng loa Agasound",
+    "en": "Commercial karaoke sound solution - KTV room with Agasound speakers"
+  },
+  "image": "giai-phap/giai-phap-am-thanh-karaoke-kinh-doanh-1200w.webp",
+  "width": 1200,
+  "height": 800,
+  "srcset": [
+    {
+      "w": 480,
+      "src": "giai-phap/giai-phap-am-thanh-karaoke-kinh-doanh-480w.webp"
+    },
+    {
+      "w": 800,
+      "src": "giai-phap/giai-phap-am-thanh-karaoke-kinh-doanh-800w.webp"
+    },
+    {
+      "w": 1200,
+      "src": "giai-phap/giai-phap-am-thanh-karaoke-kinh-doanh-1200w.webp"
+    }
+  ],
+  "kb": {
+    "480": 24,
+    "800": 53,
+    "1200": 91
+  },
+  "sourceProject": {
+    "vi": {
+      "slug": "party-k-khach-san-an-le-loi-chau-quang-dong",
+      "title": "PARTY-K khách sạn An Lệ, Lôi Châu, Quảng Đông",
+      "category": "ktv",
+      "url": "/du-an/ktv/party-k-khach-san-an-le-loi-chau-quang-dong"
+    },
+    "en": {
+      "slug": "guangdong-leizhou-anli-hotel-party-k",
+      "title": "Guangdong Leizhou Anli Hotel PARTY-K",
+      "category": "ktv",
+      "url": "/en/projects/ktv/guangdong-leizhou-anli-hotel-party-k"
+    }
+  },
+  "enCaption": "Photo: project Guangdong Leizhou Anli Hotel PARTY-K",
+  "enUrl": "/en/solutions/commercial-karaoke"
+}

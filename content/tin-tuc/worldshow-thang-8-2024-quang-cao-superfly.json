@@ -1,0 +1,174 @@
+{
+  "slug": "worldshow-thang-8-2024-quang-cao-superfly",
+  "enSlug": "worldshow-august-2024-outline-superfly-advertisement",
+  "published": true,
+  "order": 17,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-08-09",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Worldshow tháng 8/2024: Quảng cáo hệ thống loa Superfly",
+    "en": "Worldshow August 2024: Outline Superfly Advertisement"
+  },
+  "h1": {
+    "vi": "Worldshow tháng 8/2024: Quảng cáo hệ thống loa Superfly",
+    "en": "Worldshow August 2024: Outline Superfly Advertisement"
+  },
+  "summary": {
+    "vi": "Trang quảng cáo dòng loa Superfly của Outline trên tạp chí Worldshow số tháng 8/2024.",
+    "en": "Advertisement for Outline's Superfly series in the August 2024 issue of Worldshow."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "Superfly",
+      "Worldshow",
+      "ấn phẩm"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly/worldshow-thang-8-2024-quang-cao-superfly-anh-dai-dien.webp",
+      "alt": "Worldshow tháng 8/2024: Quảng cáo hệ thống loa Superfly",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 8/2024: Quảng cáo loa line array Outline Superfly",
+      "caption": "Worldshow tháng 8/2024: Quảng cáo hệ thống loa Superfly (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly/worldshow-thang-8-2024-quang-cao-superfly-anh-dai-dien.webp",
+      "alt": "Worldshow August 2024: Outline Superfly Advertisement",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 08/2024: Outline Superfly Line Array Advertisement",
+      "caption": "Worldshow August 2024: Outline Superfly Advertisement (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "trang-quang-cao-superfly-tren-worldshow",
+        "text": "Trang quảng cáo Superfly trên Worldshow"
+      }
+    ],
+    "en": [
+      {
+        "id": "the-superfly-advertisement-in-worldshow",
+        "text": "The Superfly Advertisement in Worldshow"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Superfly là dòng loa line array của Outline (Ý) dành cho các sự kiện và sân khấu cần hệ thống gọn nhẹ nhưng vẫn đạt áp suất âm lớn."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly/worldshow-thang-8-2024-quang-cao-superfly-01.webp",
+        "alt": "Worldshow tháng 8/2024: Quảng cáo hệ thống loa Superfly - ảnh 1",
+        "width": 1280,
+        "height": 1798,
+        "title": "Worldshow tháng 8/2024: Quảng cáo hệ thống loa Superfly",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trang quảng cáo Superfly trên Worldshow",
+        "id": "trang-quang-cao-superfly-tren-worldshow"
+      },
+      {
+        "type": "p",
+        "text": "Trang quảng cáo Superfly đăng trên Worldshow số tháng 8/2024 được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Superfly is a line array series from Outline (Italy) for events and stages that need a compact, lightweight system that still delivers high sound pressure."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly/worldshow-thang-8-2024-quang-cao-superfly-01.webp",
+        "alt": "Worldshow August 2024: Outline Superfly Advertisement - image 1",
+        "width": 1280,
+        "height": 1798,
+        "title": "Worldshow August 2024: Outline Superfly Advertisement",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "The Superfly Advertisement in Worldshow",
+        "id": "the-superfly-advertisement-in-worldshow"
+      },
+      {
+        "type": "p",
+        "text": "The Superfly advertisement published in the August 2024 issue of Worldshow is shown below."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 50,
+    "en": 44
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Worldshow 8/2024: Quảng cáo loa line array Outline Superfly",
+      "metaDescription": "Trang quảng cáo dòng loa line array Superfly của Outline (Ý) trên tạp chí Worldshow tháng 8/2024, dành cho sự kiện và sân khấu.",
+      "focusKeyword": "loa Outline Superfly",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly/worldshow-thang-8-2024-quang-cao-superfly-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow tháng 8/2024: Quảng cáo hệ thống loa Superfly",
+      "keywords": [
+        "loa Outline Superfly",
+        "Outline",
+        "Superfly",
+        "Worldshow",
+        "ấn phẩm"
+      ]
+    },
+    "en": {
+      "title": "Worldshow 08/2024: Outline Superfly Line Array Advertisement",
+      "metaDescription": "Advertisement for the Outline (Italy) Superfly line array series in Worldshow August 2024, for events and stages that need compact high-output systems.",
+      "focusKeyword": "worldshow 08/2024",
+      "canonicalPath": "/en/news/publications/worldshow-august-2024-outline-superfly-advertisement",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly/worldshow-thang-8-2024-quang-cao-superfly-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow August 2024: Outline Superfly Advertisement",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-8-2024-quang-cao-superfly",
+    "en": "/en/news/publications/worldshow-august-2024-outline-superfly-advertisement"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/worldshow-august-2024-product-advertisement-superfly.html"
+  }
+}

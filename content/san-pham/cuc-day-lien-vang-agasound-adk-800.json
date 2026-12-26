@@ -1,0 +1,218 @@
+{
+  "slug": "cuc-day-lien-vang-agasound-adk-800",
+  "enSlug": "agasound-adk-800-karaoke-amplifier",
+  "published": true,
+  "order": 70,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "ADK-800",
+  "name": {
+    "vi": "Cục đẩy liền vang karaoke Agasound ADK-800",
+    "en": "Agasound ADK-800 Karaoke Amplifier"
+  },
+  "type": {
+    "en": "Karaoke Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-lien-vang-agasound-adk-800",
+    "en": "/en/products/amplifiers/agasound-adk-800-karaoke-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-lien-vang-agasound-adk-800",
+    "en": "/en/products/amplifiers/agasound-adk-800-karaoke-amplifier"
+  },
+  "productSeries": {
+    "slug": "adk-series",
+    "name": "ADK Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20ADK-800/cuc-day-lien-vang-agasound-adk-800.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20ADK-800/cuc-day-lien-vang-agasound-adk-800-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20ADK-800/cuc-day-lien-vang-agasound-adk-800-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20ADK-800/cuc-day-lien-vang-agasound-adk-800.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy liền vang karaoke Agasound ADK-800 chính hãng",
+        "en": "Genuine Agasound ADK-800 Karaoke Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy liền vang karaoke Agasound ADK-800",
+        "en": "Agasound ADK-800 Karaoke Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound karaoke amplifier for home karaoke."
+  },
+  "video": [],
+  "overview": {
+    "vi": "ADK-800 là thiết bị giải trí gia đình 4 trong 1, gộp đầu karaoke chọn bài, vang số xử lý hiệu ứng, micro không dây và cục đẩy công suất vào một máy. Công suất 800W + 800W ở 8Ω, 1200W + 1200W ở 4Ω. Máy có màn hình cảm ứng, đặt sẵn âm lượng nhạc, micro, hiệu ứng khi bật máy và khóa âm lượng tối đa, khôi phục cài đặt gốc một chạm. Bốn chế độ có sẵn gồm Karaoke, Ca sĩ, Chuyên nghiệp và Xem phim; phát nhạc MP3 trên máy và Bluetooth không nén. Hai chip DSP karaoke xử lý lệch pha giúp hạn chế hú rít và tạp âm, tiếng hát dày và gần giọng thật. Cổng kết nối gồm 1 HDMI ra, 2 micro không dây tích hợp, 1 ngõ vào quang, 2 ngõ vào stereo analog và 2 ngõ vào micro ngoài, có cổng USB cho phần mềm chỉnh âm.",
+    "en": "ADK-800 is a 4-in-1 home entertainment unit combining a karaoke song player, digital effects processor, wireless microphones and power amplifier in one chassis. Power is 800W + 800W at 8Ω, 1200W + 1200W at 4Ω. It has a touchscreen, power-on presets for music, mic and effect volume with a maximum volume lock, and one-touch factory reset. Four built-in modes are Karaoke, Vocalist, Professional and Cinema, with on-board MP3 playback and lossless Bluetooth. Dual karaoke DSP chips process audio on staggered clock phases to reduce feedback and noise for full, natural vocals. Connections include 1 HDMI output, 2 built-in wireless microphones, 1 optical input, 2 analog stereo inputs and 2 external mic inputs, plus USB for tuning software."
+  },
+  "features": [
+    {
+      "vi": "Công suất 800W + 800W ở 8Ω, 1200W + 1200W ở 4Ω",
+      "en": "Power: 800W + 800W at 8Ω, 1200W + 1200W at 4Ω"
+    },
+    {
+      "vi": "4 trong 1: đầu karaoke, vang số, micro không dây, cục đẩy",
+      "en": "4-in-1: karaoke player, effects, wireless mics, amplifier"
+    },
+    {
+      "vi": "Màn hình cảm ứng, khóa âm lượng tối đa",
+      "en": "Touchscreen with maximum volume lock"
+    },
+    {
+      "vi": "2 chip DSP karaoke chống hú",
+      "en": "Dual karaoke DSP chips against feedback"
+    },
+    {
+      "vi": "Hợp phòng karaoke và giải trí gia đình",
+      "en": "For home karaoke and entertainment rooms"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Thiết bị giải trí 4 trong 1 (đầu karaoke, vang số, micro không dây, cục đẩy)",
+        "en": "4-in-1 entertainment unit (karaoke player, effects, wireless mics, amplifier)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "800W + 800W",
+        "en": "800W + 800W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "1200W + 1200W",
+        "en": "1200W + 1200W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Connections"
+      },
+      "value": {
+        "vi": "1 HDMI ra; 2 micro không dây tích hợp; 1 ngõ vào quang (Toslink); 2 ngõ vào stereo analog (VOD, DVD); 2 ngõ vào micro ngoài; USB cho phần mềm chỉnh âm",
+        "en": "1 HDMI output; 2 built-in wireless mics; 1 optical input (Toslink); 2 analog stereo inputs (VOD, DVD); 2 external mic inputs; USB for tuning software"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chế độ có sẵn",
+        "en": "Preset modes"
+      },
+      "value": {
+        "vi": "Karaoke, Ca sĩ, Chuyên nghiệp, Xem phim",
+        "en": "Karaoke, Vocalist, Professional, Cinema"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy liền vang karaoke Agasound ADK-800 | Agasound",
+      "metaDescription": "Cục đẩy liền vang karaoke Agasound ADK-800 chính hãng: công suất 800W + 800W @8Ω, 1200W + 1200W @4Ω. Phù hợp karaoke gia đình. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy liền vang karaoke agasound adk-800",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-lien-vang-agasound-adk-800",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20ADK-800/cuc-day-lien-vang-agasound-adk-800.webp"
+    },
+    "en": {
+      "title": "Agasound ADK-800 Karaoke Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound ADK-800 Karaoke Amplifier: power 800W + 800W @8Ω, 1200W + 1200W @4Ω. Suited to home karaoke. View specifications and request a quote.",
+      "focusKeyword": "agasound adk-800 karaoke amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-adk-800-karaoke-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20ADK-800/cuc-day-lien-vang-agasound-adk-800.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "ADK-800 là thiết bị giải trí gia đình 4 trong 1, gộp đầu karaoke chọn bài, vang số xử lý hiệu ứng, micro không dây và cục đẩy công suất vào một máy.",
+        "en": "ADK-800 is a 4-in-1 home entertainment unit combining a karaoke song player, digital effects processor, wireless microphones and power amplifier in one..."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "ADK-800",
+  "contentSource": "https://en.agasound.com/products-detail/adk-800.html",
+  "source": "https://en.agasound.com/products-detail/adk-800.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 800W + 800W @8Ω, 1200W + 1200W @4Ω",
+      "Thiết bị 4 trong 1: hệ thống chọn bài, vang số, micro không dây, công suất",
+      "Màn hình cảm ứng, chọn tiếng Trung hoặc tiếng Anh",
+      "Khoá âm lượng tối đa, khôi phục cài đặt gốc bằng một nút"
+    ],
+    "en": [
+      "Power 800W + 800W @8Ω, 1200W + 1200W @4Ω",
+      "4-in-1 unit: song request system, digital effects, wireless mics and power amplifier",
+      "Touchscreen with Chinese or English menu",
+      "Maximum volume lock and one-key factory reset"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Trọng lượng",
+        "value": "15,5 kg"
+      },
+      {
+        "label": "Công suất @8Ω",
+        "value": "800W + 800W"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "1200W + 1200W"
+      }
+    ],
+    "en": [
+      {
+        "label": "Weight",
+        "value": "15.5 kg"
+      },
+      {
+        "label": "Power @8Ω",
+        "value": "800W + 800W"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "1200W + 1200W"
+      }
+    ]
+  }
+}

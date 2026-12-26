@@ -1,0 +1,56 @@
+{
+  "slug": "nha-hang-tiec-cuoi",
+  "enSlug": "restaurants-wedding-venues",
+  "published": true,
+  "order": 4,
+  "name": {
+    "vi": "Nhà hàng tiệc cưới",
+    "en": "Restaurants & Wedding Venues"
+  },
+  "title": {
+    "vi": "Giải pháp âm thanh Nhà hàng tiệc cưới",
+    "en": "Sound Solutions for Restaurants & Wedding Venues"
+  },
+  "alt": {
+    "vi": "Giải pháp âm thanh nhà hàng tiệc cưới – sảnh tiệc lắp đặt loa Agasound",
+    "en": "Sound solution for restaurants and wedding venues - banquet hall with Agasound speakers"
+  },
+  "image": "giai-phap/giai-phap-am-thanh-nha-hang-tiec-cuoi-1200w.webp",
+  "width": 1200,
+  "height": 800,
+  "srcset": [
+    {
+      "w": 480,
+      "src": "giai-phap/giai-phap-am-thanh-nha-hang-tiec-cuoi-480w.webp"
+    },
+    {
+      "w": 800,
+      "src": "giai-phap/giai-phap-am-thanh-nha-hang-tiec-cuoi-800w.webp"
+    },
+    {
+      "w": 1200,
+      "src": "giai-phap/giai-phap-am-thanh-nha-hang-tiec-cuoi-1200w.webp"
+    }
+  ],
+  "kb": {
+    "480": 27,
+    "800": 65,
+    "1200": 124
+  },
+  "sourceProject": {
+    "vi": {
+      "slug": "sanh-tiec-ninh-ha-thien-tan",
+      "title": "Sảnh tiệc Ninh Hà, Thiên Tân",
+      "category": "sanh-tiec",
+      "url": "/du-an/sanh-tiec/sanh-tiec-ninh-ha-thien-tan"
+    },
+    "en": {
+      "slug": "tianjin-ninghe-banquet-hall",
+      "title": "Tianjin Ninghe Banquet Hall",
+      "category": "banquet-halls",
+      "url": "/en/projects/banquet-halls/tianjin-ninghe-banquet-hall"
+    }
+  },
+  "enCaption": "Photo: project Tianjin Ninghe Banquet Hall",
+  "enUrl": "/en/solutions/restaurants-wedding-venues"
+}

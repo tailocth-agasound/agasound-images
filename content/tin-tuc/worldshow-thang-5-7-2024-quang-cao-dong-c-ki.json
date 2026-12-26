@@ -1,0 +1,174 @@
+{
+  "slug": "worldshow-thang-5-7-2024-quang-cao-dong-c-ki",
+  "enSlug": "worldshow-may-and-july-2024-outline-c-ki-advertisement",
+  "published": true,
+  "order": 19,
+  "category": "an-pham-truyen-thong",
+  "enCategory": "publications",
+  "categoryName": {
+    "vi": "Ấn phẩm truyền thông",
+    "en": "Publications"
+  },
+  "date": "2024-07-03",
+  "author": {
+    "vi": "Agasound Việt Nam",
+    "en": "Agasound Vietnam"
+  },
+  "title": {
+    "vi": "Worldshow tháng 5 và 7/2024: Quảng cáo dòng loa C-KI",
+    "en": "Worldshow May and July 2024: Outline C-KI Advertisement"
+  },
+  "h1": {
+    "vi": "Worldshow tháng 5 và 7/2024: Quảng cáo dòng loa C-KI",
+    "en": "Worldshow May and July 2024: Outline C-KI Advertisement"
+  },
+  "summary": {
+    "vi": "Trang quảng cáo dòng loa C-KI của Outline trên tạp chí Worldshow các số tháng 5 và 7/2024.",
+    "en": "Advertisement for Outline's C-KI series in the May and July 2024 issues of Worldshow."
+  },
+  "tags": {
+    "vi": [
+      "Outline",
+      "C-KI",
+      "Worldshow",
+      "ấn phẩm"
+    ],
+    "en": []
+  },
+  "cover": {
+    "vi": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki/worldshow-thang-5-7-2024-quang-cao-dong-c-ki-anh-dai-dien.webp",
+      "alt": "Worldshow tháng 5 và 7/2024: Quảng cáo dòng loa C-KI",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 5 và 7/2024: Quảng cáo dòng loa Outline C-KI",
+      "caption": "Worldshow tháng 5 và 7/2024: Quảng cáo dòng loa C-KI (ảnh: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    "en": {
+      "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki/worldshow-thang-5-7-2024-quang-cao-dong-c-ki-anh-dai-dien.webp",
+      "alt": "Worldshow May and July 2024: Outline C-KI Advertisement",
+      "width": 1200,
+      "height": 675,
+      "title": "Worldshow 05 & 07/2024: Outline C-KI Speaker Advertisement",
+      "caption": "Worldshow May and July 2024: Outline C-KI Advertisement (photo: Agasound)",
+      "loading": "eager",
+      "fetchpriority": "high"
+    }
+  },
+  "headings": {
+    "vi": [
+      {
+        "id": "trang-quang-cao-c-ki-tren-worldshow",
+        "text": "Trang quảng cáo C-KI trên Worldshow"
+      }
+    ],
+    "en": [
+      {
+        "id": "the-c-ki-advertisement-in-worldshow",
+        "text": "The C-KI Advertisement in Worldshow"
+      }
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "C-KI là dòng loa mới của Outline (Ý) được ra mắt năm 2024, hướng tới các công trình lắp đặt cố định và sự kiện."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki/worldshow-thang-5-7-2024-quang-cao-dong-c-ki-01.webp",
+        "alt": "Worldshow tháng 5 và 7/2024: Quảng cáo dòng loa C-KI - ảnh 1",
+        "width": 1280,
+        "height": 1798,
+        "title": "Worldshow tháng 5 và 7/2024: Quảng cáo dòng loa C-KI",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "Trang quảng cáo C-KI trên Worldshow",
+        "id": "trang-quang-cao-c-ki-tren-worldshow"
+      },
+      {
+        "type": "p",
+        "text": "Trang quảng cáo đăng trên Worldshow các số tháng 5 và 7/2024 được đăng kèm dưới đây."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "C-KI is a new speaker series from Outline (Italy) launched in 2024, designed for fixed installations and events."
+      },
+      {
+        "type": "img",
+        "src": "tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki/worldshow-thang-5-7-2024-quang-cao-dong-c-ki-01.webp",
+        "alt": "Worldshow May and July 2024: Outline C-KI Advertisement - image 1",
+        "width": 1280,
+        "height": 1798,
+        "title": "Worldshow May and July 2024: Outline C-KI Advertisement",
+        "loading": "lazy"
+      },
+      {
+        "type": "h2",
+        "text": "The C-KI Advertisement in Worldshow",
+        "id": "the-c-ki-advertisement-in-worldshow"
+      },
+      {
+        "type": "p",
+        "text": "The advertisement published in the May and July 2024 issues of Worldshow is shown below."
+      }
+    ]
+  },
+  "imageCount": 1,
+  "wordCount": {
+    "vi": 48,
+    "en": 38
+  },
+  "readingMinutes": {
+    "vi": 1,
+    "en": 1
+  },
+  "seo": {
+    "vi": {
+      "title": "Worldshow 5 và 7/2024: Quảng cáo dòng loa Outline C-KI",
+      "metaDescription": "Trang quảng cáo dòng loa lắp đặt C-KI của Outline (Ý), ra mắt năm 2024, trên tạp chí Worldshow các số tháng 5 và 7/2024.",
+      "focusKeyword": "loa Outline C-KI",
+      "canonicalPath": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki",
+      "canonicalUrl": "https://agasound.vn/tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki/worldshow-thang-5-7-2024-quang-cao-dong-c-ki-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow tháng 5 và 7/2024: Quảng cáo dòng loa C-KI",
+      "keywords": [
+        "loa Outline C-KI",
+        "Outline",
+        "C-KI",
+        "Worldshow",
+        "ấn phẩm"
+      ]
+    },
+    "en": {
+      "title": "Worldshow 05 & 07/2024: Outline C-KI Speaker Advertisement",
+      "metaDescription": "Advertisement page for the Outline (Italy) C-KI installation speaker series, launched in 2024, in the May and July 2024 issues of Worldshow.",
+      "focusKeyword": "worldshow 05 & 07/2024",
+      "canonicalPath": "/en/news/publications/worldshow-may-and-july-2024-outline-c-ki-advertisement",
+      "ogType": "article",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki/worldshow-thang-5-7-2024-quang-cao-dong-c-ki-anh-dai-dien.webp",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 675,
+      "ogImageAlt": "Worldshow May and July 2024: Outline C-KI Advertisement",
+      "keywords": []
+    }
+  },
+  "alternate": {
+    "vi": "/tin-tuc/an-pham-truyen-thong/worldshow-thang-5-7-2024-quang-cao-dong-c-ki",
+    "en": "/en/news/publications/worldshow-may-and-july-2024-outline-c-ki-advertisement"
+  },
+  "source": {
+    "name": "Agasound (en.agasound.com)",
+    "url": "https://en.agasound.com/blogs-detail/worldshow-may/july-2024-product-advertisements-cki.html"
+  }
+}

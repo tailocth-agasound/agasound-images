@@ -1,0 +1,313 @@
+{
+  "slug": "mixer-so-agasound-mt-20d",
+  "enSlug": "agasound-mt-20d-digital-mixer",
+  "published": true,
+  "order": 209,
+  "category": "mixer",
+  "enCategory": "mixers",
+  "series": "mixer",
+  "enSeries": "mixers",
+  "seriesName": {
+    "vi": "Mixer (bàn trộn âm thanh)",
+    "en": "Mixers"
+  },
+  "model": "MT-20D",
+  "name": {
+    "vi": "Mixer số Agasound MT-20D",
+    "en": "Agasound MT-20D Digital Mixer"
+  },
+  "type": {
+    "en": "Digital Mixer"
+  },
+  "url": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-20d",
+    "en": "/en/products/mixers/agasound-mt-20d-digital-mixer"
+  },
+  "alternate": {
+    "vi": "/san-pham/mixer/mixer-so-agasound-mt-20d",
+    "en": "/en/products/mixers/agasound-mt-20d-digital-mixer"
+  },
+  "productSeries": {
+    "slug": "mt-d-series",
+    "name": "MT-D Series"
+  },
+  "images": {
+    "cover": {
+      "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Mixer số Agasound MT-20D chính hãng",
+        "en": "Genuine Agasound MT-20D Digital Mixer"
+      },
+      "title": {
+        "vi": "Mixer số Agasound MT-20D",
+        "en": "Agasound MT-20D Digital Mixer"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound digital mixer for auditoriums, stages, bars, churches and cultural centers."
+  },
+  "video": [],
+  "overview": {
+    "vi": "MT-20D là mixer số có màn hình cảm ứng 7 inch độ phân giải 1024 x 600 và 13 fader điện 100 mm, chuyển giao diện Trung/Anh không cần khởi động lại. Máy thu và phát qua USB, hỗ trợ APE, FLAC, MP3, WAV; tích hợp hệ quản lý loa, 2 nhóm DCA, 2 bộ hiệu ứng và trộn tự động chia sẻ độ lợi. Mỗi kênh vào có EQ tham số 4 băng, noise gate, chống hú, lọc cao/thấp, nén và đảo pha; mỗi kênh ra có EQ tham số 8 băng, lọc cao/thấp, nén, đảo pha và delay 1 giây. Ngõ ra gồm L/R chính, 6 BUS, 2 AUX và tai nghe. Điều khiển đầy đủ qua iPad đồng bộ thời gian thực, tối đa 8 thiết bị qua Wi-Fi (tùy chọn), giao thức mở TCP/IP và RS-232. Lưu 100 cảnh, xuất nhập qua USB, có bộ phát tín hiệu thử, khóa mặt máy và đặt tên kênh.",
+    "en": "MT-20D is a digital mixer with a 7-inch 1024 x 600 touchscreen and 13 motorized 100 mm faders, switching between Chinese and English interfaces without restarting. It records and plays via USB in APE, FLAC, MP3 and WAV, and integrates speaker management, 2 DCA groups, 2 effects engines and gain-sharing auto-mixing. Each input has 4-band PEQ, noise gate, feedback suppressor, high/low-pass, compressor and phase invert; each output has 8-band PEQ, high/low-pass, compressor, phase invert and 1-second delay. Outputs are L/R main, 6 BUS, 2 AUX and headphones. Full iPad control syncs in real time, with up to 8 devices over optional Wi-Fi and open TCP/IP and RS-232 protocols. It stores 100 scenes with USB export/import, plus a signal generator, panel lock and custom channel names."
+  },
+  "features": [
+    {
+      "vi": "Màn hình cảm ứng 7 inch, 13 fader điện",
+      "en": "7-inch touchscreen, 13 motorized faders"
+    },
+    {
+      "vi": "Thu/phát USB lossless APE, FLAC",
+      "en": "USB lossless recording/playback (APE, FLAC)"
+    },
+    {
+      "vi": "Chống hú, trộn tự động, quản lý loa tích hợp",
+      "en": "Feedback suppression, auto-mix, speaker management"
+    },
+    {
+      "vi": "Điều khiển iPad, tối đa 8 thiết bị",
+      "en": "iPad control, up to 8 devices"
+    },
+    {
+      "vi": "Lưu 100 cảnh, TCP/IP, RS-232",
+      "en": "100 scenes, TCP/IP, RS-232"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Mixer số",
+        "en": "Digital mixer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Màn hình",
+        "en": "Display"
+      },
+      "value": {
+        "vi": "Cảm ứng điện trở 7 inch, 1024 × 600",
+        "en": "7-inch resistive touchscreen, 1024 × 600"
+      }
+    },
+    {
+      "label": {
+        "vi": "Fader",
+        "en": "Faders"
+      },
+      "value": {
+        "vi": "13 fader điện 100 mm",
+        "en": "13 × 100 mm motorized"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý kênh vào",
+        "en": "Input processing"
+      },
+      "value": {
+        "vi": "EQ tham số 4 băng, noise gate, chống hú, lọc cao/thấp, nén, đảo pha",
+        "en": "4-band PEQ, noise gate, feedback suppressor, high/low-pass, compressor, phase invert"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý kênh ra",
+        "en": "Output processing"
+      },
+      "value": {
+        "vi": "EQ tham số 8 băng, lọc cao/thấp, nén, đảo pha, delay 1 giây",
+        "en": "8-band PEQ, high/low-pass, compressor, phase invert, 1 s delay"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kênh ra",
+        "en": "Outputs"
+      },
+      "value": {
+        "vi": "L/R chính, 6 BUS, 2 AUX, tai nghe",
+        "en": "L/R main, 6 BUS, 2 AUX, headphones"
+      }
+    },
+    {
+      "label": {
+        "vi": "DCA / hiệu ứng",
+        "en": "DCA / effects"
+      },
+      "value": {
+        "vi": "2 nhóm DCA, 2 bộ hiệu ứng",
+        "en": "2 DCA groups, 2 effects engines"
+      }
+    },
+    {
+      "label": {
+        "vi": "USB",
+        "en": "USB"
+      },
+      "value": {
+        "vi": "Thu và phát APE, FLAC, MP3, WAV",
+        "en": "Record and play APE, FLAC, MP3, WAV"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cảnh lưu",
+        "en": "Scenes"
+      },
+      "value": {
+        "vi": "100 cảnh, xuất/nhập qua USB; 32 chế độ PEQ",
+        "en": "100 scenes, USB export/import; 32 PEQ modes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển",
+        "en": "Control"
+      },
+      "value": {
+        "vi": "iPad (tối đa 8 thiết bị qua Wi-Fi tùy chọn), TCP/IP, RS-232",
+        "en": "iPad (up to 8 devices via optional Wi-Fi), TCP/IP, RS-232"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng vào/ra",
+        "en": "Connectors"
+      },
+      "value": {
+        "vi": "XLR cân bằng",
+        "en": "Balanced XLR"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Mixer số Agasound MT-20D chính hãng | Agasound",
+      "metaDescription": "Mixer số Agasound MT-20D chính hãng: màn hình cảm ứng 7 inch 1024×600, 13 cần gạt điện 100mm. Xem thông số và nhận báo giá.",
+      "focusKeyword": "mixer số agasound mt-20d",
+      "canonicalPath": "/san-pham/mixer/mixer-so-agasound-mt-20d",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp"
+    },
+    "en": {
+      "title": "Agasound MT-20D Digital Mixer | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound MT-20D Digital Mixer: 7-inch 1024x600 touchscreen, 13 x 100mm motorized faders. View specifications and request a quote.",
+      "focusKeyword": "agasound mt-20d digital mixer",
+      "canonicalPath": "/en/products/mixers/agasound-mt-20d-digital-mixer",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/11%20Mixer/Mixer%20Agasound%20MT-20D/mixer-so-agasound-mt-20d.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "MT-20D là mixer số có màn hình cảm ứng 7 inch độ phân giải 1024 x 600 và 13 fader điện 100 mm, chuyển giao diện Trung/Anh không cần khởi động lại.",
+        "en": "MT-20D is a digital mixer with a 7-inch 1024 x 600 touchscreen and 13 motorized 100 mm faders, switching between Chinese and English interfaces without..."
+      }
+    }
+  },
+  "contentCategory": "mixer",
+  "hasContentEntry": true,
+  "contentModel": "MT-20D",
+  "contentSource": "https://en.agasound.com/products-detail/mt-20d.html",
+  "source": "https://en.agasound.com/products-detail/mt-20d.html",
+  "highlights": {
+    "vi": [
+      "Màn hình cảm ứng 7 inch 1024×600, 13 cần gạt điện 100mm",
+      "Mỗi kênh vào: EQ tham số 4 dải, cổng nhiễu, chống hú, nén, lọc cao/thấp",
+      "Ngõ ra: L/R tổng, 6 BUS, 2 AUX, tai nghe; delay 1 giây mỗi ngõ ra",
+      "Ghi và phát USB định dạng APE, FLAC, MP3, WAV",
+      "Điều khiển bằng iPad, tối đa 8 thiết bị cùng lúc, 2 nhóm DCA",
+      "100 cảnh lưu, trộn tự động, quản lý loa tích hợp, TCP/IP và RS-232"
+    ],
+    "en": [
+      "7-inch 1024x600 touchscreen, 13 x 100mm motorized faders",
+      "Per input: 4-band parametric EQ, noise gate, feedback suppressor, compressor, filters",
+      "Outputs: L/R main, 6 BUS, 2 AUX, headphones; 1-second delay per output",
+      "USB recording and playback of APE, FLAC, MP3 and WAV",
+      "iPad control for up to 8 devices at once, 2 DCA groups",
+      "100 scene presets, automixer, built-in speaker management, TCP/IP and RS-232"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Màn hình",
+        "value": "Cảm ứng 7 inch 1024×600"
+      },
+      {
+        "label": "Cần gạt",
+        "value": "13 cần gạt điện 100mm"
+      },
+      {
+        "label": "Ngõ ra",
+        "value": "L/R, 6 BUS, 2 AUX, tai nghe"
+      },
+      {
+        "label": "Bộ nhớ cảnh",
+        "value": "100 cảnh, 32 chế độ PEQ"
+      },
+      {
+        "label": "Định dạng USB",
+        "value": "APE, FLAC, MP3, WAV"
+      },
+      {
+        "label": "Điều khiển ngoài",
+        "value": "iPad (8 thiết bị), TCP/IP, RS-232"
+      },
+      {
+        "label": "Kết nối",
+        "value": "XLR cân bằng"
+      }
+    ],
+    "en": [
+      {
+        "label": "Display",
+        "value": "7-inch 1024×600 touchscreen"
+      },
+      {
+        "label": "Faders",
+        "value": "13 x 100mm motorized faders"
+      },
+      {
+        "label": "Outputs",
+        "value": "L/R, 6 BUS, 2 AUX, headphones"
+      },
+      {
+        "label": "Scene memory",
+        "value": "100 scenes, 32 PEQ modes"
+      },
+      {
+        "label": "USB formats",
+        "value": "APE, FLAC, MP3, WAV"
+      },
+      {
+        "label": "External control",
+        "value": "iPad (8 devices), TCP/IP, RS-232"
+      },
+      {
+        "label": "Connectors",
+        "value": "Balanced XLR"
+      }
+    ]
+  }
+}

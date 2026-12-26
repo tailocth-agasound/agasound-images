@@ -1,0 +1,163 @@
+{
+  "slug": "nha-hang-ky-si-bach-vi-kashgar-tan-cuong",
+  "enSlug": "qishi-baiwei-catering-kashgar-xinjiang",
+  "published": true,
+  "order": 47,
+  "category": "nha-hang-quan-bar",
+  "enCategory": "restaurant-bar",
+  "enCategoryName": "Restaurant & Bar",
+  "date": "2024-09-16",
+  "title": {
+    "vi": "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương",
+    "en": "Qishi Baiwei Catering, Kashgar, Xinjiang"
+  },
+  "h1": {
+    "vi": "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương",
+    "en": "Qishi Baiwei Catering, Kashgar, Xinjiang"
+  },
+  "location": {
+    "vi": "Tân Cương, Trung Quốc",
+    "en": "Xinjiang, China"
+  },
+  "summary": {
+    "vi": "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương là dự án nhà hàng và quán bar tại Tân Cương, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình.",
+    "en": "Qishi Baiwei Catering, Kashgar, Xinjiang is a restaurant and bar project in Xinjiang, China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+  },
+  "summaryAuto": true,
+  "images": [
+    "du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong/nha-hang-ky-si-bach-vi-kashgar-tan-cuong-01.webp",
+    "du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong/nha-hang-ky-si-bach-vi-kashgar-tan-cuong-02.webp",
+    "du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong/nha-hang-ky-si-bach-vi-kashgar-tan-cuong-03.webp",
+    "du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong/nha-hang-ky-si-bach-vi-kashgar-tan-cuong-04.webp",
+    "du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong/nha-hang-ky-si-bach-vi-kashgar-tan-cuong-05.webp"
+  ],
+  "sizes": [
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ],
+    [
+      1280,
+      960
+    ]
+  ],
+  "coverAlt": {
+    "vi": "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương - dự án âm thanh Agasound",
+    "en": "Qishi Baiwei Catering, Kashgar, Xinjiang - Agasound audio project"
+  },
+  "imageAlts": {
+    "vi": [
+      "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương - hệ thống âm thanh Agasound, ảnh 1",
+      "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương - hệ thống âm thanh Agasound, ảnh 2",
+      "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương - hệ thống âm thanh Agasound, ảnh 3",
+      "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương - hệ thống âm thanh Agasound, ảnh 4",
+      "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương - hệ thống âm thanh Agasound, ảnh 5"
+    ],
+    "en": [
+      "Qishi Baiwei Catering, Kashgar, Xinjiang - Agasound sound system, photo 1",
+      "Qishi Baiwei Catering, Kashgar, Xinjiang - Agasound sound system, photo 2",
+      "Qishi Baiwei Catering, Kashgar, Xinjiang - Agasound sound system, photo 3",
+      "Qishi Baiwei Catering, Kashgar, Xinjiang - Agasound sound system, photo 4",
+      "Qishi Baiwei Catering, Kashgar, Xinjiang - Agasound sound system, photo 5"
+    ]
+  },
+  "content": {
+    "vi": [
+      {
+        "type": "p",
+        "text": "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương là dự án nhà hàng và quán bar tại Tân Cương, Trung Quốc, sử dụng giải pháp âm thanh Agasound (A+). Bài viết tổng hợp 5 hình ảnh thực tế của công trình."
+      },
+      {
+        "type": "h2",
+        "text": "Hình ảnh thực tế dự án",
+        "id": "hinh-anh-thuc-te-du-an"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu âm thanh cho công trình nhà hàng, quán bar",
+        "id": "yeu-cau-am-thanh-cho-cong-trinh-nha-hang-quan-bar"
+      },
+      {
+        "type": "p",
+        "text": "Nhà hàng và quán bar cần nhạc nền dễ chịu khi khách dùng bữa và đủ lực khi có biểu diễn trực tiếp. Hệ thống thường chia vùng âm thanh, dùng loa treo tường hoặc loa full kết hợp loa siêu trầm, có thể chỉnh âm lượng riêng từng khu vực."
+      },
+      {
+        "type": "h2",
+        "text": "Tư vấn giải pháp âm thanh tương tự",
+        "id": "tu-van-giai-phap-am-thanh-tuong-tu"
+      },
+      {
+        "type": "p",
+        "text": "Anh chị đang đầu tư công trình nhà hàng, quán bar? Liên hệ Agasound Việt Nam để được khảo sát mặt bằng và tư vấn cấu hình phù hợp với không gian và ngân sách."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "Qishi Baiwei Catering, Kashgar, Xinjiang is a restaurant and bar project in Xinjiang, China using an Agasound (A+) audio solution. This page features 5 real photos of the installation."
+      },
+      {
+        "type": "h2",
+        "text": "Project Photos",
+        "id": "project-photos"
+      },
+      {
+        "type": "gallery"
+      },
+      {
+        "type": "h2",
+        "text": "Audio Requirements for Restaurants and bars",
+        "id": "audio-requirements-for-restaurants-and-bars"
+      },
+      {
+        "type": "p",
+        "text": "Restaurants and bars need pleasant background music while guests dine and enough power for live performances. Systems are typically zoned, using wall-mount or full-range speakers with subwoofers, and volume can be set separately for each area."
+      },
+      {
+        "type": "h2",
+        "text": "Get Advice on a Similar Solution",
+        "id": "get-advice-on-a-similar-solution"
+      },
+      {
+        "type": "p",
+        "text": "Planning a project for restaurants and bars? Contact Agasound Vietnam for a site survey and a configuration tailored to your space and budget."
+      }
+    ]
+  },
+  "seo": {
+    "vi": {
+      "title": "Dự án âm thanh Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương",
+      "metaDescription": "Nhà hàng Kỳ Sĩ Bách Vị, Kashgar, Tân Cương: dự án nhà hàng và quán bar sử dụng hệ thống âm thanh Agasound. Xem 5 ảnh thực tế và nhận tư vấn giải pháp tương tự.",
+      "focusKeyword": "dự án âm thanh nhà hàng",
+      "canonicalPath": "/du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong/nha-hang-ky-si-bach-vi-kashgar-tan-cuong-01.webp"
+    },
+    "en": {
+      "title": "Qishi Baiwei Catering, Kashgar, Xinjiang | Agasound Project",
+      "metaDescription": "Qishi Baiwei Catering, Kashgar, Xinjiang: a restaurant and bar project using an Agasound sound system. See 5 real photos and get advice on a similar solution.",
+      "focusKeyword": "restaurants sound system",
+      "canonicalPath": "/en/projects/restaurant-bar/qishi-baiwei-catering-kashgar-xinjiang",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong/nha-hang-ky-si-bach-vi-kashgar-tan-cuong-01.webp"
+    }
+  },
+  "alternate": {
+    "vi": "/du-an/nha-hang-quan-bar/nha-hang-ky-si-bach-vi-kashgar-tan-cuong",
+    "en": "/en/projects/restaurant-bar/qishi-baiwei-catering-kashgar-xinjiang"
+  },
+  "enSource": "https://en.agasound.com/project-detail/2095361553909895168.html"
+}

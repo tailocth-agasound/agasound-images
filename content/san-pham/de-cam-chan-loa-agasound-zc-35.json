@@ -1,0 +1,111 @@
+{
+  "slug": "de-cam-chan-loa-agasound-zc-35",
+  "enSlug": "agasound-zc-35-pole-mount-socket",
+  "published": true,
+  "order": 200,
+  "category": "phu-kien",
+  "enCategory": "accessories",
+  "series": "phu-kien-lap-dat",
+  "enSeries": "installation-accessories",
+  "seriesName": {
+    "vi": "Phụ kiện lắp đặt, phân phối nguồn",
+    "en": "Installation & Distribution Accessories"
+  },
+  "model": "ZC-35",
+  "name": {
+    "vi": "Đế cắm chân loa 35mm Agasound ZC-35",
+    "en": "Agasound ZC-35 35mm Pole Mount Socket"
+  },
+  "type": {
+    "en": "35mm Pole Mount Socket"
+  },
+  "url": {
+    "vi": "/san-pham/phu-kien/de-cam-chan-loa-agasound-zc-35",
+    "en": "/en/products/accessories/installation-accessories/agasound-zc-35-pole-mount-socket"
+  },
+  "alternate": {
+    "vi": "/san-pham/phu-kien/de-cam-chan-loa-agasound-zc-35",
+    "en": "/en/products/accessories/installation-accessories/agasound-zc-35-pole-mount-socket"
+  },
+  "productSeries": {
+    "slug": "mounting-accessories",
+    "name": "Mounting Accessories"
+  },
+  "images": {
+    "cover": {
+      "src": "14%20Phu%20kien%20khac/%C4%90%E1%BA%BF%20c%E1%BA%AFm%20ch%C3%A2n%20loa%2035mm%20Agasound%20ZC-35/de-cam-chan-loa-agasound-zc-35.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "14%20Phu%20kien%20khac/%C4%90%E1%BA%BF%20c%E1%BA%AFm%20ch%C3%A2n%20loa%2035mm%20Agasound%20ZC-35/de-cam-chan-loa-agasound-zc-35-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/%C4%90%E1%BA%BF%20c%E1%BA%AFm%20ch%C3%A2n%20loa%2035mm%20Agasound%20ZC-35/de-cam-chan-loa-agasound-zc-35-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "14%20Phu%20kien%20khac/%C4%90%E1%BA%BF%20c%E1%BA%AFm%20ch%C3%A2n%20loa%2035mm%20Agasound%20ZC-35/de-cam-chan-loa-agasound-zc-35.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Đế cắm chân loa 35mm Agasound ZC-35 chính hãng",
+        "en": "Genuine Agasound ZC-35 35mm Pole Mount Socket"
+      },
+      "title": {
+        "vi": "Đế cắm chân loa 35mm Agasound ZC-35",
+        "en": "Agasound ZC-35 35mm Pole Mount Socket"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound 35mm pole mount socket for fixed installation."
+  },
+  "video": [],
+  "overview": {
+    "vi": "",
+    "en": ""
+  },
+  "features": [],
+  "specs": [],
+  "seo": {
+    "vi": {
+      "title": "Đế cắm chân loa 35mm Agasound ZC-35 chính hãng | Agasound",
+      "metaDescription": "Đế cắm chân loa 35mm Agasound ZC-35 chính hãng: đế cắm chân loa phi 35mm, dùng để lắp loa lên chân hoặc cột. Xem thông số và nhận báo giá.",
+      "focusKeyword": "đế cắm chân loa 35mm agasound zc-35",
+      "canonicalPath": "/san-pham/phu-kien/de-cam-chan-loa-agasound-zc-35",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/%C4%90%E1%BA%BF%20c%E1%BA%AFm%20ch%C3%A2n%20loa%2035mm%20Agasound%20ZC-35/de-cam-chan-loa-agasound-zc-35.webp"
+    },
+    "en": {
+      "title": "Agasound ZC-35 35mm Pole Mount Socket | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound ZC-35 35mm Pole Mount Socket: 35mm pole socket for mounting speakers on stands or poles. View specifications and request a quote.",
+      "focusKeyword": "agasound zc-35 35mm pole mount socket",
+      "canonicalPath": "/en/products/accessories/installation-accessories/agasound-zc-35-pole-mount-socket",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/14%20Phu%20kien%20khac/%C4%90%E1%BA%BF%20c%E1%BA%AFm%20ch%C3%A2n%20loa%2035mm%20Agasound%20ZC-35/de-cam-chan-loa-agasound-zc-35.webp"
+    }
+  },
+  "hasContentEntry": false,
+  "source": "https://en.agasound.com/products-detail/zc-35.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Đế cắm chân loa phi 35mm, dùng để lắp loa lên chân hoặc cột",
+      "Phụ kiện lắp đặt, treo loa chính hãng Agasound",
+      "Dùng cho công trình lắp cố định",
+      "Thông số theo công bố của hãng"
+    ],
+    "en": [
+      "35mm pole socket for mounting speakers on stands or poles",
+      "Genuine Agasound speaker mounting accessory",
+      "For fixed installations",
+      "Specifications per manufacturer data"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [],
+    "en": []
+  }
+}

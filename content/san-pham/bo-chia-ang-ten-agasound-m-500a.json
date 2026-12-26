@@ -1,0 +1,276 @@
+{
+  "slug": "bo-chia-ang-ten-agasound-m-500a",
+  "enSlug": "agasound-m-500a-antenna-distributor",
+  "published": true,
+  "order": 118,
+  "category": "micro",
+  "enCategory": "microphones",
+  "series": "micro-khong-day",
+  "enSeries": "wireless-microphones",
+  "seriesName": {
+    "vi": "Micro không dây",
+    "en": "Wireless Microphones"
+  },
+  "model": "M-500A",
+  "name": {
+    "vi": "Bộ chia ăng-ten micro Agasound M-500A",
+    "en": "Agasound M-500A Antenna Distributor"
+  },
+  "type": {
+    "en": "Antenna Distributor"
+  },
+  "url": {
+    "vi": "/san-pham/micro/bo-chia-ang-ten-agasound-m-500a",
+    "en": "/en/products/microphones/agasound-m-500a-antenna-distributor"
+  },
+  "alternate": {
+    "vi": "/san-pham/micro/bo-chia-ang-ten-agasound-m-500a",
+    "en": "/en/products/microphones/agasound-m-500a-antenna-distributor"
+  },
+  "productSeries": {
+    "slug": "m-500a",
+    "name": "M-500A"
+  },
+  "images": {
+    "cover": {
+      "src": "09%20Micro%20khong%20day/B%E1%BB%99%20chia%20%C4%83ng-ten%20micro%20Agasound%20M-500A/bo-chia-ang-ten-agasound-m-500a.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "09%20Micro%20khong%20day/B%E1%BB%99%20chia%20%C4%83ng-ten%20micro%20Agasound%20M-500A/bo-chia-ang-ten-agasound-m-500a-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "09%20Micro%20khong%20day/B%E1%BB%99%20chia%20%C4%83ng-ten%20micro%20Agasound%20M-500A/bo-chia-ang-ten-agasound-m-500a-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "09%20Micro%20khong%20day/B%E1%BB%99%20chia%20%C4%83ng-ten%20micro%20Agasound%20M-500A/bo-chia-ang-ten-agasound-m-500a.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Bộ chia ăng-ten micro Agasound M-500A chính hãng",
+        "en": "Genuine Agasound M-500A Antenna Distributor"
+      },
+      "title": {
+        "vi": "Bộ chia ăng-ten micro Agasound M-500A",
+        "en": "Agasound M-500A Antenna Distributor"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound antenna distributor for multi-channel wireless microphone systems."
+  },
+  "video": [],
+  "overview": {
+    "vi": "M-500A là bộ chia ăng-ten cho hệ thống micro không dây, dải tần 640-960 MHz, chia 2 x 4 ngõ ra, giúp nhiều bộ thu dùng chung một cặp ăng-ten, giảm số ăng-ten và tăng độ ổn định khi lắp nhiều bộ micro. Độ lợi ra khoảng +1,0 dB ở giữa dải, độ chọn lọc băng tần thấp từ 35 dB, cao từ 30 dB, trở kháng 50 Ω. Ngõ ăng-ten có cấp nguồn 8,3-9,8 V DC để dùng ăng-ten có khuếch đại, cổng BNC. Vỏ rack 19 inch, nguồn 12 V DC / 3 A. Phù hợp hội trường, sân khấu và hệ thống nhiều micro không dây.",
+    "en": "M-500A is an antenna distribution unit for wireless microphone systems, covering 640-960 MHz with 2 x 4 outputs so several receivers can share one antenna pair, reducing antenna clutter and improving stability in multi-mic setups. Output gain is about +1.0 dB at band center, band selectivity is at least 35 dB (low) and 30 dB (high), with 50 Ω impedance. Antenna inputs supply 8.3-9.8 V DC for powered antennas, with BNC connectors. It has a 19-inch rack chassis and runs on 12 V DC / 3 A. Suited to halls, stages and multi-channel wireless systems."
+  },
+  "features": [
+    {
+      "vi": "Dải tần 640-960 MHz",
+      "en": "640-960 MHz range"
+    },
+    {
+      "vi": "Chia 2 x 4 ngõ ra",
+      "en": "2 x 4 outputs"
+    },
+    {
+      "vi": "Cấp nguồn cho ăng-ten khuếch đại",
+      "en": "Powers active antennas"
+    },
+    {
+      "vi": "Cổng BNC, trở kháng 50 Ω",
+      "en": "BNC connectors, 50 Ω"
+    },
+    {
+      "vi": "Vỏ rack 19 inch",
+      "en": "19-inch rack chassis"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Bộ chia ăng-ten micro không dây",
+        "en": "Wireless microphone antenna distributor"
+      }
+    },
+    {
+      "label": {
+        "vi": "Tần số hoạt động",
+        "en": "Operating frequency"
+      },
+      "value": {
+        "vi": "640-960 MHz",
+        "en": "640-960 MHz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chia ăng-ten",
+        "en": "Antenna distribution"
+      },
+      "value": {
+        "vi": "2 × 4 ngõ ra",
+        "en": "2 × 4 outputs"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ lợi ra",
+        "en": "RF output gain"
+      },
+      "value": {
+        "vi": "+1,0 dB (giữa dải)",
+        "en": "+1.0 dB (band center)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ chọn lọc băng tần",
+        "en": "Band selectivity"
+      },
+      "value": {
+        "vi": "Thấp ≥ 35 dB, cao ≥ 30 dB",
+        "en": "Low ≥ 35 dB, high ≥ 30 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng vào/ra",
+        "en": "Input/output impedance"
+      },
+      "value": {
+        "vi": "50 Ω",
+        "en": "50 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cấp nguồn ăng-ten",
+        "en": "Antenna power"
+      },
+      "value": {
+        "vi": "8,3-9,8 V DC, tối đa 230 mA",
+        "en": "8.3-9.8 V DC, max 230 mA"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng ăng-ten",
+        "en": "Antenna connector"
+      },
+      "value": {
+        "vi": "BNC",
+        "en": "BNC"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "12 V DC / 3 A",
+        "en": "12 V DC / 3 A"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (đóng gói)",
+        "en": "Dimensions (package)"
+      },
+      "value": {
+        "vi": "482 × 180 × 44 mm (530 × 325 × 150 mm)",
+        "en": "482 × 180 × 44 mm (530 × 325 × 150 mm)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh / cả bao bì",
+        "en": "Net / gross weight"
+      },
+      "value": {
+        "vi": "1,5 kg / 2,6 kg",
+        "en": "1.5 kg / 2.6 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Bộ chia ăng-ten micro Agasound M-500A chính hãng | Agasound",
+      "metaDescription": "Bộ chia ăng-ten micro Agasound M-500A chính hãng: bộ chia ăng-ten 2x4 ngõ ra cho hệ thống micro không dây. Xem thông số và nhận báo giá.",
+      "focusKeyword": "bộ chia ăng-ten micro agasound m-500a",
+      "canonicalPath": "/san-pham/micro/bo-chia-ang-ten-agasound-m-500a",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/09%20Micro%20khong%20day/B%E1%BB%99%20chia%20%C4%83ng-ten%20micro%20Agasound%20M-500A/bo-chia-ang-ten-agasound-m-500a.webp"
+    },
+    "en": {
+      "title": "Agasound M-500A Antenna Distributor | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound M-500A Antenna Distributor: 2x4 antenna distributor for wireless microphone systems. View specifications and request a quote.",
+      "focusKeyword": "agasound m-500a antenna distributor",
+      "canonicalPath": "/en/products/microphones/agasound-m-500a-antenna-distributor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/09%20Micro%20khong%20day/B%E1%BB%99%20chia%20%C4%83ng-ten%20micro%20Agasound%20M-500A/bo-chia-ang-ten-agasound-m-500a.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "M-500A là bộ chia ăng-ten cho hệ thống micro không dây, dải tần 640-960 MHz, chia 2 x 4 ngõ ra, giúp nhiều bộ thu dùng chung một cặp ăng-ten, giảm số...",
+        "en": "M-500A is an antenna distribution unit for wireless microphone systems, covering 640-960 MHz with 2 x 4 outputs so several receivers can share one antenna..."
+      }
+    }
+  },
+  "contentCategory": "micro",
+  "hasContentEntry": true,
+  "contentModel": "M-500A",
+  "contentSource": "https://en.agasound.com/products-detail/m-500a.html",
+  "source": "https://en.agasound.com/products-detail/m-500a.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Bộ chia ăng-ten 2x4 ngõ ra cho hệ thống micro không dây",
+      "Dải tần 640-960MHz",
+      "Rack 19 inch, cổng ăng-ten BNC"
+    ],
+    "en": [
+      "2x4 antenna distributor for wireless microphone systems",
+      "640-960MHz operating range",
+      "19-inch rack unit, BNC antenna connectors"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Tần số hoạt động",
+        "value": "640-960mhz"
+      },
+      {
+        "label": "Chia ăng-ten",
+        "value": "2x4 ngõ ra"
+      },
+      {
+        "label": "Trọng lượng tịnh",
+        "value": "1,5kg/2,6kg"
+      }
+    ],
+    "en": [
+      {
+        "label": "Operating frequency",
+        "value": "640-960mhz"
+      },
+      {
+        "label": "Antenna outputs",
+        "value": "2x4 outputs"
+      },
+      {
+        "label": "Net weight",
+        "value": "1.5kg/2.6kg"
+      }
+    ]
+  }
+}

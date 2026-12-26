@@ -1,0 +1,26 @@
+{
+  "key": "quan-ly-nguon",
+  "published": true,
+  "order": 14,
+  "parent": "xu-ly-tin-hieu",
+  "vi": {
+    "path": "/san-pham/xu-ly-tin-hieu/quan-ly-nguon",
+    "seo": {
+      "title": "Bộ quản lý nguồn Agasound: bật tắt theo trình tự | Agasound",
+      "metaDescription": "Bộ quản lý nguồn Agasound bật tắt thiết bị âm thanh theo trình tự, chống sốc điện bảo vệ loa và ampli, phù hợp hội trường, sân khấu, karaoke. Nhận báo giá.",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/quan-ly-nguon"
+    },
+    "h1": "Bộ quản lý nguồn Agasound",
+    "intro": "Bộ quản lý nguồn bật tắt các thiết bị theo đúng trình tự, tránh tiếng nổ lụp bụp và sốc điện làm hỏng loa, ampli. Phù hợp hội trường, sân khấu và phòng karaoke có nhiều thiết bị."
+  },
+  "en": {
+    "path": "/en/products/signal-processing/power-management",
+    "seo": {
+      "title": "Agasound Power Sequencers and Power Management",
+      "metaDescription": "Agasound power sequencers switch audio gear on and off in order, protecting speakers and amplifiers from surges, for halls, stages and karaoke rooms.",
+      "canonicalPath": "/en/products/signal-processing/power-management"
+    },
+    "h1": "Agasound Power Management",
+    "intro": "Power sequencers switch equipment on and off in the correct order, preventing pops and surges that damage speakers and amplifiers. Ideal for halls, stages and karaoke rooms with many devices."
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "slug": "loa-full-agasound-cx-8",
+  "enSlug": "agasound-cx-8-full-range-speaker",
+  "published": true,
+  "order": 150,
+  "category": "loa",
+  "enCategory": "speakers",
+  "series": "loa-full",
+  "enSeries": "full-range-speakers",
+  "seriesName": {
+    "vi": "Loa full",
+    "en": "Full-Range Speakers"
+  },
+  "model": "CX-8",
+  "name": {
+    "vi": "Loa full Agasound CX-8",
+    "en": "Agasound CX-8 Full-Range Speaker"
+  },
+  "type": {
+    "vi": "Loa full",
+    "en": "Full-Range Speaker"
+  },
+  "url": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-8",
+    "en": "/en/products/speakers/full-range-speakers/agasound-cx-8-full-range-speaker"
+  },
+  "alternate": {
+    "vi": "/san-pham/loa/loa-full/loa-full-agasound-cx-8",
+    "en": "/en/products/speakers/full-range-speakers/agasound-cx-8-full-range-speaker"
+  },
+  "productSeries": {
+    "slug": "cx-series",
+    "name": "CX Series"
+  },
+  "images": {
+    "cover": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-8/loa-full-agasound-cx-8.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-8/loa-full-agasound-cx-8-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-8/loa-full-agasound-cx-8-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-8/loa-full-agasound-cx-8.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Loa full Agasound CX-8 chính hãng",
+        "en": "Genuine Agasound CX-8 Full-Range Speaker"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-8",
+        "en": "Agasound CX-8 Full-Range Speaker"
+      }
+    },
+    "feature": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-8/loa-full-agasound-cx-8-cong-suat.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Công suất định mức 200W - Loa full Agasound CX-8",
+        "en": "Agasound CX-8 Full-Range Speaker - key features"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-8 - tính năng nổi bật",
+        "en": "Agasound CX-8 Full-Range Speaker - key features"
+      }
+    },
+    "spec": {
+      "src": "03%20Loa%20full/Loa%20full%20Agasound%20CX-8/loa-full-agasound-cx-8-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Thông số loa full Agasound CX-8",
+        "en": "Agasound CX-8 Full-Range Speaker - specifications"
+      },
+      "title": {
+        "vi": "Loa full Agasound CX-8 - thông số kỹ thuật",
+        "en": "Agasound CX-8 Full-Range Speaker - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound full-range speaker for karaoke, halls, wedding venues and stages."
+  },
+  "video": [],
+  "overview": {
+    "vi": "CX-8 là loa full đồng trục 8 inch, 2 đường tiếng. Thùng bất đối xứng, củ đồng trục đặt riêng với treble cuộn dây 1,4 inch (34 mm) và trầm cuộn dây 2 inch (50 mm), họng đối xứng trục 90°. Thùng kiểm soát tốt cộng hưởng và sóng đứng, âm thanh rõ, cân bằng, trầm đầy. Phù hợp monitor sân khấu nhỏ hoặc loa lấp vùng ở club, karaoke, quán bar; có bản chống nước dùng ngoài trời theo yêu cầu.",
+    "en": "CX-8 is a 8-inch two-way coaxial full-range loudspeaker. It has an asymmetric cabinet and a custom coaxial driver with a 1.4-inch (34 mm) HF voice coil and a 2-inch (50 mm) LF voice coil, on a 90° axisymmetric horn. The cabinet controls resonance and standing waves for clear, balanced sound with full lows. Suited to small stage monitoring or fill in clubs, karaoke and bars; an outdoor waterproof version is available."
+  },
+  "features": [
+    {
+      "vi": "Treble 1,4 inch, trầm 2 inch, họng 90°",
+      "en": "1.4-inch HF, 2-inch LF voice coils, 90° horn"
+    },
+    {
+      "vi": "Củ đồng trục đặt riêng, âm phát ra từ một điểm",
+      "en": "Custom coaxial driver for point-source sound"
+    },
+    {
+      "vi": "Thùng thiết kế giảm méo màu tiếng",
+      "en": "Cabinet designed to minimize coloration"
+    },
+    {
+      "vi": "Hợp monitor sân khấu nhỏ hoặc loa lấp vùng ở club",
+      "en": "For small stage monitoring or fill in clubs"
+    },
+    {
+      "vi": "Có bản chống nước dùng ngoài trời theo yêu cầu",
+      "en": "Outdoor waterproof version available on request"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Loa full đồng trục 2 đường tiếng thụ động",
+        "en": "Coaxial passive 2-way full-range"
+      }
+    },
+    {
+      "label": {
+        "vi": "Củ loa",
+        "en": "Drivers"
+      },
+      "value": {
+        "vi": "Bass: 1 × 8″ (210 mm), cuộn dây 2″ (51 mm)",
+        "en": "LF: 1 × 8″ (210 mm), 2″ (51 mm) voice coil"
+      }
+    },
+    {
+      "label": {
+        "vi": "Đáp tuyến tần số (±5 dB)",
+        "en": "Frequency response (±5 dB)"
+      },
+      "value": {
+        "vi": "55-20000 Hz",
+        "en": "55-20000 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Góc phủ",
+        "en": "Dispersion"
+      },
+      "value": {
+        "vi": "90° ngang × 90° dọc (đối xứng trục)",
+        "en": "90° H × 90° V (axisymmetric)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy (1 W/1 m)",
+        "en": "Sensitivity (1 W/1 m)"
+      },
+      "value": {
+        "vi": "95 dB",
+        "en": "95 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Áp lực âm tối đa (SPL)",
+        "en": "Max SPL"
+      },
+      "value": {
+        "vi": "118 dB AES / 124 dB đỉnh",
+        "en": "118 dB AES / 124 dB peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trở kháng định danh",
+        "en": "Rated impedance"
+      },
+      "value": {
+        "vi": "8 Ω",
+        "en": "8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất",
+        "en": "Power handling"
+      },
+      "value": {
+        "vi": "200 W AES / 800 W đỉnh",
+        "en": "200 W AES / 800 W peak"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất ampli khuyến nghị",
+        "en": "Recommended amplifier power"
+      },
+      "value": {
+        "vi": "300 W-500 W@8 Ω",
+        "en": "300 W-500 W@8 Ω"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm cắt tần",
+        "en": "Crossover point"
+      },
+      "value": {
+        "vi": "1600 Hz",
+        "en": "1600 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Input connectors"
+      },
+      "value": {
+        "vi": "2 × Agasound NL4MP",
+        "en": "2 × Agasound NL4MP"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (C × R × S)",
+        "en": "Dimensions (H × W × D)"
+      },
+      "value": {
+        "vi": "444 × 281 × 309 mm",
+        "en": "444 × 281 × 309 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C × R × S)",
+        "en": "Package (H × W × D)"
+      },
+      "value": {
+        "vi": "485 × 710 × 350 mm(2 chiếc)",
+        "en": "485 × 710 × 350 mm(2pcs)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng tịnh",
+        "en": "Net weight"
+      },
+      "value": {
+        "vi": "9,8 kg",
+        "en": "9.8 kg"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng cả bao bì",
+        "en": "Gross weight"
+      },
+      "value": {
+        "vi": "21,6 kg(2 chiếc)",
+        "en": "21.6 kg(2pcs)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Vật liệu thùng",
+        "en": "Cabinet material"
+      },
+      "value": {
+        "vi": "Gỗ bạch dương nhiều lớp cao cấp",
+        "en": "High-quality multi-layer birch plywood"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lưới loa",
+        "en": "Grille"
+      },
+      "value": {
+        "vi": "Lưới thép lục giác, lót vải lọt âm",
+        "en": "Hexagonal steel grille with acoustically transparent fabric"
+      }
+    },
+    {
+      "label": {
+        "vi": "Lớp phủ thùng",
+        "en": "Cabinet finish"
+      },
+      "value": {
+        "vi": "Sơn nước xanh rêu chống trầy, thân thiện môi trường; có tùy chọn màu và chuẩn chống nước IP55",
+        "en": "Dark green wear-resistant, eco-friendly water-based coating; custom colors and IP55 rating optional"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điểm treo lắp",
+        "en": "Installation points"
+      },
+      "value": {
+        "vi": "15 điểm treo ren M8",
+        "en": "15*M8 threaded points"
+      }
+    },
+    {
+      "label": {
+        "vi": "Ứng dụng",
+        "en": "Applications"
+      },
+      "value": {
+        "vi": "Party bar, LiveHouse, karaoke party, club, nhà hát, khán phòng, phòng họp, hội trường đa năng, loa monitor sân khấu lớn, vừa và nhỏ",
+        "en": "Party bars, LiveHouse, party KTV, clubs, theaters, auditoriums, conference rooms, multi-function halls, stage monitoring"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Loa full Agasound CX-8 chính hãng | Agasound",
+      "metaDescription": "Loa full Agasound CX-8 chính hãng, dùng cho karaoke, hội trường, nhà hàng tiệc cưới và sân khấu. Công suất định mức 200W. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "loa full agasound cx-8",
+      "canonicalPath": "/san-pham/loa/loa-full/loa-full-agasound-cx-8",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20CX-8/loa-full-agasound-cx-8.webp"
+    },
+    "en": {
+      "title": "Agasound CX-8 Full-Range Speaker | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound CX-8 Full-Range Speaker for karaoke, halls, wedding venues and stages. Rated power 200W. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound cx-8 full-range speaker",
+      "canonicalPath": "/en/products/speakers/full-range-speakers/agasound-cx-8-full-range-speaker",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/03%20Loa%20full/Loa%20full%20Agasound%20CX-8/loa-full-agasound-cx-8.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "CX-8 là loa full đồng trục 8 inch, 2 đường tiếng. Thùng bất đối xứng, củ đồng trục đặt riêng với treble cuộn dây 1,4 inch (34 mm) và trầm cuộn dây 2 inch...",
+        "en": "CX-8 is a 8-inch two-way coaxial full-range loudspeaker. It has an asymmetric cabinet and a custom coaxial driver with a 1.4-inch (34 mm) HF voice coil..."
+      }
+    }
+  },
+  "contentCategory": "loa",
+  "hasContentEntry": true,
+  "contentModel": "CX-8",
+  "contentSource": "https://en.agasound.com/products-detail/cx-8.html",
+  "source": "loa-full.json",
+  "catalogPage": "P46",
+  "highlight": {
+    "vi": "Công suất định mức 200W",
+    "en": "Rated power 200W"
+  }
+}

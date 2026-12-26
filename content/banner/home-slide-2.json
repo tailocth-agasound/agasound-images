@@ -1,0 +1,64 @@
+{
+  "id": "home-slide-2",
+  "kind": "homeSlider",
+  "published": true,
+  "order": 2,
+  "desktop": {
+    "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1920w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-768w.webp",
+        "width": 768
+      },
+      {
+        "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1280w.webp",
+        "width": 1280
+      },
+      {
+        "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-1920w.webp",
+        "width": 1920
+      }
+    ],
+    "width": 1920,
+    "height": 880
+  },
+  "mobile": {
+    "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-720w.webp",
+    "srcset": [
+      {
+        "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-480w.webp",
+        "width": 480
+      },
+      {
+        "src": "banner/banner-trang-chu-san-khau-am-thanh-agasound-mobile-720w.webp",
+        "width": 720
+      }
+    ],
+    "width": 720,
+    "height": 900
+  },
+  "alt": {
+    "vi": "Sân khấu biểu diễn lớn với hệ thống âm thanh và ánh sáng chuyên nghiệp",
+    "en": "Large concert stage with professional sound and lighting systems"
+  },
+  "text": {
+    "vi": {
+      "eyebrow": "Giải pháp sân khấu",
+      "title": "Âm thanh mạnh mẽ cho mọi sân khấu",
+      "lead": "Giải pháp âm thanh cho sự kiện, hội trường, bar, karaoke và tiệc cưới.",
+      "cta": {
+        "label": "Xem giải pháp",
+        "href": "/giai-phap"
+      }
+    },
+    "en": {
+      "eyebrow": "Stage solutions",
+      "title": "Powerful Sound for Every Stage",
+      "lead": "Sound solutions for events, auditoriums, bars, karaoke and wedding venues.",
+      "cta": {
+        "label": "View solutions",
+        "href": "/en/solutions"
+      }
+    }
+  }
+}

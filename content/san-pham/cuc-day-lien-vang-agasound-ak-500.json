@@ -1,0 +1,238 @@
+{
+  "slug": "cuc-day-lien-vang-agasound-ak-500",
+  "enSlug": "agasound-ak-500-karaoke-amplifier",
+  "published": true,
+  "order": 73,
+  "category": "cong-suat",
+  "enCategory": "amplifiers",
+  "series": "cong-suat",
+  "enSeries": "power-amplifiers",
+  "seriesName": {
+    "vi": "Cục đẩy công suất",
+    "en": "Power Amplifiers"
+  },
+  "model": "AK-500",
+  "name": {
+    "vi": "Cục đẩy liền vang karaoke Agasound AK-500",
+    "en": "Agasound AK-500 Karaoke Amplifier"
+  },
+  "type": {
+    "en": "Karaoke Amplifier"
+  },
+  "url": {
+    "vi": "/san-pham/cong-suat/cuc-day-lien-vang-agasound-ak-500",
+    "en": "/en/products/amplifiers/agasound-ak-500-karaoke-amplifier"
+  },
+  "alternate": {
+    "vi": "/san-pham/cong-suat/cuc-day-lien-vang-agasound-ak-500",
+    "en": "/en/products/amplifiers/agasound-ak-500-karaoke-amplifier"
+  },
+  "productSeries": {
+    "slug": "ak-series",
+    "name": "AK Series"
+  },
+  "images": {
+    "cover": {
+      "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20AK-500/cuc-day-lien-vang-agasound-ak-500.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20AK-500/cuc-day-lien-vang-agasound-ak-500-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20AK-500/cuc-day-lien-vang-agasound-ak-500-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20AK-500/cuc-day-lien-vang-agasound-ak-500.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Cục đẩy liền vang karaoke Agasound AK-500 chính hãng",
+        "en": "Genuine Agasound AK-500 Karaoke Amplifier"
+      },
+      "title": {
+        "vi": "Cục đẩy liền vang karaoke Agasound AK-500",
+        "en": "Agasound AK-500 Karaoke Amplifier"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound karaoke amplifier for home karaoke."
+  },
+  "video": [],
+  "overview": {
+    "vi": "AK-500 là cục đẩy liền vang thông minh cho karaoke gia đình, tích hợp vang số karaoke chuyên nghiệp, cục đẩy công suất và micro không dây (tùy chọn). Công suất 500W + 500W ở 8Ω, 750W + 750W ở 4Ω. Máy có màn hình cảm ứng, đặt sẵn âm lượng nhạc, micro, hiệu ứng khi bật máy, khóa âm lượng tối đa và khôi phục cài đặt gốc một chạm. Hai chip karaoke xử lý lệch pha giúp hạn chế hú rít, tiếng hát dày và gần giọng thật. Máy có 8 chế độ có sẵn, phát MP3 trên máy, Bluetooth 5.0 không nén và hỗ trợ ARC. Cổng kết nối gồm HDMI 2.0 với 4 vào 1 ra (phụ kiện tùy chọn), 1 ngõ vào quang, 2 nhóm ngõ vào stereo analog, 2 ngõ vào micro ngoài, cổng USB cho phần mềm chỉnh âm và 2 kênh ra loa.",
+    "en": "AK-500 is a smart karaoke amplifier for home use, integrating a professional karaoke effects processor, power amplifier and optional wireless microphones. Power is 500W + 500W at 8Ω, 750W + 750W at 4Ω. It has a touchscreen, power-on presets for music, mic and effect volume, a maximum volume lock and one-touch factory reset. Dual karaoke chips on staggered phases reduce feedback for full, natural vocals. It offers 8 built-in modes, on-board MP3 playback, lossless Bluetooth 5.0 and ARC support. Connections include HDMI 2.0 with 4 inputs and 1 output (optional accessory), 1 optical input, 2 analog stereo input groups, 2 external mic inputs, USB for tuning software and 2 speaker output channels."
+  },
+  "features": [
+    {
+      "vi": "Công suất 500W + 500W ở 8Ω, 750W + 750W ở 4Ω",
+      "en": "Power: 500W + 500W at 8Ω, 750W + 750W at 4Ω"
+    },
+    {
+      "vi": "Liền vang số karaoke, micro không dây tùy chọn",
+      "en": "Built-in karaoke effects, optional wireless mics"
+    },
+    {
+      "vi": "HDMI 2.0, ARC, Bluetooth 5.0 không nén",
+      "en": "HDMI 2.0, ARC, lossless Bluetooth 5.0"
+    },
+    {
+      "vi": "8 chế độ có sẵn, khóa âm lượng tối đa",
+      "en": "8 preset modes, maximum volume lock"
+    },
+    {
+      "vi": "Hợp karaoke gia đình",
+      "en": "For home karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Cục đẩy liền vang karaoke",
+        "en": "Karaoke amplifier with built-in effects"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @8 Ω",
+        "en": "Power @8 Ω"
+      },
+      "value": {
+        "vi": "500W + 500W",
+        "en": "500W + 500W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Công suất @4 Ω",
+        "en": "Power @4 Ω"
+      },
+      "value": {
+        "vi": "750W + 750W",
+        "en": "750W + 750W"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cổng kết nối",
+        "en": "Connections"
+      },
+      "value": {
+        "vi": "HDMI 2.0: 4 vào, 1 ra (phụ kiện tùy chọn); 1 ngõ vào quang; 2 nhóm ngõ vào stereo analog (VOD, DVD); 2 ngõ vào micro ngoài; Bluetooth 5.0 và MP3; USB cho phần mềm chỉnh âm; 2 kênh ra loa",
+        "en": "HDMI 2.0: 4 in, 1 out (optional accessory); 1 optical input; 2 analog stereo input groups (VOD, DVD); 2 external mic inputs; Bluetooth 5.0 and MP3; USB for tuning software; 2 speaker output channels"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chế độ có sẵn",
+        "en": "Preset modes"
+      },
+      "value": {
+        "vi": "8 chế độ",
+        "en": "8 modes"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước đóng gói (C×R×S)",
+        "en": "Package size (H×W×D)"
+      },
+      "value": {
+        "vi": "215 mm × 525 mm × 475 mm",
+        "en": "215 mm × 525 mm × 475 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "15 kg",
+        "en": "15 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Cục đẩy liền vang karaoke Agasound AK-500 | Agasound",
+      "metaDescription": "Cục đẩy liền vang karaoke Agasound AK-500 chính hãng: công suất 500W + 500W @8Ω, 750W + 750W @4Ω. Phù hợp karaoke gia đình. Xem thông số và nhận báo giá.",
+      "focusKeyword": "cục đẩy liền vang karaoke agasound ak-500",
+      "canonicalPath": "/san-pham/cong-suat/cuc-day-lien-vang-agasound-ak-500",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20AK-500/cuc-day-lien-vang-agasound-ak-500.webp"
+    },
+    "en": {
+      "title": "Agasound AK-500 Karaoke Amplifier | Agasound Vietnam",
+      "metaDescription": "Genuine Agasound AK-500 Karaoke Amplifier: power 500W + 500W @8Ω, 750W + 750W @4Ω. Suited to home karaoke. View specifications and request a quote.",
+      "focusKeyword": "agasound ak-500 karaoke amplifier",
+      "canonicalPath": "/en/products/amplifiers/agasound-ak-500-karaoke-amplifier",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/06%20Cuc%20day%20cong%20suat/C%E1%BB%A5c%20%C4%91%E1%BA%A9y%20li%E1%BB%81n%20vang%20karaoke%20Agasound%20AK-500/cuc-day-lien-vang-agasound-ak-500.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "AK-500 là cục đẩy liền vang thông minh cho karaoke gia đình, tích hợp vang số karaoke chuyên nghiệp, cục đẩy công suất và micro không dây (tùy chọn).",
+        "en": "AK-500 is a smart karaoke amplifier for home use, integrating a professional karaoke effects processor, power amplifier and optional wireless microphones."
+      }
+    }
+  },
+  "contentCategory": "cong-suat",
+  "hasContentEntry": true,
+  "contentModel": "AK-500",
+  "contentSource": "https://en.agasound.com/products-detail/ak-500.html",
+  "source": "https://en.agasound.com/products-detail/ak-500.html",
+  "addedBy": "lenh-34",
+  "highlights": {
+    "vi": [
+      "Công suất 500W + 500W @8Ω, 750W + 750W @4Ω",
+      "Cục đẩy có sẵn vang karaoke, micro không dây tuỳ chọn",
+      "Màn hình cảm ứng, 8 chế độ cảnh dựng sẵn, phát MP3",
+      "Hai chip karaoke giúp hạn chế hú, khoá âm lượng tối đa"
+    ],
+    "en": [
+      "Power 500W + 500W @8Ω, 750W + 750W @4Ω",
+      "Amplifier with built-in karaoke effects and optional wireless mics",
+      "Touchscreen, 8 scene presets and MP3 playback",
+      "Dual karaoke chips to reduce feedback, maximum volume lock"
+    ]
+  },
+  "cardSpecs": {
+    "vi": [
+      {
+        "label": "Trọng lượng",
+        "value": "15kg"
+      },
+      {
+        "label": "Công suất @8Ω",
+        "value": "500W + 500W"
+      },
+      {
+        "label": "Công suất @4Ω",
+        "value": "750W + 750W"
+      }
+    ],
+    "en": [
+      {
+        "label": "Weight",
+        "value": "15kg"
+      },
+      {
+        "label": "Power @8Ω",
+        "value": "500W + 500W"
+      },
+      {
+        "label": "Power @4Ω",
+        "value": "750W + 750W"
+      }
+    ]
+  }
+}

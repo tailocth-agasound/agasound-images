@@ -1,0 +1,289 @@
+{
+  "slug": "vang-so-karaoke-agasound-dpk-4000",
+  "enSlug": "agasound-dpk-4000-digital-karaoke-processor",
+  "published": true,
+  "order": 83,
+  "category": "xu-ly-tin-hieu",
+  "enCategory": "signal-processing",
+  "series": "vang-so-dsp",
+  "enSeries": "signal-processors",
+  "seriesName": {
+    "vi": "Xử lý tín hiệu, vang số",
+    "en": "Karaoke Processors & DSP"
+  },
+  "model": "DPK-4000",
+  "name": {
+    "vi": "Vang số karaoke Agasound DPK-4000",
+    "en": "Agasound DPK-4000 Digital Karaoke Processor"
+  },
+  "type": {
+    "en": "Digital Karaoke Processor"
+  },
+  "url": {
+    "vi": "/san-pham/xu-ly-tin-hieu/vang-so-karaoke-agasound-dpk-4000",
+    "en": "/en/products/signal-processing/signal-processors/agasound-dpk-4000-digital-karaoke-processor"
+  },
+  "alternate": {
+    "vi": "/san-pham/xu-ly-tin-hieu/vang-so-karaoke-agasound-dpk-4000",
+    "en": "/en/products/signal-processing/signal-processors/agasound-dpk-4000-digital-karaoke-processor"
+  },
+  "productSeries": {
+    "slug": "dpk-series",
+    "name": "DPK Series"
+  },
+  "images": {
+    "cover": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DPK-4000/vang-so-karaoke-agasound-dpk-4000.webp",
+      "width": 1200,
+      "height": 1200,
+      "srcset": [
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DPK-4000/vang-so-karaoke-agasound-dpk-4000-400w.webp",
+          "width": 400
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DPK-4000/vang-so-karaoke-agasound-dpk-4000-800w.webp",
+          "width": 800
+        },
+        {
+          "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DPK-4000/vang-so-karaoke-agasound-dpk-4000.webp",
+          "width": 1200
+        }
+      ],
+      "alt": {
+        "vi": "Vang số karaoke Agasound DPK-4000 chính hãng",
+        "en": "Genuine Agasound DPK-4000 Digital Karaoke Processor"
+      },
+      "title": {
+        "vi": "Vang số karaoke Agasound DPK-4000",
+        "en": "Agasound DPK-4000 Digital Karaoke Processor"
+      }
+    },
+    "feature": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DPK-4000/vang-so-karaoke-agasound-dpk-4000-tinh-nang.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Vang số karaoke Agasound DPK-4000 - tính năng nổi bật",
+        "en": "Agasound DPK-4000 Digital Karaoke Processor - key features"
+      },
+      "title": {
+        "vi": "Vang số karaoke Agasound DPK-4000 - tính năng nổi bật",
+        "en": "Agasound DPK-4000 Digital Karaoke Processor - key features"
+      }
+    },
+    "spec": {
+      "src": "07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DPK-4000/vang-so-karaoke-agasound-dpk-4000-thong-so.webp",
+      "width": 1800,
+      "height": 1170,
+      "alt": {
+        "vi": "Vang số karaoke Agasound DPK-4000 - thông số kỹ thuật",
+        "en": "Agasound DPK-4000 Digital Karaoke Processor - specifications"
+      },
+      "title": {
+        "vi": "Vang số karaoke Agasound DPK-4000 - thông số kỹ thuật",
+        "en": "Agasound DPK-4000 Digital Karaoke Processor - specifications"
+      }
+    }
+  },
+  "imageTextLanguage": "vi",
+  "shortDescription": {
+    "en": "Agasound digital karaoke processor for karaoke, halls and loudspeaker system tuning."
+  },
+  "video": [],
+  "overview": {
+    "vi": "DPK-4000 là vang số karaoke dùng chip ADI thế hệ thứ 5 với bộ xử lý DSP lõi kép 64-bit tốc độ cao. Kênh nhạc có EQ tham số stereo 9 băng; micro có EQ 15 băng chỉnh riêng và hệ reverb số stereo cho giọng hát chuyên nghiệp. Chống hú dịch tần 2 đến 8 Hz (có thể tắt), nén/giới hạn micro độc lập; echo và reverb mỗi loại có EQ 5 băng và lọc cao/thấp riêng. Mỗi kênh ra có EQ 7 băng, lọc cao/thấp, tỷ lệ trộn, đảo pha, delay, nén/giới hạn và gain. Màn hình phân tích phổ RTA giúp tìm điểm hú nhanh. Máy hỗ trợ điều khiển hồng ngoại từ đầu VOD, RS-232 với phần mềm máy tính, khóa mật khẩu 3 cấp và lưu 9 chế độ.",
+    "en": "DPK-4000 is a karaoke effects processor using an ADI fifth-generation chip with a high-speed 64-bit dual-core DSP. The music channel has 9-band stereo PEQ; microphones have independently adjustable 15-band PEQ and stereo digital reverb for professional vocals. Feedback suppression uses 2 to 8 Hz frequency shifting (switchable off), with an independent mic compressor/limiter; echo and reverb each have 5-band PEQ and their own high/low-pass filters. Every output has 7-band PEQ, high/low-pass, mix ratio, polarity, delay, compressor/limiter and gain. A built-in RTA display helps locate feedback frequencies quickly. It supports VOD infrared control, RS-232 PC software, three-level password locking and 9 presets."
+  },
+  "features": [
+    {
+      "vi": "Chip ADI thế hệ 5, DSP lõi kép 64-bit",
+      "en": "ADI fifth-gen chip, 64-bit dual-core DSP"
+    },
+    {
+      "vi": "EQ micro 15 băng, reverb số stereo",
+      "en": "15-band mic EQ, stereo digital reverb"
+    },
+    {
+      "vi": "Chống hú dịch tần, màn hình phân tích phổ RTA",
+      "en": "Frequency-shift anti-feedback with RTA display"
+    },
+    {
+      "vi": "Khóa mật khẩu 3 cấp, lưu 9 chế độ",
+      "en": "Three-level password lock, 9 presets"
+    },
+    {
+      "vi": "Hợp karaoke kinh doanh",
+      "en": "For commercial karaoke"
+    }
+  ],
+  "specs": [
+    {
+      "label": {
+        "vi": "Loại",
+        "en": "Type"
+      },
+      "value": {
+        "vi": "Vang số karaoke",
+        "en": "Karaoke effects processor"
+      }
+    },
+    {
+      "label": {
+        "vi": "Xử lý số",
+        "en": "Digital processing"
+      },
+      "value": {
+        "vi": "Chip ADI thế hệ 5, DSP lõi kép 64-bit",
+        "en": "ADI fifth-generation chip, 64-bit dual-core DSP"
+      }
+    },
+    {
+      "label": {
+        "vi": "EQ tham số",
+        "en": "Parametric EQ"
+      },
+      "value": {
+        "vi": "Nhạc 9 băng; micro 15 băng; echo, reverb 5 băng; mỗi kênh ra 7 băng",
+        "en": "Music 9 bands; mic 15 bands; echo, reverb 5 bands; each output 7 bands"
+      }
+    },
+    {
+      "label": {
+        "vi": "Chống hú",
+        "en": "Feedback suppression"
+      },
+      "value": {
+        "vi": "Dịch tần 2-8 Hz, có thể tắt; hiển thị RTA",
+        "en": "2-8 Hz frequency shift, switchable; RTA display"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức vào nhạc tối đa",
+        "en": "Max music input level"
+      },
+      "value": {
+        "vi": "+14 dBu (4 Vrms)",
+        "en": "+14 dBu (4 Vrms)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mức ra tối đa",
+        "en": "Max output level"
+      },
+      "value": {
+        "vi": "+14 dBu (4 Vrms)",
+        "en": "+14 dBu (4 Vrms)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ nhạy micro",
+        "en": "Mic sensitivity"
+      },
+      "value": {
+        "vi": "64 mV (ra 4 V)",
+        "en": "64 mV (out 4 V)"
+      }
+    },
+    {
+      "label": {
+        "vi": "Độ lợi vào nhạc",
+        "en": "Music input gain"
+      },
+      "value": {
+        "vi": "0 / +3 / +6 dB",
+        "en": "0 / +3 / +6 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dải động",
+        "en": "Dynamic range"
+      },
+      "value": {
+        "vi": "> 115 dB",
+        "en": "> 115 dB"
+      }
+    },
+    {
+      "label": {
+        "vi": "Điều khiển",
+        "en": "Control"
+      },
+      "value": {
+        "vi": "Hồng ngoại VOD, RS-232, phần mềm máy tính",
+        "en": "VOD infrared, RS-232, PC software"
+      }
+    },
+    {
+      "label": {
+        "vi": "Preset",
+        "en": "Presets"
+      },
+      "value": {
+        "vi": "9 chế độ",
+        "en": "9 presets"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nguồn điện",
+        "en": "Power supply"
+      },
+      "value": {
+        "vi": "220 V / 50 Hz",
+        "en": "220 V / 50 Hz"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kích thước (D × R × C)",
+        "en": "Dimensions (L × W × H)"
+      },
+      "value": {
+        "vi": "483 × 218,5 × 47,5 mm",
+        "en": "483 × 218.5 × 47.5 mm"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trọng lượng",
+        "en": "Weight"
+      },
+      "value": {
+        "vi": "3,8 kg",
+        "en": "3.8 kg"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Vang số karaoke Agasound DPK-4000 chính hãng | Agasound",
+      "metaDescription": "Vang số karaoke Agasound DPK-4000 chính hãng, dùng cho karaoke, hội trường, cân chỉnh và quản lý hệ thống loa. Xem ảnh, thông số và nhận báo giá.",
+      "focusKeyword": "xử lý tín hiệu agasound dpk-4000",
+      "canonicalPath": "/san-pham/xu-ly-tin-hieu/vang-so-karaoke-agasound-dpk-4000",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DPK-4000/vang-so-karaoke-agasound-dpk-4000.webp"
+    },
+    "en": {
+      "title": "Agasound DPK-4000 Digital Karaoke Processor | Agasound",
+      "metaDescription": "Genuine Agasound DPK-4000 Digital Karaoke Processor for karaoke, halls and loudspeaker system tuning. View photos, specifications and request a quote.",
+      "focusKeyword": "agasound dpk-4000 digital karaoke processor",
+      "canonicalPath": "/en/products/signal-processing/signal-processors/agasound-dpk-4000-digital-karaoke-processor",
+      "ogImage": "https://raw.githubusercontent.com/tailocth-agasound/agasound-images/main/07%20Xu%20ly%20tin%20hieu%20-%20vang%20so/Vang%20s%E1%BB%91%20karaoke%20Agasound%20DPK-4000/vang-so-karaoke-agasound-dpk-4000.webp"
+    },
+    "content": {
+      "metaDescription": {
+        "vi": "DPK-4000 là vang số karaoke dùng chip ADI thế hệ thứ 5 với bộ xử lý DSP lõi kép 64-bit tốc độ cao. Kênh nhạc có EQ tham số stereo 9 băng; micro có EQ 15...",
+        "en": "DPK-4000 is a karaoke effects processor using an ADI fifth-generation chip with a high-speed 64-bit dual-core DSP."
+      }
+    }
+  },
+  "contentCategory": "xu-ly-tin-hieu",
+  "hasContentEntry": true,
+  "contentModel": "DPK-4000",
+  "contentSource": "https://en.agasound.com/products-detail/dpk-4000.html",
+  "source": "lenh-11"
+}
