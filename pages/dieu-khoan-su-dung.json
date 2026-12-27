@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-27",
+  "slug": "dieu-khoan-su-dung",
+  "enSlug": "terms-of-use",
+  "label": {
+    "vi": "Điều khoản sử dụng",
+    "en": "Terms of Use"
+  },
+  "h1": {
+    "vi": "Điều khoản sử dụng website",
+    "en": "Website Terms of Use"
+  },
+  "intro": {
+    "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+    "en": "[Content provided by Agasound Vietnam]"
+  },
+  "sections": [
+    {
+      "step": "01",
+      "title": {
+        "vi": "Quy định chung khi truy cập website",
+        "en": "General Access Terms"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "02",
+      "title": {
+        "vi": "Quyền sở hữu trí tuệ và nội dung",
+        "en": "Intellectual Property & Content Rights"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "03",
+      "title": {
+        "vi": "Trách nhiệm và giới hạn miễn trừ",
+        "en": "Responsibilities & Disclaimers"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "04",
+      "title": {
+        "vi": "Thay đổi điều khoản và thông tin liên hệ",
+        "en": "Amendments & Contact Information"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Điều khoản sử dụng | Agasound Việt Nam",
+      "metaDescription": "Điều khoản sử dụng áp dụng khi truy cập, tham khảo thông tin sản phẩm và tải tài liệu trên website chính thức Agasound Việt Nam (www.agasound.com.vn)."
+    },
+    "en": {
+      "title": "Terms of Use | Agasound Vietnam",
+      "metaDescription": "Terms of use governing access to product specifications, documentation and consultation inquiries on the official Agasound Vietnam website."
+    }
+  }
+}
