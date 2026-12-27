@@ -1,6 +1,6 @@
 {
   "_huongDan": "SEO cho trang danh muc san pham. Moi muc: key, parent, vi/en {path, seo{title, metaDescription, canonicalPath}, h1, intro}. So luong san pham dem dong tu san-pham.json, khong ghi cung.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "count": 22,
   "categories": [
     {
