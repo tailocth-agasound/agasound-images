@@ -3,7 +3,7 @@
  * scripts/build-data.mjs
  *
  * Đọc toàn bộ các tệp nội dung dưới content/** và sinh lại các tệp JSON tổng hợp
- * đúng đường dẫn & cấu trúc hiện tại để website agasound.vn tải trong bước prebuild.
+ * đúng đường dẫn & cấu trúc hiện tại để website www.agasound.com.vn tải trong bước prebuild.
  *
  * - Tự động bỏ qua các mục có "published": false.
  * - Sắp xếp theo trường "order" tăng dần.
