@@ -913,13 +913,13 @@ function buildAll() {
     }
   }
 
-  const activeViModelCount = viProducts.filter((p) => !p.isSeriesOverview).length;
-  const activeEnModelCount = enProducts.filter((p) => !p.isSeriesOverview).length;
+  const viProductsCount = viProducts.length;
+  const enProductsCount = enProducts.length;
 
   outputs.set('san-pham/san-pham.json', {
     imageBase: meta.products.vi.imageBase,
     updated: TODAY,
-    count: activeViModelCount,
+    count: viProductsCount,
     products: viProducts,
     seriesFilter: buildSeriesFilter(viProducts, meta.products.vi.seriesFilterTemplate, false),
   });
@@ -928,7 +928,7 @@ function buildAll() {
     imageBase: meta.products.en.imageBase,
     updated: TODAY,
     language: meta.products.en.language,
-    count: activeEnModelCount,
+    count: enProductsCount,
     products: enProducts,
     seriesFilter: buildSeriesFilter(enProducts, meta.products.en.seriesFilterTemplate, true),
   });
@@ -983,7 +983,7 @@ function buildAll() {
     mixerCard: mixerCat?.cardImage,
   });
 
-  const mixerModelCount = viProducts.filter((p) => !p.isSeriesOverview && p.category === 'mixer').length;
+  const mixerModelCount = viProducts.filter((p) => p.category === 'mixer').length;
   outputs.set('san-pham/danh-muc/danh-muc-mixer.json', {
     updated: TODAY,
     category: mixerCat?.mixerCategory?.category || 'mixer',
@@ -1645,10 +1645,108 @@ function buildAll() {
   return outputs;
 }
 
+function validateOutputsBeforeWrite(outputs) {
+  const errors = [];
+
+  const checkDupSlugs = (label, items, keyFn) => {
+    const seen = new Set();
+    for (const item of items) {
+      const k = keyFn(item);
+      if (!k) {
+        errors.push(`[${label}] Thiếu slug/key bắt buộc trên một mục đang hiển thị.`);
+        continue;
+      }
+      if (seen.has(k)) {
+        errors.push(`[${label}] Trùng slug/key "${k}".`);
+      }
+      seen.add(k);
+    }
+  };
+
+  // Validate products
+  const viProds = outputs.get('san-pham/san-pham.json');
+  const enProds = outputs.get('en/products.json');
+  if (!viProds || !Array.isArray(viProds.products) || viProds.products.length === 0) {
+    errors.push('[san-pham] Danh sách sản phẩm VI rỗng.');
+  } else {
+    if (viProds.count !== viProds.products.length) {
+      errors.push(`[san-pham] count (${viProds.count}) != products.length (${viProds.products.length}).`);
+    }
+    checkDupSlugs('san-pham VI', viProds.products, (p) => p.slug);
+    for (const p of viProds.products) {
+      if (!p.name || !p.category || !p.series) {
+        errors.push(`[san-pham] "${p.slug}" thiếu name/category/series.`);
+      }
+    }
+  }
+  if (enProds && enProds.count !== enProds.products.length) {
+    errors.push(`[en/products] count (${enProds.count}) != products.length (${enProds.products.length}).`);
+  }
+
+  // Validate categories
+  const cats = outputs.get('san-pham/danh-muc/seo-danh-muc.json');
+  if (!cats || !Array.isArray(cats.categories) || cats.categories.length === 0) {
+    errors.push('[danh-muc] Danh mục sản phẩm rỗng.');
+  } else if (cats.count !== cats.categories.length) {
+    errors.push(`[danh-muc] count (${cats.count}) != categories.length (${cats.categories.length}).`);
+  }
+
+  // Validate news & projects
+  const viNews = outputs.get('tin-tuc/tin-tuc.json');
+  if (viNews && Array.isArray(viNews.posts)) {
+    checkDupSlugs('tin-tuc VI', viNews.posts, (p) => p.slug);
+    for (const p of viNews.posts) {
+      if (!p.title || !p.category) {
+        errors.push(`[tin-tuc] "${p.slug}" thiếu title hoặc category.`);
+      }
+    }
+  }
+  const viProjects = outputs.get('du-an/du-an.json');
+  if (viProjects && Array.isArray(viProjects.projects)) {
+    checkDupSlugs('du-an VI', viProjects.projects, (p) => p.slug);
+    for (const p of viProjects.projects) {
+      if (!p.title || !p.category) {
+        errors.push(`[du-an] "${p.slug}" thiếu title hoặc category.`);
+      }
+    }
+  }
+
+  // Validate banners (both desktop and mobile required)
+  const banners = outputs.get('banner/banner.json');
+  if (banners?.homeSlider?.slides) {
+    banners.homeSlider.slides.forEach((s, idx) => {
+      if (!s?.desktop?.src || !s?.mobile?.src) {
+        errors.push(`[banner] Home slide #${idx + 1} thiếu ảnh desktop hoặc mobile.`);
+      }
+    });
+  }
+
+  // Validate company settings
+  const company = outputs.get('settings/cong-ty.json');
+  if (!company?.brandName?.vi || !Array.isArray(company?.hotlines) || company.hotlines.length === 0) {
+    errors.push('[cai-dat/cong-ty] Thiếu tên thương hiệu hoặc danh sách hotline.');
+  }
+
+  if (errors.length > 0) {
+    console.error('\n[build-data] VALIDATION FAILED — KHÔNG ghi đè tệp tổng hợp để bảo vệ website live:');
+    for (const e of errors) console.error(`  - ${e}`);
+    process.exit(1);
+  }
+}
+
 function main() {
   const verify = process.argv.includes('--verify');
   const dryRun = process.argv.includes('--dry-run');
-  const outputs = buildAll();
+  let outputs;
+  try {
+    outputs = buildAll();
+  } catch (err) {
+    console.error('\n[build-data] LỖI ĐỌC / XỬ LÝ DỮ LIỆU — KHÔNG ghi đè tệp tổng hợp:');
+    console.error(`  ${err instanceof Error ? err.message : String(err)}`);
+    process.exit(1);
+  }
+
+  validateOutputsBeforeWrite(outputs);
 
   if (!dryRun) {
     for (const [relPath, data] of outputs.entries()) {
