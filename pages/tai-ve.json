@@ -1,14 +1,16 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "slug": "tai-ve",
   "seo": {
     "vi": {
       "title": "Tải phần mềm điều khiển Agasound – DSP, vang số",
-      "metaDescription": "Tải phần mềm điều khiển chính hãng Agasound cho bộ xử lý tín hiệu DSP, vang số karaoke và bộ giải mã âm thanh trên Windows."
+      "metaDescription": "Tải phần mềm điều khiển chính hãng Agasound cho bộ xử lý tín hiệu DSP, vang số karaoke và bộ giải mã âm thanh trên Windows.",
+      "ogImage": ""
     },
     "en": {
       "title": "Agasound Software Downloads",
-      "metaDescription": "Download official Agasound control software for DP series and MD-1000 processors and ADK series devices. Free downloads for Agasound customers and dealers."
+      "metaDescription": "Download official Agasound control software for DP series and MD-1000 processors and ADK series devices. Free downloads for Agasound customers and dealers.",
+      "ogImage": ""
     }
   },
   "eyebrow": {
@@ -36,11 +38,13 @@
       "seo": {
         "vi": {
           "title": "Tải tài liệu kỹ thuật Agasound | Agasound Việt Nam",
-          "metaDescription": "Kho tài liệu hướng dẫn cài đặt, sơ đồ đấu nối và tài liệu kỹ thuật thiết bị âm thanh Agasound chính hãng đang được cập nhật."
+          "metaDescription": "Kho tài liệu hướng dẫn cài đặt, sơ đồ đấu nối và tài liệu kỹ thuật thiết bị âm thanh Agasound chính hãng đang được cập nhật.",
+          "ogImage": ""
         },
         "en": {
           "title": "Technical Documents | Agasound Vietnam",
-          "metaDescription": "Access official Agasound technical manuals, wiring diagrams, installation guides and acoustic system documentation for Vietnam projects."
+          "metaDescription": "Access official Agasound technical manuals, wiring diagrams, installation guides and acoustic system documentation for Vietnam projects.",
+          "ogImage": ""
         }
       },
       "h1": {
@@ -60,11 +64,13 @@
       "seo": {
         "vi": {
           "title": "Tài nguyên tải về khác | Agasound Việt Nam",
-          "metaDescription": "Tổng hợp các tiện ích hỗ trợ, preset cấu hình mẫu và tài nguyên kỹ thuật cho thiết bị âm thanh chuyên nghiệp Agasound chính hãng."
+          "metaDescription": "Tổng hợp các tiện ích hỗ trợ, preset cấu hình mẫu và tài nguyên kỹ thuật cho thiết bị âm thanh chuyên nghiệp Agasound chính hãng.",
+          "ogImage": ""
         },
         "en": {
           "title": "Other Downloads | Agasound Vietnam",
-          "metaDescription": "Download additional utilities, sample DSP presets and technical resources supporting genuine Agasound professional audio equipment."
+          "metaDescription": "Download additional utilities, sample DSP presets and technical resources supporting genuine Agasound professional audio equipment.",
+          "ogImage": ""
         }
       },
       "h1": {

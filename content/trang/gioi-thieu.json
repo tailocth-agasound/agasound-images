@@ -3,11 +3,13 @@
   "seo": {
     "vi": {
       "title": "Giới thiệu Agasound (A+) – Âm thanh chuyên nghiệp",
-      "metaDescription": "Agasound (A+) thành lập năm 2012 tại Quảng Châu: tự nghiên cứu, sản xuất loa, công suất, xử lý tín hiệu; đạt ISO 9001, 14001, 45001."
+      "metaDescription": "Agasound (A+) thành lập năm 2012 tại Quảng Châu: tự nghiên cứu, sản xuất loa, công suất, xử lý tín hiệu; đạt ISO 9001, 14001, 45001.",
+      "ogImage": ""
     },
     "en": {
       "title": "About Agasound (A+) – Professional Audio Brand",
-      "metaDescription": "Agasound (A+) was founded in 2012 in Guangzhou and designs and manufactures speakers, amplifiers and processors, certified to ISO 9001, 14001 and 45001."
+      "metaDescription": "Agasound (A+) was founded in 2012 in Guangzhou and designs and manufactures speakers, amplifiers and processors, certified to ISO 9001, 14001 and 45001.",
+      "ogImage": ""
     }
   },
   "h1": {
@@ -258,6 +260,138 @@
           "Phòng trải nghiệm karaoke đồng bộ Agasound",
           "Phòng trải nghiệm karaoke cao cấp Agasound"
         ]
+      }
+    }
+  },
+  "subPages": {
+    "lichSu": {
+      "label": {
+        "vi": "Lịch sử phát triển",
+        "en": "History"
+      },
+      "h1": {
+        "vi": "Lịch sử phát triển",
+        "en": "History"
+      },
+      "intro": {
+        "vi": "Chặng đường phát triển của Công ty TNHH Công nghệ Âm thanh Quảng Châu Aga (Agasound A+) từ năm 2012 đến nay.",
+        "en": "Key milestones of Guangzhou Aga Audio Technology Co., Ltd. (Agasound A+) from 2012 to the present."
+      },
+      "seo": {
+        "vi": {
+          "title": "Lịch sử phát triển Agasound từ 2012 | Agasound Việt Nam",
+          "metaDescription": "Chặng đường phát triển của Agasound (A+) từ năm 2012: các dòng loa Aline, Dline, AX, CX, công suất DCP, FP và các mốc hợp tác quốc tế.",
+          "ogImage": ""
+        },
+        "en": {
+          "title": "Agasound History Since 2012 | Agasound Vietnam",
+          "metaDescription": "Agasound (A+) milestones since 2012: the Aline, Dline, AX and CX speaker series, DCP and FP amplifiers, and its international partnerships.",
+          "ogImage": ""
+        }
+      }
+    },
+    "vanHoa": {
+      "label": {
+        "vi": "Văn hóa doanh nghiệp",
+        "en": "Corporate Culture"
+      },
+      "h1": {
+        "vi": "Văn hóa doanh nghiệp",
+        "en": "Corporate Culture"
+      },
+      "intro": {
+        "vi": "Tầm nhìn doanh nghiệp, giá trị cốt lõi và triết lý hợp tác cùng thắng của thương hiệu âm thanh chuyên nghiệp Agasound (A+).",
+        "en": "Corporate vision, core values, and the win-win cooperation philosophy behind the Agasound (A+) professional audio brand."
+      },
+      "seo": {
+        "vi": {
+          "title": "Văn hóa doanh nghiệp Agasound | Agasound Việt Nam",
+          "metaDescription": "Tầm nhìn, giá trị cốt lõi và triết lý hợp tác cùng thắng của thương hiệu thiết bị âm thanh chuyên nghiệp Agasound (A+) tại Việt Nam.",
+          "ogImage": ""
+        },
+        "en": {
+          "title": "Agasound Corporate Culture | Agasound Vietnam",
+          "metaDescription": "The vision, core values and win-win cooperation beliefs behind the Agasound (A+) professional audio brand and the people who build it every day.",
+          "ogImage": ""
+        }
+      }
+    },
+    "tinhThan": {
+      "label": {
+        "vi": "Tinh thần doanh nghiệp",
+        "en": "Corporate Spirit"
+      },
+      "h1": {
+        "vi": "Tinh thần doanh nghiệp",
+        "en": "Corporate Spirit"
+      },
+      "intro": {
+        "vi": "10 nguyên tắc tinh thần cốt lõi định hình chất lượng sản phẩm, con người và dịch vụ của Agasound (A+).",
+        "en": "Ten guiding corporate principles shaping quality, craftsmanship, innovation and customer service at Agasound (A+)."
+      },
+      "seo": {
+        "vi": {
+          "title": "Tinh thần doanh nghiệp Agasound | Agasound Việt Nam",
+          "metaDescription": "Phương châm phát triển, triết lý kinh doanh, quan niệm chất lượng sản phẩm và khẩu hiệu doanh nghiệp của thương hiệu âm thanh Agasound (A+).",
+          "ogImage": ""
+        },
+        "en": {
+          "title": "Agasound Corporate Spirit | Agasound Vietnam",
+          "metaDescription": "The guiding principles, business philosophy, product and talent concepts, and corporate slogan of the Agasound (A+) professional audio brand.",
+          "ogImage": ""
+        }
+      }
+    },
+    "chungNhan": {
+      "label": {
+        "vi": "Chứng nhận và danh dự",
+        "en": "Certificates & Honors"
+      },
+      "h1": {
+        "vi": "Chứng nhận và danh dự",
+        "en": "Certificates & Honors"
+      },
+      "intro": {
+        "vi": "Hệ thống chứng nhận ISO 9001, ISO 14001, ISO 45001, chứng nhận sản phẩm CE, RoHS, IP55 cùng các danh hiệu uy tín của Agasound.",
+        "en": "Agasound is certified to ISO 9001, ISO 14001 and ISO 45001 for its R&D and manufacturing; most products meet CE and RoHS standards, and some outdoor speaker models are IP55 rated."
+      },
+      "seo": {
+        "vi": {
+          "title": "Chứng nhận ISO, CE, RoHS và danh hiệu Agasound",
+          "metaDescription": "Agasound đạt ISO 9001, ISO 14001, ISO 45001, chứng nhận CE, RoHS, IP55 cùng nhiều danh hiệu uy tín, chất lượng và dịch vụ.",
+          "ogImage": ""
+        },
+        "en": {
+          "title": "Agasound ISO, CE, RoHS Certificates and Honors",
+          "metaDescription": "Agasound is certified to ISO 9001, ISO 14001 and ISO 45001, with CE, RoHS and IP55 product certifications and many quality and service honors.",
+          "ogImage": ""
+        }
+      }
+    },
+    "vis": {
+      "label": {
+        "vi": "Hệ thống nhận diện VIS",
+        "en": "Brand Identity (VIS)"
+      },
+      "h1": {
+        "vi": "Hệ thống nhận diện thương hiệu",
+        "en": "Brand Identity"
+      },
+      "intro": {
+        "vi": "Câu chuyện thương hiệu, ý nghĩa tên gọi Agasound, biểu tượng chữ A+ và quy chuẩn nhận diện thương hiệu VIS.",
+        "en": "The brand story, meaning of the Agasound name, A+ symbol and official visual identity system (VIS)."
+      },
+      "seo": {
+        "vi": {
+          "title": "Câu chuyện thương hiệu và nhận diện A+ | Agasound Việt Nam",
+          "metaDescription": "Câu chuyện thương hiệu, ý nghĩa tên gọi Agasound, biểu tượng logo A+ và hệ thống nhận diện thương hiệu VIS chính thức của Agasound.",
+          "ogImage": ""
+        },
+        "en": {
+          "title": "Agasound Brand Story and A+ Identity | Agasound Vietnam",
+          "metaDescription": "The meaning of the Agasound name, the A+ logo and the Agasound visual identity system (VIS), including logo, typography and color standards.",
+          "ogImage": ""
+        }
       }
     }
   }
