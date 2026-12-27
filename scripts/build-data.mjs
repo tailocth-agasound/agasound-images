@@ -44,12 +44,20 @@ function loadCollection(subdir) {
     if (!entry.isFile() || !entry.name.endsWith('.json')) continue;
     const data = readJson(path.join(dir, entry.name));
     if (data.published === false) continue;
+    Object.defineProperty(data, '_fileStem', {
+      value: entry.name.replace(/\.json$/i, ''),
+      enumerable: false,
+      configurable: true,
+    });
     items.push(data);
   }
   items.sort((a, b) => {
     const oa = typeof a.order === 'number' ? a.order : Number.MAX_SAFE_INTEGER;
     const ob = typeof b.order === 'number' ? b.order : Number.MAX_SAFE_INTEGER;
     if (oa !== ob) return oa - ob;
+    const da = typeof a.date === 'string' ? a.date : '';
+    const db = typeof b.date === 'string' ? b.date : '';
+    if (da && db && da !== db) return db.localeCompare(da);
     return String(a.slug || a.key || a.id || '').localeCompare(String(b.slug || b.key || b.id || ''));
   });
   return items;
@@ -154,6 +162,364 @@ function extractYoutubeId(raw) {
     if (m?.[1]) return m[1];
   }
   return trimmed;
+}
+
+const NEWS_CAT_VI_TO_EN = {
+  'tin-tuc-su-kien': 'news-events',
+  'an-pham-truyen-thong': 'publications',
+};
+
+const NEWS_CAT_NAMES_VI = {
+  'tin-tuc-su-kien': 'Tin tức & sự kiện',
+  'an-pham-truyen-thong': 'Ấn phẩm truyền thông',
+};
+
+const NEWS_CAT_NAMES_EN = {
+  'news-events': 'News & Events',
+  publications: 'Publications',
+};
+
+const PROJ_CAT_VI_TO_EN = {
+  bar: 'bars',
+  ktv: 'ktv',
+  'nha-hang-quan-bar': 'restaurant-bar',
+  'van-hoa-du-lich': 'culture-tourism',
+  'khach-san': 'hotels',
+  'sanh-tiec': 'banquet-halls',
+  'co-quan-doanh-nghiep': 'government-corporate',
+};
+
+const PROJ_CAT_EN_NAMES = {
+  bars: 'Bar & Club',
+  ktv: 'KTV',
+  'restaurant-bar': 'Restaurants & Bars',
+  'culture-tourism': 'Culture & Tourism',
+  hotels: 'Hotels',
+  'banquet-halls': 'Banquet Halls',
+  'government-corporate': 'Government & Corporate',
+};
+
+function slugifyHeading(text) {
+  return String(text || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'd')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '') || 'muc';
+}
+
+function escapeHtml(text) {
+  return String(text || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function readLocalImageDimensions(rawSrc) {
+  if (!rawSrc || typeof rawSrc !== 'string' || /^https?:\/\//i.test(rawSrc)) return null;
+  let rel = rawSrc.trim().replace(/^\/+/, '');
+  if (rel.startsWith('img/')) rel = rel.slice(4);
+  let decoded = rel;
+  try {
+    decoded = decodeURIComponent(rel);
+  } catch {
+    decoded = rel;
+  }
+  const full = path.join(ROOT_DIR, decoded);
+  if (!fs.existsSync(full) || !fs.statSync(full).isFile()) return null;
+  try {
+    const buf = fs.readFileSync(full);
+    // PNG: signature + IHDR
+    if (buf.length >= 24 && buf.toString('ascii', 1, 4) === 'PNG') {
+      return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+    }
+    // WebP: RIFF....WEBP
+    if (buf.length >= 30 && buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') {
+      const chunk = buf.toString('ascii', 12, 16);
+      if (chunk === 'VP8X' && buf.length >= 30) {
+        const w = 1 + buf.readUIntLE(24, 3);
+        const h = 1 + buf.readUIntLE(27, 3);
+        return { width: w, height: h };
+      }
+      if (chunk === 'VP8 ' && buf.length >= 30) {
+        const w = buf.readUInt16LE(26) & 0x3fff;
+        const h = buf.readUInt16LE(28) & 0x3fff;
+        return { width: w, height: h };
+      }
+      if (chunk === 'VP8L' && buf.length >= 25) {
+        const bits = buf.readUInt32LE(21);
+        const w = (bits & 0x3fff) + 1;
+        const h = ((bits >> 14) & 0x3fff) + 1;
+        return { width: w, height: h };
+      }
+    }
+    // JPEG: scan SOF0/SOF1/SOF2
+    if (buf.length >= 4 && buf[0] === 0xff && buf[1] === 0xd8) {
+      let offset = 2;
+      while (offset + 9 < buf.length) {
+        if (buf[offset] !== 0xff) break;
+        const marker = buf[offset + 1];
+        if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+          return { width: buf.readUInt16BE(offset + 7), height: buf.readUInt16BE(offset + 5) };
+        }
+        const len = buf.readUInt16BE(offset + 2);
+        if (len < 2) break;
+        offset += 2 + len;
+      }
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function sanitizeHref(rawUrl) {
+  const cleaned = String(rawUrl || '').trim();
+  if (!cleaned) return '';
+  if (/^(https?:\/\/|\/|#|mailto:|tel:)/i.test(cleaned)) {
+    return cleaned;
+  }
+  return '';
+}
+
+function normalizeBodyImageSrc(rawUrl) {
+  const cleaned = String(rawUrl || '').trim();
+  if (!cleaned) return '';
+  if (/^(javascript|data|vbscript):/i.test(cleaned)) return '';
+  if (cleaned.startsWith('/uploads/')) return `/img${cleaned}`;
+  if (cleaned.startsWith('/img/') || cleaned.startsWith('/images/')) return cleaned;
+  if (/^https?:\/\//i.test(cleaned)) return cleaned;
+  return `/img/${cleaned.replace(/^\/+/, '')}`;
+}
+
+function renderSafeImgTag(rawAlt, rawSrc, rawTitle) {
+  const src = normalizeBodyImageSrc(rawSrc);
+  if (!src) return '';
+  const alt = escapeHtml(rawAlt || '');
+  const titleAttr = rawTitle ? ` title="${escapeHtml(rawTitle)}"` : '';
+  const dims = readLocalImageDimensions(rawSrc);
+  const dimAttrs = dims ? ` width="${dims.width}" height="${dims.height}"` : '';
+  return `<img src="${escapeHtml(src)}" alt="${alt}"${titleAttr}${dimAttrs} loading="lazy" decoding="async" />`;
+}
+
+function renderSafeYoutubeIframe(ytId) {
+  if (!/^[a-zA-Z0-9_-]{11}$/.test(ytId)) return '';
+  return `<p class="cms-video-embed"><iframe src="https://www.youtube-nocookie.com/embed/${ytId}" title="Video YouTube" width="560" height="315" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>`;
+}
+
+function extractYoutubeEmbedFromLine(line) {
+  const trimmed = line.trim();
+  // {{youtube: URL or ID}}
+  const shortcode = trimmed.match(/^\{\{\s*youtube\s*:\s*([^}]+)\}\}$/i);
+  if (shortcode) {
+    const id = extractYoutubeId(shortcode[1]);
+    return /^[a-zA-Z0-9_-]{11}$/.test(id) ? id : '';
+  }
+  // Raw <iframe ... src="...youtube..."></iframe>
+  const iframeMatch = trimmed.match(/^<iframe\b[^>]*\bsrc=["']([^"']+)["'][^>]*>\s*(?:<\/iframe>)?$/i);
+  if (iframeMatch && /youtube(?:-nocookie)?\.com|youtu\.be/i.test(iframeMatch[1])) {
+    const id = extractYoutubeId(iframeMatch[1]);
+    return /^[a-zA-Z0-9_-]{11}$/.test(id) ? id : '';
+  }
+  // Bare YouTube URL on its own line
+  if (/^https?:\/\/(?:www\.|m\.)?(?:youtube\.com|youtube-nocookie\.com|youtu\.be)\/\S+$/i.test(trimmed)) {
+    const id = extractYoutubeId(trimmed);
+    return /^[a-zA-Z0-9_-]{11}$/.test(id) ? id : '';
+  }
+  return '';
+}
+
+function renderInlineMarkdown(rawText) {
+  // Strip any raw dangerous blocks first
+  let safe = String(rawText || '')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '')
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, '')
+    .replace(/<[^>]+>/g, '');
+
+  const placeholders = [];
+  const stash = (html) => {
+    const idx = placeholders.length;
+    placeholders.push(html);
+    return `\u0000PH${idx}\u0000`;
+  };
+
+  // 1. Inline images ![alt](url "title")
+  safe = safe.replace(
+    /!\[([^\]]*)\]\(\s*([^\s)]+)(?:\s+"([^"]*)")?\s*\)/g,
+    (_, alt, url, title) => {
+      const img = renderSafeImgTag(alt, url, title);
+      return img ? stash(img) : '';
+    }
+  );
+
+  // 2. Links [label](url)
+  safe = safe.replace(
+    /\[([^\]]+)\]\(\s*([^\s)]+)(?:\s+"([^"]*)")?\s*\)/g,
+    (_, label, url, title) => {
+      const href = sanitizeHref(url);
+      if (!href) return escapeHtml(label);
+      const isExt = /^https?:\/\//i.test(href);
+      const extAttrs = isExt ? ' target="_blank" rel="noopener noreferrer"' : '';
+      const titleAttr = title ? ` title="${escapeHtml(title)}"` : '';
+      return stash(`<a href="${escapeHtml(href)}"${titleAttr}${extAttrs}>${escapeHtml(label)}</a>`);
+    }
+  );
+
+  // Escape all remaining characters
+  safe = escapeHtml(safe);
+
+  // 3. Bold **text** or __text__
+  safe = safe.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  safe = safe.replace(/__([^_]+)__/g, '<strong>$1</strong>');
+
+  // 4. Italic *text* or _text_
+  safe = safe.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, '$1<em>$2</em>');
+  safe = safe.replace(/(^|[^_\w])_([^_]+)_(?![_\w])/g, '$1<em>$2</em>');
+
+  // Restore stashed safe HTML tokens
+  safe = safe.replace(/\u0000PH(\d+)\u0000/g, (_, idx) => placeholders[Number(idx)] ?? '');
+  return safe;
+}
+
+/**
+ * Strict build-time Markdown -> Sanitized HTML converter.
+ * Allowed output tags ONLY: h2, h3, h4, p, ul, ol, li, a, strong, em, br, img, iframe (youtube-nocookie.com only).
+ */
+function markdownToSafeHtml(rawMarkdown) {
+  if (!rawMarkdown || typeof rawMarkdown !== 'string') {
+    return { html: '', headings: [], wordCount: 0, readingMinutes: 1 };
+  }
+  const normalized = rawMarkdown
+    .replace(/\r\n?/g, '\n')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '')
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, '');
+
+  const lines = normalized.split('\n');
+  const blocks = [];
+  const headings = [];
+  const usedHeadingIds = new Set();
+
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
+    const trimmed = line.trim();
+
+    if (!trimmed) {
+      i += 1;
+      continue;
+    }
+
+    // YouTube embed on its own line
+    const ytId = extractYoutubeEmbedFromLine(trimmed);
+    if (ytId) {
+      blocks.push(renderSafeYoutubeIframe(ytId));
+      i += 1;
+      continue;
+    }
+
+    // Headings (# / ## -> h2, ### -> h3, #### -> h4)
+    const headingMatch = trimmed.match(/^(#{1,4})\s+(.+)$/);
+    if (headingMatch) {
+      const rawLevel = headingMatch[1].length;
+      const level = rawLevel <= 2 ? 2 : rawLevel;
+      const cleanText = headingMatch[2].replace(/\s+#+$/, '').trim();
+      const rendered = renderInlineMarkdown(cleanText);
+      if (level === 2) {
+        let id = slugifyHeading(cleanText);
+        let suffix = 2;
+        while (usedHeadingIds.has(id)) {
+          id = `${slugifyHeading(cleanText)}-${suffix}`;
+          suffix += 1;
+        }
+        usedHeadingIds.add(id);
+        headings.push({ id, text: cleanText });
+        blocks.push(`<h2 id="${id}">${rendered}</h2>`);
+      } else {
+        blocks.push(`<h${level}>${rendered}</h${level}>`);
+      }
+      i += 1;
+      continue;
+    }
+
+    // Unordered list
+    if (/^[-*+]\s+/.test(trimmed)) {
+      const items = [];
+      while (i < lines.length && /^[-*+]\s+/.test(lines[i].trim())) {
+        items.push(`<li>${renderInlineMarkdown(lines[i].trim().replace(/^[-*+]\s+/, ''))}</li>`);
+        i += 1;
+      }
+      blocks.push(`<ul>${items.join('')}</ul>`);
+      continue;
+    }
+
+    // Ordered list
+    if (/^\d+\.\s+/.test(trimmed)) {
+      const items = [];
+      while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
+        items.push(`<li>${renderInlineMarkdown(lines[i].trim().replace(/^\d+\.\s+/, ''))}</li>`);
+        i += 1;
+      }
+      blocks.push(`<ol>${items.join('')}</ol>`);
+      continue;
+    }
+
+    // Standalone image line
+    const standaloneImg = trimmed.match(/^!\[([^\]]*)\]\(\s*([^\s)]+)(?:\s+"([^"]*)")?\s*\)$/);
+    if (standaloneImg) {
+      const imgTag = renderSafeImgTag(standaloneImg[1], standaloneImg[2], standaloneImg[3]);
+      if (imgTag) blocks.push(`<p>${imgTag}</p>`);
+      i += 1;
+      continue;
+    }
+
+    // Paragraph (collect consecutive plain lines)
+    const paraLines = [];
+    while (i < lines.length) {
+      const cur = lines[i].trim();
+      if (
+        !cur ||
+        /^#{1,4}\s+/.test(cur) ||
+        /^[-*+]\s+/.test(cur) ||
+        /^\d+\.\s+/.test(cur) ||
+        extractYoutubeEmbedFromLine(cur) ||
+        /^!\[([^\]]*)\]\(\s*([^\s)]+)(?:\s+"([^"]*)")?\s*\)$/.test(cur)
+      ) {
+        break;
+      }
+      paraLines.push(renderInlineMarkdown(cur));
+      i += 1;
+    }
+    if (paraLines.length > 0) {
+      blocks.push(`<p>${paraLines.join('<br />')}</p>`);
+    }
+  }
+
+  // Final allowlist verification pass
+  const ALLOWED_TAGS = new Set(['h2', 'h3', 'h4', 'p', 'ul', 'ol', 'li', 'a', 'strong', 'em', 'br', 'img', 'iframe']);
+  const sanitizedHtml = blocks.join('\n').replace(/<\/?([a-zA-Z0-9-]+)\b([^>]*)>/g, (full, tag, attrs) => {
+    const lower = tag.toLowerCase();
+    if (!ALLOWED_TAGS.has(lower)) return '';
+    if (lower === 'iframe' && !full.startsWith('</')) {
+      const srcMatch = attrs.match(/\bsrc="([^"]+)"/i);
+      if (!srcMatch || !/^https:\/\/www\.youtube-nocookie\.com\/embed\/[a-zA-Z0-9_-]{11}$/.test(srcMatch[1])) {
+        return '';
+      }
+    }
+    return full;
+  });
+
+  const plainText = sanitizedHtml
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const wordCount = plainText ? plainText.split(/\s+/).filter(Boolean).length : 0;
+  const readingMinutes = Math.max(1, Math.round(wordCount / 220));
+
+  return { html: sanitizedHtml, headings, wordCount, readingMinutes };
 }
 
 function readJsonIfExists(relPath) {
@@ -352,11 +718,27 @@ function buildAll() {
   const prevViProducts = readJsonIfExists('san-pham/san-pham.json')?.products ?? [];
   const prevEnProducts = readJsonIfExists('en/products.json')?.products ?? [];
   const prevCategories = readJsonIfExists('san-pham/danh-muc/seo-danh-muc.json')?.categories ?? [];
+  const prevViProjects = readJsonIfExists('du-an/du-an.json')?.projects ?? [];
+  const prevEnProjects = readJsonIfExists('en/projects.json')?.projects ?? [];
+  const prevViNews = readJsonIfExists('tin-tuc/tin-tuc.json')?.posts ?? [];
+  const prevEnNews = readJsonIfExists('en/news.json')?.posts ?? [];
 
   const prevProdViUrl = new Map(prevViProducts.map((p) => [p.slug, p.url]));
   const prevProdEnUrl = new Map(prevEnProducts.map((p) => [p.viSlug || p.slug, p.url]));
   const prevCatViPath = new Map(prevCategories.map((c) => [c.key, c.vi?.path]));
   const prevCatEnPath = new Map(prevCategories.map((c) => [c.key, c.en?.path]));
+  const prevProjViUrl = new Map(
+    prevViProjects.map((p) => [p.slug, p.seo?.canonicalPath || `/du-an/${p.category}/${p.slug}`])
+  );
+  const prevProjEnUrl = new Map(
+    prevEnProjects.map((p) => [p.viSlug || p.slug, p.seo?.canonicalPath || `/en/projects/${p.category}/${p.slug}`])
+  );
+  const prevNewsViUrl = new Map(
+    prevViNews.map((p) => [p.slug, p.seo?.canonicalPath || `/tin-tuc/${p.category}/${p.slug}`])
+  );
+  const prevNewsEnUrl = new Map(
+    prevEnNews.map((p) => [p.viSlug || p.slug, p.seo?.canonicalPath || `/en/news/${p.category}/${p.slug}`])
+  );
   const detectedRedirects = [];
 
   // 1. Products -> san-pham/san-pham.json, en/products.json, san-pham/noi-dung/*.json, san-pham/video-san-pham.json
@@ -618,46 +1000,113 @@ function buildAll() {
   const enProjCatCounts = new Map();
 
   for (const item of projectItems) {
+    const slug = (item.slug || item._fileStem || '').trim();
+    const enCat = item.enCategory || PROJ_CAT_VI_TO_EN[item.category] || item.category;
+    const hasEn = Boolean(item.title?.en?.trim() || item.enSlug?.trim());
+    const enSlug = hasEn ? (item.enSlug?.trim() || slug) : '';
+    const viCanonicalPath = `/du-an/${item.category}/${slug}`;
+    const enCanonicalPath = hasEn ? `/en/projects/${enCat}/${enSlug}` : undefined;
+
+    const oldProjVi = prevProjViUrl.get(item._fileStem) || prevProjViUrl.get(slug);
+    if (oldProjVi && normalizeUrlPath(oldProjVi) !== normalizeUrlPath(viCanonicalPath)) {
+      detectedRedirects.push({ from: oldProjVi, to: viCanonicalPath });
+    }
+    if (hasEn && enCanonicalPath) {
+      const oldProjEn = prevProjEnUrl.get(item._fileStem) || prevProjEnUrl.get(slug);
+      if (oldProjEn && normalizeUrlPath(oldProjEn) !== normalizeUrlPath(enCanonicalPath)) {
+        detectedRedirects.push({ from: oldProjEn, to: enCanonicalPath });
+      }
+    }
+
+    const resolvedAlternate = hasEn ? { vi: viCanonicalPath, en: enCanonicalPath } : undefined;
+
+    // Support gallery items (src + alt) for CMS-created projects while keeping existing images/imageAlts untouched
+    let images = item.images;
+    let sizes = item.sizes;
+    let imageAltsVi = item.imageAlts?.vi;
+    let imageAltsEn = item.imageAlts?.en;
+    if ((!Array.isArray(images) || images.length === 0) && Array.isArray(item.gallery) && item.gallery.length > 0) {
+      images = item.gallery.map((g) => g?.src).filter(Boolean);
+      sizes = item.gallery
+        .filter((g) => g?.src)
+        .map((g) => {
+          const dims = readLocalImageDimensions(g.src);
+          return dims ? [dims.width, dims.height] : [1280, 960];
+        });
+      imageAltsVi = item.gallery.filter((g) => g?.src).map((g) => g?.alt?.vi || item.title?.vi || '');
+      imageAltsEn = item.gallery.filter((g) => g?.src).map((g) => g?.alt?.en || item.title?.en || '');
+    }
+
+    const viRich = item.body?.vi?.trim() ? markdownToSafeHtml(item.body.vi) : null;
+    const enRich = hasEn && item.body?.en?.trim() ? markdownToSafeHtml(item.body.en) : null;
+    const productsUsed = Array.isArray(item.productsUsed) && item.productsUsed.length > 0 ? item.productsUsed : undefined;
+
+    const viSeo = item.seo?.vi
+      ? {
+          ...item.seo.vi,
+          canonicalPath: viCanonicalPath,
+        }
+      : {
+          title: item.title?.vi,
+          metaDescription: item.summary?.vi,
+          canonicalPath: viCanonicalPath,
+        };
+
     viProjCatCounts.set(item.category, (viProjCatCounts.get(item.category) ?? 0) + 1);
     viProjects.push({
-      slug: item.slug,
+      slug,
       title: item.title?.vi,
       location: item.location?.vi,
       category: item.category,
-      date: item.date,
+      date: item.date ?? '',
       summary: item.summary?.vi,
-      images: item.images,
-      sizes: item.sizes,
-      seo: item.seo?.vi,
-      h1: item.h1?.vi,
+      images: images || [],
+      sizes,
+      seo: viSeo,
+      h1: item.h1?.vi || item.title?.vi,
       summaryAuto: item.summaryAuto,
-      imageAlts: item.imageAlts?.vi,
-      coverAlt: item.coverAlt?.vi,
+      imageAlts: imageAltsVi,
+      coverAlt: item.coverAlt?.vi || imageAltsVi?.[0] || item.title?.vi,
       content: item.content?.vi,
-      alternate: item.alternate,
+      ...(viRich?.html ? { bodyHtml: viRich.html } : {}),
+      ...(productsUsed ? { productsUsed } : {}),
+      ...(resolvedAlternate ? { alternate: resolvedAlternate } : {}),
     });
 
-    if (item.enSlug || item.title?.en) {
-      const enCat = item.enCategory || item.category;
+    if (hasEn) {
+      const enSeo = item.seo?.en
+        ? {
+            ...item.seo.en,
+            canonicalPath: enCanonicalPath,
+          }
+        : {
+            title: item.title?.en,
+            metaDescription: item.summary?.en,
+            canonicalPath: enCanonicalPath,
+          };
       enProjCatCounts.set(enCat, (enProjCatCounts.get(enCat) ?? 0) + 1);
       enProjects.push({
-        slug: item.enSlug || item.slug,
+        slug: enSlug,
         title: item.title?.en,
         location: item.location?.en,
         category: enCat,
-        date: item.date,
+        date: item.date ?? '',
         summary: item.summary?.en,
-        images: item.images,
-        sizes: item.sizes,
-        seo: item.seo?.en,
-        h1: item.h1?.en,
+        images: images || [],
+        sizes,
+        seo: enSeo,
+        h1: item.h1?.en || item.title?.en,
         summaryAuto: item.summaryAuto,
-        imageAlts: item.imageAlts?.en,
-        coverAlt: item.coverAlt?.en,
+        imageAlts: imageAltsEn,
+        coverAlt: item.coverAlt?.en || imageAltsEn?.[0] || item.title?.en,
         content: item.content?.en,
-        alternate: item.alternate,
-        viSlug: item.slug,
-        ...(item.enCategoryName !== undefined ? { categoryName: item.enCategoryName } : {}),
+        ...(enRich?.html ? { bodyHtml: enRich.html } : {}),
+        ...(productsUsed ? { productsUsed } : {}),
+        alternate: resolvedAlternate,
+        viSlug: slug,
+        ...(item.enCategoryName !== undefined
+          ? { categoryName: item.enCategoryName }
+          : { categoryName: PROJ_CAT_EN_NAMES[enCat] || enCat }),
         ...(item.enSource !== undefined ? { source: item.enSource } : {}),
       });
     }
@@ -699,51 +1148,195 @@ function buildAll() {
   const enNewsCatCounts = new Map();
 
   for (const item of newsItems) {
+    const slug = (item.slug || item._fileStem || '').trim();
+    const enCat = item.enCategory || NEWS_CAT_VI_TO_EN[item.category] || item.category;
+    const hasEn = Boolean(item.title?.en?.trim() || item.enSlug?.trim());
+    const enSlug = hasEn ? (item.enSlug?.trim() || slug) : '';
+    const viCanonicalPath = `/tin-tuc/${item.category}/${slug}`;
+    const enCanonicalPath = hasEn ? `/en/news/${enCat}/${enSlug}` : undefined;
+
+    const oldNewsVi = prevNewsViUrl.get(item._fileStem) || prevNewsViUrl.get(slug);
+    if (oldNewsVi && normalizeUrlPath(oldNewsVi) !== normalizeUrlPath(viCanonicalPath)) {
+      detectedRedirects.push({ from: oldNewsVi, to: viCanonicalPath });
+    }
+    if (hasEn && enCanonicalPath) {
+      const oldNewsEn = prevNewsEnUrl.get(item._fileStem) || prevNewsEnUrl.get(slug);
+      if (oldNewsEn && normalizeUrlPath(oldNewsEn) !== normalizeUrlPath(enCanonicalPath)) {
+        detectedRedirects.push({ from: oldNewsEn, to: enCanonicalPath });
+      }
+    }
+
+    const resolvedAlternate = hasEn ? { vi: viCanonicalPath, en: enCanonicalPath } : undefined;
+
+    const viRich = item.body?.vi?.trim() ? markdownToSafeHtml(item.body.vi) : null;
+    const enRich = hasEn && item.body?.en?.trim() ? markdownToSafeHtml(item.body.en) : null;
+
+    const viGallery =
+      Array.isArray(item.gallery) && item.gallery.length > 0
+        ? item.gallery
+            .filter((g) => g?.src)
+            .map((g) => {
+              const dims = readLocalImageDimensions(g.src);
+              return {
+                src: g.src,
+                alt: g.alt?.vi || item.title?.vi || '',
+                width: g.width || dims?.width || 960,
+                height: g.height || dims?.height || 640,
+              };
+            })
+        : undefined;
+    const enGallery =
+      hasEn && Array.isArray(item.gallery) && item.gallery.length > 0
+        ? item.gallery
+            .filter((g) => g?.src)
+            .map((g) => {
+              const dims = readLocalImageDimensions(g.src);
+              return {
+                src: g.src,
+                alt: g.alt?.en || g.alt?.vi || item.title?.en || '',
+                width: g.width || dims?.width || 960,
+                height: g.height || dims?.height || 640,
+              };
+            })
+        : undefined;
+
+    const relatedProducts =
+      Array.isArray(item.relatedProducts) && item.relatedProducts.length > 0
+        ? item.relatedProducts
+        : undefined;
+
+    const viCover = item.cover?.vi
+      ? item.cover.vi
+      : item.cover?.src
+        ? {
+            src: item.cover.src,
+            alt: item.cover.alt?.vi || item.title?.vi || '',
+            title: item.title?.vi || '',
+            caption: item.cover.alt?.vi || '',
+            width: readLocalImageDimensions(item.cover.src)?.width || 1200,
+            height: readLocalImageDimensions(item.cover.src)?.height || 675,
+          }
+        : undefined;
+
+    const viSeo = item.seo?.vi
+      ? {
+          ...item.seo.vi,
+          canonicalPath: viCanonicalPath,
+          ...(item.seo.vi.ogImage || !viCover?.src ? {} : { ogImage: viCover.src }),
+          ...(item.seo.vi.ogImageAlt || !viCover?.alt ? {} : { ogImageAlt: viCover.alt }),
+        }
+      : {
+          title: item.title?.vi,
+          metaDescription: item.summary?.vi,
+          canonicalPath: viCanonicalPath,
+          ...(viCover?.src ? { ogImage: viCover.src, ogImageAlt: viCover.alt } : {}),
+        };
+
+    const viHeadings =
+      Array.isArray(item.headings?.vi) && item.headings.vi.length > 0
+        ? item.headings.vi
+        : viRich?.headings ?? item.headings?.vi ?? [];
+
+    const viWordCount =
+      typeof item.wordCount?.vi === 'number' && item.wordCount.vi > 0
+        ? item.wordCount.vi
+        : viRich?.wordCount ?? item.wordCount?.vi ?? 0;
+
+    const viReadingMinutes =
+      typeof item.readingMinutes?.vi === 'number' && item.readingMinutes.vi > 0
+        ? item.readingMinutes.vi
+        : viRich?.readingMinutes ?? item.readingMinutes?.vi ?? 1;
+
     viNewsCatCounts.set(item.category, (viNewsCatCounts.get(item.category) ?? 0) + 1);
     viPosts.push({
-      slug: item.slug,
+      slug,
       category: item.category,
-      categoryName: item.categoryName?.vi,
+      categoryName: item.categoryName?.vi || NEWS_CAT_NAMES_VI[item.category] || item.category,
       title: item.title?.vi,
       summary: item.summary?.vi,
       date: item.date,
-      author: item.author?.vi,
-      tags: item.tags?.vi,
-      cover: item.cover?.vi,
-      content: item.content?.vi,
-      imageCount: item.imageCount,
-      source: item.source,
-      h1: item.h1?.vi,
-      headings: item.headings?.vi,
-      seo: item.seo?.vi,
-      wordCount: item.wordCount?.vi,
-      readingMinutes: item.readingMinutes?.vi,
-      alternate: item.alternate,
+      author: item.author?.vi || 'Agasound Việt Nam',
+      tags: item.tags?.vi ?? [],
+      cover: viCover,
+      content: item.content?.vi ?? [],
+      ...(viRich?.html ? { bodyHtml: viRich.html } : {}),
+      ...(viGallery ? { gallery: viGallery } : {}),
+      ...(relatedProducts ? { relatedProducts } : {}),
+      imageCount: item.imageCount ?? (viGallery ? viGallery.length : 0),
+      source: item.source ?? { name: 'Agasound Việt Nam', url: '' },
+      h1: item.h1?.vi || item.title?.vi,
+      headings: viHeadings,
+      seo: viSeo,
+      wordCount: viWordCount,
+      readingMinutes: viReadingMinutes,
+      ...(resolvedAlternate ? { alternate: resolvedAlternate } : {}),
     });
 
-    if (item.enSlug || item.title?.en) {
-      const enCat = item.enCategory || item.category;
+    if (hasEn) {
+      const enCover = item.cover?.en?.src
+        ? item.cover.en
+        : viCover
+          ? {
+              ...viCover,
+              alt: item.cover?.en?.alt || item.cover?.alt?.en || item.title?.en || viCover.alt,
+              title: item.cover?.en?.title || item.title?.en || viCover.title,
+              caption: item.cover?.en?.caption || item.cover?.alt?.en || '',
+            }
+          : undefined;
+
+      const enSeo = item.seo?.en
+        ? {
+            ...item.seo.en,
+            canonicalPath: enCanonicalPath,
+            ...(item.seo.en.ogImage || !enCover?.src ? {} : { ogImage: enCover.src }),
+            ...(item.seo.en.ogImageAlt || !enCover?.alt ? {} : { ogImageAlt: enCover.alt }),
+          }
+        : {
+            title: item.title?.en,
+            metaDescription: item.summary?.en,
+            canonicalPath: enCanonicalPath,
+            ...(enCover?.src ? { ogImage: enCover.src, ogImageAlt: enCover.alt } : {}),
+          };
+
+      const enHeadings =
+        Array.isArray(item.headings?.en) && item.headings.en.length > 0
+          ? item.headings.en
+          : enRich?.headings ?? item.headings?.en ?? [];
+
+      const enWordCount =
+        typeof item.wordCount?.en === 'number' && item.wordCount.en > 0
+          ? item.wordCount.en
+          : enRich?.wordCount ?? item.wordCount?.en ?? 0;
+
+      const enReadingMinutes =
+        typeof item.readingMinutes?.en === 'number' && item.readingMinutes.en > 0
+          ? item.readingMinutes.en
+          : enRich?.readingMinutes ?? item.readingMinutes?.en ?? 1;
+
       enNewsCatCounts.set(enCat, (enNewsCatCounts.get(enCat) ?? 0) + 1);
       enPosts.push({
-        slug: item.enSlug || item.slug,
+        slug: enSlug,
         category: enCat,
-        categoryName: item.categoryName?.en,
+        categoryName: item.categoryName?.en || NEWS_CAT_NAMES_EN[enCat] || enCat,
         title: item.title?.en,
         summary: item.summary?.en,
         date: item.date,
-        author: item.author?.en,
-        tags: item.tags?.en,
-        cover: item.cover?.en,
-        content: item.content?.en,
-        imageCount: item.imageCount,
-        source: item.source,
-        h1: item.h1?.en,
-        headings: item.headings?.en,
-        seo: item.seo?.en,
-        wordCount: item.wordCount?.en,
-        readingMinutes: item.readingMinutes?.en,
-        viSlug: item.slug,
-        alternate: item.alternate,
+        author: item.author?.en || 'Agasound Vietnam',
+        tags: item.tags?.en ?? [],
+        cover: enCover,
+        content: item.content?.en ?? [],
+        ...(enRich?.html ? { bodyHtml: enRich.html } : {}),
+        ...(enGallery ? { gallery: enGallery } : {}),
+        ...(relatedProducts ? { relatedProducts } : {}),
+        imageCount: item.imageCount ?? (enGallery ? enGallery.length : 0),
+        source: item.source ?? { name: 'Agasound Vietnam', url: '' },
+        h1: item.h1?.en || item.title?.en,
+        headings: enHeadings,
+        seo: enSeo,
+        wordCount: enWordCount,
+        readingMinutes: enReadingMinutes,
+        viSlug: slug,
+        alternate: resolvedAlternate,
       });
     }
   }
