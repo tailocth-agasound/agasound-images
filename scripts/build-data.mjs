@@ -56,14 +56,186 @@ function loadCollection(subdir) {
 }
 
 function buildImageSlot(slot, lang) {
-  if (!slot) return undefined;
+  if (!slot || !slot.src) return undefined;
   const out = { src: slot.src };
   if (slot.alt?.[lang] !== undefined) out.alt = slot.alt[lang];
   if (slot.title?.[lang] !== undefined) out.title = slot.title[lang];
   if (slot.width !== undefined) out.width = slot.width;
   if (slot.height !== undefined) out.height = slot.height;
-  if (slot.srcset !== undefined) out.srcset = slot.srcset;
+  if (Array.isArray(slot.srcset) && slot.srcset.length > 0) {
+    const matchesCurrentSrc = slot.srcset.some((entry) => entry?.src === slot.src);
+    if (matchesCurrentSrc) {
+      out.srcset = slot.srcset;
+    }
+  }
   return out;
+}
+
+const VI_CAT_TO_EN = {
+  loa: 'speakers',
+  'cong-suat': 'amplifiers',
+  'xu-ly-tin-hieu': 'signal-processing',
+  micro: 'microphones',
+  mixer: 'mixers',
+  'phu-kien': 'accessories',
+};
+
+const VI_SERIES_TO_EN = {
+  'line-array': 'line-array-speakers',
+  matrix: 'matrix-speakers',
+  'loa-full': 'full-range-speakers',
+  sub: 'subwoofers',
+  'loa-lien-cong-suat': 'active-speakers',
+  'thuong-mai': 'commercial-speakers',
+  'cong-suat': 'power-amplifiers',
+  'vang-so-dsp': 'signal-processors',
+  'xu-ly-ma-tran': 'matrix-processors',
+  'chong-hu': 'feedback-suppressors',
+  'quan-ly-nguon': 'power-management',
+  'micro-khong-day': 'wireless-microphones',
+  'micro-hoi-thao': 'conference-microphones',
+  mixer: 'mixers',
+  'phu-kien-treo-loa-line-array': 'line-array-rigging',
+  'phu-kien-lap-dat': 'installation-accessories',
+  'tai-nghe-kiem-am': 'in-ear-monitors',
+};
+
+const VI_SERIES_BASE_PATH = {
+  'line-array': '/san-pham/loa/loa-line-array',
+  matrix: '/san-pham/loa/loa-matrix',
+  'loa-full': '/san-pham/loa/loa-full',
+  sub: '/san-pham/loa/loa-sieu-tram',
+  'loa-lien-cong-suat': '/san-pham/loa/loa-lien-cong-suat',
+  'thuong-mai': '/san-pham/loa/loa-cot-treo-tuong-thuong-mai',
+  'cong-suat': '/san-pham/cong-suat',
+  'vang-so-dsp': '/san-pham/xu-ly-tin-hieu/vang-so-dsp',
+  'xu-ly-ma-tran': '/san-pham/xu-ly-tin-hieu/xu-ly-ma-tran',
+  'chong-hu': '/san-pham/xu-ly-tin-hieu/chong-hu',
+  'quan-ly-nguon': '/san-pham/xu-ly-tin-hieu/quan-ly-nguon',
+  'micro-khong-day': '/san-pham/micro/micro-khong-day',
+  'micro-hoi-thao': '/san-pham/micro/micro-hoi-thao',
+  mixer: '/san-pham/mixer',
+  'phu-kien-treo-loa-line-array': '/san-pham/phu-kien/phu-kien-treo-loa-line-array',
+  'phu-kien-lap-dat': '/san-pham/phu-kien/phu-kien-lap-dat',
+  'tai-nghe-kiem-am': '/san-pham/phu-kien/tai-nghe-kiem-am',
+};
+
+const EN_SERIES_BASE_PATH = {
+  'line-array-speakers': '/en/products/speakers/line-array-speakers',
+  'matrix-speakers': '/en/products/speakers/matrix-speakers',
+  'full-range-speakers': '/en/products/speakers/full-range-speakers',
+  subwoofers: '/en/products/speakers/subwoofers',
+  'active-speakers': '/en/products/speakers/active-speakers',
+  'commercial-speakers': '/en/products/speakers/commercial-speakers',
+  'power-amplifiers': '/en/products/amplifiers',
+  'signal-processors': '/en/products/signal-processing/dsp-processors',
+  'matrix-processors': '/en/products/signal-processing/matrix-processors',
+  'feedback-suppressors': '/en/products/signal-processing/feedback-suppressors',
+  'power-management': '/en/products/signal-processing/power-management',
+  'wireless-microphones': '/en/products/microphones/wireless-microphones',
+  'conference-microphones': '/en/products/microphones/conference-microphones',
+  mixers: '/en/products/mixers',
+  'line-array-rigging': '/en/products/accessories/line-array-rigging',
+  'installation-accessories': '/en/products/accessories/installation-accessories',
+  'in-ear-monitors': '/en/products/accessories/in-ear-monitors',
+};
+
+function extractYoutubeId(raw) {
+  if (!raw || typeof raw !== 'string') return '';
+  const trimmed = raw.trim();
+  if (/^[a-zA-Z0-9_-]{11}$/.test(trimmed)) return trimmed;
+  const patterns = [
+    /[?&]v=([a-zA-Z0-9_-]{11})/,
+    /youtu\.be\/([a-zA-Z0-9_-]{11})/,
+    /youtube(?:-nocookie)?\.com\/(?:embed|shorts|live|v)\/([a-zA-Z0-9_-]{11})/,
+  ];
+  for (const re of patterns) {
+    const m = trimmed.match(re);
+    if (m?.[1]) return m[1];
+  }
+  return trimmed;
+}
+
+function readJsonIfExists(relPath) {
+  const full = path.join(ROOT_DIR, relPath);
+  if (!fs.existsSync(full)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(full, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
+function normalizeUrlPath(p) {
+  if (!p || typeof p !== 'string') return '';
+  const clean = p.split('#')[0].split('?')[0].trim();
+  if (!clean) return '';
+  const withSlash = clean.startsWith('/') ? clean : `/${clean}`;
+  return withSlash === '/' ? '/' : withSlash.replace(/\/+$/, '').toLowerCase();
+}
+
+function mergeAutoRedirects(newPairs) {
+  const redirectsContentPath = path.join(CONTENT_DIR, 'cai-dat', 'chuyen-huong.json');
+  let doc = { redirects: [] };
+  if (fs.existsSync(redirectsContentPath)) {
+    try {
+      const parsed = readJson(redirectsContentPath);
+      if (parsed && Array.isArray(parsed.redirects)) doc = parsed;
+    } catch {
+      doc = { redirects: [] };
+    }
+  }
+  if (!newPairs || newPairs.length === 0) return doc;
+
+  let changed = false;
+  const list = [...doc.redirects];
+
+  for (const { from, to } of newPairs) {
+    const cleanFrom = normalizeUrlPath(from);
+    const cleanTo = normalizeUrlPath(to);
+    if (!cleanFrom || !cleanTo || cleanFrom === cleanTo) continue;
+
+    // Prevent loops: remove any existing redirect starting from cleanTo -> cleanFrom
+    for (let i = list.length - 1; i >= 0; i -= 1) {
+      if (normalizeUrlPath(list[i].from) === cleanTo && normalizeUrlPath(list[i].to) === cleanFrom) {
+        list.splice(i, 1);
+        changed = true;
+      }
+    }
+
+    // Collapse redirect chains: any existing A -> cleanFrom becomes A -> cleanTo (max 1 hop)
+    for (const entry of list) {
+      if (normalizeUrlPath(entry.to) === cleanFrom && normalizeUrlPath(entry.from) !== cleanTo) {
+        entry.to = cleanTo;
+        changed = true;
+      }
+    }
+
+    const existing = list.find((entry) => normalizeUrlPath(entry.from) === cleanFrom);
+    if (existing) {
+      if (normalizeUrlPath(existing.to) !== cleanTo) {
+        existing.to = cleanTo;
+        changed = true;
+      }
+    } else {
+      list.push({
+        from: cleanFrom,
+        to: cleanTo,
+        status: 301,
+        reason: 'auto-url-change',
+        createdAt: TODAY,
+      });
+      changed = true;
+    }
+  }
+
+  const nextDoc = { redirects: list };
+  if (changed) {
+    fs.mkdirSync(path.dirname(redirectsContentPath), { recursive: true });
+    fs.writeFileSync(redirectsContentPath, `${JSON.stringify(nextDoc, null, 2)}\n`, 'utf8');
+    console.log(`[build-data] Auto-appended ${newPairs.length} 301 redirect(s) to content/cai-dat/chuyen-huong.json.`);
+  }
+  return nextDoc;
 }
 
 function buildSeriesFilter(products, template, isEn) {
@@ -176,14 +348,48 @@ function buildAll() {
   const meta = readJson(path.join(CONTENT_DIR, '_meta', 'containers.json'));
   const outputs = new Map();
 
+  // Snapshot previous URLs on disk to auto-detect URL changes -> 301 redirects
+  const prevViProducts = readJsonIfExists('san-pham/san-pham.json')?.products ?? [];
+  const prevEnProducts = readJsonIfExists('en/products.json')?.products ?? [];
+  const prevCategories = readJsonIfExists('san-pham/danh-muc/seo-danh-muc.json')?.categories ?? [];
+
+  const prevProdViUrl = new Map(prevViProducts.map((p) => [p.slug, p.url]));
+  const prevProdEnUrl = new Map(prevEnProducts.map((p) => [p.viSlug || p.slug, p.url]));
+  const prevCatViPath = new Map(prevCategories.map((c) => [c.key, c.vi?.path]));
+  const prevCatEnPath = new Map(prevCategories.map((c) => [c.key, c.en?.path]));
+  const detectedRedirects = [];
+
   // 1. Products -> san-pham/san-pham.json, en/products.json, san-pham/noi-dung/*.json, san-pham/video-san-pham.json
   const productItems = loadCollection('san-pham');
+  const slugToEnSlug = new Map(productItems.map((p) => [p.slug, p.enSlug || p.slug]));
   const viProducts = [];
   const enProducts = [];
   const noiDungBuckets = Object.fromEntries(NOI_DUNG_CATS.map((c) => [c, {}]));
   const videosOut = { ...(meta.videos?.examples || {}) };
 
   for (const item of productItems) {
+    const resolvedEnCategory = item.enCategory || VI_CAT_TO_EN[item.category] || item.category;
+    const resolvedEnSeries = item.enSeries || VI_SERIES_TO_EN[item.series] || item.series;
+    const viBasePath = VI_SERIES_BASE_PATH[item.series] || `/san-pham/${item.category}`;
+    const enBasePath = EN_SERIES_BASE_PATH[resolvedEnSeries] || `/en/products/${resolvedEnCategory}`;
+    const resolvedEnSlug = item.enSlug || item.slug;
+
+    const resolvedViUrl = item.url?.vi?.trim() || `${viBasePath}/${item.slug}`;
+    const resolvedEnUrl = item.url?.en?.trim() || `${enBasePath}/${resolvedEnSlug}`;
+    const resolvedAlternate =
+      item.alternate?.vi && item.alternate?.en
+        ? item.alternate
+        : { vi: resolvedViUrl, en: resolvedEnUrl };
+
+    const oldViUrl = prevProdViUrl.get(item.slug);
+    if (oldViUrl && normalizeUrlPath(oldViUrl) !== normalizeUrlPath(resolvedViUrl)) {
+      detectedRedirects.push({ from: oldViUrl, to: resolvedViUrl });
+    }
+    const oldEnUrl = prevProdEnUrl.get(item.slug);
+    if (oldEnUrl && normalizeUrlPath(oldEnUrl) !== normalizeUrlPath(resolvedEnUrl)) {
+      detectedRedirects.push({ from: oldEnUrl, to: resolvedEnUrl });
+    }
+
     const viImages = {};
     const enImages = {};
     for (const slot of ['cover', 'feature', 'spec']) {
@@ -194,6 +400,37 @@ function buildAll() {
         if (enS) enImages[slot] = enS;
       }
     }
+    if (Array.isArray(item.images?.gallery) && item.images.gallery.length > 0) {
+      viImages.gallery = item.images.gallery
+        .map((g) => buildImageSlot(g, 'vi'))
+        .filter(Boolean);
+      enImages.gallery = item.images.gallery
+        .map((g) => buildImageSlot(g, 'en'))
+        .filter(Boolean);
+    }
+
+    const viCompat = Array.isArray(item.compatibleProductSlugs)
+      ? item.compatibleProductSlugs
+      : item.compatibleProductSlugs?.vi;
+    const enCompat = Array.isArray(item.compatibleProductSlugs)
+      ? item.compatibleProductSlugs.map((s) => slugToEnSlug.get(s) || s)
+      : item.compatibleProductSlugs?.en ??
+        (Array.isArray(viCompat) && viCompat.length > 0
+          ? viCompat.map((s) => slugToEnSlug.get(s) || s)
+          : undefined);
+
+    const viSeo = item.seo?.vi
+      ? {
+          ...item.seo.vi,
+          ...(item.seo.vi.canonicalPath ? {} : { canonicalPath: resolvedViUrl }),
+        }
+      : undefined;
+    const enSeo = item.seo?.en
+      ? {
+          ...item.seo.en,
+          ...(item.seo.en.canonicalPath ? {} : { canonicalPath: resolvedEnUrl }),
+        }
+      : undefined;
 
     const viProd = {
       slug: item.slug,
@@ -203,12 +440,13 @@ function buildAll() {
       series: item.series,
       ...(item.seriesName?.vi !== undefined ? { seriesName: item.seriesName.vi } : {}),
       ...(item.type?.vi !== undefined ? { type: item.type.vi } : {}),
-      url: item.url?.vi,
+      url: resolvedViUrl,
       images: viImages,
-      seo: item.seo?.vi,
+      seo: viSeo,
       ...(item.source !== undefined ? { source: item.source } : {}),
-      alternate: item.alternate,
+      alternate: resolvedAlternate,
       ...(item.productSeries !== undefined ? { productSeries: item.productSeries } : {}),
+      ...(item.featured === true ? { featured: true } : {}),
       ...(item.highlights?.vi !== undefined ? { highlights: item.highlights.vi } : {}),
       ...(item.cardSpecs?.vi !== undefined ? { specs: item.cardSpecs.vi } : {}),
       ...(item.addedBy !== undefined ? { addedBy: item.addedBy } : {}),
@@ -216,38 +454,35 @@ function buildAll() {
       ...(item.seriesModels?.vi !== undefined ? { seriesModels: item.seriesModels.vi } : {}),
       ...(item.highlight?.vi !== undefined ? { highlight: item.highlight.vi } : {}),
       ...(item.catalogPage !== undefined ? { catalogPage: item.catalogPage } : {}),
-      ...(item.compatibleProductSlugs?.vi !== undefined
-        ? { compatibleProductSlugs: item.compatibleProductSlugs.vi }
-        : {}),
+      ...(viCompat !== undefined ? { compatibleProductSlugs: viCompat } : {}),
     };
     viProducts.push(viProd);
 
     if (item.enSlug || item.name?.en) {
       const enProd = {
-        slug: item.enSlug || item.slug,
+        slug: resolvedEnSlug,
         viSlug: item.slug,
         name: item.name?.en,
         model: item.model,
-        category: item.enCategory || item.category,
-        series: item.enSeries || item.series,
+        category: resolvedEnCategory,
+        series: resolvedEnSeries,
         ...(item.seriesName?.en !== undefined ? { seriesName: item.seriesName.en } : {}),
         ...(item.type?.en !== undefined ? { type: item.type.en } : {}),
-        url: item.url?.en,
-        alternate: item.alternate,
+        url: resolvedEnUrl,
+        alternate: resolvedAlternate,
         images: enImages,
         ...(item.imageTextLanguage !== undefined ? { imageTextLanguage: item.imageTextLanguage } : {}),
-        seo: item.seo?.en,
+        seo: enSeo,
         ...(item.shortDescription?.en !== undefined ? { shortDescription: item.shortDescription.en } : {}),
         ...(item.productSeries !== undefined ? { productSeries: item.productSeries } : {}),
+        ...(item.featured === true ? { featured: true } : {}),
         ...(item.highlights?.en !== undefined ? { highlights: item.highlights.en } : {}),
         ...(item.cardSpecs?.en !== undefined ? { specs: item.cardSpecs.en } : {}),
         ...(item.isSeriesOverview !== undefined ? { isSeriesOverview: item.isSeriesOverview } : {}),
         ...(item.seriesModels?.en !== undefined ? { seriesModels: item.seriesModels.en } : {}),
         ...(item.highlight?.en !== undefined ? { highlight: item.highlight.en } : {}),
         ...(item.catalogPage !== undefined ? { catalogPage: item.catalogPage } : {}),
-        ...(item.compatibleProductSlugs?.en !== undefined
-          ? { compatibleProductSlugs: item.compatibleProductSlugs.en }
-          : {}),
+        ...(enCompat !== undefined ? { compatibleProductSlugs: enCompat } : {}),
       };
       enProducts.push(enProd);
     }
@@ -275,7 +510,24 @@ function buildAll() {
     }
 
     if (Array.isArray(item.video) && item.video.length > 0) {
-      videosOut[item.slug] = item.video;
+      const normalizedVideos = item.video
+        .map((v) => {
+          if (typeof v === 'string') {
+            const id = extractYoutubeId(v);
+            return id ? { youtubeId: id } : null;
+          }
+          if (!v || typeof v !== 'object') return null;
+          const id = extractYoutubeId(v.youtubeId || v.url || '');
+          if (!id) return null;
+          return {
+            ...v,
+            youtubeId: id,
+          };
+        })
+        .filter(Boolean);
+      if (normalizedVideos.length > 0) {
+        videosOut[item.slug] = normalizedVideos;
+      }
     }
   }
 
@@ -317,11 +569,22 @@ function buildAll() {
 
   // 2. Categories -> seo-danh-muc.json, anh-the-danh-muc.json, danh-muc-mixer.json
   const categoryItems = loadCollection('danh-muc');
+  for (const c of categoryItems) {
+    const oldVi = prevCatViPath.get(c.key);
+    if (oldVi && c.vi?.path && normalizeUrlPath(oldVi) !== normalizeUrlPath(c.vi.path)) {
+      detectedRedirects.push({ from: oldVi, to: c.vi.path });
+    }
+    const oldEn = prevCatEnPath.get(c.key);
+    if (oldEn && c.en?.path && normalizeUrlPath(oldEn) !== normalizeUrlPath(c.en.path)) {
+      detectedRedirects.push({ from: oldEn, to: c.en.path });
+    }
+  }
   const seoCategories = categoryItems.map((c) => ({
     key: c.key,
     parent: c.parent,
     vi: c.vi,
     en: c.en,
+    ...(c.banner ? { banner: c.banner } : {}),
   }));
   outputs.set('san-pham/danh-muc/seo-danh-muc.json', {
     _huongDan: meta.categorySeo._huongDan,
@@ -696,6 +959,10 @@ function buildAll() {
   }
 
   // 9. Site settings (content/cai-dat/*.json -> settings/*.json)
+  // First merge any auto-detected URL change 301 redirects into content/cai-dat/chuyen-huong.json
+  if (detectedRedirects.length > 0) {
+    mergeAutoRedirects(detectedRedirects);
+  }
   const settingsDir = path.join(CONTENT_DIR, 'cai-dat');
   if (fs.existsSync(settingsDir)) {
     for (const entry of fs.readdirSync(settingsDir, { withFileTypes: true })) {
