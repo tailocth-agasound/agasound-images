@@ -3,11 +3,13 @@
   "seo": {
     "vi": {
       "title": "Tin tức Agasound – Sự kiện, triển lãm & sản phẩm",
-      "metaDescription": "Cập nhật tin tức, sự kiện, triển lãm và ấn phẩm truyền thông của thương hiệu âm thanh Agasound (A+) và các thương hiệu đối tác Outline, Kling & Freitag."
+      "metaDescription": "Cập nhật tin tức, sự kiện, triển lãm và ấn phẩm truyền thông của thương hiệu âm thanh Agasound (A+) và các thương hiệu đối tác Outline, Kling & Freitag.",
+      "ogImage": ""
     },
     "en": {
       "title": "Agasound News – Events, Exhibitions, New Products",
-      "metaDescription": "The latest news, events, exhibitions and media publications from the Agasound (A+) professional audio brand and its partners Outline and Kling & Freitag."
+      "metaDescription": "The latest news, events, exhibitions and media publications from the Agasound (A+) professional audio brand and its partners Outline and Kling & Freitag.",
+      "ogImage": ""
     }
   },
   "eyebrow": {

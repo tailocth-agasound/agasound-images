@@ -626,23 +626,58 @@ function buildAll() {
   });
 
   // 8. Banners -> banner/banner.json, tai-ve/banner-tai-ve.json
-  const bannerItems = loadCollection('banner');
-  const homeSlides = bannerItems
-    .filter((b) => b.kind === 'homeSlider')
-    .map(({ id: _id, kind: _k, published: _p, order: _o, ...rest }) => rest);
+  const cleanBannerVariant = (variant) => {
+    if (!variant || typeof variant !== 'object') return variant;
+    const out = { ...variant };
+    if (Array.isArray(out.srcset) && out.src) {
+      const hasMatch = out.srcset.some((entry) => entry?.src === out.src);
+      if (!hasMatch) {
+        delete out.srcset;
+      }
+    }
+    return out;
+  };
 
+  const bannerItems = loadCollection('banner');
+  const homeSlides = [];
   const pageBanners = {};
   let taiVeBanner = null;
+
   for (const b of bannerItems) {
-    if (b.kind === 'pageBanner') {
-      const { id: _id, kind: _k, key, published: _p, order: _o, ...rest } = b;
-      pageBanners[key] = rest;
-    } else if (b.kind === 'downloadBanner') {
-      const { id: _id, kind: _k, key, published: _p, order: _o, bannerJsonEntry, ...rest } = b;
-      pageBanners[key] = bannerJsonEntry || { see: 'tai-ve/banner-tai-ve.json' };
+    const resolvedKind =
+      b.kind ||
+      (b.page === 'trang-chu'
+        ? 'homeSlider'
+        : b.page === 'tai-ve'
+          ? 'downloadBanner'
+          : 'pageBanner');
+    const resolvedKey = b.key || (b.page && b.page !== 'trang-chu' ? b.page : undefined);
+    const {
+      id: _id,
+      page: _page,
+      kind: _k,
+      key: _key,
+      published: _p,
+      order: _o,
+      bannerJsonEntry,
+      ...rest
+    } = b;
+    const normalizedRest = {
+      ...rest,
+      ...(rest.desktop ? { desktop: cleanBannerVariant(rest.desktop) } : {}),
+      ...(rest.mobile ? { mobile: cleanBannerVariant(rest.mobile) } : {}),
+    };
+
+    if (resolvedKind === 'homeSlider') {
+      homeSlides.push(normalizedRest);
+    } else if (resolvedKind === 'pageBanner' && resolvedKey) {
+      pageBanners[resolvedKey] = normalizedRest;
+    } else if (resolvedKind === 'downloadBanner') {
+      const targetKey = resolvedKey || 'tai-ve';
+      pageBanners[targetKey] = bannerJsonEntry || { see: 'tai-ve/banner-tai-ve.json' };
       taiVeBanner = {
         updated: TODAY,
-        ...rest,
+        ...normalizedRest,
       };
     }
   }
@@ -666,23 +701,84 @@ function buildAll() {
     for (const entry of fs.readdirSync(settingsDir, { withFileTypes: true })) {
       if (!entry.isFile() || !entry.name.endsWith('.json')) continue;
       const data = readJson(path.join(settingsDir, entry.name));
-      outputs.set(`settings/${entry.name}`, {
-        updated: TODAY,
-        ...data,
-      });
+      if (entry.name === 'nut-va-nhan.json' && Array.isArray(data.items)) {
+        const stringsMap = {};
+        for (const row of data.items) {
+          if (row?.key) {
+            stringsMap[row.key] = { vi: row.vi ?? '', en: row.en ?? '' };
+          }
+        }
+        outputs.set(`settings/${entry.name}`, {
+          updated: TODAY,
+          languages: data.languages || ['vi', 'en'],
+          default: data.default || 'vi',
+          items: data.items,
+          strings: stringsMap,
+        });
+      } else {
+        outputs.set(`settings/${entry.name}`, {
+          updated: TODAY,
+          ...data,
+        });
+      }
     }
   }
 
   // 10. Static pages content (content/trang/*.json -> pages/*.json)
+  const HOME_SECTION_IDS = [
+    'slider',
+    'stats',
+    'about',
+    'categories',
+    'featuredProducts',
+    'solutions',
+    'whyChoose',
+    'projects',
+    'news',
+    'cta',
+  ];
   const pagesDir = path.join(CONTENT_DIR, 'trang');
   if (fs.existsSync(pagesDir)) {
     for (const entry of fs.readdirSync(pagesDir, { withFileTypes: true })) {
       if (!entry.isFile() || !entry.name.endsWith('.json')) continue;
       const data = readJson(path.join(pagesDir, entry.name));
-      outputs.set(`pages/${entry.name}`, {
-        updated: TODAY,
-        ...data,
-      });
+      if (entry.name === 'trang-chu.json' && !Array.isArray(data.sections)) {
+        const sections = [];
+        for (const secId of HOME_SECTION_IDS) {
+          const sec = data[secId];
+          if (!sec || typeof sec !== 'object') continue;
+          if (secId === 'stats') {
+            const items = Array.isArray(sec.items) ? sec.items : [];
+            const numAt = (idx, fb) => {
+              const parsed = Number.parseInt(String(items[idx]?.number ?? ''), 10);
+              return Number.isFinite(parsed) ? parsed : fb;
+            };
+            sections.push({
+              id: 'stats',
+              ...sec,
+              stats: {
+                foundedYear: numAt(0, 2012),
+                isoCount: numAt(1, 3),
+                europeanBrandsCount: numAt(2, 3),
+                vietnamProjectsCount: String(items[3]?.number || '219+'),
+              },
+            });
+          } else {
+            sections.push({ id: secId, ...sec });
+          }
+        }
+        sections.sort((a, b) => (a.order ?? 999) - (b.order ?? 999));
+        outputs.set(`pages/${entry.name}`, {
+          updated: TODAY,
+          ...data,
+          sections,
+        });
+      } else {
+        outputs.set(`pages/${entry.name}`, {
+          updated: TODAY,
+          ...data,
+        });
+      }
     }
   }
 

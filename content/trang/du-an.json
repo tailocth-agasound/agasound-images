@@ -3,11 +3,13 @@
   "seo": {
     "vi": {
       "title": "Dự án âm thanh tiêu biểu | Agasound Việt Nam",
-      "metaDescription": "Tổng hợp 219 công trình thực tế trên khắp châu Á và quốc tế sử dụng hệ thống âm thanh chuyên nghiệp Agasound (A+)."
+      "metaDescription": "Tổng hợp 219 công trình thực tế trên khắp châu Á và quốc tế sử dụng hệ thống âm thanh chuyên nghiệp Agasound (A+).",
+      "ogImage": ""
     },
     "en": {
       "title": "Agasound Projects – 219 Real Installations",
-      "metaDescription": "Explore 219 real Agasound installations in KTVs, bars and clubs, restaurants, hotels, banquet halls, cultural venues and corporate auditoriums."
+      "metaDescription": "Explore 219 real Agasound installations in KTVs, bars and clubs, restaurants, hotels, banquet halls, cultural venues and corporate auditoriums.",
+      "ogImage": ""
     }
   },
   "eyebrow": {
