@@ -236,6 +236,42 @@
         "vi": "/chinh-sach-bao-mat",
         "en": "/en/privacy-policy"
       }
+    },
+    {
+      "order": 12,
+      "enabled": true,
+      "label": {
+        "vi": "Chính sách bảo hành",
+        "en": "Warranty Policy"
+      },
+      "path": {
+        "vi": "/chinh-sach-bao-hanh",
+        "en": "/en/warranty-policy"
+      }
+    },
+    {
+      "order": 13,
+      "enabled": true,
+      "label": {
+        "vi": "Chính sách đổi trả",
+        "en": "Return Policy"
+      },
+      "path": {
+        "vi": "/chinh-sach-doi-tra",
+        "en": "/en/return-policy"
+      }
+    },
+    {
+      "order": 14,
+      "enabled": true,
+      "label": {
+        "vi": "Điều khoản sử dụng",
+        "en": "Terms of Use"
+      },
+      "path": {
+        "vi": "/dieu-khoan-su-dung",
+        "en": "/en/terms-of-use"
+      }
     }
   ],
   "copyright": {

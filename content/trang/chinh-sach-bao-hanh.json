@@ -1,0 +1,72 @@
+{
+  "slug": "chinh-sach-bao-hanh",
+  "enSlug": "warranty-policy",
+  "label": {
+    "vi": "Chính sách bảo hành",
+    "en": "Warranty Policy"
+  },
+  "h1": {
+    "vi": "Chính sách bảo hành sản phẩm Agasound",
+    "en": "Agasound Product Warranty Policy"
+  },
+  "intro": {
+    "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+    "en": "[Content provided by Agasound Vietnam]"
+  },
+  "sections": [
+    {
+      "step": "01",
+      "title": {
+        "vi": "Phạm vi và đối tượng áp dụng",
+        "en": "Scope & Eligibility"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "02",
+      "title": {
+        "vi": "Điều kiện tiếp nhận bảo hành",
+        "en": "Warranty Conditions"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "03",
+      "title": {
+        "vi": "Các trường hợp không thuộc phạm vi bảo hành",
+        "en": "Warranty Exclusions"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "04",
+      "title": {
+        "vi": "Quy trình và địa điểm tiếp nhận bảo hành",
+        "en": "Warranty Claim Process & Service Centers"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Chính sách bảo hành | Agasound Việt Nam",
+      "metaDescription": "Thông tin chính sách bảo hành chính hãng cho loa và thiết bị âm thanh chuyên nghiệp Agasound (A+) do Công ty TNHH LQS Group phân phối tại Việt Nam."
+    },
+    "en": {
+      "title": "Warranty Policy | Agasound Vietnam",
+      "metaDescription": "Official product warranty policy information for genuine Agasound (A+) professional loudspeakers and audio equipment distributed in Vietnam by LQS Group."
+    }
+  }
+}

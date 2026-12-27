@@ -1,0 +1,72 @@
+{
+  "slug": "chinh-sach-doi-tra",
+  "enSlug": "return-policy",
+  "label": {
+    "vi": "Chính sách đổi trả",
+    "en": "Return Policy"
+  },
+  "h1": {
+    "vi": "Chính sách đổi trả hàng Agasound",
+    "en": "Agasound Return & Exchange Policy"
+  },
+  "intro": {
+    "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+    "en": "[Content provided by Agasound Vietnam]"
+  },
+  "sections": [
+    {
+      "step": "01",
+      "title": {
+        "vi": "Điều kiện áp dụng đổi trả",
+        "en": "Return & Exchange Conditions"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "02",
+      "title": {
+        "vi": "Các trường hợp không áp dụng đổi trả",
+        "en": "Non-Returnable Cases"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "03",
+      "title": {
+        "vi": "Quy trình kiểm tra và xử lý đổi trả",
+        "en": "Inspection & Processing Procedure"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    },
+    {
+      "step": "04",
+      "title": {
+        "vi": "Chi phí vận chuyển và hỗ trợ khách hàng",
+        "en": "Shipping & Customer Support"
+      },
+      "body": {
+        "vi": "[Nội dung do Agasound Việt Nam cung cấp]",
+        "en": "[Content provided by Agasound Vietnam]"
+      }
+    }
+  ],
+  "seo": {
+    "vi": {
+      "title": "Chính sách đổi trả | Agasound Việt Nam",
+      "metaDescription": "Thông tin chính sách đổi trả sản phẩm thiết bị âm thanh chuyên nghiệp Agasound (A+) tại nhà phân phối chính thức Công ty TNHH LQS Group Việt Nam."
+    },
+    "en": {
+      "title": "Return Policy | Agasound Vietnam",
+      "metaDescription": "Official return and exchange policy information for genuine Agasound (A+) professional audio equipment distributed in Vietnam by LQS Group."
+    }
+  }
+}
