@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "mainNav": [
     {
       "id": "home",
@@ -13,7 +13,7 @@
         "vi": "/",
         "en": "/en"
       },
-      "dropdown": "about",
+      "dropdown": "none",
       "children": []
     },
     {
