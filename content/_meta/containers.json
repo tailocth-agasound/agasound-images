@@ -831,6 +831,10 @@
         {
           "slug": "an-pham-truyen-thong",
           "name": "Ấn phẩm truyền thông"
+        },
+        {
+          "slug": "kien-thuc-am-thanh",
+          "name": "Kiến thức âm thanh"
         }
       ]
     },
